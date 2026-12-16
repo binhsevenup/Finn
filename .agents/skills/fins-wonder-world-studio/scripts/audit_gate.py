@@ -905,6 +905,11 @@ def check_craft_json(content: str, registry: Registry, legacy: bool = False, v7_
                                      or not re.search(r"clos|lock|no lip|seal|still|only at|silent|shut|quiet|unmoving|no (?:human )?mouth visible", lip, re.I)):
                     errors.append(f"{label} LIP SYNC: speech present but lip_sync must give the mouth timing (t=X.Xs) "
                                   f"and lock the mouth in the other cuts.")
+                windows = re.findall(r"from\s+t\s*=\s*\d+(?:\.\d+)?s?\s+to\s+t\s*=\s*\d+(?:\.\d+)?", lip, re.I)
+                n_utt = len(re.findall(r"[\"“]([^\"”]+)[\"”]", speech)) or 1
+                if len(windows) > n_utt:
+                    errors.append(f"{label} LIP SYNC/SPEECH MISMATCH: lip_sync declares {len(windows)} speaking windows but "
+                                  f"speech has {n_utt} line(s) — the model invents the missing line (EP_33 015-016 lesson).")
                 quoted = re.findall(r"[\"“']([^\"”']+)[\"”']", speech) or [re.sub(r"^[^:]{1,30}:\s*", "", speech)]
                 st_tag = str(obj.get("scene_type", "")).upper()
                 max_w_dlg = 28 if st_tag in ("TEACH", "QUIZ_BOARD", "VOCAB_CARD", "CTA") or "(vo)" in speech.lower() else vc.get("dialogue_preferred_max_words", 18)

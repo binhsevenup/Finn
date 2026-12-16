@@ -144,3 +144,18 @@ def test_gate_cross_check_missing_end_keyframe_image(tmp_path: Path):
                 "--registry", str(ep / "tag_registry_40.md"), "--ep-id", "40"])
     assert res.returncode == 1
     assert "FRAMES IMAGE MISSING: 001e.jpg" in res.stdout, res.stdout
+
+
+def test_lipsync_windows_vs_speech_lines(tmp_path: Path):
+    """EP_33 015-016: lip_sync promised a 2nd speaking window but speech had 1 line -> Omni invented a line."""
+    reg = _write_minimal_registry(tmp_path / "tag_registry_40.md")
+    bad = _video_json_obj("001-002", "8 seconds")
+    bad["shots"][0]["end"] = 8
+    bad["dialogue"] = {"speech": 'Ruby (0.4s–3.0s): "Look, Fin! Keep it neat!"',
+                       "lip_sync": "Ruby speaks from t=0.4s to t=3.0s then closes lips. Fin speaks from t=5.0s to t=6.5s then smiles."}
+    r = _gate(tmp_path, bad, reg)
+    assert r.returncode == 1 and "LIP SYNC/SPEECH MISMATCH" in r.stdout
+    good = copy.deepcopy(bad)
+    good["dialogue"]["speech"] = 'Ruby (0.4s–3.0s): "Look, Fin! Keep it neat!" | Fin (5.0s–6.5s): "Okay, Ruby!"'
+    r2 = _gate(tmp_path, good, reg)
+    assert "LIP SYNC/SPEECH MISMATCH" not in r2.stdout
