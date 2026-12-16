@@ -1,0 +1,1160 @@
+{
+  "project": "APEX DRIVE: ANOMALY CHRONICLES (ADA)",
+  "project_code": "ADA",
+  "skill_version": "7.8",
+  "frozen_episodes": [
+    "01"
+  ],
+  "v7_from_episode": "06",
+  "v7_note": "Episodes >= v7_from_episode (and any file written with `ID |` headers or v7 JSON with timed_beats) run the v7.8 Dual-Track (Mode 4C 3-6 cut storyboard sheets + Direct-from-Refs Non-Storyboard Seedance 2.0 video prompts) & Pre-Storyboard Continuity/Bridge Gate + v7.7 script-driven ref architecture (3x3 reciprocal 180-degree pairs, single-subject vessel/vista split, multi-stage state & supporting cast completeness, refs_single/ pre-crop & Reverse Visual Truth Sync) + v7.6 EP_07 render post-mortem QC + v7.0-v7.5 storyboard, dramaturgy, credit-guard & visual-control guards. EP_02-EP_05 keep v6.3 rules for their existing files; EP_01 stays frozen (legacy v5.3).",
+  "strict_code_tag_lock": true,
+  "series_structure": {
+    "allowed_scene_counts": [
+      180,
+      200
+    ],
+    "default_scene_count": 180,
+    "cold_open": [
+      "001",
+      "008"
+    ],
+    "acts": {
+      "180": {
+        "I": [
+          "001",
+          "040"
+        ],
+        "II": [
+          "041",
+          "105"
+        ],
+        "III": [
+          "106",
+          "170"
+        ],
+        "IV": [
+          "171",
+          "180"
+        ]
+      },
+      "200": {
+        "I": [
+          "001",
+          "040"
+        ],
+        "II": [
+          "041",
+          "105"
+        ],
+        "III": [
+          "106",
+          "190"
+        ],
+        "IV": [
+          "191",
+          "200"
+        ]
+      }
+    },
+    "master_6s_scenes": {
+      "180": [
+        "068",
+        "088",
+        "128",
+        "162"
+      ],
+      "200": [
+        "068",
+        "088",
+        "128",
+        "180"
+      ]
+    },
+    "kb_batches": {
+      "180": [
+        [
+          "001",
+          "040"
+        ],
+        [
+          "041",
+          "080"
+        ],
+        [
+          "081",
+          "120"
+        ],
+        [
+          "121",
+          "160"
+        ],
+        [
+          "161",
+          "180"
+        ]
+      ],
+      "200": [
+        [
+          "001",
+          "040"
+        ],
+        [
+          "041",
+          "080"
+        ],
+        [
+          "081",
+          "120"
+        ],
+        [
+          "121",
+          "160"
+        ],
+        [
+          "161",
+          "200"
+        ]
+      ]
+    },
+    "cast_modes": [
+      "DUO_MODE",
+      "SOLO_LUCY",
+      "SOLO_DESMOND"
+    ]
+  },
+  "tag_prefixes": [
+    "char",
+    "env",
+    "veh",
+    "props",
+    "unit",
+    "creature",
+    "group"
+  ],
+  "raccord_tag_prefix": "using",
+  "raccord_tag_prefix_v7": "none — v7.0 references earlier scenes/keyframes directly: @006, @046, @001a (@using_NNN is a gate error in v7 files)",
+  "banned_env_keywords": [
+    "suv",
+    "car",
+    "van",
+    "truck",
+    "vehicle",
+    "pod_interior",
+    "spaceship",
+    "shuttle",
+    "aircraft",
+    "helicopter",
+    "mustang",
+    "coupe",
+    "sedan",
+    "jeep",
+    "rover",
+    "pod",
+    "cockpit"
+  ],
+  "plain_name_acronyms": [
+    "suv",
+    "ufo",
+    "atv",
+    "hud",
+    "rv"
+  ],
+  "default_registry": [
+    {
+      "desc": "Desmond Cole — Male Lead (Base)",
+      "code": "char_desmond",
+      "tool_tag": "@char_desmond",
+      "plain": "Desmond",
+      "reusable": true
+    },
+    {
+      "desc": "Lucy Vale — Female Lead (Base)",
+      "code": "char_lucy",
+      "tool_tag": "@char_lucy",
+      "plain": "Lucy",
+      "reusable": true
+    },
+    {
+      "desc": "2006 S197-style Muscle Coupe — Vehicle Sub-Environment (Base)",
+      "code": "veh_01_mustang",
+      "tool_tag": "@veh_01_mustang",
+      "plain": "the coupe",
+      "reusable": true
+    },
+    {
+      "desc": "Desmond Weathered (EP_01 Acts II–IV state)",
+      "code": "char_desmond_weathered",
+      "tool_tag": "@char_desmond_weathered",
+      "plain": "Desmond",
+      "reusable": false
+    },
+    {
+      "desc": "Lucy Weathered (EP_01 Acts II–IV state)",
+      "code": "char_lucy_weathered",
+      "tool_tag": "@char_lucy_weathered",
+      "plain": "Lucy",
+      "reusable": false
+    },
+    {
+      "desc": "Muscle Coupe Damaged (EP_01 Acts II–IV state)",
+      "code": "veh_01_mustang_damaged",
+      "tool_tag": "@veh_01_mustang_damaged",
+      "plain": "the coupe",
+      "reusable": false
+    }
+  ],
+  "plain_names": {
+    "char_astro_entity": "the astronaut entity",
+    "char_martian_commander": "the Martian Commander",
+    "char_martian_trooper": "the Martian trooper",
+    "unit_martian_armada": "the Martian warship",
+    "creature_ocular_crawler": "the ocular crawler",
+    "creature_ocular_behemoth": "the Ocular Behemoth",
+    "creature_ocular_seraph": "the Ocular Seraph"
+  },
+  "legacy_tag_aliases": {
+    "desmond": "char_desmond",
+    "lucy": "char_lucy",
+    "desmond_weathered": "char_desmond_weathered",
+    "lucy_weathered": "char_lucy_weathered",
+    "mustang": "veh_01_mustang",
+    "mustang_damaged": "veh_01_mustang_damaged",
+    "env_01_mustang": "veh_01_mustang",
+    "env_01_mustang_damaged": "veh_01_mustang_damaged",
+    "env_03_aegis_head_pod": "veh_03_aegis_head_pod",
+    "astro_entity": "char_astro_entity",
+    "ocular_crawler": "creature_ocular_crawler",
+    "ocular_behemoth": "creature_ocular_behemoth",
+    "ocular_seraph": "creature_ocular_seraph",
+    "martian_commander": "char_martian_commander",
+    "martian_trooper": "char_martian_trooper",
+    "martian_armada": "unit_martian_armada",
+    "props": "props_ep{ep}_grid"
+  },
+  "legacy_ref_filenames": {
+    "veh_01_mustang": [
+      "env_01_mustang"
+    ],
+    "veh_01_mustang_damaged": [
+      "env_01_mustang_damaged"
+    ],
+    "props_ep01_grid": [
+      "props"
+    ]
+  },
+  "excluded_inheritance_from_ep01": [
+    "char_desmond_weathered",
+    "char_lucy_weathered",
+    "veh_01_mustang_damaged",
+    "env_01_mustang_damaged",
+    "env_03_martian_interrogation_breached",
+    "props",
+    "props_ep01_grid"
+  ],
+  "costume_swap_characters": [],
+  "env_states": [
+    {
+      "code": "env_03_martian_interrogation_breached",
+      "family": "env_03_martian_interrogation",
+      "episodes": [
+        "01"
+      ],
+      "note": "Interrogation chamber after the breach"
+    },
+    {
+      "code": "env_02_earth_highway_mist",
+      "family": "env_02_earth_highway",
+      "episodes": [
+        "01"
+      ],
+      "note": "Anomaly mist variant of the Earth highway"
+    },
+    {
+      "code": "veh_01_mustang_damaged",
+      "family": "veh_01_mustang",
+      "episodes": [
+        "01"
+      ],
+      "scenes": [
+        "041",
+        "200"
+      ],
+      "note": "Road-dusted, scuffed coupe (EP_01 Acts II–IV)"
+    }
+  ],
+  "character_states": [
+    {
+      "code": "char_desmond_weathered",
+      "base": "char_desmond",
+      "episodes": [
+        "01"
+      ],
+      "scenes": [
+        "041",
+        "200"
+      ],
+      "note": "EP_01 weathered survival state"
+    },
+    {
+      "code": "char_lucy_weathered",
+      "base": "char_lucy",
+      "episodes": [
+        "01"
+      ],
+      "scenes": [
+        "041",
+        "200"
+      ],
+      "note": "EP_01 weathered survival state"
+    }
+  ],
+  "prior_episode_voice_replays": [],
+  "policy": {
+    "banned_policy_patterns": [
+      "\\bblood\\w*",
+      "\\bbleed\\w*",
+      "\\bwound\\w*",
+      "\\bweapon\\w*",
+      "\\bpanic\\w*",
+      "\\bterror\\w*",
+      "\\bterrif\\w*",
+      "\\bchok\\w*",
+      "\\bcorpse\\w*",
+      "\\bviolen\\w*",
+      "\\bbrutal\\w*",
+      "\\bscream\\w*",
+      "\\bgore\\b",
+      "\\bdead bod(y|ies)\\b",
+      "\\bmurder\\w*",
+      "\\bkill\\w*",
+      "\\bstrangl\\w*",
+      "\\bgun(s|fire|shot|man|men)?\\b",
+      "\\brifle\\w*",
+      "\\bshoot\\w*",
+      "\\bbullet\\w*",
+      "\\bbomb(s|ed|ing)?\\b",
+      "\\bexplosion\\w*",
+      "\\bexplod\\w*",
+      "\\bcleavage\\b",
+      "\\bexposed midriff\\b"
+    ],
+    "banned_ip_patterns": [
+      "\\bford\\b",
+      "(?<![@_a-zA-Z0-9])mustang\\b"
+    ],
+    "ip_hint": "use 2006 American S197-style coupe instead",
+    "legacy_v53_policy_patterns": [
+      "\\bblood\\b",
+      "\\bbleeding\\b",
+      "\\bgore\\b",
+      "\\bopen wound\\b",
+      "\\bcorpse\\b",
+      "\\bdead body\\b",
+      "\\bmurder\\b",
+      "\\bgun\\b",
+      "\\brifle\\b",
+      "\\bshoot\\b",
+      "\\bbullet\\b",
+      "\\bbomb\\b",
+      "\\bviolent crash\\b",
+      "\\bterror\\b",
+      "\\bpanic\\b",
+      "\\bstrangle\\b",
+      "\\bchoke\\b",
+      "\\bcleavage\\b",
+      "\\bexposed midriff\\b"
+    ],
+    "policy_allowlist": [
+      "gunmetal"
+    ]
+  },
+  "video_craft": {
+    "camera_gear_terms": [
+      "tripod",
+      "camera rig",
+      "filming equipment",
+      "dolly track",
+      "dolly",
+      "crew",
+      "crane",
+      "jib",
+      "slider",
+      "gimbal",
+      "steadicam",
+      "hostess tray",
+      "russian arm",
+      "camera car",
+      "boom mic"
+    ],
+    "fake_transition_terms": [
+      "wipe",
+      "crossfade",
+      "match-cut",
+      "match cut",
+      "blur match",
+      "motion-blur match",
+      "lens splash",
+      "lens-flare wipe",
+      "whip-pan",
+      "whip pan",
+      "whip-zoom",
+      "whip-in",
+      "transition effect",
+      "soft transition",
+      "cross-dissolve",
+      "dissolve transition",
+      "dissolve to",
+      "morph cut",
+      "morphing transition"
+    ],
+    "countdown_patterns": [
+      "\\b(three|3)\\W+(two|2)\\W+(one|1)\\b",
+      "\\bcount(ing)?\\s*down\\b",
+      "\\bon (my )?(three|3)\\b",
+      "\\b(ten|five|four|3|5|10)\\W+(nine|four|three|4|9)\\W+(eight|three|two|8|3|2)\\b"
+    ],
+    "max_cuts_per_15s": 3,
+    "hard_max_cuts_per_15s": 4,
+    "storyboard_entity_threshold": 4,
+    "dialogue_preferred_max_words": 4,
+    "exempt_fields": [
+      "negative_prompt"
+    ],
+    "deprecated_v63_fields": [
+      "scene_id",
+      "editorial_cut_contrast",
+      "rig_preset",
+      "transition_to_next",
+      "primary_narrative_action",
+      "pacing",
+      "performance_arc",
+      "music",
+      "tone",
+      "cinematography_and_rig",
+      "optical_axis_and_opening_frame",
+      "subjects_full_visual_anchor",
+      "action_and_physics",
+      "character_performance",
+      "lighting_and_color_lock",
+      "dialogue_and_audio",
+      "decoupled_end_frame",
+      "style_continuity"
+    ],
+    "required_v63_fields": [
+      "duration",
+      "references",
+      "kb_trace",
+      "subjects",
+      "space_and_screen_direction",
+      "environment_lock",
+      "lighting_lock",
+      "multi_shot_sequence",
+      "dialogue",
+      "end_frame",
+      "negative_prompt"
+    ]
+  },
+  "entity_keywords": {
+    "char_martian_trooper": [
+      "martian trooper",
+      "trooper",
+      "martian soldier",
+      "martian infantry"
+    ],
+    "char_astro_entity": [
+      "astro entity",
+      "astronaut entity"
+    ],
+    "creature_ocular_crawler": [
+      "ocular crawler",
+      "crawler"
+    ],
+    "char_desmond": [
+      "desmond"
+    ],
+    "char_lucy": [
+      "lucy"
+    ],
+    "veh_01_mustang": [
+      "coupe"
+    ]
+  },
+  "image_prompt_caps": {
+    "hard_cap": 2400,
+    "safe_cap": 2200,
+    "flow_limit": 4000
+  },
+  "storyboard": {
+    "max_refs_per_generation": 7,
+    "banned_frame_counts": [
+      2
+    ],
+    "default_min_frames": 3,
+    "single_frame_policy": "exception: one continuous shot only",
+    "target_avg_frames_per_clip": [
+      2.5,
+      3.0
+    ],
+    "heavy_frames": [
+      5,
+      7
+    ],
+    "heavy_max_ratio": 0.1,
+    "max_chain_depth": 2,
+    "new_frame_triggers": [
+      "cut boundary: camera axis or shot size changes",
+      "irreversible physical change (glass shatters, door collapses, new surface damage, light source changes)",
+      "end-frame lock for a long complex move"
+    ],
+    "storyboard_ref_only": true,
+    "late_entrants_field": "late_entrants",
+    "image_cap": 2400,
+    "status": "v7.2: independent keyframe images (001a/001b/...) are retired for EP >= v7_from_episode (gate INDEPENDENT FRAMES); frame-budget keys below are kept only as legacy reference"
+  },
+  "shot_rules": {
+    "max_readable_characters": 2,
+    "min_shot_seconds": 2.0,
+    "min_shots": 1,
+    "max_shots": 3,
+    "transition_between_shots": "Straight cut.",
+    "transition_last_shot": "end of clip",
+    "shot_required_keys": [
+      "start",
+      "end",
+      "framing",
+      "action",
+      "transition_out",
+      "readable_characters",
+      "background_only"
+    ],
+    "shot_reference_keys": [
+      "storyboard_panel",
+      "environment_reference"
+    ]
+  },
+  "timed_beats": {
+    "clip_seconds_allowed": [
+      10,
+      15
+    ],
+    "clip_duration_policy": "No default: choose 10s or 15s per clip from the action it must carry and record it in edit_plan.json; an episode may mix both. Never pad a clip to reach 15s.",
+    "min_beats": 5,
+    "min_beat_seconds": 1.5,
+    "max_beat_seconds": 3.0,
+    "beat_filler_patterns": [
+      "\\bholds? (?:still|position|the pose|the frame)\\b",
+      "\\bwaits?\\b",
+      "\\bstands? (?:still|motionless|idle|waiting)\\b",
+      "(?<!no )\\bpaus(?:e|es|ed|ing)\\b",
+      "\\bremains? (?:still|motionless|frozen)\\b",
+      "\\bfreezes? in place\\b",
+      "\\bblank (?:stare|expression)\\b"
+    ]
+  },
+  "v7_video": {
+    "required_fields": [
+      "duration",
+      "references",
+      "kb_trace",
+      "camera",
+      "subjects_and_staging",
+      "shots",
+      "lighting_lock",
+      "dialogue",
+      "audio",
+      "end_frame",
+      "negative_prompt",
+      "timed_beats"
+    ],
+    "storyboard_required_fields": [
+      "reference_use",
+      "storyboard_panels"
+    ],
+    "optional_fields": [
+      "offscreen_entities",
+      "late_entrants",
+      "render_lock",
+      "ten_second_action_lock",
+      "action_coverage_lock",
+      "character_performance",
+      "style_continuity",
+      "opening_frame",
+      "storyboard_panels"
+    ],
+    "boilerplate_min_clips": 3,
+    "boilerplate_min_chars": 40,
+    "boilerplate_exempt_fields": [
+      "negative_prompt",
+      "render_lock",
+      "style_continuity",
+      "reference_use",
+      "duration",
+      "transition_out",
+      "speech",
+      "lip_sync",
+      "kb_trace",
+      "references",
+      "lighting_lock"
+    ],
+    "boilerplate_max_report": 15
+  },
+  "anti_lineup": {
+    "positive_factors": [
+      "viewpoint",
+      "task",
+      "target",
+      "unequal depth/height",
+      "useful occlusion",
+      "motion path & state change"
+    ],
+    "lineup_risk_phrases": [
+      "side by side",
+      "side-by-side",
+      "in a row",
+      "in a line",
+      "lined up",
+      "line up",
+      "lineup",
+      "line-up",
+      "group portrait",
+      "ensemble portrait",
+      "group shot facing",
+      "facing the camera",
+      "looking at the camera",
+      "looking into the lens",
+      "look into the lens",
+      "posing for",
+      "pose for the camera",
+      "shoulder to shoulder",
+      "evenly spaced",
+      "showcase stance",
+      "model pose",
+      "turnaround pose"
+    ],
+    "default_negative_terms": [
+      "lineup",
+      "frontal ensemble portrait",
+      "equal-depth horizontal row",
+      "reference-sheet pose",
+      "showcase stance",
+      "studio backdrop",
+      "3x3 grid layout",
+      "split screen"
+    ]
+  },
+  "grids": {
+    "types": {
+      "single": {
+        "token": "single",
+        "max": 1,
+        "note": "Uninterrupted 16:9 full-frame plate (orbital/vista anchor or standalone escort vessel)"
+      },
+      "2x2": {
+        "token": "sub_N",
+        "max": 4
+      },
+      "3x3": {
+        "token": "cell N",
+        "max": 9,
+        "order": "row-major, left to right, top to bottom"
+      }
+    },
+    "default_existing_assets": "2x2",
+    "cell_lock_phrase": "Single full frame from this cell, no 3x3 grid."
+  },
+  "edit_plan": {
+    "file": "edit_plan.json",
+    "clip_required_keys": [
+      "clip_id",
+      "source_scenes",
+      "act",
+      "duration_seconds",
+      "source_duration_seconds",
+      "delta_seconds"
+    ]
+  },
+  "production_status": {
+    "gate_pass_meaning": "text structure only",
+    "default_render_status": "render review pending",
+    "archive_on_rewrite": true
+  },
+  "continuity_ledger": {
+    "file": "continuity_ledger_{ep}.md",
+    "required_from_episode": "06",
+    "columns": [
+      {
+        "key": "id",
+        "header": "ID"
+      },
+      {
+        "key": "cast",
+        "header": "Cast, position & direction"
+      },
+      {
+        "key": "props",
+        "header": "Props + hand"
+      },
+      {
+        "key": "wardrobe",
+        "header": "Wardrobe state"
+      },
+      {
+        "key": "body",
+        "header": "Body marks + side"
+      },
+      {
+        "key": "count",
+        "header": "Count real/visible"
+      },
+      {
+        "key": "change",
+        "header": "Change + cause"
+      }
+    ],
+    "empty_tokens": [
+      "—",
+      "-",
+      "none",
+      "n/a"
+    ],
+    "hand_pattern": "\\b(left|right|both|two-handed|stowed|not held|worn|clipped|strapped)\\b",
+    "side_pattern": "\\b(left|right|centre|center|both|front|back)\\b",
+    "occlusion_pattern": "\\b(hidden|occluded|off-frame|offscreen|off-screen|behind|under|covered|out of frame)\\b",
+    "note": "One row per kb scene (or edit_plan clip). Count = real/visible, e.g. 5/3; visible may be lower than real only when the change/cause column explains the occlusion."
+  },
+  "episode_records": {
+    "decisions": "decisions_{ep}.md",
+    "lessons": "lessons_{ep}.md",
+    "qc_notes": "qc_notes_{ep}.md",
+    "overview_report": "overview_{ep}.html",
+    "source_of_truth_order": [
+      "latest explicit user decision recorded in decisions_XX.md",
+      "project_lock.md + ada_canon.json (series canon)",
+      "tag_registry_XX.md + approved rendered refs",
+      "idea_XX.md",
+      "kb_XX.md + continuity_ledger_XX.md",
+      "edit_plan.json",
+      "prompts (image / video)"
+    ],
+    "lesson_scopes": [
+      "episode: EP_XX/lessons_XX.md",
+      "series: skill maintenance session -> canon",
+      "neutral/global: lessons maintenance prompt (cid_*_prompt.md style)"
+    ]
+  },
+  "scale_reference": {
+    "code_pattern": "group_scale_ep{ep}",
+    "required_when": "the episode introduces new characters/creatures or a large size gap",
+    "use": "review-only reference; never listed in video references",
+    "layout": "same ground plane, neutral grid backdrop, 3/4 views, equal distance to lens"
+  },
+  "sync": {
+    "ignore_keys": [],
+    "max_report": 20
+  },
+  "storyboard_sheet": {
+    "header_suffix": "sb",
+    "file": "storyboard_sheet_{ep}.md",
+    "render_name": "{id}sb.png (revisions {id}sb_v2.png, old versions kept)",
+    "min_panels": 3,
+    "max_panels": 6,
+    "max_shots": 3,
+    "layouts": {
+      "3": "one row of 3",
+      "4": "2 + 2",
+      "5": "2 large top + 3 bottom",
+      "6": "3 + 3"
+    },
+    "panel_guidance": "10s clip: usually 3-4 panels; 15s clip: usually 4-6 panels; choose by content",
+    "caption_pattern": "NN · start–end s, outside the picture area, contiguous from 0 to the clip duration",
+    "required_phrases": {
+      "panels": "(?:exactly|EXACTLY)\\s+(\\w+)\\s+(?:sequential\\s+)?(?:panels|frames)",
+      "fresh": "brand new|from scratch|generated anew|do not (?:use|reproduce|edit|trace)",
+      "refs_role": "image\\s*1|input images?|reference images?|references?:",
+      "shots": "key moments within (\\w+) (?:video )?shots?",
+      "no_text": "no (?:dialogue or other )?text|no captions inside|caption strips? (?:only )?outside|outside (?:each|the) frame"
+    },
+    "soft_cap_chars": 6000,
+    "continuity_last_frame": "{prev}end.png — the true decoded final frame of the previous clip (scripts/make_review_sheet.py --last-frame)",
+    "video_reference": "@{id}sb plus the needed root tags, total <= 7; reference_use says the sheet guides composition and timing only",
+    "video_negative_terms": [
+      "panel borders",
+      "captions",
+      "storyboard grid",
+      "split screen"
+    ]
+  },
+  "render_review_sheet": {
+    "script": "scripts/make_review_sheet.py",
+    "every_seconds": 0.5,
+    "output": "{stem}_review_N.jpg next to the clip",
+    "required_before_approval": true
+  },
+  "dramaturgy_v73": {
+    "character_inner_anchors": [
+      "psych_weakness",
+      "moral_weakness",
+      "self_deception",
+      "self_revelation",
+      "outer_motivation"
+    ],
+    "outer_motivation_checks": [
+      "visible_action",
+      "clear_finish_line",
+      "high_difficulty",
+      "pursued_to_climax",
+      "desperate_urgency",
+      "protagonist_agency",
+      "within_capability_no_deus_ex_machina",
+      "full_sacrifice"
+    ],
+    "duo_buddy_rules": [
+      "split_approach",
+      "shared_external_threat",
+      "root_friction_spawns_secondary_conflicts",
+      "four_corner_opposition"
+    ],
+    "world_requirements": [
+      "independence_from_hero",
+      "true_ecological_behavioral_diversity",
+      "dynamic_evolution",
+      "single_conflict_arena",
+      "hard_soft_iceberg"
+    ],
+    "audience_info_states": [
+      "audience_knows_char_unaware_suspense",
+      "char_knows_audience_unaware_mystery",
+      "both_know_urgency",
+      "both_unaware_discovery"
+    ],
+    "scene_craft_tools": [
+      "mini_3_act_5_elements",
+      "enter_late_leave_early",
+      "ellipsis_cut_middle",
+      "break_scene_intercut",
+      "scene_end_reversal"
+    ],
+    "idea_table_id_rule": "Non-outline tables in idea_XX.md (CW-*, 4C-*, WB-*, TH-*) must NOT start column 1 with 3 digits so parse_units does not treat them as scene IdeaRows."
+  },
+  "mise_en_scene_v73": {
+    "focal_emphasis": [
+      "size",
+      "focus_plane",
+      "light_contrast",
+      "color_contrast"
+    ],
+    "proxemics_zones": {
+      "intimate": "<0.45m",
+      "personal": "0.45m-1.2m",
+      "social": "1.2m-3.5m",
+      "public": "3.5m-8.0m"
+    },
+    "subject_orientations": [
+      "frontal_eye_contact",
+      "quarter_turn",
+      "profile",
+      "three_quarter_back",
+      "full_back"
+    ],
+    "frame_placement": [
+      "top_edge_power",
+      "bottom_edge_vulnerable",
+      "edge_marginal",
+      "center_dominant"
+    ],
+    "framing_spectrum": [
+      "open_vs_closed",
+      "loose_vs_tight",
+      "deep_vs_shallow_dof"
+    ],
+    "composition_geometries": [
+      "vertical",
+      "horizontal",
+      "diagonal",
+      "symmetry_special_use_only",
+      "triangle",
+      "circle"
+    ],
+    "conflict_boundaries": "Must obey ADA Lighting/Kelvin Lock (§4.3 — no unmotivated Bottom Light or arbitrary desaturated wash breaking scene Kelvin), Anti-Lineup (§4.17 — no flat frontal symmetry), and 10s/15s Clip Duration (§4.18)."
+  },
+  "short_animation_profile": {
+    "applies_to_main_ada_series": false,
+    "isolated_reference": "cinema-critic-studio/05_short_and_animation_branch.md",
+    "note": "Fast-turnaround short series, static characters, endless recurring conflict, cartoon physics, and age tiers (3-5, 6-12, 13+) are strictly isolated from ADA live-action canon."
+  },
+  "credit_efficiency_v74": {
+    "source_lesson": "EP_03 Post-Mortem (2026-11-19): 132/132 clips locked at 15s caused Q4 action density to collapse by >40% and forced 75/132 scenes (56.8%) into fake beat splits or meta-instruction leaks, wasting ~30-35% of AI image/video credits.",
+    "fifteen_second_worthiness_rule": "A clip earns 15s ONLY with >=3 distinct physical/causal state changes (or 2 clear changes + essential dramatic dialogue needing breathing room) supporting 4-6 visually distinct storyboard panels. Default credit-safe choice for 1-2 beats is 10s. Sub-10s micro-moments (1 single action, static reveal, walk-in, finger off trigger) MUST merge into an adjacent clip rather than consuming a standalone clip.",
+    "duration_monoculture_min_clips": 10,
+    "duration_monoculture_15s_ratio": 0.9,
+    "late_act_fatigue_min_units": 16,
+    "late_act_fatigue_q4_vs_q1_min_ratio": 0.7,
+    "thin_beat_min_chars": 32,
+    "thin_beat_min_words": 5,
+    "near_duplicate_beat_overlap": 0.72,
+    "near_duplicate_min_tokens": 5,
+    "merge_candidate_max_kb_action_words": 30,
+    "merge_candidate_min_streak": 2,
+    "fake_split_patterns": [
+      "\\bopening movement of panel\\s*\\d*",
+      "\\bfollow[- ]through transition completing panel\\s*\\d*",
+      "\\b(?:beginning|start|opening half|first half|second half|closing half|continuation|completion|closing motion) of panel\\s*\\d*",
+      "\\bcontinuing the exact same (?:movement|motion|action|pose) of panel\\b"
+    ],
+    "meta_leak_patterns": [
+      "\\bshow the next physically distinct phase\\b",
+      "\\bhands and props have progressed\\b",
+      "\\bno frozen duplicate pose\\b",
+      "\\bdo not introduce an additional (?:event|character)\\b",
+      "\\bend during ongoing physical motion\\b",
+      "\\bwith the principal hand action,\\s*stride or drifting environment\\b",
+      "\\bno posed rest\\b",
+      "\\bfinal panel remains in motion\\b",
+      "\\bsame lens,\\s*background and spatial axis as panel\\b",
+      "\\bdo not illustrate this metadata\\b"
+    ],
+    "negative_only_beat_pattern": "^(?:no|never|without)\\s+[a-z][a-z ,\\-]{4,}$"
+  },
+  "cross_stage_critique_v74": {
+    "mandatory_handoff_veto": true,
+    "stages": [
+      {
+        "stage": "Idea",
+        "self_checks": [
+          "4-quarter event density parity (Q4 climax >= Q1 opening density)",
+          "Credit budget mix (10s vs 15s justified, never 100% 15s)",
+          "No standalone micro-moment scenes (merge static/transitional moments into adjacent scenes)"
+        ],
+        "receives_veto_from": "Script/KB Agent & Producer"
+      },
+      {
+        "stage": "Script_KB",
+        "critiques_upstream": "Idea",
+        "veto_triggers": [
+          "Scene has <=1 isolated action with no causal turn or essential dialogue",
+          "2+ consecutive thin silent scenes in the same @env_xx",
+          "Late-act batches (Batch 4-5) drop >25% in physical event density vs Batch 1-2"
+        ],
+        "banned_workaround": "Never pad empty scenes with 150 words of atmospheric/lighting adjectives to disguise 10 words of action."
+      },
+      {
+        "stage": "EditPlan_Storyboard_PhaseI",
+        "critiques_upstream": "Script_KB",
+        "veto_triggers": [
+          "Clip marked 15s fails the 15-Second Worthiness Test (<3 distinct causal beats)",
+          "Cannot design 4-6 genuinely distinct poses/outcomes without repeating or stretching",
+          "Consecutive thin 15s clips share environment and zero dialogue"
+        ],
+        "banned_workaround": "Never insert meta-instruction placeholder text ('show the next physically distinct phase...') into panel descriptions."
+      },
+      {
+        "stage": "VideoPrompt_PhaseII_4B",
+        "critiques_upstream": "EditPlan_Storyboard_PhaseI",
+        "veto_triggers": [
+          "Panels repeat the same pose/composition or contain meta-instruction text",
+          "Content cannot fill 5-8 genuine 1.5-3.0s timed_beats without duplicating or padding",
+          "Mechanical script compression (15s->10s scaling) without redesigning beats"
+        ],
+        "banned_workaround": "Never duplicate a panel description with 'Opening movement of panel' / 'Follow-through transition completing panel' prefixes or slice negative clauses into timed_beats to pass audit_gate."
+      }
+    ],
+    "producer_audit_metrics": [
+      "duration_mix_10s_vs_15s",
+      "q4_vs_q1_density_ratio",
+      "credit_waste_merge_candidates",
+      "upstream_critique_signoff_present"
+    ]
+  },
+  "visual_control_v75": {
+    "source_lesson": "Krea 2 / F5 AI Fellowship Miro / SD2 Distillation (2026-11-23): landscape turnaround & asymmetry left/right profiles, Gray Oval face-mask fallback, Step 2.75 Character Screen-Test + 3-Force Voice Trigger, Depth-Only 3x3 Storyboard option, framing-tier keyword hygiene, template/legacy token checks, one primary movement per shot, camera crowd masking, and Mid-Clip Frame Rescue (Capture -> Still Enhance -> Continue).",
+    "template_leak_regex": "\\[([A-Z][A-Z0-9_]{3,})\\]",
+    "template_leak_allowlist": [
+      "CONFIRM",
+      "NEW",
+      "REUSED",
+      "TODO",
+      "LOCKED",
+      "PASS",
+      "FAIL",
+      "VETO",
+      "APPROVED",
+      "PENDING"
+    ],
+    "legacy_token_patterns": [
+      "--ar\\s+\\d+:\\d+",
+      "--v\\s+\\d+(?:\\.\\d+)?",
+      "--style\\s+raw",
+      "\\b8k\\s+photorealistic\\b",
+      "\\bmasterpiece\\s*,\\s*best\\s+quality\\b",
+      "\\bbest\\s+quality\\s*,\\s*masterpiece\\b",
+      "\\bultra\\s+hd\\s+8k\\b"
+    ],
+    "square_aspect_patterns": [
+      "\\b1:1\\b",
+      "\\bsquare\\s+(?:aspect|format|sheet|canvas|frame|layout)\\b",
+      "\\b(?:1024|1536|2048)\\s*[x×]\\s*(?:1024|1536|2048)\\b"
+    ],
+    "wide_shot_patterns": [
+      "\\bextreme\\s+wide\\s+shot\\b",
+      "\\bestablishing\\s+wide\\b",
+      "\\bwide\\s+establishing\\s+shot\\b",
+      "\\blong\\s+shot\\b",
+      "\\bwide\\s+shot\\b"
+    ],
+    "macro_face_patterns": [
+      "\\bfocus\\s+on\\s+(?:the\\s+)?eyes?\\b",
+      "\\bvisible\\s+skin\\s+pores\\b",
+      "\\bfine\\s+vellus\\s+peach\\s+fuzz\\b",
+      "\\bindividual\\s+eyelashes\\b",
+      "\\biris\\s+catchlights\\b",
+      "\\bmacro\\s+eye\\s+detail\\b"
+    ],
+    "flat_voice_emotions": [
+      "angry",
+      "sad",
+      "scared",
+      "happy",
+      "mad",
+      "afraid",
+      "furious",
+      "nervous",
+      "excited",
+      "upset"
+    ],
+    "character_sheet_rules": {
+      "landscape_only": true,
+      "asymmetry_requires_left_and_right_profile": true,
+      "gray_oval_face_mask_optional_ab": true,
+      "head_to_body_ratio_qc": true
+    },
+    "audition_step_2_75": {
+      "recommended_for": "major [NEW] recurring/antagonist characters before bulk video rendering",
+      "voice_trigger_max_qualities": 3,
+      "require_mixed_emotional_forces": true,
+      "require_vocal_and_physical_micro_acting": true,
+      "max_prompt_chars": 3500
+    },
+    "mode_4c_depth_option": {
+      "when_to_use": "ultra-complex blocking, occlusion or crowd action sequences where color storyboard sheets suffer identity/lighting/layout conflict",
+      "three_stream_assembly": [
+        "visual_styleframe_or_env_ref (look, lighting, color)",
+        "depth_only_storyboard_3x3 (camera placement, depth layers, silhouettes)",
+        "character_sheet (identity and wardrobe lock)"
+      ]
+    },
+    "mid_clip_rescue": {
+      "cli_flag": "make_review_sheet.py <clip.mp4> --rescue-at <seconds> --no-sheet",
+      "filename_pattern": "<ID>r_t<tenths:03d>.png",
+      "workflow": "Capture last clean frame before drift -> Still-image enhance/upscale -> Continue remaining seconds"
+    },
+    "engine_adapters": [
+      "seedance_2_0 (multimodal @tag / @(imgX), 5-part director formula, one primary movement per shot, ADA Mode 4C JSON + Director .txt)",
+      "veo_omni_flash_2_1 (Google Flow / Gemini Omni Flash: <=6 refs as Image 1..6/<IMAGE_REF_0..5>, zero @code underscores in prose, explicit Without cutting vs Hard cut timeline, native synchronized audio + 3-Force Voice Trigger + Flow Extend split hint)",
+      "veo_3_1 (Frame2Video start/end continuity, native audio physics, continuous cinematic prose)",
+      "open_source_local_h3 (short <8-10s clips, FL2V lighting/composition lock, macro-callout character sheet)"
+    ]
+  },
+  "context_ops_v75": {
+    "smart_zone_max_ratio": 0.4,
+    "context_error_priority": [
+      "incorrect_information",
+      "missing_information",
+      "too_much_noise"
+    ],
+    "three_phase_session_split": [
+      "Research_Audit",
+      "Planning",
+      "Batch_Implementation"
+    ],
+    "frequent_intentional_compaction": true,
+    "path_hygiene_rule": "New episode/asset directories and filenames should use ASCII lowercase + underscores (_) with no spaces and no diacritics.",
+    "volatile_tool_radar_excluded_from_canon": true,
+    "neutral_learning_kit_path": "ai_film_production_v7_5_kit/"
+  },
+  "video_render_qc_v76": {
+    "source_lesson": "EP_07 74-Video Full Visual + Audio Post-Mortem (2026-11-25): 0 misnamed clips, 8/70 unique clips UNUSABLE_100% (11.4%), 36/74 PARTIAL_RESCUE salvageable via NLE trim/crop/ADR (>75% credit saved), 28/74 USABLE_CLEAN. Exposed audio prompt-leak (060), lip-synced garbled CU (021), mid-word tail cutoff (016), real-world Earth map (068), glowing demon-red eyes (045/068), giant misspelled HUD overlay (045), phantom seated command staff (051/053/062), missing out-of-focus foreground subject (062), disembodied arm + un-flippable side-flip with chest text (049), pre-powered causality break (065), reversed travel axis (003/027), giant scale + modern car anachronism (025), and 12 off-screen radio/V.O. drops salvageable via ADR.",
+    "single_room_env_crops_required": true,
+    "uniform_2x2_landscape_for_10s_and_15s": true,
+    "mandatory_audio_plus_visual_qc": true,
+    "dialogue_tail_min_margin_sec": 1.2,
+    "map_risk_patterns": [
+      "\\bworld\\s+map\\b",
+      "\\bcontinental\\s+(?:strategic\\s+)?map\\b",
+      "\\bstrategic\\s+(?:world\\s+)?map\\b",
+      "\\bglobal\\s+map\\b"
+    ],
+    "map_safe_qualifiers": [
+      "fictional",
+      "abstract",
+      "non-earth",
+      "no real-world",
+      "no earth",
+      "sector grid",
+      "geometric sector"
+    ],
+    "glowing_eye_patterns": [
+      "\\bglowing\\s+(?:red|crimson|orange[- ]red|scarlet)\\s+(?:eyes?|irises|pupils)\\b",
+      "\\b(?:eyes?|irises|pupils)\\s+(?:glow|glowing|ignite|igniting)\\s+(?:red|crimson|orange[- ]red|scarlet)\\b"
+    ],
+    "four_tier_triage": [
+      "MISNAMED (verify actual scene ID before renaming/re-routing)",
+      "UNUSABLE_100% (fatal unfixable defects even with NLE/VFX/ADR -> MUST re-render or delete duplicate)",
+      "PARTIAL_RESCUE (trim/cut tail-or-head glitch, 1.15-1.35x crop, Mid-Clip Frame Rescue, or English ADR for dropped off-screen radio/V.O.)",
+      "USABLE_CLEAN (ready for NLE assembly)"
+    ],
+    "render_hygiene_rules": [
+      "Move rejected duplicate takes to EP_XX/video/_rejected/ and normalize filenames to NNN.mp4",
+      "Lock a single target resolution tier per episode (avoid mixing 720p and 1080p renders)",
+      "Keep crucial multi-word HUD/screen text abstract during AI generation and composite exact strings in post",
+      "Lock empty-room scenes both positively (overturned empty chairs, dark unpowered consoles, exact headcount) and negatively (no seated staff/operators)",
+      "Lock pre-trigger OFF state (dark unlit optic until t=Xs) for boot/ignition scenes",
+      "Lock explicit origin->destination camera-space travel vectors (full-back moving away from dark interior toward bright exit)",
+      "Anchor human height landmarks on >2.2m mechs/creatures and exclude modern sedans/street vehicles in sci-fi/post-apoc negatives",
+      "Double-lock anatomical AND screen left/right on text-bearing asymmetric assets (cannot horizontally flip in NLE)"
+    ]
+  },
+  "ref_architecture_v77": {
+    "source_lesson": "EP_08 43-Ref (5504x3072) + 40 refs_single/ Visual QC Pass (2026-11-25): replaced uniform 2x2 grids and multi-ship sheets with script-complete rosters, single-subject vessels/vistas, 3x3 true-reciprocal 180-degree room/cabin grids, refs_single/ clean crops, 00_visual_truth axis maps, and a formal Ref Checkpoint Pause.",
+    "require_script_wide_asset_audit": true,
+    "require_supporting_onscreen_cast_sheets": true,
+    "require_intermediate_damage_variants": true,
+    "forbid_bundled_multi_vessel_sheets": true,
+    "layout_rules": {
+      "single": "Clean orbital/master establishing vistas and secondary single-angle vessels (1 uninterrupted 16:9 frame)",
+      "2x2": "Standalone hero vessels (3 intact views + 1 post-damage aftermath view) or compact 1-axis rooms with forward/reverse pair",
+      "3x3": "Major multi-scene interior rooms and vehicle cabins with mandatory TRUE RECIPROCAL 180-degree opposite-side camera pairs, locked viewport/door size, and explicit seat-count negations"
+    },
+    "required_ref_checkpoint_deliverables": [
+      "tag_registry_{ep}.md (with Grid column)",
+      "ref_prompts_{ep}.md (Wave 0 -> Wave 3)",
+      "00_visual_truth_{ep}.md (180-degree optical axis & damage-milestone map)",
+      "refs_manifest_{ep}.json (with intended_views & planned refs_single/ crops)",
+      "overview_{ep}.html"
+    ],
+    "pause_at_ref_checkpoint_before_storyboard": true,
+    "targeted_patch_over_full_sheet_discard": true,
+    "legacy_ref_archive_dir": "archive/refs_legacy/"
+  },
+  "dual_track_bridge_v78": {
+    "source_lesson": "EP_11–EP_12 Production & AGENTS.md Fixed Habit (2026-12-02): codified Reverse Visual Truth Sync from rendered refs, Pre-Storyboard Continuity & Bridge Gate (preventing mid-production scene patching), Step 3 Trio Lock (<=6 root tags, zero @group_scale in video), and Mandatory Dual-Track Step 4 Delivery (Track A 2x2 Storyboard Sheets + Track B 7-Block Direct-from-Refs Non-Storyboard Seedance 2.0 audited via --mode non_storyboard).",
+    "reverse_visual_truth_sync": "Inspect 100% of rendered refs via refs_contact_sheet_*.jpg; when an otherwise clean Ref slightly flips an asymmetric detail vs draft script, update script, tag_registry, decisions, and Google Sheet to match approved Ref pixels rather than burning re-render credits.",
+    "pre_storyboard_bridge_gate": {
+      "required_before_step_4": true,
+      "four_gap_classes": [
+        "spatial_geography_jumps (missing 10s transit/pursuit bridge)",
+        "character_and_prop_state_jumps (human body <-> core box/pod without seal/reconnect scene)",
+        "detached_physics_trajectories (ejected/falling objects locked to receiving scene below)",
+        "wardrobe_or_visor_drift_vs_ref (no invented garments or helmet visors absent from approved Ref)"
+      ],
+      "google_sheet_sync": "Use gsheets mutate insert-rows + batch to preserve 100% row formatting"
+    },
+    "step_3_trio_lock": {
+      "max_root_tags_per_clip": 6,
+      "forbid_group_scale_in_video": true
+    },
+    "mandatory_dual_track_step_4": {
+      "track_a_storyboard": "storyboard_sheet_{ep}.md (2x2 = EXACTLY FOUR 16:9 panels preferred, white captions strictly in bottom black gutter, <2400 chars, 1-by-1 ChatGPT runner, audited via --mode image)",
+      "track_b_non_storyboard": "video_prompts_seedance_no_storyboard_{ep}.md + video_prompts/seedance_no_storyboard/001.txt..NNN.txt (Direct-from-Refs Reference2Video: <=6 root @tags, ZERO @NNNsb/panel/gutter/2x2 in positive body, 7 mandatory blocks, Off-screen audio channel lock for RADIO/V.O., >=1.5s dialogue tail margin, 3-Force Voice direction, audited via --mode non_storyboard)"
+    }
+  }
+}

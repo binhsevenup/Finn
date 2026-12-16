@@ -1,0 +1,524 @@
+[
+  {
+    "scene_id": "001",
+    "kb_trace": "KB re-read: kb_38.md lines 0011–0016 | kb location: env_22_wooden_windmill_mill cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @001:start @char_ben @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Interior Two-Shot, Eye Level across the sunlit octagonal oak floor. Gentle smooth push-in from center room toward Ben exiting left and Fin right Shot 1 (0s-6s): Wide Interior Two-Shot, Eye Level, 32mm: A brisk autumn breeze rattles the arched windows and spins the colorful pinwheel #8 on the sill while Ben raises one playful warning finger, speaks toward Fin, and steps briskly out the oak door as Fin nods innocently. Lighting: Crisp ~5500K midday sunlight streaming cleanly through arched maple windows, soft neutral floor shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.5s–3.6s): \"Don't touch the yellow gear! One minute!\" (Ben speaks clearly from t=0.5s to t=3.6s while turning at the oak doorway; Fin keeps his lips closed in a cheeky silent grin throughout (>=2.4s tail margin).) Audio & Voice: Rattling window gust, soft creaking wooden windmill sails outside, whirring pinwheel blades on sill, Ben's warm resonant US dad baritone (playful, hurried, gentle authority with light chuckle cadence), brisk footsteps on honey-oak planks. End Frame: At 6s, Ben exits cleanly out the open oak door on Screen-Left while Fin stands solo on Screen-Right eyeing the yellow triangle gear #2 eagerly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Don't touch the yellow gear! One minute!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Interior Two-Shot, Eye Level, 32mm: A brisk autumn breeze rattles the arched windows and spins the colorful pinwheel #8 on the sill while Ben raises one playful warning finger, speaks toward Fin, and steps briskly out the oak door as Fin nods innocently."
+      }
+    ]
+  },
+  {
+    "scene_id": "002-003",
+    "kb_trace": "KB re-read: kb_38.md lines 0018–0030 | kb location: env_22_wooden_windmill_mill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @002:start @003 @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Peg-Wall Shot cutting cleanly at t=5.0s to Low Child-Eye Medium Shot by the 95 cm chute. Locked steady peg-wall hold in Shot 1; slight upward reactive tilt in Shot 2 as flour puffs Shot 1 (0s-5s) (matching @002): Medium Straight-On Peg-Wall Shot, Eye Level, 35mm: With a mischievous grin, Fin stands on step stool #9 and shoves the 70 cm yellow triangle gear crookedly onto the upper-right blue star socket, leaning in proudly as it seats. Shot 2 (5s-10s) (matching @003): Low Child-Eye Medium Shot beside 95 cm chute, 28mm: Wooden gear teeth clack backward and the 95 cm chute rattles, puffing a bright snowy cloud of white flour straight onto Fin's golden curls and button nose as he blinks in wide-eyed surprise. Lighting: Crisp ~5500K window daylight from left arched window illuminating floating white flour motes cleanly across both shots. Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Surprise, Daddy! Yellow gear goes right here!\" | Fin (5.4s–8.2s): \"Whoa! Oh no, it is spinning backward!\" (Fin speaks cheerfully from t=0.5s to t=3.5s then closes his lips before the cut; Fin exclaims in surprise from t=5.4s to t=8.2s then closes his mouth blinking wide-eyed (>=1.8s tail margin).) Audio & Voice: Hollow wooden gear clunk seating crookedly, Fin's bright high-register US toddler boy voice (mischievous, bouncy, proud excitement shifting to breathless comic surprise), rhythmic backward gear clack-clack, airy white flour POOF from wooden chute. End Frame: At 10s, Fin stands steady on step stool #9 at Screen-Left with light white flour speckling his golden curls, nose center, and kelly-green frog romper. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Surprise, Daddy! Yellow gear goes right here! Whoa! Oh no, it is spinning backward!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Peg-Wall Shot, Eye Level, 35mm: With a mischievous grin, Fin stands on step stool #9 and shoves the 70 cm yellow triangle gear crookedly onto the upper-right blue star socket, leaning in proudly as it seats."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Child-Eye Medium Shot beside 95 cm chute, 28mm: Wooden gear teeth clack backward and the 95 cm chute rattles, puffing a bright snowy cloud of white flour straight onto Fin's golden curls and button nose as he blinks in wide-eyed surprise."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_38.md lines 0032–0037 | kb location: env_22_wooden_windmill_mill cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @004:start @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Doorway Medium Shot from left chute toward open oak doorway right. Slow steady subtle push-in focusing on Fin's wide startled eyes and the bright open doorway Shot 1 (0s-6s): Reciprocal Doorway Medium Shot, Eye Level, 35mm: Hearing the off-screen picnic countdown from outside, frosted Fin freezes wide-eyed, darts his gaze from the open doorway back to the puffing chute, and clamps both hands over his mouth in comical urgency. Lighting: Crisp ~5500K bright afternoon daylight streaming through the open doorway and arched windows, soft neutral shadows. Dialogue & Lip-Sync: Emma (OS) (0.6s–3.4s): \"Five minutes till bread picnic, everyone!\" (Off-screen voice only from t=0.6s to t=3.4s — visible character Fin keeps his lips tightly closed in silent startled reaction throughout (>=2.6s tail margin).) Audio & Voice: Bright echoing outdoor voice of Emma (warm, cheerful, reassuring US mom melody calling softly up the stone steps), faint autumn wind outside doorway, soft flour chute puff, tiny comedic toddler gulp. End Frame: At 6s, Fin stands solo beside step stool #9 looking determinedly back toward the gear room with closed lips and lightly frosted curls. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Five minutes till bread picnic, everyone!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal Doorway Medium Shot, Eye Level, 35mm: Hearing the off-screen picnic countdown from outside, frosted Fin freezes wide-eyed, darts his gaze from the open doorway back to the puffing chute, and clamps both hands over his mouth in comical urgency."
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "kb_trace": "KB re-read: kb_38.md lines 0039–0051 | kb location: env_22_wooden_windmill_mill cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @005:start @006 @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up by catch bin cutting cleanly at t=5.0s to Wide Interior Action Shot across oak planks. Gentle reactive bob during sneeze in Shot 1; smooth lateral tracking pan following Fin rolling blue gear #3 in Shot 2 Shot 1 (0s-5s) (matching @005): Medium Close-Up, Low Child-Eye Level, 50mm: Fin scrunches his flour-dusted nose into a cute sneeze puffing sparkling motes, then taps his chin with his right index finger lighting up with a cheeky smile as he spots the 85 cm blue star gear. Shot 2 (5s-10s) (matching @006): Wide Interior Action Shot, Eye Level, 28mm: Fin leans into the giant 85 cm blue star gear, rolling it smoothly across the lightly flour-dusted oak planks with both small hands toward the peg-wall and carving a crisp white wheel track behind him. Lighting: Crisp ~5500K bright window sunbeams sparkling through tiny sneeze dust motes and illuminating the powdery floor trail cleanly. Dialogue & Lip-Sync: Fin (0.4s–3.5s): \"Achoo! Big blue gear will stop it!\" | Fin (5.4s–8.3s): \"Roll, roll! Jam the yellow gear straight!\" (Fin sneezes and speaks clearly from t=0.4s to t=3.5s closing his mouth before the cut; Fin speaks cheerfully while pushing from t=5.4s to t=8.3s then closes his lips leaning into the roll (>=1.7s tail margin).) Audio & Voice: Adorable tiny toddler sneeze puff, bright comedic realization ding, Fin's eager US toddler voice (playful, confident, bouncy determination with joyful breathiness), smooth wooden gear rim rolling rumble over honey-oak planks. End Frame: At 10s, Fin finishes rolling the 85 cm blue star gear beside step stool #9 near the peg-wall leaving a clear white powdery track across the oak floor. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Achoo! Big blue gear will stop it! Roll, roll! Jam the yellow gear straight!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Close-Up, Low Child-Eye Level, 50mm: Fin scrunches his flour-dusted nose into a cute sneeze puffing sparkling motes, then taps his chin with his right index finger lighting up with a cheeky smile as he spots the 85 cm blue star gear."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Interior Action Shot, Eye Level, 28mm: Fin leans into the giant 85 cm blue star gear, rolling it smoothly across the lightly flour-dusted oak planks with both small hands toward the peg-wall and carving a crisp white wheel track behind him."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "kb_trace": "KB re-read: kb_38.md lines 0053–0058 | kb location: env_21_autumn_maple_hill cell 4",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @007:start @char_ben @env_21_autumn_maple_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Side-Hill Medium-Wide Shot from wooden bench foreground right up toward windmill roof sails. Smooth gentle upward drift framing Ben beside the bench and turning wooden sails against clear blue sky Shot 1 (0s-6s): Side-Hill Medium-Wide Shot, 35mm: Ben claps dust lightly off his palms, shades his round black glasses with his right hand checking the autumn breeze, and nods cheerfully toward the cottage unaware the wooden windmill sails high above have started turning slowly backward. Lighting: Crisp ~5500K–6000K natural outdoor autumn daylight, bright clear blue sky, clean neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.5s–3.7s): \"Strong autumn breeze! One quick check left!\" (Ben speaks clearly from t=0.5s to t=3.7s while looking upward, then lowers his hand with a relaxed closed-lip smile (>=2.3s tail margin).) Audio & Voice: Crisp autumn breeze rustling fiery red maple leaves, subtle distant wooden sail creak high overhead, Ben's warm resonant US dad baritone (calm, upbeat, attentive outdoor cadence). End Frame: At 6s, spotless Ben turns comfortably along the hillside path while the giant wooden windmill sails turn slowly backward against the clear sky. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Strong autumn breeze! One quick check left!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Side-Hill Medium-Wide Shot, 35mm: Ben claps dust lightly off his palms, shades his round black glasses with his right hand checking the autumn breeze, and nods cheerfully toward the cottage unaware the wooden windmill sails high above have started turning slowly backward."
+      }
+    ]
+  },
+  {
+    "scene_id": "008-009",
+    "kb_trace": "KB re-read: kb_38.md lines 0060–0072 | kb location: env_22_wooden_windmill_mill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @008:start @009 @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Peg-Wall Medium Shot cutting cleanly at t=5.0s to Tight Close-Up on rattling gears and puffing 95 cm chute. Steady locked framing in Shot 1; slight energetic rhythmic vibration feel during rapid flour puffs in Shot 2 Shot 1 (0s-5s) (matching @008): Straight-On Peg-Wall Medium Shot, 35mm: Fin shoves the 85 cm blue star gear crookedly onto the center yellow triangle socket, then hops slightly back wide-eyed on stool #9 as all three mismatched gears lock wildly and double their backward spin speed! Shot 2 (5s-10s) (matching @009): Close-Up Peg-Wall and Chute Shot, 65mm: Tight on the rattling red, crooked blue, and crooked yellow wooden gears spinning wildly backward while the 95 cm wooden chute puffs rapid snowy billows of harmless white flour across sunbeams onto the floor. Lighting: Crisp ~5500K bright window sunbeams cutting diagonally across swirling white flour snow clouds, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Uh-oh! Oh no, it is spinning too fast!\" | Fin (OS) (5.4s–8.0s): \"Hey, windmill! Stop making snow!\" (Fin speaks anxiously from t=0.4s to t=3.8s and closes his mouth before the cut; no human mouth visible in Shot 2 during off-screen speech from t=5.4s to t=8.0s (>=2.0s tail margin).) Audio & Voice: Accelerating rhythmic wooden clatter-clack, playful rising wind hum, Fin's high-register US toddler boy voice (startled, breathless, earnest comic urgency), rapid soft puff-puff-puff air bursts from the flour chute. End Frame: At 10s, thick harmless fluffy drifts of white flour snow cover the honey-oak floor below the rattling mismatched gears and puffing chute. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Uh-oh! Oh no, it is spinning too fast! Hey, windmill! Stop making snow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Peg-Wall Medium Shot, 35mm: Fin shoves the 85 cm blue star gear crookedly onto the center yellow triangle socket, then hops slightly back wide-eyed on stool #9 as all three mismatched gears lock wildly and double their backward spin speed!"
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Up Peg-Wall and Chute Shot, 65mm: Tight on the rattling red, crooked blue, and crooked yellow wooden gears spinning wildly backward while the 95 cm wooden chute puffs rapid snowy billows of harmless white flour across sunbeams onto the floor."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "kb_trace": "KB re-read: kb_38.md lines 0074–0079 | kb location: env_22_wooden_windmill_mill cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @010:start @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Action Shot from 65 cm height facing the flour chute and window. Sprightly side-to-side reactive pan tracking Fin's playful goalie lunges across the snowy floor Shot 1 (0s-6s): Low Child-Eye Action Shot, 28mm: Fin dives playfully left and then lunges right like a tiny animated soccer goalie swinging wooden scoop #5 through mid-air puffs of white flour as soft snowy powder speckles his green frog romper and curls. Lighting: Crisp ~5500K bright window sunbeams sparkling off drifting white flour particles, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–3.7s): \"Catch the flour! Left, right, goalie save!\" (Fin calls out excitedly from t=0.5s to t=3.7s while scooping left and right, then closes his lips in concentrated determination (>=2.3s tail margin).) Audio & Voice: Playful wooden scoop air whooshes, soft padded toddler footsteps sliding in flour, Fin's bright bouncy US toddler boy voice (energetic, sporty, earnest comic determination), gentle powdery puffs. End Frame: At 6s, medium flour-dusted Fin lands crouched at center gripping an overflowing mound of white flour inside wooden scoop #5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Catch the flour! Left, right, goalie save!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Child-Eye Action Shot, 28mm: Fin dives playfully left and then lunges right like a tiny animated soccer goalie swinging wooden scoop #5 through mid-air puffs of white flour as soft snowy powder speckles his green frog romper and curls."
+      }
+    ]
+  },
+  {
+    "scene_id": "011-012",
+    "kb_trace": "KB re-read: kb_38.md lines 0081–0093 | kb location: env_22_wooden_windmill_mill cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @011:start @012 @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Interior Shot cutting cleanly at t=5.0s to Medium Chute and Arched Window Shot. Steady high angle in Shot 1; gentle push past Fin toward escaping flour wisps at the open window in Shot 2 Shot 1 (0s-5s) (matching @011): High 3/4 Interior Shot, 28mm: Fin's feet slip slightly on the powdery oak floor and the heaped wooden scoop tips forward with a soft WHOOSH, tossing a fluffy harmless white cloud right over his own kelly-green frog romper while he giggles! Shot 2 (5s-10s) (matching @012): Medium Chute and Window Shot, 35mm: Shaking loose white flour off his left hand while holding wooden scoop #5 in his right, Fin freezes wide-eyed watching bright white flour wisps drift straight out through the open arched window toward the maple hill! Lighting: Crisp ~5500K bright elevated daylight and window backlighting making escaping white flour wisps glow cleanly. Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Oops! Too slippery! My scoop flipped!\" | Fin (5.4s–8.3s): \"Uh-oh! Flour clouds going out the window!\" (Fin speaks with cheeky laughter from t=0.5s to t=3.5s closing his lips before the cut; Fin gasps and speaks from t=5.4s to t=8.3s then freezes with mouth shut (>=1.7s tail margin).) Audio & Voice: Comedic cartoon flour slide squeak, soft fluffy flour whoosh over fabric, Fin's bright high-register US toddler boy voice (cheeky giggling surprise shifting to wide-eyed comic alarm), airy autumn breeze pulling wisps outdoors. End Frame: At 10s, Fin holds wooden scoop #5 loosely in his right hand beside the catch bin watching white flour trails float out past pinwheel #8 on the sill. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Oops! Too slippery! My scoop flipped! Uh-oh! Flour clouds going out the window!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "High 3/4 Interior Shot, 28mm: Fin's feet slip slightly on the powdery oak floor and the heaped wooden scoop tips forward with a soft WHOOSH, tossing a fluffy harmless white cloud right over his own kelly-green frog romper while he giggles!"
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Chute and Window Shot, 35mm: Shaking loose white flour off his left hand while holding wooden scoop #5 in his right, Fin freezes wide-eyed watching bright white flour wisps drift straight out through the open arched window toward the maple hill!"
+      }
+    ]
+  },
+  {
+    "scene_id": "013-014",
+    "kb_trace": "KB re-read: kb_38.md lines 0095–0107 | kb location: env_21_autumn_maple_hill cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @013:start @014 @char_emma @char_alex @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Front-Right 3/4 Picnic Table Shot cutting cleanly at t=5.0s to Mid-Path Medium Two-Shot under maple canopy. Warm gentle settle in Shot 1; slight energetic push-in beside Alex pointing back toward the windmill window in Shot 2 Shot 1 (0s-5s) (matching @013): Front-Right 3/4 Medium-Wide Shot, 35mm: Emma sets wicker picnic basket #7 lined with checkered cloth gently onto the sunlit wooden picnic table and smooths the bright checkered edge with warm pride. Shot 2 (5s-10s) (matching @014): Mid-Path Medium Two-Shot, 35mm: Alex jogs up the cobblestone path halting beside Emma and points excitedly with his right hand toward puffy white flour wisps drifting out the open arched windmill window while Emma tilts her head curiously. Lighting: Crisp ~5500K–6000K sunlit autumn maple hillside daylight, vibrant crimson leaves, zero yellow cast across both outdoor shots. Dialogue & Lip-Sync: Emma (0.5s–3.4s): \"Warm bread is ready to share!\" | Alex (5.4s–8.3s): \"Mom, look! White clouds inside the windmill!\" (Emma speaks warmly from t=0.5s to t=3.4s then smiles silently before the cut; Alex speaks excitedly from t=5.4s to t=8.3s while Emma listens with closed lips (>=1.7s tail margin).) Audio & Voice: Crisp wicker basket settle on oak picnic table, gentle autumn maple rustle, Emma's warm medium-register US mom voice (affectionate, serene, cheerful melody), brisk footsteps on cobblestone, Alex's lively medium-high US boy voice (curious, energetic, playful wonder). End Frame: At 10s, clean Alex points upward toward white wisps escaping the windmill cottage window while Emma gazes curiously beside the picnic table. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Warm bread is ready to share! Mom, look! White clouds inside the windmill!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Front-Right 3/4 Medium-Wide Shot, 35mm: Emma sets wicker picnic basket #7 lined with checkered cloth gently onto the sunlit wooden picnic table and smooths the bright checkered edge with warm pride."
+      },
+      {
+        "duration": "5s",
+        "description": "Mid-Path Medium Two-Shot, 35mm: Alex jogs up the cobblestone path halting beside Emma and points excitedly with his right hand toward puffy white flour wisps drifting out the open arched windmill window while Emma tilts her head curiously."
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "kb_trace": "KB re-read: kb_38.md lines 0109–0121 | kb location: env_22_wooden_windmill_mill cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @015:start @016 @char_alex @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Doorway Two-Shot cutting cleanly at t=5.0s to Low Child-Eye Medium Close-Up behind flour sack #4. Subtle push across the snowy floor in Shot 1; steady tight low-angle hold as Fin peeks over the burlap sack in Shot 2 Shot 1 (0s-5s) (matching @015): Reciprocal Doorway Two-Shot, 35mm: Alex eases open the arched oak door leaning inside in disbelief at the indoor snowstorm while Fin swiftly ducks behind plump cream burlap flour sack #4 gripping wooden scoop #5 silently. Shot 2 (5s-10s) (matching @016): Low Child-Eye Medium Close-Up, 50mm: With wooden scoop #5 stowed neatly on the floor beside him, cheeky Fin peeks his flour-frosted curls and sparkling eyes above burlap sack #4, putting his right index finger to his lips with a secret-agent grin! Lighting: Crisp ~5500K bright doorway sunlight and soft window glow lighting Fin's frosted curls cleanly across both shots. Dialogue & Lip-Sync: Alex (0.5s–3.6s): \"Fin? Why is it snowing in here?!\" | Fin (5.4s–8.2s): \"Shh! Secret Operation Autumn Snow, Alex!\" (Alex speaks in puzzled wonder from t=0.5s to t=3.6s while Fin hides silently with closed lips; Fin whispers cheerfully from t=5.4s to t=8.2s then beams with closed lips (>=1.8s tail margin).) Audio & Voice: Gentle oak door creak, soft swirling powdery room hush, Alex's lively US boy voice (amazed, playful, curious big-brother inflection), Fin's bright high-register US toddler boy voice (mischievous whisper, conspiratorial giggle, eager secret-agent energy). End Frame: At 10s, Fin grins mischievously over burlap flour sack #4 holding one tiny index finger beside his closed smiling lips. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Fin? Why is it snowing in here?! Shh! Secret Operation Autumn Snow, Alex!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal Doorway Two-Shot, 35mm: Alex eases open the arched oak door leaning inside in disbelief at the indoor snowstorm while Fin swiftly ducks behind plump cream burlap flour sack #4 gripping wooden scoop #5 silently."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Child-Eye Medium Close-Up, 50mm: With wooden scoop #5 stowed neatly on the floor beside him, cheeky Fin peeks his flour-frosted curls and sparkling eyes above burlap sack #4, putting his right index finger to his lips with a secret-agent grin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "017-018",
+    "kb_trace": "KB re-read: kb_38.md lines 0123–0135 | kb location: env_22_wooden_windmill_mill cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @017:start @018 @char_alex @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Doorway Two-Shot cutting cleanly at t=5.0s to Straight-On Peg-Wall and Chute Two-Shot. Quick playful recoil tracking Alex's flour POOF in Shot 1; steady wide teamwork hold beneath chute in Shot 2 Shot 1 (0s-5s) (matching @017): Reciprocal Doorway Two-Shot, 35mm: Alex steps inside laughing sceptically just as a sudden soft flour POOF dusts his blue denim jacket shoulders and hair; Fin briskly slides cream cloth sack #4 across the floor right up to Alex's sneakers. Shot 2 (5s-10s) (matching @018): Straight-On Peg-Wall and Chute Two-Shot, 35mm: Recruited into Fin's mission, Alex grins and braces open the wide mouth of cream cloth sack #4 with both hands right beneath the 95 cm wooden chute while Fin points eagerly holding wooden scoop #5 in his right hand. Lighting: Crisp ~5500K bright doorway sunlight and interior window sunbeams highlighting white flour on blue denim cleanly. Dialogue & Lip-Sync: Alex (0.5s–3.6s): \"Whoa! Hey! Flour snow on my jacket!\" | Fin (5.4s–8.3s): \"Hold the sack open! Catch every puff!\" (Alex speaks in playful surprise from t=0.5s to t=3.6s while Fin grins silently; Fin gives excited orders from t=5.4s to t=8.3s while Alex holds lips closed grinning (>=1.7s tail margin).) Audio & Voice: Crisp airborne flour POOF, burlap sack gliding briskly on oak floor, Alex's lively US boy voice (amused, surprised, good-natured teammate laugh), taut cloth snap opening sack mouth, Fin's bright bouncy US toddler voice (energetic mission-commander enthusiasm). End Frame: At 10s, flour-dusted Alex braces open cloth sack #4 beneath the 95 cm chute at Screen-Right while Fin stands ready at Screen-Left holding scoop #5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! Hey! Flour snow on my jacket! Hold the sack open! Catch every puff!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal Doorway Two-Shot, 35mm: Alex steps inside laughing sceptically just as a sudden soft flour POOF dusts his blue denim jacket shoulders and hair; Fin briskly slides cream cloth sack #4 across the floor right up to Alex's sneakers."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Peg-Wall and Chute Two-Shot, 35mm: Recruited into Fin's mission, Alex grins and braces open the wide mouth of cream cloth sack #4 with both hands right beneath the 95 cm wooden chute while Fin points eagerly holding wooden scoop #5 in his right hand."
+      }
+    ]
+  },
+  {
+    "scene_id": "019-020",
+    "kb_trace": "KB re-read: kb_38.md lines 0137–0149 | kb location: env_22_wooden_windmill_mill cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @019:start @020 @char_alex @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Chute and Window Two-Shot cutting cleanly at t=5.0s to Side-Reciprocal Peg-Wall Two-Shot. Steady celebratory framing keeping windowsill pinwheel #8 visible in Shot 1; slight upward tilt toward mismatched gears in Shot 2 Shot 1 (0s-5s) (matching @019): Medium Chute and Window Two-Shot, 35mm: Soft white flour puffs drop cleanly straight into Alex's open cloth sack #4 while Fin cheers pumping his left fist; in the sunlit background, the colorful 6-blade pinwheel #8 on the arched windowsill begins twitching in a rising breeze. Shot 2 (5s-10s) (matching @020): Side-Reciprocal Peg-Wall Two-Shot, 35mm: Glancing up at the rattling wall while sack #4 stays propped under the chute, Alex points directly at the painted yellow triangle and blue star rims peeking behind the crooked wobbling gears as Fin tilts his curly head upward wide-eyed. Lighting: Crisp ~5500K bright window daylight illuminating colorful pinwheel #8 and painted socket cutouts cleanly across both shots. Dialogue & Lip-Sync: Alex (0.5s–3.6s): \"Hey, it works! We are catching it!\" | Alex (5.4s–8.3s): \"Wait, Fin! Those gear shapes don't match!\" (Alex speaks triumphantly from t=0.5s to t=3.6s while Fin cheers with closed lips; Alex speaks with puzzled realization from t=5.4s to t=8.3s while Fin looks upward silently (>=1.7s tail margin).) Audio & Voice: Soft powdery thumps dropping neatly into burlap sack, faint rising autumn breeze whistling past windowsill pinwheel, Alex's lively medium-high US boy voice (cheerful relief turning to sharp curious realization), rattling wooden gear clatter. End Frame: At 10s, Alex points up toward the mismatched yellow triangle and blue star gears while Fin stares wide-eyed beside him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hey, it works! We are catching it! Wait, Fin! Those gear shapes don't match!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Chute and Window Two-Shot, 35mm: Soft white flour puffs drop cleanly straight into Alex's open cloth sack #4 while Fin cheers pumping his left fist; in the sunlit background, the colorful 6-blade pinwheel #8 on the arched windowsill begins twitching in a rising breeze."
+      },
+      {
+        "duration": "5s",
+        "description": "Side-Reciprocal Peg-Wall Two-Shot, 35mm: Glancing up at the rattling wall while sack #4 stays propped under the chute, Alex points directly at the painted yellow triangle and blue star rims peeking behind the crooked wobbling gears as Fin tilts his curly head upward wide-eyed."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "kb_trace": "KB re-read: kb_38.md lines 0155–0160 | kb location: env_22_wooden_windmill_mill cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @021:start @char_fin @char_alex @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Window and Chute Two-Shot framing pinwheel #8 and brothers. Energetic brisk slight push toward the spinning windowsill pinwheel as the wind gust hits Shot 1 (0s-6s): Low Child-Eye Window and Chute Two-Shot, 28mm: A brisk autumn gust sweeps through the open arched window, whirling colorful 6-blade pinwheel #8 like a turbo fan while red maple leaves swirl outside and Alex braces cloth sack #4 tightly with both hands. Lighting: Crisp ~5500K bright window sunbeams slicing cleanly across swirling airborne flour motes. Dialogue & Lip-Sync: Fin (0.5s–3.7s): \"Uh-oh! The pinwheel is spinning too fast!\" (Fin speaks in wide-eyed alarm from t=0.5s to t=3.7s while pointing at the sill; Alex keeps his lips pressed closed gripping sack #4 (>=2.3s tail margin).) Audio & Voice: Lively rushing autumn wind gust through arched window, rapid whirring pinwheel blades, accelerating wooden gear clack, Fin's bright US toddler voice (urgent, breathless, playful wonder). End Frame: At 6s, pinwheel #8 blurs at full turbo speed on the sill while both heavily flour-dusted brothers brace against the rising indoor breeze. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Uh-oh! The pinwheel is spinning too fast!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Child-Eye Window and Chute Two-Shot, 28mm: A brisk autumn gust sweeps through the open arched window, whirling colorful 6-blade pinwheel #8 like a turbo fan while red maple leaves swirl outside and Alex braces cloth sack #4 tightly with both hands."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "kb_trace": "KB re-read: kb_38.md lines 0162–0167 | kb location: env_21_autumn_maple_hill cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @022:start @char_ruby @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Exterior Shot from stone steps up toward arched oak cottage door. Smooth uplifting tracking glide following spotless Ruby marching up the stone entry steps Shot 1 (0s-6s): Low Child-Eye Exterior Shot, 35mm: Hearing excited voices indoors, spotless Ruby marches briskly up the leaf-strewn stone steps carrying mint whisk broom #6 in her right hand and dustpan in her left, pausing cheerfully right at the oak door handle. Lighting: Crisp ~5500K–6000K sunlit autumn maple hillside daylight keeping Ruby's pastel pink pinafore spotless. Dialogue & Lip-Sync: Ruby (0.5s–3.5s): \"Hold on! I brought my broom!\" (Ruby calls out cheerfully from t=0.5s to t=3.5s while marching up the steps, then closes her lips in a determined big-sister smile (>=2.5s tail margin).) Audio & Voice: Brisk pink-and-white sneaker steps on stone terrace, fluttering dry crimson maple leaves, Ruby's clear medium-high US young girl voice (warm, helpful, confident big-sister cheer). End Frame: At 6s, spotless Ruby reaches the arched oak cottage door raising her right hand toward the round wooden door knob. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Hold on! I brought my broom!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Child-Eye Exterior Shot, 35mm: Hearing excited voices indoors, spotless Ruby marches briskly up the leaf-strewn stone steps carrying mint whisk broom #6 in her right hand and dustpan in her left, pausing cheerfully right at the oak door handle."
+      }
+    ]
+  },
+  {
+    "scene_id": "023-024",
+    "kb_trace": "KB re-read: kb_38.md lines 0169–0181 | kb location: env_22_wooden_windmill_mill cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @023:start @024 @char_ruby @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Doorway Two-Shot cutting cleanly at t=5.0s to Wide Interior Two-Shot across the gear room. Quick urgent push toward opening oak door in Shot 1; lively sweeping wide framing as the reverse flour wave crosses the room in Shot 2 Shot 1 (0s-5s) (matching @023): Reciprocal Doorway Two-Shot, 35mm: Ruby swings the heavy arched oak door wide open carrying mint broom and dustpan #6 in her left hand as Fin waves both hands frantically warning her away from the swirling indoor cross-draft. Shot 2 (5s-10s) (matching @024): Wide Interior Two-Shot, Eye Level, 28mm: Cross-wind from the turbo-spinning windowsill pinwheel #8 and wide-open oak door sweeps a giant fluffy harmless cloud of white flour straight across both Fin (gripping scoop #5) and Ruby (gripping broom #6)! Lighting: Crisp ~5500K midday window sunbeams glowing luminously through the harmless billowing white flour cloud. Dialogue & Lip-Sync: Fin (0.4s–3.4s): \"Ruby, wait! Don't open the door!\" | Ruby (5.4s–8.2s): \"Whoa! A giant flour snow cloud!\" (Fin calls out urgently from t=0.4s to t=3.4s while Ruby freezes silently with lips closed; Ruby exclaims joyfully from t=5.4s to t=8.2s while Fin grins silently with closed lips (>=1.8s tail margin).) Audio & Voice: Heavy oak door swinging wide, rising cross-draft wind whistle, Fin's urgent high-register US toddler voice (breathless, warning, animated concern), giant airy POOOOF of harmless white flour snow, Ruby's clear US girl voice (surprised, playful gasp with bright wonder). End Frame: At 10s, the sparkling white flour snow wave finishes enveloping both Fin and Ruby inside the bright sunlit octagonal room. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Ruby, wait! Don't open the door! Whoa! A giant flour snow cloud!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal Doorway Two-Shot, 35mm: Ruby swings the heavy arched oak door wide open carrying mint broom and dustpan #6 in her left hand as Fin waves both hands frantically warning her away from the swirling indoor cross-draft."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Interior Two-Shot, Eye Level, 28mm: Cross-wind from the turbo-spinning windowsill pinwheel #8 and wide-open oak door sweeps a giant fluffy harmless cloud of white flour straight across both Fin (gripping scoop #5) and Ruby (gripping broom #6)!"
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "kb_trace": "KB re-read: kb_38.md lines 0183–0188 | kb location: env_22_wooden_windmill_mill cell 3",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @025:start @char_ruby @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Interior Two-Shot looking down across snowy oak planks. Gentle smooth downward settle matching twinkling white flour dust landing gently on floor Shot 1 (0s-6s): High 3/4 Interior Two-Shot, 32mm: Ruby blinks slowly through flour-frosted eyelashes looking down at her white-coated pink daisy pinafore, then catches tiny frosted Fin's cheeky eye beside her as both siblings burst into bright giggles. Lighting: Crisp ~5500K bright elevated interior daylight sparkling off white flour settled on curls and outfits. Dialogue & Lip-Sync: Ruby (0.5s–3.7s): \"Oh no! Look at my pink dress!\" (Ruby speaks in amused surprise from t=0.5s to t=3.7s looking down at her pinafore, then closes her lips into a bright giggle; Fin giggles silently with closed smile throughout (>=2.3s tail margin).) Audio & Voice: Soft twinkling dust-settling ambience, delicate whisk broom bristle shake, Ruby's clear US young girl voice (amused shock melting into warm infectious big-sister giggle), muffled wooden gear hum. End Frame: At 6s, white-frosted Ruby and Fin look straight at one another grinning delightedly on the snowy oak planks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Oh no! Look at my pink dress!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Interior Two-Shot, 32mm: Ruby blinks slowly through flour-frosted eyelashes looking down at her white-coated pink daisy pinafore, then catches tiny frosted Fin's cheeky eye beside her as both siblings burst into bright giggles."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_38.md lines 0190–0195 | kb location: env_22_wooden_windmill_mill cell 9",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @026:start @char_fin @char_ruby @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Hero Wide Panoramic Two-Shot capturing full octagonal gear room, sunlit arched windows, and twin frosted siblings. Grand gentle slow push-in toward the laughing twin flour snowmen in sparkling sunbeams Shot 1 (0s-8s): Hero Wide Panoramic Two-Shot, Eye Level, 24mm: Under sparkling ~5500K sunbeams filled with dancing white flour motes, twin flour snowmen Fin and Ruby bounce happily lifting wooden scoop #5 and mint whisk broom #6 high while laughing together beneath the backward-turning colorful gears. Lighting: Crisp ~5500K hero sunbeams illuminating dancing white flour sparkles with vibrant color contrast and zero yellow cast. Dialogue & Lip-Sync: Fin (0.8s–4.0s): \"Haha! Look, Ruby! Twin flour snowmen!\" (Fin laughs and speaks clearly from t=0.8s to t=4.0s then grins warmly with closed lips; Ruby holds a joyous silent open-cheeked smile with closed lips throughout (>=4.0s tail margin).) Audio & Voice: Joyful toddler and big-sister laughter resonance, rhythmic wooden gear hum in background, shimmering airy flour sparkle tone, Fin's bright high-register US toddler boy voice (delighted, bubbly, cheerful celebration). End Frame: At 8s, twin flour snowmen Fin and Ruby hold their raised wooden scoop #5 and mint broom #6 cheerfully in sparkling sunbeams. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Haha! Look, Ruby! Twin flour snowmen!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Hero Wide Panoramic Two-Shot, Eye Level, 24mm: Under sparkling ~5500K sunbeams filled with dancing white flour motes, twin flour snowmen Fin and Ruby bounce happily lifting wooden scoop #5 and mint whisk broom #6 high while laughing together beneath the backward-turning colorful gears."
+      }
+    ]
+  },
+  {
+    "scene_id": "027-028",
+    "kb_trace": "KB re-read: kb_38.md lines 0197–0209 | kb location: env_21_autumn_maple_hill cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @027:start @028 @char_ben @char_alex @env_21_autumn_maple_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Hill Approach Shot cutting cleanly at t=5.0s to Straight-On Front Steps Two-Shot. Sharp halting slight push-in as Ben spots backward sails in Shot 1; steady doorway framing as Alex jogs out in Shot 2 Shot 1 (0s-5s) (matching @027): Wide Hill Approach Shot, 28mm: Walking back up the cobblestone path, Ben halts dead in his tracks, nudges his round black glasses with his right index finger, and stares up in comical disbelief at the wooden windmill sails turning clearly backward with white flour wisps puffing from the window! Shot 2 (5s-10s) (matching @028): Straight-On Steps Two-Shot, Eye Level, 35mm: Flour-dusted Alex jogs briskly out the arched oak cottage door onto the stone steps, sheepishly brushing white flour off his denim sleeve and gesturing back inside toward the gear room while Ben raises surprised eyebrows. Lighting: Crisp ~5500K–6000K bright autumn hillside daylight, clean soft shadows, zero yellow cast across both shots. Dialogue & Lip-Sync: Ben (0.5s–3.7s): \"Hey! Why are the sails spinning backward?!\" | Alex (5.4s–8.4s): \"Dad! Operation Autumn Snow got out of hand!\" (Ben speaks in puzzled disbelief from t=0.5s to t=3.7s closing his lips before the cut; Alex speaks briskly from t=5.4s to t=8.4s while Ben listens with closed amused lips (>=1.6s tail margin).) Audio & Voice: Stone path footsteps halting abruptly, creaking backward wooden sails high above, Ben's warm resonant US dad baritone (puzzled, amused, gentle disbelief), brisk steps down oak threshold, Alex's lively US boy voice (sheepish, energetic confession with quick breath). End Frame: At 10s, spotless Ben steps forward up toward the oak door while flour-dusted Alex gestures sheepishly back inside. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hey! Why are the sails spinning backward?! Dad! Operation Autumn Snow got out of hand!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Hill Approach Shot, 28mm: Walking back up the cobblestone path, Ben halts dead in his tracks, nudges his round black glasses with his right index finger, and stares up in comical disbelief at the wooden windmill sails turning clearly backward with white flour wisps puffing from the window!"
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Steps Two-Shot, Eye Level, 35mm: Flour-dusted Alex jogs briskly out the arched oak cottage door onto the stone steps, sheepishly brushing white flour off his denim sleeve and gesturing back inside toward the gear room while Ben raises surprised eyebrows."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "kb_trace": "KB re-read: kb_38.md lines 0211–0216 | kb location: env_22_wooden_windmill_mill cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @029:start @char_ben @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Doorway Two-Shot across snowy oak room from left bin toward open oak door right. Slow warm smooth push-in bridging tall spotless Dad Ben and tiny frosted Fin Shot 1 (0s-6s): Reciprocal Doorway Two-Shot, 35mm: Ben steps cleanly inside the snowy octagonal gear room, blinking in warm amused amazement — zero anger — as he takes in tiny white-frosted Fin standing beside wooden catch bin and scoop #5 on the floor. Lighting: Crisp ~5500K bright doorway sunlight reflecting softly off snowy white oak planks, zero yellow cast. Dialogue & Lip-Sync: Ben (0.6s–3.8s): \"Whoa! Did winter move into our windmill?\" (Ben speaks playfully from t=0.6s to t=3.8s then keeps a warm gentle smile; Fin keeps his lips closed with wide bright earnest eyes throughout (>=2.2s tail margin).) Audio & Voice: Gentle oak door creak closing halfway, soft wooden gear hum in room, Ben's warm resonant US dad baritone (playful, amused, gentle affectionate wonder with soft chuckle). End Frame: At 6s, spotless Ben steps warmly closer into the snowy room while tiny frosted Fin looks up ready to explain honestly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Whoa! Did winter move into our windmill?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal Doorway Two-Shot, 35mm: Ben steps cleanly inside the snowy octagonal gear room, blinking in warm amused amazement — zero anger — as he takes in tiny white-frosted Fin standing beside wooden catch bin and scoop #5 on the floor."
+      }
+    ]
+  },
+  {
+    "scene_id": "030-031",
+    "kb_trace": "KB re-read: kb_38.md lines 0218–0230 | kb location: env_22_wooden_windmill_mill cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @030:start @031 @char_fin @char_ben @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Two-Shot cutting cleanly at t=5.0s to Straight-On Peg-Wall and Brake Two-Shot. Steady warm eye-to-eye framing in Shot 1; crisp decisive slight push toward the wooden brake lever in Shot 2 Shot 1 (0s-5s) (matching @030): Low Child-Eye Two-Shot, 35mm: With energetic honesty and zero sulking, frosted Fin points upward with his left hand toward the backward-spinning yellow and blue gears while kneeling Ben nods warmly. Shot 2 (5s-10s) (matching @031): Straight-On Peg-Wall and Brake Two-Shot, 32mm: Flashing a playful challenge grin instead of lecturing, Ben stands and pulls the curved wooden brake lever smoothly down with a solid CLUNK freezing all three gears dead still while glancing toward the swaying maple trees outside. Lighting: Crisp ~5500K bright window daylight illuminating warm eye-to-eye expressions and frozen gears cleanly across both shots. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"I wanted to surprise you! Wrong gear!\" | Ben (5.3s–8.4s): \"Brake locked! Thirty seconds before the next gust!\" (Fin speaks earnestly from t=0.4s to t=3.6s while Ben listens with a warm closed-lip smile; Ben speaks crisply from t=5.3s to t=8.4s while Fin watches wide-eyed silently (>=1.6s tail margin).) Audio & Voice: Fin's bright high-register US toddler boy voice (honest, earnest, spirited enthusiasm without sulking), solid wooden brake lever CLUNK locking smoothly, gears winding calmly to silence, Ben's warm resonant US dad baritone (playful, encouraging, energetic challenge tone), distant wind rising outside. End Frame: At 10s, Ben holds the wooden brake lever pulled down with all three gears frozen still while frosted Fin grins eagerly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "I wanted to surprise you! Wrong gear! Brake locked! Thirty seconds before the next gust!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Child-Eye Two-Shot, 35mm: With energetic honesty and zero sulking, frosted Fin points upward with his left hand toward the backward-spinning yellow and blue gears while kneeling Ben nods warmly."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Peg-Wall and Brake Two-Shot, 32mm: Flashing a playful challenge grin instead of lecturing, Ben stands and pulls the curved wooden brake lever smoothly down with a solid CLUNK freezing all three gears dead still while glancing toward the swaying maple trees outside."
+      }
+    ]
+  },
+  {
+    "scene_id": "032-033",
+    "kb_trace": "KB re-read: kb_38.md lines 0232–0244 | kb location: env_22_wooden_windmill_mill cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @032:start @033 @char_ben @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Side-Reciprocal Two-Shot cutting cleanly at t=5.0s to Wide Interior Two-Shot across the gear room. Crisp playful slight push toward Ben tapping his watch in Shot 1; steady wide framing tracking Fin resetting the gears in Shot 2 Shot 1 (0s-5s) (matching @032): Side-Reciprocal Two-Shot, 35mm: Ben holds the brake lever steady with his left hand and taps his wristwatch cheerfully with his right index finger launching the 30-second shape-code challenge while tiny frosted Fin snaps a proud right-hand salute! Shot 2 (5s-10s) (matching @033): Wide Interior Two-Shot, 28mm: Standing steady on 25 cm wooden step stool #9, Engineer Fin lifts the mismatched yellow #2 and blue #3 gears smoothly down onto the oak floor with both hands leaving ONLY red circle #1 seated on the lower-left red socket as Ben cheers! Lighting: Crisp ~5500K bright sunlit octagonal gear room highlighting red, yellow, and blue gears cleanly across both shots. Dialogue & Lip-Sync: Ben (0.5s–3.6s): \"Your challenge, Fin! Solve the shape code!\" | Fin (5.4s–8.2s): \"Challenge accepted! Watch Engineer Fin go!\" (Ben issues the challenge from t=0.5s to t=3.6s while Fin salutes with closed determined lips; Fin speaks enthusiastically from t=5.4s to t=8.2s while Ben cheers silently (>=1.8s tail margin).) Audio & Voice: Playful rhythmic wooden clock ticks, wristwatch tap, Ben's warm resonant US dad baritone (playful, motivating, confident challenge inflection), brisk step stool slide on planks, hollow double thump of gears set neatly on floor, Fin's bright bouncy US toddler voice (proud, eager, comic confidence). End Frame: At 10s, yellow #2 and blue #3 gears rest cleared on the floor beneath Fin on stool #9 while red #1 sits locked on its red socket. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Your challenge, Fin! Solve the shape code! Challenge accepted! Watch Engineer Fin go!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Side-Reciprocal Two-Shot, 35mm: Ben holds the brake lever steady with his left hand and taps his wristwatch cheerfully with his right index finger launching the 30-second shape-code challenge while tiny frosted Fin snaps a proud right-hand salute!"
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Interior Two-Shot, 28mm: Standing steady on 25 cm wooden step stool #9, Engineer Fin lifts the mismatched yellow #2 and blue #3 gears smoothly down onto the oak floor with both hands leaving ONLY red circle #1 seated on the lower-left red socket as Ben cheers!"
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "kb_trace": "KB re-read: kb_38.md lines 0246–0251 | kb location: env_22_wooden_windmill_mill cell 7",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @034:start @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Up Peg-Wall Shot focusing cleanly on the three diagonal color-shape sockets and Fin's pointing hand. Smooth tight lateral trace matching Fin's pointing finger from red circle socket up to yellow triangle socket Shot 1 (0s-6s): Close-Up Peg-Wall Shot, 50mm: Frosted Fin taps seated 55 cm red circle gear #1 cleanly on the lower-left red socket, then traces his right index finger right over the open center yellow triangle cutout and points eagerly toward the upper-right blue star cutout! Lighting: Crisp ~5500K close-up window daylight clearly illuminating painted red, yellow, and blue socket cutouts. Dialogue & Lip-Sync: Fin (0.5s–3.6s): \"Red circle fits! Now yellow triangle!\" (Fin speaks triumphantly from t=0.5s to t=3.6s while tapping the sockets, then closes his mouth in a bright focused smile reaching down for gear #2 (>=2.4s tail margin).) Audio & Voice: Crisp wooden finger tap on red gear, bright upbeat puzzle-chime realization, Fin's high-register US toddler boy voice (clever, excited, crystal-clear A1-A2 articulation). End Frame: At 6s, Fin beams warmly beside the open center yellow triangle cutout reaching down toward yellow gear #2. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Red circle fits! Now yellow triangle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close-Up Peg-Wall Shot, 50mm: Frosted Fin taps seated 55 cm red circle gear #1 cleanly on the lower-left red socket, then traces his right index finger right over the open center yellow triangle cutout and points eagerly toward the upper-right blue star cutout!"
+      }
+    ]
+  },
+  {
+    "scene_id": "035-036",
+    "kb_trace": "KB re-read: kb_38.md lines 0253–0265 | kb location: env_22_wooden_windmill_mill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @035:start @036 @char_fin @char_ben @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Peg-Wall Two-Shot cutting cleanly at t=5.0s to Extreme Tactile Close-Up on red and yellow gear teeth meshing. Steady supportive alignment framing in Shot 1; crisp subtle macro-style push toward the locking yellow triangle hub in Shot 2 Shot 1 (0s-5s) (matching @035): Straight-On Peg-Wall Two-Shot, 35mm: Standing steady on 25 cm wooden step stool #9, frosted Fin hoists 70 cm yellow triangle gear #2 with both hands aligning its triangular hole cleanly with the center yellow socket while Ben cheers from the brake lever. Shot 2 (5s-10s) (matching @036): Tactile Close-Up on Gear Mesh, 65mm: The 70 cm yellow triangle gear glides smoothly onto the center yellow triangle peg with a deeply satisfying wooden CLICK, meshing its smooth rounded teeth cleanly beside red circle gear #1 while the upper-right blue star socket stays open. Lighting: Crisp ~5500K side window daylight highlighting smooth painted hardwood gear bevels across both shots. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"Match the yellow triangle to the socket!\" | Fin (OS) (5.4s–8.0s): \"Click! Yellow triangle locked in!\" (Ben coaches clearly from t=0.4s to t=3.6s while Fin concentrates with closed lips; no human mouth visible in Shot 2 during off-screen exclamation from t=5.4s to t=8.0s (>=2.0s tail margin).) Audio & Voice: Brisk upbeat ticking pulse, Ben's warm resonant US dad baritone (clear, encouraging, rhythmic coaching cadence), smooth wood-on-wood slide, crisp tactile wooden CLICK locking flush, Fin's joyous off-screen toddler cheer. End Frame: At 10s, red circle gear #1 and yellow triangle gear #2 sit locked flush in clean tooth-to-tooth alignment beside the open blue star socket. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Match the yellow triangle to the socket! Click! Yellow triangle locked in!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Peg-Wall Two-Shot, 35mm: Standing steady on 25 cm wooden step stool #9, frosted Fin hoists 70 cm yellow triangle gear #2 with both hands aligning its triangular hole cleanly with the center yellow socket while Ben cheers from the brake lever."
+      },
+      {
+        "duration": "5s",
+        "description": "Tactile Close-Up on Gear Mesh, 65mm: The 70 cm yellow triangle gear glides smoothly onto the center yellow triangle peg with a deeply satisfying wooden CLICK, meshing its smooth rounded teeth cleanly beside red circle gear #1 while the upper-right blue star socket stays open."
+      }
+    ]
+  },
+  {
+    "scene_id": "037-038",
+    "kb_trace": "KB re-read: kb_38.md lines 0267–0279 | kb location: env_22_wooden_windmill_mill cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @037:start @038 @char_fin @char_ben @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Interior Action Two-Shot cutting cleanly at t=5.0s to Side-Reciprocal Victory Two-Shot. Energetic slight push during final countdown lift in Shot 1; jubilant upward settle framing high-five in Shot 2 Shot 1 (0s-5s) (matching @037): Wide Interior Action Two-Shot, 28mm: Outside crimson maple leaves whip briskly as the autumn gust arrives! Frosted Fin hefts the giant 85 cm blue star gear up toward the upper-right blue socket while Ben gently steadies its outer blue wooden rim with his right hand. Shot 2 (5s-10s) (matching @038): Side-Reciprocal Victory Two-Shot, 35mm: CLACK!! Blue star gear #3 locks flush onto the upper-right blue star socket with one second to spare! Just as the big wind gust rattles the arched windows, Fin and Ben beam and share a triumphant right-hand high-five! Lighting: Crisp ~5500K golden afternoon sunbeams celebrating victory across all three matched gears with zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Match the blue star to the blue peg!\" | Ben (5.3s–8.4s): \"Time's up — and you beat the gust!\" (Fin speaks with determined energy from t=0.4s to t=3.8s while Ben guides calmly with closed lips; Ben cheers proudly from t=5.3s to t=8.4s while Fin grins victoriously (>=1.6s tail margin).) Audio & Voice: Rising wind swoosh outside arched windows, Fin's bright high-register US toddler boy voice (determined, breathless triumph, crystal-clear phrasing), crisp solid wooden CLACK locking blue gear flush, bright celebratory high-five clap, Ben's warm resonant US dad baritone (proud, joyful laughter, heartfelt praise). End Frame: At 10s, Fin and Ben smile victoriously beside the peg-wall where red #1, yellow #2, and blue #3 all sit locked cleanly in their exact matching sockets. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Match the blue star to the blue peg! Time's up — and you beat the gust!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Interior Action Two-Shot, 28mm: Outside crimson maple leaves whip briskly as the autumn gust arrives! Frosted Fin hefts the giant 85 cm blue star gear up toward the upper-right blue socket while Ben gently steadies its outer blue wooden rim with his right hand."
+      },
+      {
+        "duration": "5s",
+        "description": "Side-Reciprocal Victory Two-Shot, 35mm: CLACK!! Blue star gear #3 locks flush onto the upper-right blue star socket with one second to spare! Just as the big wind gust rattles the arched windows, Fin and Ben beam and share a triumphant right-hand high-five!"
+      }
+    ]
+  },
+  {
+    "scene_id": "039-040",
+    "kb_trace": "KB re-read: kb_38.md lines 0281–0297 | kb location: env_22_wooden_windmill_mill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @039:start @040 @char_ben @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Peg-Wall Two-Shot cutting cleanly at t=5.0s to Close-Up on 95 cm wooden chute pouring into sack #4. Smooth slight upward release tilt as Ben lifts brake lever in Shot 1; serene steady close-up hold on clean flour flow in Shot 2 Shot 1 (0s-5s) (matching @039): Straight-On Peg-Wall Two-Shot, 35mm: Ben lifts the curved wooden brake lever smoothly upward with his right hand; immediately red #1, yellow #2, and blue #3 wooden gears mesh and spin FORWARD in calm rhythmic harmony as frosted Fin jumps cheering on the floor. Shot 2 (5s-10s) (matching @040): Close-Up Chute and Sack Shot, 65mm: Pure silky white flour streams steadily down the angled 95 cm wooden chute in a neat calm waterfall straight into the open mouth of cream cloth sack #4 with zero wild puffs. Lighting: Crisp ~5500K calm bright window daylight illuminating clean forward-turning gears and silky flour flow evenly. Dialogue & Lip-Sync: Fin (0.5s–3.7s): \"Yes! Now all three gears spin forward!\" | Ben (OS) (5.4s–8.3s): \"Smooth and neat! Pure flour for bread!\" (Fin cheers clearly from t=0.5s to t=3.7s while Ben smiles with closed lips; no human mouth visible in Shot 2 during Ben's warm off-screen speech from t=5.4s to t=8.3s (>=1.7s tail margin).) Audio & Voice: Smooth musical rhythmic wooden gear hum, Fin's joyous high-register US toddler boy voice (triumphant, bouncy, delighted awe), soothing silky powdery flour stream filling burlap sack, Ben's warm resonant US dad baritone off-screen. End Frame: At 10s, pure silky white flour fills plump cream cloth sack #4 neatly beneath the 95 cm wooden chute in quiet calm harmony. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Yes! Now all three gears spin forward! Smooth and neat! Pure flour for bread!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Peg-Wall Two-Shot, 35mm: Ben lifts the curved wooden brake lever smoothly upward with his right hand; immediately red #1, yellow #2, and blue #3 wooden gears mesh and spin FORWARD in calm rhythmic harmony as frosted Fin jumps cheering on the floor."
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Up Chute and Sack Shot, 65mm: Pure silky white flour streams steadily down the angled 95 cm wooden chute in a neat calm waterfall straight into the open mouth of cream cloth sack #4 with zero wild puffs."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "kb_trace": "KB re-read: kb_38.md lines 0299–0304 | kb location: env_22_wooden_windmill_mill cell 3",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @041:start @char_fin @char_ruby @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Interior Two-Shot tracking energetic sweep race across the gleaming oak floor. Lively gliding pan following Fin swooshing flour briskly into Ruby's dustpan Shot 1 (0s-6s): High 3/4 Interior Two-Shot, 28mm: Turning cleanup into an upbeat sweep race before the outdoor picnic bell, Fin zips across the oak planks whisking the final white flour streaks cleanly into Ruby's mint dustpan until the honey-oak floor gleams spotless! Lighting: Crisp ~5500K bright afternoon sunbeams gleaming cleanly off the newly swept honey-oak planks. Dialogue & Lip-Sync: Ruby (0.5s–3.7s): \"Sweep race, Fin! Beat the picnic bell!\" (Ruby calls out playfully from t=0.5s to t=3.7s while holding the dustpan steady, then laughs with closed lips; Fin keeps lips in a focused silent grin while sweeping (>=2.3s tail margin).) Audio & Voice: Brisk energetic whisk-broom swoosh-swoosh across wood planks, playful sibling giggles, Ruby's clear US young girl voice (lively, encouraging, brisk playful rhythm), soft hum of smoothly running gears. End Frame: At 6s, the honey-oak plank floor gleams 100% spotless as Ruby tips the final swept dust neatly off her mint dustpan. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Sweep race, Fin! Beat the picnic bell!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Interior Two-Shot, 28mm: Turning cleanup into an upbeat sweep race before the outdoor picnic bell, Fin zips across the oak planks whisking the final white flour streaks cleanly into Ruby's mint dustpan until the honey-oak floor gleams spotless!"
+      }
+    ]
+  },
+  {
+    "scene_id": "042-043",
+    "kb_trace": "KB re-read: kb_38.md lines 0306–0318 | kb location: env_22_wooden_windmill_mill cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @042:start @043 @char_emma @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Window Two-Shot cutting cleanly at t=5.0s to Low Child-Eye Two-Shot celebrating spotless Fin. Warm affectionate subtle push toward kneeling Emma and giggling Fin in Shot 1; lively upbeat hold on Fin's triumphant twirl in Shot 2 Shot 1 (0s-5s) (matching @042): Medium Window Two-Shot, 35mm: Emma steps in laughing warmly with a clean folded white cloth and briskly brushes the final white flour specks cleanly off Fin's golden curls, nose center, and bright kelly-green frog romper while Fin giggles happily. Shot 2 (5s-10s) (matching @043): Low Child-Eye Two-Shot, 28mm: 100% spotless Fin spins in a proud joyful twirl showing off his vibrant kelly-green frog romper on the gleaming clean oak planks while Emma claps warmly beside the smoothly humming windmill! Lighting: Crisp ~5500K bright window daylight making Fin's spotless kelly-green frog romper pop vividly against clean oak planks. Dialogue & Lip-Sync: Emma (0.5s–3.6s): \"Brush, brush! Goodbye, funny flour snowman!\" | Fin (5.4s–8.2s): \"All spotless! And the windmill works!\" (Emma speaks playfully from t=0.5s to t=3.6s while Fin giggles with closed lips; Fin speaks proudly while twirling from t=5.4s to t=8.2s as Emma claps with a warm silent smile (>=1.8s tail margin).) Audio & Voice: Soft brisk linen cloth patting sounds, Emma's warm medium-register US mom voice (affectionate, amused, gentle playful warmth), happy toddler twirl steps, cheerful clapping applause, Fin's bright bouncy US toddler boy voice (proud, delighted sparkle). End Frame: At 10s, 100% spotless Fin finishes his triumphant twirl beaming proudly while Emma applauds warmly inside the gleaming room. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Brush, brush! Goodbye, funny flour snowman! All spotless! And the windmill works!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Window Two-Shot, 35mm: Emma steps in laughing warmly with a clean folded white cloth and briskly brushes the final white flour specks cleanly off Fin's golden curls, nose center, and bright kelly-green frog romper while Fin giggles happily."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Child-Eye Two-Shot, 28mm: 100% spotless Fin spins in a proud joyful twirl showing off his vibrant kelly-green frog romper on the gleaming clean oak planks while Emma claps warmly beside the smoothly humming windmill!"
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "kb_trace": "KB re-read: kb_38.md lines 0320–0325 | kb location: env_22_wooden_windmill_mill cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @044:start @char_ben @char_fin @env_22_wooden_windmill_mill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Doorway Two-Shot framing spotless exit toward sunlit autumn maple hills. Warm forward glide accompanying Ben and Fin stepping cheerfully toward the open oak doorway Shot 1 (0s-6s): Reciprocal Doorway Two-Shot, 35mm: Ben cinches the red-and-white twine neatly around full cream flour sack #4 with both hands, taps Fin's shoulder gently, and guides Fin holding colorful pinwheel #8 right toward the sunny open oak doorway. Lighting: Crisp ~5500K bright afternoon sunshine pouring cleanly through the open doorway into the spotless oak room. Dialogue & Lip-Sync: Ben (0.5s–3.7s): \"Picnic time! Let us share warm bread!\" (Ben speaks cheerfully from t=0.5s to t=3.7s while tying the sack knot, then smiles stepping toward the door; Fin grins with closed lips holding pinwheel #8 throughout (>=2.3s tail margin).) Audio & Voice: Crisp twine cinch on burlap sack, Ben's warm resonant US dad baritone (upbeat, affectionate, celebratory weekend warmth), light happy footsteps toward outdoor breeze, soft pinwheel blade flutter. End Frame: At 6s, spotless Ben and Fin step side-by-side through the sunlit arched oak threshold onto the autumn maple terrace. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Picnic time! Let us share warm bread!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal Doorway Two-Shot, 35mm: Ben cinches the red-and-white twine neatly around full cream flour sack #4 with both hands, taps Fin's shoulder gently, and guides Fin holding colorful pinwheel #8 right toward the sunny open oak doorway."
+      }
+    ]
+  },
+  {
+    "scene_id": "045-046",
+    "kb_trace": "KB re-read: kb_38.md lines 0327–0339 | kb location: env_21_autumn_maple_hill cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @045:start @046 @char_ben @char_fin @char_emma @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Hill Approach Two-Shot cutting cleanly at t=5.0s to Front-Right 3/4 Picnic Table Two-Shot. Smooth descending path glide past turning windmill cottage in Shot 1; warm slight push toward uncovered bread basket #7 in Shot 2 Shot 1 (0s-5s) (matching @045): Wide Hill Approach Two-Shot, 28mm: Strolling down the curved cobblestone pathway, Ben looks warmly up over his shoulder pointing toward the giant wooden windmill sails turning smoothly FORWARD against the crisp blue sky as Fin's pinwheel #8 whirls happily! Shot 2 (5s-10s) (matching @046): Front-Right 3/4 Picnic Table Two-Shot, 35mm: At the sunlit wooden picnic table under red maple leaves, Emma folds back the red-and-white checkered cloth on wicker basket #7 revealing crusty warm golden bread loaves baked safely off-screen while Fin leans in wide-eyed! Lighting: Crisp ~5500K–6000K clear afternoon autumn daylight illuminating turning sails and warm golden bread crusts cleanly. Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"Look up! Our windmill spins smoothly!\" | Emma (5.4s–8.2s): \"Warm golden bread! Ready to share!\" (Ben speaks fondly from t=0.5s to t=3.5s while Fin watches the sails with closed lips; Emma speaks warmly from t=5.4s to t=8.2s while Fin beams with closed lips at the bread (>=1.8s tail margin).) Audio & Voice: Serene rhythmic wooden sail turn in autumn breeze, happy fluttering pinwheel, Ben's warm resonant US dad baritone (proud, serene, warm satisfaction), soft checkered cloth rustle lifting off wicker basket, delighted toddler gasp, Emma's warm US mom voice (affectionate, inviting, gentle joy). End Frame: At 10s, crusty warm golden bread loaves gleam cleanly inside uncovered wicker basket #7 between smiling Emma and delighted Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Look up! Our windmill spins smoothly! Warm golden bread! Ready to share!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Hill Approach Two-Shot, 28mm: Strolling down the curved cobblestone pathway, Ben looks warmly up over his shoulder pointing toward the giant wooden windmill sails turning smoothly FORWARD against the crisp blue sky as Fin's pinwheel #8 whirls happily!"
+      },
+      {
+        "duration": "5s",
+        "description": "Front-Right 3/4 Picnic Table Two-Shot, 35mm: At the sunlit wooden picnic table under red maple leaves, Emma folds back the red-and-white checkered cloth on wicker basket #7 revealing crusty warm golden bread loaves baked safely off-screen while Fin leans in wide-eyed!"
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "kb_trace": "KB re-read: kb_38.md lines 0341–0353 | kb location: env_21_autumn_maple_hill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @047:start @048 @char_fin @char_ruby @char_alex @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Side-Hill Bench Two-Shot cutting cleanly at t=5.0s to Mid-Path Canopy Two-Shot. Warm intimate glide beside wooden bench in Shot 1; lively celebratory slight push under crimson maple canopy in Shot 2 Shot 1 (0s-5s) (matching @047): Side-Hill Bench Two-Shot, 35mm: Spotless Fin toddles proudly up to the wooden hill bench and holds out a warm golden bread roll in both small hands to spotless Ruby, who beams reaching forward with both hands to share. Shot 2 (5s-10s) (matching @048): Mid-Path Canopy Two-Shot, 35mm: Under the glowing crimson maple canopy, spotless Alex takes a happy bite of his golden bread roll and gently taps it in a playful toast against Fin's spinning colorful pinwheel #8! Lighting: Crisp ~5500K bright afternoon maple sunlight illuminating spotless pink pinafore, clean denim jacket, and golden bread rolls. Dialogue & Lip-Sync: Fin (0.5s–3.6s): \"Here you go, Ruby! Let us share!\" | Alex (5.4s–8.2s): \"Yum! Best bread from Engineer Fin!\" (Fin speaks sweetly from t=0.5s to t=3.6s while Ruby smiles with closed lips; Alex speaks cheerfully from t=5.4s to t=8.2s while Fin grins proudly with closed lips holding pinwheel #8 (>=1.8s tail margin).) Audio & Voice: Gentle autumn maple leaf rustle, warm sibling giggles, Fin's bright US toddler voice (generous, sweet, joyful pride), playful pinwheel spin tap, Alex's lively US boy voice (cheerful, appreciative, celebratory big-brother warmth). End Frame: At 10s, spotless Alex and Fin grin together beneath crimson maple leaves holding their golden bread roll and spinning pinwheel #8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Here you go, Ruby! Let us share! Yum! Best bread from Engineer Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Side-Hill Bench Two-Shot, 35mm: Spotless Fin toddles proudly up to the wooden hill bench and holds out a warm golden bread roll in both small hands to spotless Ruby, who beams reaching forward with both hands to share."
+      },
+      {
+        "duration": "5s",
+        "description": "Mid-Path Canopy Two-Shot, 35mm: Under the glowing crimson maple canopy, spotless Alex takes a happy bite of his golden bread roll and gently taps it in a playful toast against Fin's spinning colorful pinwheel #8!"
+      }
+    ]
+  },
+  {
+    "scene_id": "049-050",
+    "kb_trace": "KB re-read: kb_38.md lines 0355–0367 | kb location: env_21_autumn_maple_hill cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @049:start @050 @char_fin @char_ben @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Two-Shot beside stone steps cutting cleanly at t=5.0s to Reciprocal Pathway Hug Two-Shot. Playful steady child-height framing on Fin's cheeky wink in Shot 1; warm slow push around affectionate father-son embrace in Shot 2 Shot 1 (0s-5s) (matching @049): Low Child-Eye Two-Shot, 35mm: Perched happily on his 25 cm wooden step stool #9 nibbling his golden bread roll in his right hand, spotless Fin gives Ben a cheeky proud wink celebrating cracking the shape-matching code. Shot 2 (5s-10s) (matching @050): Reciprocal Pathway Two-Shot, 35mm: Kneeling along the cobblestone pathway overlooking the glowing crimson-gold maple valley, Ben wraps Fin in a warm proud father-son hug as both beam affectionately. Lighting: Crisp ~5500K–6000K clear golden-afternoon hillside daylight casting soft warm rim clarity across father and son. Dialogue & Lip-Sync: Fin (0.5s–3.7s): \"Match the shape to the socket! Easy!\" | Ben (5.4s–8.3s): \"Next time, we match the gears together!\" (Fin speaks playfully from t=0.5s to t=3.7s while Ben chuckles silently; Ben speaks warmly during the hug from t=5.4s to t=8.3s while Fin smiles happily with closed lips (>=1.7s tail margin).) Audio & Voice: Soft crispy bread nibble, warm proud dad chuckle, Fin's bright bouncy US toddler boy voice (cheeky, confident, playful mastery cadence), gentle acoustic family warmth swell, Ben's warm resonant US dad baritone (tender, encouraging, affectionate fatherly wisdom), peaceful autumn breeze. End Frame: At 10s, spotless Ben and Fin share a cozy warm embrace on the sunlit stone pathway overlooking the autumn maple valley. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Match the shape to the socket! Easy! Next time, we match the gears together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Child-Eye Two-Shot, 35mm: Perched happily on his 25 cm wooden step stool #9 nibbling his golden bread roll in his right hand, spotless Fin gives Ben a cheeky proud wink celebrating cracking the shape-matching code."
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Pathway Two-Shot, 35mm: Kneeling along the cobblestone pathway overlooking the glowing crimson-gold maple valley, Ben wraps Fin in a warm proud father-son hug as both beam affectionately."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "kb_trace": "KB re-read: kb_38.md lines 0369–0374 | kb location: env_21_autumn_maple_hill cell 8",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @051:start @char_emma @char_fin @env_21_autumn_maple_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Steps Two-Shot looking across front stone terrace toward cottage door. Gentle upward tilt matching Emma and Fin turning their faces toward the crisp blue sky Shot 1 (0s-6s): Straight-On Steps Two-Shot, 35mm: A sudden crisp wintry breeze sweeps crimson maple leaves swirling past the stone steps; Emma pulls her cream cardigan slightly closer with her left hand while holding Fin's hand and smiling up at the bright blue sky. Lighting: Crisp ~5500K–6000K crystal-clear autumn-to-winter sky illumination, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–3.8s): \"Ooh, chilly breeze! Winter is nearly here.\" (Emma speaks gently from t=0.5s to t=3.8s gazing upward with a cozy smile; Fin keeps his lips closed tilting his curly head curiously toward the sky (>=2.2s tail margin).) Audio & Voice: Crisp sparkling wintry wind chime breeze, dry crimson maple leaves skittering softly across stone steps, Emma's warm medium-register US mom voice (cozy, gentle, serene seasonal anticipation). End Frame: At 6s, Emma and Fin gaze peacefully upward toward the crisp clear blue sky as autumn maple leaves swirl gently past. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Ooh, chilly breeze! Winter is nearly here.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Steps Two-Shot, 35mm: A sudden crisp wintry breeze sweeps crimson maple leaves swirling past the stone steps; Emma pulls her cream cardigan slightly closer with her left hand while holding Fin's hand and smiling up at the bright blue sky."
+      }
+    ]
+  },
+  {
+    "scene_id": "052-053",
+    "kb_trace": "KB re-read: kb_38.md lines 0376–0388 | kb location: env_21_autumn_maple_hill cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @052:start @053 @char_fin @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Upward Maple Canopy Medium Close-Up cutting cleanly at t=5.0s to High Sky-to-Nose Close-Up against crisp blue sky. Light playful upward framing in Shot 1; magical gentle settle tracking single crystal snowflake #10 gliding down onto Fin's nose in Shot 2 Shot 1 (0s-5s) (matching @052): Upward Maple Canopy Medium Close-Up, 50mm: Spotless Fin brushes his clean button nose lightly with his right thumb wiping away the very last imaginary speck of fake flour and laughs proudly up at the crisp blue sky! Shot 2 (5s-10s) (matching @053): High Sky-to-Nose Close-Up, 65mm: From the crisp clear blue sky, ONE single glistening crystalline 6-point winter snowflake #10 floats silently downward and lands softly right on the center tip of Fin's button nose! Fin freezes going adorably cross-eyed in pure wonder! Lighting: Crisp ~6000K sparkling clear sky illumination making single crystal snowflake #10 shimmer vividly against Fin's rosy nose. Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Haha! No more fake flour snow!\" | Fin (5.4s–8.4s): \"Wait... that's NOT flour! It's REAL snow!\" (Fin laughs and speaks clearly from t=0.5s to t=3.5s before the cut; Fin whispers in amazed wonder from t=5.4s to t=8.4s then holds his adorable cross-eyed closed-mouth awe (>=1.6s tail margin).) Audio & Voice: Carefree bright toddler giggle, crisp airy autumn quiet, Fin's bright high-register US toddler boy voice (playful carefree pride shifting to delicate whispered magical wonder), tiny sparkling crystalline bell chime as single snowflake lands gently on nose. End Frame: At 10s, ONE sparkling 6-point crystal winter snowflake rests delicately on the tip of amazed cross-eyed Fin's nose under crisp blue sky. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Haha! No more fake flour snow! Wait... that's NOT flour! It's REAL snow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Upward Maple Canopy Medium Close-Up, 50mm: Spotless Fin brushes his clean button nose lightly with his right thumb wiping away the very last imaginary speck of fake flour and laughs proudly up at the crisp blue sky!"
+      },
+      {
+        "duration": "5s",
+        "description": "High Sky-to-Nose Close-Up, 65mm: From the crisp clear blue sky, ONE single glistening crystalline 6-point winter snowflake #10 floats silently downward and lands softly right on the center tip of Fin's button nose! Fin freezes going adorably cross-eyed in pure wonder!"
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_38.md lines 0390–0395 | kb location: env_21_autumn_maple_hill cell 1",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @054:start @char_fin @char_ben @env_21_autumn_maple_hill @props_ep38_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Maple Hill Finale Two-Shot uniting joyful Fin, waving Ben, turning windmill, and gentle first snow. Smooth uplifting wide pull-back revealing the magical autumn-to-winter maple hill finale Shot 1 (0s-8s): Wide Maple Hill Finale Two-Shot, 28mm: A gentle handful of sparkling real crystal winter snowflakes drift peacefully down across the crimson maple hillside and smoothly forward-turning wooden windmill cottage while Fin jumps joyfully and Ben waves warmly toward the viewer! Lighting: Crisp ~5500K–6000K bright magical autumn-to-winter daylight illuminating twinkling crystal snow flurries cleanly. Dialogue & Lip-Sync: Fin (0.8s–4.2s): \"Yay! Real snow! Winter time, everyone!\" (Fin cheers excitedly from t=0.8s to t=4.2s while jumping, then beams with closed lips waving both hands; Ben waves warmly with a silent proud smile throughout (>=3.8s tail margin).) Audio & Voice: Sparkling magical winter music swell with gentle celesta chimes, crisp peaceful breeze, joyful toddler cheer, Fin's bright high-register US toddler boy voice (pure winter joy, bubbly excitement, bright clear finale phrasing). End Frame: At 8s, spotless Fin and Ben wave warmly beneath gentle sparkling snowflakes drifting past the smoothly turning autumn-hill windmill. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Yay! Real snow! Winter time, everyone!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Wide Maple Hill Finale Two-Shot, 28mm: A gentle handful of sparkling real crystal winter snowflakes drift peacefully down across the crimson maple hillside and smoothly forward-turning wooden windmill cottage while Fin jumps joyfully and Ben waves warmly toward the viewer!"
+      }
+    ]
+  }
+]

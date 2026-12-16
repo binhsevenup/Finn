@@ -1,0 +1,11 @@
+﻿CONTEXT CLEANUP 2026-12-12 (restore = move back)
+FWW-Proof-c27e74ad -> _archive_bootstrap/context_cleanup_20261212/FWW-Proof-c27e74ad
+.agents/skills/fins-wonder-world-studio/references/{producer_agent,autopilot_orchestrator,storyboard_playbook_source}.md -> skill_references_legacy/
+CHATGPT_EXECUTIVE_SHOWRUNNER_PROMPT.md, EXECUTIVE_SHOWRUNNER_REPORT_EP28_EP32.md -> root_docs/
+DELETED scripts/__pycache__
+EP_31/image_31 -> EP_31/image
+EP_32/{benchmark_3way,benchmark_4way,image_4k,image_4k_unsharp_test,image_AI_4K,video_upscale_test} -> EP_32/archive/upscale_tests/
+EP_26/026.zip, EP_27/kb_27.zip, EP_28/kb_28.zip, EP_29/kb_29.zip -> EP_XX/archive/
+Scripts: ADA/Apex display strings -> FWW (audit_gate.py, fww_autopilot.py, make_review_sheet.py); no logic changed
+Archived Showrunner-v2/AGENTS.md renamed -> AGENTS.md.archived (neutralize rule auto-load)
+2026-12-12 14:15 UPDATE: EP_26-31 archive/ (incl. the zips above), alternates, test outputs sent to Windows Recycle Bin - see EP26_31_recycle_log.txt

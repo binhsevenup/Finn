@@ -1,0 +1,989 @@
+{
+  "episode_id": "EP_34",
+  "generated_at": "2026-12-09T08:48:07+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_34\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_34\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_11_watercolor_craft_table",
+        "tool_tag": "@env_11_watercolor_craft_table",
+        "plain_name": "the watercolor craft table",
+        "source": "[NEW: EP_34]",
+        "local_ref_path": "E:\\Finn\\EP_34\\refs\\env_11_watercolor_craft_table.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep34_grid",
+        "tool_tag": "@props_ep34_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_34]",
+        "local_ref_path": "E:\\Finn\\EP_34\\refs\\props_ep34_grid.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "007",
+        "008",
+        "009",
+        "010",
+        "011"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "012",
+        "019",
+        "020",
+        "021",
+        "022"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "023",
+        "025",
+        "026",
+        "027",
+        "031"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "032",
+        "033",
+        "037",
+        "039",
+        "040"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "041",
+        "042",
+        "043",
+        "044",
+        "045"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "049",
+        "050",
+        "051"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "016",
+        "017",
+        "018"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "scene_ids": [
+        "036",
+        "038",
+        "052",
+        "053",
+        "054"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "013",
+        "014",
+        "015",
+        "024",
+        "028"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "029",
+        "030",
+        "034",
+        "035",
+        "046"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "047",
+        "048"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1869,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Dramatic 45-degree high-angle tabletop shot looking down past Emma (167 cm mom, cream knit cardigan, round glasses) pulling a mysterious blank white A5 watercolor card from a crisp white craft envelope while Fin (85 cm, golden-blonde curls, kelly-green frog romper) leans in wide-eyed from the left as the bright sky-blue water glass and dry 2 cm flat brush gleam beside the card! **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, dynamic 45-degree high-angle tabletop close-up across the pastel-cream 35x25 cm craft tray, light-oak craft table, sky-blue water glass, and folded cloth). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 white envelope and plain white A5 watercolor card (invisible faint glossy wax lines hidden on dry paper) above the oak table; 8 cm white wax crayon and dry 2 cm flat brush wait neatly on the side. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Dynamic 45-Degree High-Angle Tabletop Macro Two-Shot (50mm lens) emphasizing the mysterious blank card and bright craft tools, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** exact 167cm-to-85cm mother-toddler ratio, card completely dry and white, no tray under card yet. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1831,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop macro view showing only Fin's small left index finger pointing gently toward one lower corner of the dry white A5 card while Emma's right fingertips in a cream knit cuff steady the opposite dry edge—no full bodies or faces in frame. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 crisp white A5 watercolor card lying outside the envelope showing only the faintest glossy sheen of hidden white wax at the pointed corner; clean oak tabletop surface. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Tight Tabletop Macro Close-Up, 65mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** strictly tabletop close-up, card stays clean dry white with barely perceptible glossy wax sheen. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1724,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Dynamic low tabletop-edge angle looking across the sky-blue water glass and craft tray as Emma (167 cm mom, cream cardigan, round glasses) tilts the dry white A5 card into the window light so a subtle glossy curved wax gleam catches Fin's (85 cm, golden curls, frog romper) wide sparkling eyes! **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, low tabletop-edge close-up across the shallow rim of the pastel-cream 35x25 cm craft tray, sky-blue water glass, and light-oak table). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 tilted white A5 card catching a subtle translucent glossy curve on dry white paper beside the opened white envelope; clean craft table. **Lighting:** crisp ~5500K soft diffused natural window daylight catching the faint glossy wax sheen, neutral white balance, zero yellow cast. **Camera:** Dynamic Low Tabletop-Edge Angle (35mm lens) looking past the water glass at the tilted card and Fin's amazed expression, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** still dry white paper without any blue paint yet, natural light gleam only—never glowing. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2090,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) seated on his wooden step-seat at Screen-Left using both small hands to slide the pastel-cream 35x25 cm craft tray neatly beneath the white A5 card, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) sits cheerfully on the pastel-blue chair at Screen-Right watching warmly. **Environment:** @env_11_watercolor_craft_table cell 1 (row 1, col 1, single full-frame view): wide master view of the bright sunlit family craft table with Fin's wooden step-seat on the left, Emma's pastel-blue chair on the right, centered pastel-cream 35x25 cm craft tray with dark top-right corner orientation dot, clear sky-blue water glass and folded white-and-blue waffle cloth outside on the right, sunny window behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 dry white A5 card now centered neatly inside the pastel-cream 35x25 cm craft tray; clear glass of sky-blue water and folded waffle cloth sit untouched on the right side of the oak table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Wide Master Tabletop Shot, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Fin left on wooden step-seat, Emma right on blue chair, card dry white inside centered tray. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2071,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right setting a fresh blank 10x8 cm white watercolor test paper strip into the center of the tray while moving the A5 card safely aside on the dry oak table, and Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left watches with curious wide eyes. **Environment:** @env_11_watercolor_craft_table cell 1 (row 1, col 1, single full-frame view): wide master view of the bright sunlit family craft table with Fin's wooden step-seat on the left, Emma's pastel-blue chair on the right, centered pastel-cream 35x25 cm craft tray with dark top-right corner orientation dot, clear sky-blue water glass and folded white-and-blue waffle cloth outside on the right, sunny window behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 blank 10x8 cm white uncoated test strip centered in the dry tray; dry white A5 card waits safely outside on the right table edge; 8 cm white crayon and dry 2 cm flat brush beside the tray. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Wide Master Tabletop Shot, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** test strip completely dry blank white inside tray, Card 1 dry aside on oak table. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2053,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left carefully placing the short 8 cm paper-wrapped white wax crayon onto the tray rim right next to the blank 10x8 cm white test paper strip with an earnest grin, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right smiles encouragingly. **Environment:** @env_11_watercolor_craft_table cell 1 (row 1, col 1, single full-frame view): wide master view of the bright sunlit family craft table with Fin's wooden step-seat on the left, Emma's pastel-blue chair on the right, centered pastel-cream 35x25 cm craft tray with dark top-right corner orientation dot, clear sky-blue water glass and folded white-and-blue waffle cloth outside on the right, sunny window behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 blank 10x8 cm white paper strip centered in the dry tray with the 8 cm white paper-wrapped wax crayon resting right beside it; dry 2 cm flat brush outside on the right. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Wide Master Tabletop Shot, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** white crayon placed beside dry white test strip inside tray, zero paint applied yet. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1894,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view showing only Fin's small left hand gripping the 8 cm white wax crayon and pressing one thick vertical white wax stroke down the left half of the 10x8 cm test paper strip—no faces or torsos. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 10x8 cm uncoated white test strip centered in the 35x25 cm pastel-cream tray with one thick matte-white vertical wax crayon stroke along its left half and plain dry paper on its right half. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 35mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** strictly top-down overhead tray view, white wax line on left half only, right half plain dry. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1868,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view showing only Emma's right index fingertip holding the untouched plain right half of the 10x8 cm test paper strip steady inside the tray while the left half holds Fin's vertical white wax line—no faces or bodies. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 10x8 cm white test strip inside the tray showing the slightly glossy matte-white wax stroke on the left half and pure uncoated dry white paper on the right half. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 35mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** strictly overhead view, both halves completely dry white before painting. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1893,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view showing Fin's small left hand setting the 8 cm white wax crayon neatly outside the left rim of the craft tray on the light-oak table, leaving the prepared 10x8 cm test paper strip clear inside the tray—no faces. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 10x8 cm white test strip alone inside the clean tray; 8 cm white paper-wrapped wax crayon resting safely outside on the left oak table; sky-blue water glass and dry 2 cm brush on the right. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 35mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** crayon outside tray on left, test strip untouched and dry inside tray. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1793,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop macro view showing only Emma's right fingertips dipping the bristles of the 2 cm flat wooden watercolor brush gently into the clear glass of diluted sky-blue water beside the tray—no faces or full bodies. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 2 cm wooden-handle flat brush picking up translucent diluted sky-blue kid-safe watercolor from the clear glass on the right beside the tray containing the dry 10x8 cm test strip. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Macro Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** clean brush loading sky-blue watercolor at the glass beside the tray, no messy drips. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1821,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop macro view showing Emma's right fingertips pulling the damp 2 cm flat wooden brush smoothly from the right edge across the uncoated plain right half of the 10x8 cm test strip, staining the paper fibers soft sky-blue—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #2 10x8 cm test strip inside tray with soft sky-blue watercolor staining the right half's paper fibers evenly while the brush approaches the vertical white wax stroke on the left half. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Macro Shot, 55mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** uncoated right side absorbs flat matte sky-blue pigment cleanly, brush moving left. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1935,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly top-down overhead macro view of the 10x8 cm white test paper strip inside the tray right after a single continuous horizontal sky-blue watercolor brush stripe passes across both the plain paper and the thick white wax stroke—no people, no faces, no hands. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #2 10x8 cm uncoated white watercolor test strip showing sharp physical wax-resist contrast on one horizontal blue stripe: uncoated paper fibers absorb translucent matte sky-blue pigment while the thick matte-white wax stroke repels water and stays pale white (not neon, not glowing), 2 cm flat brush resting at the right edge. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked Overhead Macro Shot, 65mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** wax-resist contrast visible on the exact same brushstroke; neither glowing neon nor full-sheet waterproof. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "012"
+      ],
+      "char_length": 1846,
+      "prompt": "**Framing & Material Anchor:** use @012 as exact tray, paper, and watercolor anchor; strictly top-down overhead tabletop view showing only tray, card, brush, and crayon—no people, no hands. **Subject:** [REAL] Strictly locked top-down overhead paper macro matching the test strip, blue stripe, and pastel-cream tray from the prior test frame, showing one tiny translucent bead of sky-blue water resting cleanly right beside the repelled matte-white wax stroke—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #2 10x8 cm test strip inside the tray showing the blue watercolor band, repelled pale white wax stroke, and one small shiny water droplet sitting right on the wax edge. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked Overhead Macro Shot, 75mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** consistent test strip orientation and blue stripe state with one small droplet beside wax edge. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "012"
+      ],
+      "char_length": 1795,
+      "prompt": "**Framing & Material Anchor:** use @012 as exact tray, paper, and watercolor anchor; strictly top-down overhead tabletop view showing only tray, card, brush, and fingertips—never pull back for portraits. **Subject:** [REAL] Strictly locked top-down overhead paper macro matching the prior test frame showing only Emma's right fingertips gently touching a folded corner of the white-and-blue waffle blotter cloth onto the tiny pooled droplet beside the white wax stroke—no faces or full bodies. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #2 10x8 cm test strip in tray with folded white waffle cloth corner dabbing the single blue droplet smoothly off the wax line edge. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked Overhead Macro Shot, 75mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** neat cloth dabbing droplet without smearing the paper or wax stroke. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "012"
+      ],
+      "char_length": 1812,
+      "prompt": "**Framing & Material Anchor:** use @012 as exact tray, paper, and watercolor anchor; strictly top-down overhead tabletop view showing only tray, card, brush, and crayon—no people, no hands. **Subject:** [REAL] Strictly locked top-down overhead paper macro matching the prior test frame right after blotting: the tiny droplet is gone and the crisp matte-white wax stroke stands bright, dry, and unstained inside the soft sky-blue watercolor band—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #2 clean 10x8 cm test strip in tray with crisp pale white wax stroke clearly visible across the matte sky-blue horizontal watercolor band; cloth and brush resting neatly outside. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked Overhead Macro Shot, 75mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** white wax line crisp and intact after blotting, zero messy smudge. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1916,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Over-shoulder view from behind Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left as Fin reaches carefully to place the first dry white A5 card (Card 1) onto the center of the clean pastel-cream tray, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) sits warmly opposite at Screen-Right smiling. **Environment:** @env_11_watercolor_craft_table cell 4 (row 2, col 1, single full-frame view): over-Fin's-shoulder diagonal angle from the left side of the light-oak craft table looking past Fin toward the centered pastel-cream 35x25 cm tray and Emma on the right, bright sunlit window softly behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 dry plain white A5 Card 1 placed flat in the center of the 35x25 cm tray while the blue-striped 10x8 cm test strip rests safely outside on the oak table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Over-Fin's-Shoulder Medium Shot, 35mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Fin foreground-left in green frog romper, Emma right, Card 1 completely dry white in tray. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1893,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Over-shoulder view past Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left as Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right gently steadies the upper dry corner of white A5 Card 1 with just two clean fingertips while Fin lifts the 2 cm flat brush ready to paint. **Environment:** @env_11_watercolor_craft_table cell 4 (row 2, col 1, single full-frame view): over-Fin's-shoulder diagonal angle from the left side of the light-oak craft table looking past Fin toward the centered pastel-cream 35x25 cm tray and Emma on the right, bright sunlit window softly behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 dry white A5 Card 1 centered flat inside the tray held cleanly at its upper-right dry corner by Emma's two fingertips; Fin holds the damp blue 2 cm brush on the left. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Over-Fin's-Shoulder Medium Shot, 35mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** fingertips strictly on upper dry corner, Card 1 still untouched dry white. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1906,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Over-shoulder view past Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left as Fin brushes a smooth first horizontal band of translucent sky-blue watercolor across ONLY the lowest edge of Card 1 while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) watches fondly from Screen-Right holding the upper dry corner. **Environment:** @env_11_watercolor_craft_table cell 4 (row 2, col 1, single full-frame view): over-Fin's-shoulder diagonal angle from the left side of the light-oak craft table looking past Fin toward the centered pastel-cream 35x25 cm tray and Emma on the right, bright sunlit window softly behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 A5 Card 1 centered in the tray with only the bottom edge brushed translucent sky-blue while the rest of Card 1 remains dry plain white. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Over-Fin's-Shoulder Medium Shot, 35mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** blue watercolor strictly limited to bottom border band, upper card completely dry white. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1934,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of portrait-oriented Card 1 inside the centered tray: only the bottom third is brushed light sky-blue, revealing TWO distinct pale matte-white wax ovals side-by-side on the blue wash while the upper two-thirds remain dry blank white—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #3 portrait A5 Card 1 mid-wash inside the 35x25 cm tray with only its lower blue band painted, revealing two separate pale matte-white horizontal ovals; upper 65% completely dry plain white paper with zero dots or eyes. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** strictly overhead card view, two separate pale ovals on lower blue band, upper card blank dry white. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1899,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of Card 1 in the tray showing only Emma's right index and middle fingertips walking playfully in mid-air just above the two pale white ovals in the lower blue band—upper card still completely dry white, no faces or bodies. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #3 portrait A5 Card 1 with only its lower blue band showing the two pale white ovals while Emma's two fingertips hover playfully beside them; upper 65% completely dry blank white. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** upper card completely blank dry white with zero eyes, two separate ovals only. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1876,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of Card 1 inside the tray showing Fin's small left hand pausing the damp 2 cm flat brush just before the unpainted middle boundary above the two white ovals—upper half still 100% dry plain white, no faces. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #3 portrait A5 Card 1 in tray with lower blue band showing two white ovals and Fin's flat brush poised gently at the wet border; upper 60% completely dry blank white paper. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** brush poised before middle, upper 60% blank dry white paper, zero eyes visible. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1822,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked top-down close tabletop view of Card 1 in the tray as Emma's right fingertips gently sweep the 2 cm flat brush slightly higher along the lower band just between the two white ovals—entire upper half still completely dry plain white, no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #3 portrait A5 Card 1 mid-wash inside the tray with translucent sky-blue wash expanding slightly over the space between the two pale ovals; entire upper 60% dry unmarked white paper. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Macro Shot, 55mm macro lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** upper half completely dry unmarked white, zero eyes or dots above the lower blue band. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1952,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly locked top-down overhead close-up of portrait A5 Card 1 mid-wash inside the centered pastel-cream tray: ONLY the lower horizontal band (bottom 40%) is brushed sky-blue, revealing two pale matte-white ovals connected by ONE gentle shallow curved white line like two little feet or a tiny boat—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #3 portrait A5 Card 1 mid-wash with ONLY its lower 40% stained translucent sky-blue showing two pale matte-white ovals joined by a single shallow white wax curve; ENTIRE upper 60% remains 100% dry plain blank white paper with zero markings and zero paint; 2 cm flat brush rests at the tray rim. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked Overhead Close-Up Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** upper 60% strictly dry plain white paper with zero eyes visible; ambiguous boat/feet silhouette only. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "023"
+      ],
+      "char_length": 1839,
+      "prompt": "**Framing & Material Anchor:** use @023 as exact tray, paper, and watercolor anchor; strictly top-down overhead tabletop view showing only tray, card, brush, and fingertips—never pull back for portraits. **Subject:** [REAL] Strictly locked top-down overhead close-up matching the prior mid-wash card and tray state, with Fin's small left index finger entering gently from the left edge pointing at the shallow white curve connecting the two ovals as if spotting a tiny boat—upper half still 100% dry plain white, no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #3 portrait A5 Card 1 with lower blue band showing the connected boat-like two-oval curve and Fin's small finger pointing near the edge; entire upper 60% dry blank white. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked Overhead Close-Up Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** exact continuity with the prior mid-wash frame: upper 60% remains completely dry blank white paper with zero eyes. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1950,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of Card 1 inside the tray right after Fin finishes brushing sky-blue watercolor across the upper half (card still angled slightly sideways/inverted before straightening), suddenly revealing TWO crisp round matte-white wax eyes on the blue wash—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 A5 Card 1 inside the tray fully washed sky-blue (lying slightly rotated sideways) showing two round matte-white wax circle eyes alongside the curved white wax smile and cheek ovals; 2 cm brush resting at tray rim. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** all wax-resist lines now revealed across full blue wash, card slightly rotated before Emma turns it upright. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1840,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view showing only Emma's clean fingertips holding the dry corner edges of sky-blue Card 1 inside the tray and rotating it neatly upright so the two round white wax eyes sit squarely at the top—no faces. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 sky-blue A5 Card 1 being turned smoothly into upright portrait orientation inside the tray so both round white wax eyes sit cleanly above the curved white smile. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** eyes clearly oriented at the top of Card 1 inside the tray. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1881,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of upright portrait A5 Card 1 resting centered inside the pastel-cream tray: full sky-blue watercolor wash reveals a cute child-drawn white wax frog face with two round white eyes on top and a smooth continuous white curved smile below (NO blue tooth gap on Card 1)—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 upright portrait A5 Card 1 washed evenly sky-blue inside the tray, showing two round matte-white wax eyes above one smooth unbroken curved white wax smile. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 1 features an unbroken smooth white smile with ZERO missing gap tooth. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "027"
+      ],
+      "char_length": 1857,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @027 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Medium bounce-light two-shot across the craft table as Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right sets the finished sky-blue Card 1 frog neatly beside the tested blue-striped 10x8 cm swatch, while Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left beams proudly. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 finished Card 1 sky-blue frog (unbroken white smile) resting beside prop #2 blue-striped 10x8 cm test swatch on the table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Tabletop Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 1 smooth unbroken smile matches the finished Card 1 anchor, both characters clean. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "027"
+      ],
+      "char_length": 1844,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @027 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Medium tabletop two-shot as Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left leans eagerly over the table pointing his small right index finger playfully at the smooth curved white smile of Card 1, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right smiles warmly. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 upright sky-blue Card 1 (smooth unbroken white frog smile) and prop #2 test swatch resting neatly on the craft table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Tabletop Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Fin left, Emma right, Card 1 cleanly flat on table with smooth unbroken smile. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "027"
+      ],
+      "char_length": 1861,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @027 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Medium tabletop two-shot as Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right opens both hands gently outward like opening an imaginary storybook while looking affectionately at Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) on Screen-Left, Card 1 lying flat in the tray between them. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 finished sky-blue Card 1 frog (smooth unbroken white smile) resting flat in the tray beside the 10x8 cm test swatch. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Tabletop Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** MASTER STATE BEFORE SCEN_A: Card 1 flat in tray, both characters clean, zero imaginary props. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1601,
+      "prompt": "**Imaginary Plane Anchor:** isolated whimsical 3D cut-paper pond daydream vignette—zero human characters, zero hands. **Subject:** [SCEN_A] Isolated whimsical 3D cut-paper pond daydream vignette with soft daydream vignette glow: a cute layered lime-green paper-cut frog sits happily on a green paper lily pad wearing a bright green cut-paper leaf like a little sun hat—zero human characters, zero hands. **Environment:** @env_11_watercolor_craft_table cell 9 (row 3, col 3, single full-frame view): dreamy soft-focus tabletop palette background with soft daydream vignette glow, isolated completely from real-world table props. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 layered green paper-cut pond frog wearing a green leaf hat perched on paper lily pads surrounded by cut-paper pond ripples and reed blades. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Soft Daydream Vignette Medium Close-Up, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** 100% isolated SCEN_A cut-paper pond world, zero Fin/Emma characters or human hands on screen. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1582,
+      "prompt": "**Imaginary Plane Anchor:** isolated whimsical 3D cut-paper pond daydream vignette—zero human characters, zero hands. **Subject:** [SCEN_A] Isolated whimsical 3D cut-paper pond daydream vignette with soft daydream vignette glow: the cute green paper-cut pond frog opens a wide cheerful curved paper mouth upward like a bright folded paper umbrella sheltering it over the pond—zero human characters, zero hands. **Environment:** @env_11_watercolor_craft_table cell 9 (row 3, col 3, single full-frame view): dreamy soft-focus tabletop palette background with soft daydream vignette glow, isolated completely from real-world table props. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 layered green paper-cut frog on a paper lily pad opening its cheerful wide paper mouth canopy upward like a playful paper umbrella. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Soft Daydream Vignette Medium Close-Up, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** 100% isolated SCEN_A cut-paper world, zero human characters or human hands. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1558,
+      "prompt": "**Imaginary Plane Anchor:** isolated whimsical 3D cut-paper pond daydream vignette—zero human characters, zero hands. **Subject:** [SCEN_A] Isolated whimsical 3D cut-paper pond daydream vignette with soft daydream vignette glow: the playful paper umbrella smoothly folds down and settles back into a happy curved smile on the cute green paper-cut frog sitting on its lily pad—zero human characters, zero hands. **Environment:** @env_11_watercolor_craft_table cell 9 (row 3, col 3, single full-frame view): dreamy soft-focus tabletop palette background with soft daydream vignette glow, isolated completely from real-world table props. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 cute green paper-cut pond frog under its leaf hat beaming with a wide curved paper smile on the lily pad. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Soft Daydream Vignette Medium Close-Up, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** 100% isolated SCEN_A cut-paper pond vignette, zero human characters or hands. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 2003,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @030 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Wide master view returning to the sunlit craft table matching the pre-daydream layout (zero paper-cut props): Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left grins looking at flat Card 1, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) sits at Screen-Right. **Environment:** @env_11_watercolor_craft_table cell 1 (row 1, col 1, single full-frame view): wide master view of the bright sunlit family craft table with Fin's wooden step-seat on the left, Emma's pastel-blue chair on the right, centered pastel-cream 35x25 cm craft tray with dark top-right corner orientation dot, clear sky-blue water glass and folded white-and-blue waffle cloth outside on the right, sunny window behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 sky-blue Card 1 frog (smooth unbroken white smile) flat in the tray beside the test swatch; zero imaginary paper-cut frogs. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Wide Master Tabletop Shot, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** strict SCEN_A cleanup: zero green paper-cut frogs or leaves in REAL room; exact pre-daydream layout. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 1969,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @030 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Wide master view at the sunlit craft table as Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right points cheerfully at the smooth white curved smile on Card 1, and Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left nods enthusiastically. **Environment:** @env_11_watercolor_craft_table cell 1 (row 1, col 1, single full-frame view): wide master view of the bright sunlit family craft table with Fin's wooden step-seat on the left, Emma's pastel-blue chair on the right, centered pastel-cream 35x25 cm craft tray with dark top-right corner orientation dot, clear sky-blue water glass and folded white-and-blue waffle cloth outside on the right, sunny window behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 finished sky-blue Card 1 (unbroken white smile) resting beside the 10x8 cm test swatch; crisp blank second white A5 card stack visible near Fin on the left. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Wide Master Tabletop Shot, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 1 unbroken smile clear, Fin left, Emma right. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2025,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Wide master view at the craft table as Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left picks up a fresh blank plain white second A5 card (Card 2) with both small hands offering to make one for Emma, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right smiles warmly. **Environment:** @env_11_watercolor_craft_table cell 1 (row 1, col 1, single full-frame view): wide master view of the bright sunlit family craft table with Fin's wooden step-seat on the left, Emma's pastel-blue chair on the right, centered pastel-cream 35x25 cm craft tray with dark top-right corner orientation dot, clear sky-blue water glass and folded white-and-blue waffle cloth outside on the right, sunny window behind. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 fresh completely blank white A5 Card 2 in Fin's hands; finished sky-blue Card 1 rests neatly aside on the oak table; empty clean pastel-cream tray centered on the table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Wide Master Tabletop Shot, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 2 completely plain dry white, finished Card 1 kept cleanly aside. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1911,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of blank white A5 Card 2 resting flat on the light-oak table as Fin's small left hand draws a curved smile using the 8 cm white wax crayon—leaving a subtle faint glossy wax arc with one tiny natural un-waxed skip in its middle—no faces. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 blank white A5 Card 2 with Fin's 8 cm white wax crayon tracing a faint glossy white curved smile (tiny accidental skip at center of arc); finished Card 1 rests safely outside view. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** white on white faint glossy wax arc only, zero blue paint on Card 2 yet. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1984,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] High overhead tabletop view of the sunlit craft corner: Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) on the left leans over blank white Card 2 carefully keeping his secret white crayon drawing hidden, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) on the right politely turns her back facing the tidy craft shelf with hands clasped behind her to wait. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 blank white A5 Card 2 under Fin's crayon on the left side of the oak table beside the empty clean cream tray. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** High Overhead Craft Table View, 28mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Emma clearly turned away on the right keeping the secret, Fin drawing on left. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1857,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead view of white A5 Card 2 as Fin's small left hand uses the 8 cm white wax crayon to add two faint glossy circular wax dots above the curved smile on the dry white paper—no faces. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 dry white A5 Card 2 showing only subtle faint glossy white-on-white wax marks (two small upper circle outlines and curved smile with tiny center gap) beside the 8 cm white crayon. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** dry plain white paper with subtle glossy white wax sheen only, zero blue paint yet. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1800,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop view showing Fin's small left hand sliding the dry white A5 Card 2 smoothly into the center of the empty clean pastel-cream 35x25 cm tray while setting the 8 cm white crayon outside on the oak table—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 dry white A5 Card 2 centered flat in the clean 35x25 cm tray; 8 cm white crayon resting neatly outside the tray on the left oak table; finished Card 1 kept safely outside on the far side. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Macro Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 2 centered dry white inside clean tray, white crayon resting outside tray. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1721,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop view showing Emma's right fingertips dipping just the tip of the 2 cm flat brush into the clear sky-blue water glass and tapping gently against the inner glass rim to keep less water—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #1 2 cm flat wooden brush tapping gently on the rim of the clear sky-blue water glass beside the tray holding dry white Card 2. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Macro Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** controlled damp brush with no messy splash, Card 2 inside tray still dry white. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1869,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop view showing Emma's right fingertips brushing one soft horizontal band of sky-blue watercolor across the upper-left corner of Card 2 inside the tray, revealing ONE crisp round white wax eye while the right side and lower half remain dry plain white—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 portrait A5 Card 2 in tray with only its upper-left corner painted sky-blue revealing ONE round white wax eye; right side and bottom half completely dry blank white; 8 cm white crayon outside tray. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Macro Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** only left eye revealed in sky-blue wash; right eye and lower half still dry plain white. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1884,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly locked 90-degree top-down overhead close view of portrait A5 Card 2 inside the centered tray after the second upper brushstroke stains the upper-right sky-blue, revealing BOTH round matte-white wax eyes while the lower smile half remains dry blank white—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 portrait A5 Card 2 in tray with upper half washed sky-blue revealing both round white wax eyes, while the lower half stays dry plain white; 2 cm brush poised nearby and 8 cm white crayon outside tray. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** both round white eyes clearly visible in blue upper half, lower half still dry white. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1877,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly locked 90-degree top-down overhead close view of Card 2 in the tray as Emma's right hand pulls the 2 cm flat brush cleanly down across the lower smile region, starting to stain the background paper blue around the curved white wax smile—no faces. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 portrait A5 Card 2 in tray mid-wash across the lower smile line, two white wax eyes clearly revealed above, 8 cm white crayon resting outside the tray on the left oak table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** smooth downward brushstroke across smile region, white crayon outside tray. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1941,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and crayon—no people, no hands, never pull back for portraits. **Subject:** [REAL] Strictly locked overhead close-up of portrait A5 Card 2 in the cream tray fully washed sky-blue: two round white wax eyes above a curved white wax smile with ONE tiny un-waxed gap stained flat 2D sky-blue like a single blue tooth—no people, no hands. **Environment:** @env_11_watercolor_craft_table cell 3 (row 1, col 3, single full-frame view): locked 90-degree top-down overhead plan view directly over the centered pastel-cream 35x25 cm craft tray with tiny dark top-right corner orientation dot resting on the warm light-oak craft table, sky-blue water glass and folded waffle blotter cloth to the right of the tray. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 portrait Card 2 flat in the tray washed sky-blue showing two round white eyes and curved white smile with ONE tiny flat blue-stained gap tooth (flat 2D pigment in paper fiber, zero 3D tooth, zero cutout frog); 8 cm white wax crayon outside tray on table, 2 cm flat brush at tray rim. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Locked 90-Degree Top-Down Overhead Shot, 55mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** one flat 2D blue-stained gap tooth inside white smile, consistent tray and card orientation. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "045"
+      ],
+      "char_length": 1990,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @045 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Medium bounce-light two-shot across the craft table as Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left looks down at Card 2 (flat single blue-tooth smile) with a slightly shy uncertain expression and reaches his small hand toward the 8 cm white crayon outside the tray, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right watches with warm amusement. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 finished Card 2 in the tray (two white eyes, white smile with one flat 2D blue tooth); 8 cm white crayon resting outside on left oak table; Card 1 rests neatly nearby. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Tabletop Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 2 shows strictly flat 2D single blue gap tooth, Fin reaching gently toward crayon. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "045"
+      ],
+      "char_length": 1868,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @045 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Medium bounce-light two-shot as Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right laughs warmly and places her right index finger vertically in front of her smiling mouth mimicking Card 2's funny single blue gap tooth, making Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left look up in delighted surprise. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 Card 2 in the tray (flat single blue tooth) and 8 cm white crayon resting untouched outside the tray. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Tabletop Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** warm playful mother-son smile, Card 2 consistent with the prior blue-tooth frame. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [
+        "045"
+      ],
+      "char_length": 1896,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin , @char_emma , and @045 ; keep exact faces, hair, proportions, outfits, and card state. **Subject:** [REAL] Medium bounce-light two-shot as Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left beams happily, lowers both small hands calmly onto the table leaving the 8 cm white crayon untouched outside the tray to keep the funny blue tooth, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right applauds softly with a loving smile. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #5 Card 2 centered in the tray (flat single blue tooth) and 8 cm white wax crayon resting peacefully untouched outside the tray. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Tabletop Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** crayon left untouched on oak table, Fin happy to keep the blue tooth. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1880,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop view showing only Emma's clean fingertips arranging the two finished sky-blue frog cards neatly side-by-side on the dry light-oak craft table: Card 1 (two white eyes, smooth unbroken white smile) on the left and Card 2 (two white eyes, white smile with one flat 2D blue tooth) on the right—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 Card 1 (unbroken white smile) on the left and prop #5 Card 2 (single flat 2D blue gap tooth) on the right placed side-by-side on the dry light-oak table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** clear visual contrast between Card 1 smooth smile (left) and Card 2 single flat blue tooth (right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1803,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop view showing Fin's small left hand setting the blue-and-white 10x8 cm tested wax-resist swatch right between Card 1 (left, smooth smile) and Card 2 (right, single flat 2D blue tooth) like a tiny stepping-stone path linking the two frog friends—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #2 blue-striped 10x8 cm test swatch placed neatly as a small path between prop #4 Card 1 (left) and prop #5 Card 2 (right) on the light-oak table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** both cards clearly distinct, test swatch connecting them neatly in the middle. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1796,
+      "prompt": "**Framing & Material Anchor:** strictly top-down overhead tabletop view showing only the craft tray, paper card, brush, and at most hands/fingertips at the edges—never pull back for portraits; keep consistent 3D stylized tabletop aesthetic. **Subject:** [REAL] Strictly top-down close tabletop view showing Emma's right index fingertip pointing warmly right beside the single flat 2D blue tooth on Card 2 (on the right) to claim it as hers, with the 10x8 cm test path and Card 1 (on the left, smooth smile) beside it—no faces. **Environment:** @env_11_watercolor_craft_table cell 6 (row 2, col 3, single full-frame view): low tabletop close-up view across the shallow rim of the pastel-cream 35x25 cm craft tray with tiny top-right corner dot on the light-oak craft table, sky-blue water glass and folded cloth at the right side. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 Card 1 (left, unbroken smile), prop #2 test swatch path (center), and prop #5 Card 2 (right, single flat 2D blue tooth pointed at by Emma's fingertip). **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Close Tabletop Overhead Shot, 50mm lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Card 1 on left and Card 2 with single flat 2D blue tooth on right remain consistent. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1855,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Medium closing two-shot across the craft table as Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left presses his lips into a cute smooth closed-lip grin mimicking Card 1's frog smile, while Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right watches with an affectionate chuckle. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 Card 1 (left, smooth smile), prop #2 test path (center), and prop #5 Card 2 (right, single flat blue tooth) lying side-by-side on the table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Closing Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Fin mimicking Card 1 smooth closed-lip smile cleanly, both cards on table. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1852,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Medium closing two-shot across the craft table as Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right flashes a playful wide grin tucking her tongue behind one front tooth gap to mimic Card 2's funny blue tooth, while Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left giggles brightly. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 Card 1 (left, smooth smile), prop #2 test path (center), and prop #5 Card 2 (right, single flat blue tooth) resting neatly on the table. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Closing Two-Shot, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** warm playful family comedy closing beat, both cards clearly visible. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_11_watercolor_craft_table",
+        "props_ep34_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2048,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma ; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Cozy closing double portrait across the sunlit craft table: Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper) at Screen-Left holds sky-blue Card 1 (smooth unbroken white frog smile) upright beside his rosy cheek, and Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right holds sky-blue Card 2 (single flat 2D blue-tooth frog smile) upright beside her chin, both beaming toward camera. **Environment:** @env_11_watercolor_craft_table cell 8 (row 3, col 2, single full-frame view): soft diffused ~5500K medium bounce-light view across the light-oak craft table framing Fin on the left and Emma on the right with the pastel-cream 35x25 cm tray centered between them. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep34_grid — prop #4 Card 1 held by Fin on left (smooth white frog smile) and prop #5 Card 2 held by Emma on right (white frog smile with one flat 2D blue tooth); tested 10x8 cm swatch resting cleanly on the craft table below. **Lighting:** crisp ~5500K soft diffused natural window daylight, neutral white balance, zero yellow cast. **Camera:** Medium Closing Double Portrait, 35mm cinema lens, full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile uncoated watercolor paper fibers, authentic matte wax-resist physics, single uninterrupted 16:9 frame. **Consistency Lock:** Fin holds smooth-smile Card 1 on left, Emma holds single-blue-tooth Card 2 on right, warm ~5500K daylight. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, glowing neon wax, full-sheet waterproof paper, 3D protruding teeth, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    }
+  ]
+}

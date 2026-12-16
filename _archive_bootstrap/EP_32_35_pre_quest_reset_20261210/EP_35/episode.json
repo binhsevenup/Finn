@@ -1,0 +1,676 @@
+{
+  "episode": 35,
+  "title": "Điệu nhảy không người dẫn",
+  "verb": "Khớp dáng",
+  "hook_objective_emotion": "Hai người tưởng đã khớp nhưng mũi giày chạy về cùng phía. Fin và Emma muốn kết thúc một động tác cùng lúc. Bối rối → kiên nhẫn → cùng làm chủ nhịp.",
+  "escalations": [
+    "Giơ đúng tay theo mốc ngoài cơ thể",
+    "Fin học giữ dáng và chờ Emma",
+    "Hai bạn bỏ lượt dẫn, lấy cùng một nhịp để bắt đầu"
+  ],
+  "button": "Một cái nháy mắt khó hơn cả điệu nhảy; cả hai nhắm tịt rồi cùng nhìn trộm.",
+  "blocking_props_camera": "Sàn nhám phẳng, hai ô chơi đối diện qua vạch dẹt dài 150 cm; mỗi tâm cách vạch 65 cm. Hai cặp dấu bàn chân 18 cm, dấu lá cố định 20 cm ở đầu vạch gần cửa, một thẻ lá cầm tay 12 cm. Vạch theo chiều cửa–tường; Fin luôn phía trái khuôn hình master, Emma phía phải. Không dùng gương, kính hay vật phản chiếu. Tay gần lá của cả hai về cùng đầu vạch; động tác hướng qua vạch thì ngược hướng nhau. Bước nhỏ tại chỗ, không chạm người.",
+  "esl": {
+    "structures": [
+      "Follow …",
+      "I can …"
+    ],
+    "words": [
+      "line",
+      "foot",
+      "hand",
+      "bend",
+      "together"
+    ]
+  },
+  "references": {
+    "env_3x3": [
+      "master rộng",
+      "đảo góc kiểm layout",
+      "mặt bằng",
+      "trục Fin",
+      "trục Emma",
+      "ngang đạo cụ",
+      "chi tiết mốc cố định",
+      "hướng sáng nền",
+      "master trống khóa"
+    ],
+    "env_subject": "hai ô sàn và đường giữa với lá ở đầu gần cửa",
+    "prop_5x2": {
+      "subject": "dấu chân và hai dấu lá khác cỡ",
+      "rows": [
+        "chính diện",
+        "nghiêng 3/4"
+      ],
+      "columns": [
+        "trung tính",
+        "lệch hướng",
+        "khớp tay",
+        "đổi người dẫn",
+        "thẻ ở giữa"
+      ]
+    },
+    "scale_qc": "Bảng riêng có thước cm và bàn tay chuẩn; loại khỏi mọi danh sách input sinh hình."
+  },
+  "proof": [
+    {
+      "id": "K1 006",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Overhead view, two children facing each other across a flat fabric line, four separate footprint markers at mirrored positions, a large fixed leaf at the door end. Show both bodies and floor boundaries.",
+      "pass": "Hai tâm đối xứng và thấy hai cặp dấu riêng.",
+      "fail": "Bản sao gương hoặc hai người đứng cùng phía.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K2 015",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Locked full-body master, Fin leans toward the fixed leaf while Emma leans toward the opposite end; leave clear space between almost-matching hands; keep shoes on their markers.",
+      "pass": "Đọc được sai hướng vì khoảng hở giữa tay tăng.",
+      "fail": "Đổi bên máy, dịch dấu hoặc để chân va nhau.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K3 048",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Same full-body master, Fin and Emma hold matching open-arm poses toward the leaf end, both pairs of feet on their own marks; a small turn token lies on the center line and neither points commands.",
+      "pass": "Khớp dáng ở hai phía; đối chiếu 043–047 mới kết luận cùng nhịp.",
+      "fail": "Nhân đôi một nhân vật, đổi đồ, mất mốc lá hoặc dựa vào gương.",
+      "status": "chưa chạy"
+    }
+  ],
+  "creative_test": "Chiếu câm 043–048; người xem chỉ được dấu hiệu hai bạn cùng bắt đầu, rồi chỉ ai dẫn. Pass khi câu trả lời là cả hai cùng đếm, không phải hình phản chiếu.",
+  "fallback": "Nếu tay bị đảo trong cận, quay lại toàn thân có lá và bốn dấu chân. Nếu phối hợp tay chân khó giữ, khóa chân và chỉ diễn vai–khuỷu; vẫn giữ lần chớp mắt ở cuối.",
+  "scenes": [
+    {
+      "id": "001",
+      "plane": "REAL",
+      "visual": "Toàn sân tập",
+      "action": "Fin nhấc chân, Emma nhấc chân đối diện",
+      "dialogue": "We match!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "START",
+      "speaker": "Fin"
+    },
+    {
+      "id": "002",
+      "plane": "REAL",
+      "visual": "Toàn sân tập",
+      "action": "Fin bước chéo, hai mũi giày cùng dồn một phía",
+      "dialogue": "Oh, this side!",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "001",
+      "speaker": "Fin"
+    },
+    {
+      "id": "003",
+      "plane": "REAL",
+      "visual": "Toàn sân tập",
+      "action": "Hai bạn dừng cách nhau qua đường giữa",
+      "dialogue": "Freeze here.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "002",
+      "speaker": "Emma"
+    },
+    {
+      "id": "004",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Emma chỉ dải vải phẳng giữa hai bên",
+      "dialogue": "Here is our line.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "003",
+      "speaker": "Emma"
+    },
+    {
+      "id": "005",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Fin đặt hai dấu chân mềm về phía mình",
+      "dialogue": "My space.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "004",
+      "speaker": "Fin"
+    },
+    {
+      "id": "006",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Emma đặt cặp dấu đối xứng",
+      "dialogue": "And my space.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "005",
+      "speaker": "Emma"
+    },
+    {
+      "id": "007",
+      "plane": "REAL",
+      "visual": "Chính diện ngang đường",
+      "action": "Fin giơ bàn tay gần cửa",
+      "dialogue": "The door hand.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "006",
+      "speaker": "Fin"
+    },
+    {
+      "id": "008",
+      "plane": "REAL",
+      "visual": "Chính diện ngang đường",
+      "action": "Emma giơ tay cũng ở phía cửa",
+      "dialogue": "This hand?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "007",
+      "speaker": "Emma"
+    },
+    {
+      "id": "009",
+      "plane": "REAL",
+      "visual": "Chính diện ngang đường",
+      "action": "Hai lòng bàn tay nhìn nhau qua dải",
+      "dialogue": "They meet here.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "008",
+      "speaker": "Fin"
+    },
+    {
+      "id": "010",
+      "plane": "REAL",
+      "visual": "Qua vai Emma",
+      "action": "Fin chỉ dấu lá ở một đầu dải",
+      "dialogue": "The leaf end.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "009",
+      "speaker": "Emma"
+    },
+    {
+      "id": "011",
+      "plane": "REAL",
+      "visual": "Qua vai Emma",
+      "action": "Emma đặt đầu ngón hướng dấu lá",
+      "dialogue": "Point to the leaf.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "010",
+      "speaker": "Emma"
+    },
+    {
+      "id": "012",
+      "plane": "REAL",
+      "visual": "Qua vai Emma",
+      "action": "Fin quay về tư thế gốc",
+      "dialogue": "Back to the middle.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "011",
+      "speaker": "Fin"
+    },
+    {
+      "id": "013",
+      "plane": "REAL",
+      "visual": "Toàn đứng yên",
+      "action": "Fin nghiêng vai về đầu lá",
+      "dialogue": "Lean this way.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "012",
+      "speaker": "Fin"
+    },
+    {
+      "id": "014",
+      "plane": "REAL",
+      "visual": "Toàn đứng yên",
+      "action": "Emma nghiêng vai về đầu đối diện",
+      "dialogue": "Oops, wrong end.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "013",
+      "speaker": "Emma"
+    },
+    {
+      "id": "015",
+      "plane": "REAL",
+      "visual": "Toàn đứng yên",
+      "action": "Khoảng hở giữa hai bàn tay mở rộng",
+      "dialogue": "Too far apart.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "014",
+      "speaker": "Fin"
+    },
+    {
+      "id": "016",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Emma chỉ dấu lá rồi thu tay",
+      "dialogue": "Find the leaf.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "015",
+      "speaker": "Emma"
+    },
+    {
+      "id": "017",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Fin lặp lại nghiêng vai chậm",
+      "dialogue": "Slowly now.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "016",
+      "speaker": "Fin"
+    },
+    {
+      "id": "018",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Emma nghiêng cùng đầu lá và khớp dáng",
+      "dialogue": "There we are.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "017",
+      "speaker": "Emma"
+    },
+    {
+      "id": "019",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Fin nhấc một chân gần lá",
+      "dialogue": "Lift one foot.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "018",
+      "speaker": "Fin"
+    },
+    {
+      "id": "020",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Emma nhấc chân phù hợp với mốc",
+      "dialogue": "Lift mine too.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "019",
+      "speaker": "Emma"
+    },
+    {
+      "id": "021",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Cả hai hạ xuống đúng hai dấu",
+      "dialogue": "Down together.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "020",
+      "speaker": "Fin"
+    },
+    {
+      "id": "022",
+      "plane": "REAL",
+      "visual": "Trung đôi",
+      "action": "Fin dang hai cánh tay như cánh cửa",
+      "dialogue": "Open wide.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "021",
+      "speaker": "Fin"
+    },
+    {
+      "id": "023",
+      "plane": "REAL",
+      "visual": "Trung đôi",
+      "action": "Emma khép tay sớm",
+      "dialogue": "Too soon.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "022",
+      "speaker": "Emma"
+    },
+    {
+      "id": "024",
+      "plane": "REAL",
+      "visual": "Trung đôi",
+      "action": "Fin giữ tư thế mở để Emma bắt kịp",
+      "dialogue": "I can wait.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "023",
+      "speaker": "Fin"
+    },
+    {
+      "id": "025",
+      "plane": "REAL",
+      "visual": "Toàn dọc ranh",
+      "action": "Emma ra hiệu đổi người dẫn",
+      "dialogue": "Follow me.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "024",
+      "speaker": "Emma"
+    },
+    {
+      "id": "026",
+      "plane": "REAL",
+      "visual": "Toàn dọc ranh",
+      "action": "Fin gật và đặt tay ngang bụng",
+      "dialogue": "You lead.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "025",
+      "speaker": "Fin"
+    },
+    {
+      "id": "027",
+      "plane": "REAL",
+      "visual": "Toàn dọc ranh",
+      "action": "Emma bất động, Fin lỡ bắt đầu trước",
+      "dialogue": "You did not move!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "026",
+      "speaker": "Emma"
+    },
+    {
+      "id": "028",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Emma đặt thẻ hình chiếc lá ở giữa",
+      "dialogue": "Watch my shoulders.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "027",
+      "speaker": "Emma"
+    },
+    {
+      "id": "029",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Fin thả lỏng đôi tay",
+      "dialogue": "I am ready.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "028",
+      "speaker": "Fin"
+    },
+    {
+      "id": "030",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Hai bạn nhắm mắt một nhịp hình dung",
+      "dialogue": "Imagine a dance.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "029",
+      "speaker": "Emma"
+    },
+    {
+      "id": "031",
+      "plane": "SCEN_A",
+      "visual": "Tranh vải tím",
+      "action": "Hai áo giấy cúi đầu không có người",
+      "dialogue": "Hello, coats.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-IMAG",
+      "state_from": "030",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "032",
+      "plane": "SCEN_A",
+      "visual": "Tranh vải tím",
+      "action": "Hai tay áo gập thành cánh",
+      "dialogue": "Wings up.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-IMAG",
+      "state_from": "031",
+      "speaker": "Fin (VO)"
+    },
+    {
+      "id": "033",
+      "plane": "SCEN_A",
+      "visual": "Tranh vải tím",
+      "action": "Hai vạt áo giấy cúi chào",
+      "dialogue": "Wings down.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-IMAG",
+      "state_from": "032",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "034",
+      "plane": "REAL",
+      "visual": "Toàn sân",
+      "action": "Cả hai mở mắt, chân vẫn trên mốc",
+      "dialogue": "Back on our spots.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "030",
+      "speaker": "Emma"
+    },
+    {
+      "id": "035",
+      "plane": "REAL",
+      "visual": "Toàn sân",
+      "action": "Emma nhấc vai thật lên một nhịp",
+      "dialogue": "Up we go.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "034",
+      "speaker": "Emma"
+    },
+    {
+      "id": "036",
+      "plane": "REAL",
+      "visual": "Toàn sân",
+      "action": "Fin nhấc vai theo sau",
+      "dialogue": "Now I see.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "035",
+      "speaker": "Fin"
+    },
+    {
+      "id": "037",
+      "plane": "REAL",
+      "visual": "Ngang vai",
+      "action": "Emma hạ vai, giữ khuỷu tay cao",
+      "dialogue": "Keep them up.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "036",
+      "speaker": "Emma"
+    },
+    {
+      "id": "038",
+      "plane": "REAL",
+      "visual": "Ngang vai",
+      "action": "Fin hạ cả hai tay rồi nhận ra",
+      "dialogue": "My arms!",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "037",
+      "speaker": "Fin"
+    },
+    {
+      "id": "039",
+      "plane": "REAL",
+      "visual": "Ngang vai",
+      "action": "Fin nâng khuỷu về đúng độ cao",
+      "dialogue": "Like yours.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "038",
+      "speaker": "Fin"
+    },
+    {
+      "id": "040",
+      "plane": "REAL",
+      "visual": "Toàn làm chứng",
+      "action": "Emma gập gối rất nhẹ",
+      "dialogue": "Bend a little.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "039",
+      "speaker": "Emma"
+    },
+    {
+      "id": "041",
+      "plane": "REAL",
+      "visual": "Toàn làm chứng",
+      "action": "Fin đáp trễ nửa nhịp",
+      "dialogue": "I am late.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "040",
+      "speaker": "Fin"
+    },
+    {
+      "id": "042",
+      "plane": "REAL",
+      "visual": "Toàn làm chứng",
+      "action": "Emma giữ yên đến khi hai người ngang nhau",
+      "dialogue": "Take your time.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "041",
+      "speaker": "Emma"
+    },
+    {
+      "id": "043",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Fin đặt thẻ lá trên đường giữa",
+      "dialogue": "No leader now?",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "042",
+      "speaker": "Fin"
+    },
+    {
+      "id": "044",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Emma đưa một ngón lên làm nhịp đếm",
+      "dialogue": "One, two.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "043",
+      "speaker": "Emma"
+    },
+    {
+      "id": "045",
+      "plane": "REAL",
+      "visual": "Đỉnh thảm",
+      "action": "Cả hai bắt đầu cúi cùng nhịp",
+      "dialogue": "Down together.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "044",
+      "speaker": "Fin"
+    },
+    {
+      "id": "046",
+      "plane": "REAL",
+      "visual": "Trung ngang",
+      "action": "Hai bạn cùng đứng thẳng bằng nhịp thở",
+      "dialogue": "And up.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "045",
+      "speaker": "Fin"
+    },
+    {
+      "id": "047",
+      "plane": "REAL",
+      "visual": "Trung ngang",
+      "action": "Fin dang một tay hướng lá",
+      "dialogue": "To the leaf.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "046",
+      "speaker": "Fin"
+    },
+    {
+      "id": "048",
+      "plane": "REAL",
+      "visual": "Trung ngang",
+      "action": "Emma khớp đúng bên khi tay còn đang mở",
+      "dialogue": "We did it!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "047",
+      "speaker": "Emma"
+    },
+    {
+      "id": "049",
+      "plane": "REAL",
+      "visual": "Toàn kết dáng",
+      "action": "Emma giữ tư thế, chỉ con mắt đang chớp",
+      "dialogue": "One more move.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "048",
+      "speaker": "Emma"
+    },
+    {
+      "id": "050",
+      "plane": "REAL",
+      "visual": "Toàn kết dáng",
+      "action": "Fin nhìn kỹ rồi nháy mắt chậm",
+      "dialogue": "My turn.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "049",
+      "speaker": "Fin"
+    },
+    {
+      "id": "051",
+      "plane": "REAL",
+      "visual": "Toàn kết dáng",
+      "action": "Emma cố nháy nhưng nhắm cả hai mắt",
+      "dialogue": "Two sleepy eyes!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "050",
+      "speaker": "Emma"
+    },
+    {
+      "id": "052",
+      "plane": "REAL",
+      "visual": "Cận rồi giữ hai mặt",
+      "action": "Fin cũng nhắm cả hai mắt",
+      "dialogue": "Me too.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP35-REAL",
+      "state_from": "051",
+      "speaker": "Fin"
+    },
+    {
+      "id": "053",
+      "plane": "REAL",
+      "visual": "Cận rồi giữ hai mặt",
+      "action": "Cả hai hé một mắt xem ai đang dẫn",
+      "dialogue": "Are you looking?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP35-REAL",
+      "state_from": "052",
+      "speaker": "Emma"
+    },
+    {
+      "id": "054",
+      "plane": "REAL",
+      "visual": "Cận rồi giữ hai mặt",
+      "action": "Cả hai bật cười cùng mở mắt",
+      "dialogue": "We both are!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP35-REAL",
+      "state_from": "053",
+      "speaker": "Fin"
+    }
+  ]
+}

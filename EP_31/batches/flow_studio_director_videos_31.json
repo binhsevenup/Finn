@@ -1,0 +1,542 @@
+[
+  {
+    "scene_id": "001",
+    "kb_trace": "KB re-read: kb_31.md lines 0010-0016 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @char_ruby @char_alex @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Dramatic Floor-Level Worm's-Eye Tracking Angle (15 cm, 24mm).. Clip 001 (cell 1): smooth stylized 3D camera choreography tailored to surprise domino track ready; straight hard cuts only. Shot 1 (0s-6s): Dramatic Floor-Level Worm's-Eye Tracking Angle (15 cm, 24mm): Ruby gently sets the last tiny pastel wooden domino of prop #1 (curved row of twenty 6 cm pastel wooden mini dominos leading to the shiny sunny-yellow bell tied with a pink ribbon bow) on the round cream-mint rug; Alex smiles proudly while Fin leans forward with wide sparkling dark-brown eyes. Lighting: Clip 001: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 1. Dialogue & Lip-Sync: Ruby (0.4s–4.4s): \"Look, Fin! Our domino song for Mom is ready!\" (Ruby speaks clearly from t=0.4s to t=4.4s while Fin, Alex keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Master Wide Shot from front-right corner: tiny crisp wooden tap on rug, cheerful bright sunlit ambience.. Voice direction (3-Force): Ruby: Warm bright US older-sister voice: cheerful, encouraging, affectionate clarity with crisp A1-A2 enunciation. End Frame: At 6s, cleanly completing production still 001.jpg (Surprise Domino Track Ready) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Look, Fin! Our domino song for Mom is ready!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Dramatic Floor-Level Worm's-Eye Tracking Angle (15 cm, 24mm): Ruby gently sets the last tiny pastel wooden domino of prop #1 (curved row of twenty 6 cm pastel wooden mini dominos leading to the shiny sunny-yellow bell tied with a pink ribbon bow) on the round cream-mint rug; Alex smiles proudly while Fin leans forward with wide sparkling dark-brown eyes."
+      }
+    ]
+  },
+  {
+    "scene_id": "002-003",
+    "kb_trace": "KB re-read: kb_31.md lines 0017-0030 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @003 @char_fin @char_ruby @char_alex @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Toddler Eye-Level Shot (65 cm) across the round rug. Shot 2 (5-10s): TRUE 180-Degree Reciprocal Wide Shot looking toward the French doors.. Clip 002-003 (cell 6): smooth stylized 3D camera choreography tailored to ruby explains wait before pushing; straight hard cuts only. Shot 1 (0s-5s) (matching @002): Low Toddler Eye-Level Shot (65 cm) across the round rug: Ruby raises one right index finger gently near the first pastel domino of prop #1 while Alex nods warmly; Fin nods his curly golden head happily with both hands behind his back. Shot 2 (5s-10s) (matching @003): TRUE 180-Degree Reciprocal Wide Shot looking toward the French doors: Alex holds the white French door panel as Ruby waves back with a bright smile beneath the carved wooden cuckoo bird wall clock; Fin waves his right hand energetically, then turns back toward the round rug. Lighting: Clip 002-003: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Ruby (0.4s–4.4s): \"Don't push yet! Wait for us to get the ribbon!\" | Fin (5.4s–8.3s): \"Okay, Ruby! I will wait right here!\" (Ruby speaks clearly from t=0.4s to t=4.4s while Fin, Alex keep lips closed listening warmly. Fin speaks clearly from t=5.4s to t=8.3s while Ruby, Alex keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low Toddler Eye-Level Shot (65 cm) across the round rug: warm clear sibling cadence.. TRUE 180-Degree Reciprocal Wide Shot looking toward the French doors: soft door latch click, playful pizzicato beat.. Voice direction (3-Force): Ruby: Warm bright US older-sister voice: cheerful, encouraging, affectionate clarity with crisp A1-A2 enunciation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 003.jpg (Siblings Step Out French Doors) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Don't push yet! Wait for us to get the ribbon! Okay, Ruby! I will wait right here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Shot (65 cm) across the round rug: Ruby raises one right index finger gently near the first pastel domino of prop #1 while Alex nods warmly; Fin nods his curly golden head happily with both hands behind his back."
+      },
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Wide Shot looking toward the French doors: Alex holds the white French door panel as Ruby waves back with a bright smile beneath the carved wooden cuckoo bird wall clock; Fin waves his right hand energetically, then turns back toward the round rug."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_31.md lines 0031-0037 | kb location: env_08_sunny_craft_sunroom cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): 45-Degree Diagonal Medium Shot toward left cubby shelf.. Clip 004 (cell 4): smooth stylized 3D camera choreography tailored to fin spots giant foam dominos; straight hard cuts only. Shot 1 (0s-6s): 45-Degree Diagonal Medium Shot toward left cubby shelf: Fin glances from the tiny curved wooden dominos of prop #1 on the rug over to prop #2 (staggered stack of twelve oversized 40-45 cm rainbow EVA-foam Giant Dominos resting beside the white cubby shelf) and prop #3 (70 cm wooden rainbow xylophone with two rounded wooden mallets on the lower shelf), eyes lighting up with big toddler excitement. Lighting: Clip 004: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 4. Dialogue & Lip-Sync: Fin (0.4s–4.4s): \"Too tiny! Let's make a GIANT music chain!\" (Fin speaks clearly from t=0.4s to t=4.4s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: 45-Degree Diagonal Medium Shot toward left cubby shelf: bright whimsical marimba sparkle.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 6s, cleanly completing production still 004.jpg (Fin Spots Giant Foam Dominos) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Too tiny! Let's make a GIANT music chain!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "45-Degree Diagonal Medium Shot toward left cubby shelf: Fin glances from the tiny curved wooden dominos of prop #1 on the rug over to prop #2 (staggered stack of twelve oversized 40-45 cm rainbow EVA-foam Giant Dominos resting beside the white cubby shelf) and prop #3 (70 cm wooden rainbow xylophone with two rounded wooden mallets on the lower shelf), eyes lighting up with big toddler excitement."
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "kb_trace": "KB re-read: kb_31.md lines 0038-0051 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @006 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Eye-Level Shot. Shot 2 (5-10s): High 60-Degree Overhead Shot.. Clip 005-006 (cell 6): smooth stylized 3D camera choreography tailored to fin connects giant dominos and pushes; straight hard cuts only. Shot 1 (0s-5s) (matching @005): Low 65 cm Eye-Level Shot: Twelve tall 40-45 cm rainbow EVA-foam Giant Dominos of prop #2 now snake cleanly from the end of mini track prop #1 under the light-oak craft table toward rainbow xylophone prop #3; Fin grins wide and gently nudges the very first pastel wooden domino with his right index finger. Shot 2 (5s-10s) (matching @006): High 60-Degree Overhead Shot: The twenty pastel mini dominos of prop #1 topple smoothly into the first coral-red 40-45 cm EVA-foam Giant Domino of prop #2, launching a lively rainbow wave of tumbling giant foam blocks snaking around the round cream-mint rug right toward the light-oak craft table. Lighting: Clip 005-006: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Just one tiny push! Go, dominos, go!\" | Fin (5.4s–8.4s): \"Whoa! Look at the big blocks fall!\" (Fin speaks clearly from t=0.4s to t=3.9s then closes lips in an expressive smile. Fin speaks clearly from t=5.4s to t=8.4s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Eye-Level Shot: crisp first wooden clack followed by accelerating domino ripple.. High 60-Degree Overhead Shot: rhythmic soft-foam thump-thump-thump cascade.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 006.jpg (Rainbow Domino Wave Races Across Floor) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Just one tiny push! Go, dominos, go! Whoa! Look at the big blocks fall!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Eye-Level Shot: Twelve tall 40-45 cm rainbow EVA-foam Giant Dominos of prop #2 now snake cleanly from the end of mini track prop #1 under the light-oak craft table toward rainbow xylophone prop #3; Fin grins wide and gently nudges the very first pastel wooden domino with his right index finger."
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Shot: The twenty pastel mini dominos of prop #1 topple smoothly into the first coral-red 40-45 cm EVA-foam Giant Domino of prop #2, launching a lively rainbow wave of tumbling giant foam blocks snaking around the round cream-mint rug right toward the light-oak craft table."
+      }
+    ]
+  },
+  {
+    "scene_id": "007-008",
+    "kb_trace": "KB re-read: kb_31.md lines 0052-0065 | kb location: env_08_sunny_craft_sunroom cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @008 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): TRUE 180-Degree Reciprocal Medium Shot toward the right-wall craft table. Shot 2 (5-10s): Close-Medium Craft Table Corner Shot.. Clip 007-008 (cell 5): smooth stylized 3D camera choreography tailored to giant domino plays the rainbow xylophone; straight hard cuts only. Shot 1 (0s-5s) (matching @007): TRUE 180-Degree Reciprocal Medium Shot toward the right-wall craft table: A tumbling orange 40-45 cm foam domino of prop #2 tips gently onto the rounded wooden mallet resting across prop #3 (70 cm rainbow wooden xylophone on the floor beside the craft table), sweeping the colorful keys in a cheerful rising melody while the pastel-yellow spring drum bounces merrily beside it. Shot 2 (5s-10s) (matching @008): Close-Medium Craft Table Corner Shot: The final blue foam domino of prop #2 nudges the clear plastic toy bin of prop #4 resting atop the low pastel-mint foam slide beside the craft table, tipping sixty colorful oversized 6 cm soft plastic pit-balls into a dazzling rainbow waterfall rushing down the slide! Lighting: Clip 007-008: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 5. Dialogue & Lip-Sync: Fin (0.5s–3.6s): \"Ding-dong! It plays happy music!\" | Fin (5.3s–8.4s): \"Whoa! Rainbow balls are falling down!\" (Fin speaks clearly from t=0.5s to t=3.6s then closes lips in an expressive smile. Fin speaks clearly from t=5.3s to t=8.4s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Medium Shot toward the right-wall craft table: bright musical xylophone glissando Do-Re-Mi-Fa-Sol!. Close-Medium Craft Table Corner Shot: joyful cascading hollow-plastic pit-ball clatter.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 008.jpg (Sixty Rainbow Pit-Balls Tip Down the Slide) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Ding-dong! It plays happy music! Whoa! Rainbow balls are falling down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Medium Shot toward the right-wall craft table: A tumbling orange 40-45 cm foam domino of prop #2 tips gently onto the rounded wooden mallet resting across prop #3 (70 cm rainbow wooden xylophone on the floor beside the craft table), sweeping the colorful keys in a cheerful rising melody while the pastel-yellow spring drum bounces merrily beside it."
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Medium Craft Table Corner Shot: The final blue foam domino of prop #2 nudges the clear plastic toy bin of prop #4 resting atop the low pastel-mint foam slide beside the craft table, tipping sixty colorful oversized 6 cm soft plastic pit-balls into a dazzling rainbow waterfall rushing down the slide!"
+      }
+    ]
+  },
+  {
+    "scene_id": "009-010",
+    "kb_trace": "KB re-read: kb_31.md lines 0066-0079 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @010 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Floor-Level Shot. Shot 2 (5-10s): Straight-On Medium-Wide toward panoramic glass wall.. Clip 009-010 (cell 6): smooth stylized 3D camera choreography tailored to rainbow pit-ball flood across birch floor; straight hard cuts only. Shot 1 (0s-5s) (matching @009): Low 65 cm Floor-Level Shot: Dozens of glossy red, yellow, sky-blue, pink, orange, and purple 6 cm pit-balls from prop #4 bounce playfully across the smooth pale birch planks and round rug, rolling around the fallen foam dominos in vibrant waves. Shot 2 (5s-10s) (matching @010): Straight-On Medium-Wide toward panoramic glass wall: Looking straight across the sunlit sunroom toward the blooming hydrangeas outside, the birch floor glitters with sixty rainbow 6 cm pit-balls of prop #4, tumbled rainbow foam dominos of prop #2, and the still-vibrating wooden xylophone of prop #3. Lighting: Clip 009-010: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Bounce, bounce! So many colorful balls!\" | Fin (5.3s–8.4s): \"Oops! That was a super big chain!\" (Fin speaks clearly from t=0.5s to t=3.9s then closes lips in an expressive smile. Fin speaks clearly from t=5.3s to t=8.4s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Floor-Level Shot: lively bouncing plastic-ball rhythm and bright toddler giggle.. Straight-On Medium-Wide toward panoramic glass wall: settling pit-ball clicks and final soft chime.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 010.jpg (Full Sunroom Sparkling with Balls and Blocks) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Bounce, bounce! So many colorful balls! Oops! That was a super big chain!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Floor-Level Shot: Dozens of glossy red, yellow, sky-blue, pink, orange, and purple 6 cm pit-balls from prop #4 bounce playfully across the smooth pale birch planks and round rug, rolling around the fallen foam dominos in vibrant waves."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide toward panoramic glass wall: Looking straight across the sunlit sunroom toward the blooming hydrangeas outside, the birch floor glitters with sixty rainbow 6 cm pit-balls of prop #4, tumbled rainbow foam dominos of prop #2, and the still-vibrating wooden xylophone of prop #3."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "kb_trace": "KB re-read: kb_31.md lines 0080-0086 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @011:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Medium Direct-Address Teaching Shot.. Clip 011 (cell 6): smooth stylized 3D camera choreography tailored to grammar pattern 1 in-action; straight hard cuts only. Shot 1 (0s-8s): Medium Direct-Address Teaching Shot: Fin points cheerfully with his right hand toward the rainbow xylophone of prop #3 and bouncing pit-balls of prop #4 behind him; a clean bright pastel-blue English teaching banner floats in the upper-right sky-clear space reading `\"First it hits the ball, then it rings the bell!\"`. Lighting: Clip 011: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–6.2s): \"Whoa! First it hits the ball, then it rings the bell!\" (Fin speaks clearly from t=0.5s to t=6.2s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Medium Direct-Address Teaching Shot: clear chime ding highlighting the English banner.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 011.jpg (Grammar Pattern 1 In-Action) with crisp ~5500K daylight and stable framing. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "8s",
+    "dialogue": "Whoa! First it hits the ball, then it rings the bell!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Direct-Address Teaching Shot: Fin points cheerfully with his right hand toward the rainbow xylophone of prop #3 and bouncing pit-balls of prop #4 behind him; a clean bright pastel-blue English teaching banner floats in the upper-right sky-clear space reading `\"First it hits the ball, then it rings the bell!\"`."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "kb_trace": "KB re-read: kb_31.md lines 0087-0093 | kb location: env_08_sunny_craft_sunroom cell 2",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @012:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-10s): Clean Medium Teaching Framing.. Clip 012 (cell 2): smooth stylized 3D camera choreography tailored to grammar pattern 1 formula card; straight hard cuts only. Shot 1 (0s-10s): Clean Medium Teaching Framing: Beside Fin floats a crisp rounded white-and-mint ESL teaching card displaying exact English text: `\"First it hits + [noun], then it + [verb-s]!\"` above the example `\"First it hits the xylophone, then it drops the balls!\"`; prop #2 and prop #4 sit neatly in the bright background. Lighting: Clip 012: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 2. Dialogue & Lip-Sync: Fin (0.5s–8.4s): \"Say: First it hits the ball, then it rings the bell! Use it for step one and step two!\" (Fin speaks clearly from t=0.5s to t=8.4s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Clean Medium Teaching Framing: gentle musical chime accent on \"First\" and \"then\".. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 012.jpg (Grammar Pattern 1 Formula Card) with crisp ~5500K daylight and stable framing. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "10s",
+    "dialogue": "Say: First it hits the ball, then it rings the bell! Use it for step one and step two!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Clean Medium Teaching Framing: Beside Fin floats a crisp rounded white-and-mint ESL teaching card displaying exact English text: `\"First it hits + [noun], then it + [verb-s]!\"` above the example `\"First it hits the xylophone, then it drops the balls!\"`; prop #2 and prop #4 sit neatly in the bright background."
+      }
+    ]
+  },
+  {
+    "scene_id": "013-014",
+    "kb_trace": "KB re-read: kb_31.md lines 0094-0107 | kb location: env_08_sunny_craft_sunroom cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @014 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): 45-Degree Diagonal Shot toward left shelf. Shot 2 (5-10s): Master Wide Action Shot.. Clip 013-014 (cell 4): smooth stylized 3D camera choreography tailored to last domino bumps giant coral yoga ball; straight hard cuts only. Shot 1 (0s-5s) (matching @013): 45-Degree Diagonal Shot toward left shelf: One stray yellow 6 cm pit-ball of prop #4 bumps the last tall green foam domino of prop #2 standing by the left shelf, tipping it gently against prop #5 (large 70 cm ribbed pastel-coral rubber Yoga Ball perched on its cream floor ring) — the giant coral ball wobbles and rolls off its ring! Shot 2 (5s-10s) (matching @014): Master Wide Action Shot: The 70 cm pastel-coral Yoga Ball of prop #5 bounces high like a giant pinball across the 6 cm rainbow pit-balls of prop #4 and rolls straight through the six pastel-rainbow EVA-foam bowling pins of prop #6 standing near the center rug — sending all six soft foam pins tumbling gently in every direction! Lighting: Clip 013-014: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 4. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Uh-oh! The giant yoga ball is moving!\" | Fin (5.4s–8.4s): \"Boing! Boing! Look out, bowling pins!\" (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in an expressive smile. Fin speaks clearly from t=5.4s to t=8.4s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: 45-Degree Diagonal Shot toward left shelf: comedic rubbery wobble-boing sound.. Master Wide Action Shot: comical bouncy rubber boing and soft foam-pin tumble strike!. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 014.jpg (Giant Yoga Ball Pinball Bowling Strike) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Uh-oh! The giant yoga ball is moving! Boing! Boing! Look out, bowling pins!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "45-Degree Diagonal Shot toward left shelf: One stray yellow 6 cm pit-ball of prop #4 bumps the last tall green foam domino of prop #2 standing by the left shelf, tipping it gently against prop #5 (large 70 cm ribbed pastel-coral rubber Yoga Ball perched on its cream floor ring) — the giant coral ball wobbles and rolls off its ring!"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Action Shot: The 70 cm pastel-coral Yoga Ball of prop #5 bounces high like a giant pinball across the 6 cm rainbow pit-balls of prop #4 and rolls straight through the six pastel-rainbow EVA-foam bowling pins of prop #6 standing near the center rug — sending all six soft foam pins tumbling gently in every direction!"
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "kb_trace": "KB re-read: kb_31.md lines 0108-0121 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @016 @char_fin @char_emma @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Tracking Floor Shot. Shot 2 (5-10s): Clean Corner Shot of French doors & console shelf.. Clip 015-016 (cell 6): smooth stylized 3D camera choreography tailored to fin glides on the white cloud cushion; straight hard cuts only. Shot 1 (0s-5s) (matching @015): Low 65 cm Tracking Floor Shot: When Fin reaches out to hug the bouncing 70 cm coral Yoga Ball of prop #5, its soft elastic curve nudges him gently back onto the fluffy white cloud-shaped plush floor cushion of prop #6, gliding smoothly across the smooth birch planks like a cozy bumper-sled amid rolling 6 cm pit-balls of prop #4! Shot 2 (5s-10s) (matching @016): Clean Corner Shot of French doors & console shelf: Emma places the flowers neatly into the white ceramic vase on the console shelf beneath the wooden cuckoo bird wall clock; a single sunny-yellow 6 cm pit-ball of prop #4 rolls softly across the pale birch floor and taps her white sneaker! Lighting: Clip 015-016: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Wheee! This soft cloud slides so fast!\" | Emma (5.2s–8.5s): \"Oh, a little yellow ball! Having fun in here?\" (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in an expressive smile. Emma speaks clearly from t=5.2s to t=8.5s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Tracking Floor Shot: playful whoosh glide and bright delighted toddler laughter.. Clean Corner Shot of French doors & console shelf: gentle ceramic flower rustle and soft plastic tap on shoe.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. Emma: Gentle warm US mom voice: calm, encouraging, affectionate musical cadence with crystal-clear A1-A2 enunciation. End Frame: At 10s, cleanly completing production still 016.jpg (Mid-Story Near-Miss: Mom Peeks In) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Wheee! This soft cloud slides so fast! Oh, a little yellow ball! Having fun in here?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Tracking Floor Shot: When Fin reaches out to hug the bouncing 70 cm coral Yoga Ball of prop #5, its soft elastic curve nudges him gently back onto the fluffy white cloud-shaped plush floor cushion of prop #6, gliding smoothly across the smooth birch planks like a cozy bumper-sled amid rolling 6 cm pit-balls of prop #4!"
+      },
+      {
+        "duration": "5s",
+        "description": "Clean Corner Shot of French doors & console shelf: Emma places the flowers neatly into the white ceramic vase on the console shelf beneath the wooden cuckoo bird wall clock; a single sunny-yellow 6 cm pit-ball of prop #4 rolls softly across the pale birch floor and taps her white sneaker!"
+      }
+    ]
+  },
+  {
+    "scene_id": "017-018",
+    "kb_trace": "KB re-read: kb_31.md lines 0122-0135 | kb location: env_08_sunny_craft_sunroom cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @018 @char_fin @char_emma @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): TRUE 180-Degree Reciprocal Wide toward French doors. Shot 2 (5-10s): High 60-Degree Overhead Pinball View.. Clip 017-018 (cell 3): smooth stylized 3D camera choreography tailored to mom rolls ball back — fin zips behind; straight hard cuts only. Shot 1 (0s-5s) (matching @017): TRUE 180-Degree Reciprocal Wide toward French doors: Emma smiles warmly, gently nudges the yellow 6 cm pit-ball of prop #4 back onto the rug with her shoe, and closes the white French door to finish her surprise tea — missing by one split second as Fin glides smoothly across the background on cloud cushion prop #6 trailing bouncing coral yoga ball prop #5! Shot 2 (5s-10s) (matching @018): High 60-Degree Overhead Pinball View: From high overhead, the 70 cm coral Yoga Ball of prop #5 bounces off the sturdy right craft-table leg, ricochets across the colorful sea of 6 cm pit-balls of prop #4 and foam pins of prop #6, and heads smoothly toward the stacked foam blocks beside the back panoramic glass window! Lighting: Clip 017-018: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 3. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Phew! Mom did not see the giant ball!\" | Fin (5.4s–8.4s): \"Bounce right! Bounce left! Like pinball!\" (Fin speaks clearly from t=0.5s to t=4.0s while Emma keep lips closed listening warmly. Fin speaks clearly from t=5.4s to t=8.4s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Wide toward French doors: soft door click followed by comical tiptoe-gliding whoosh.. High 60-Degree Overhead Pinball View: rhythmic double rubber boing-boing and cheerful rolling balls.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 018.jpg (Giant Yoga Ball Zig-Zag Pinball Run) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Phew! Mom did not see the giant ball! Bounce right! Bounce left! Like pinball!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Wide toward French doors: Emma smiles warmly, gently nudges the yellow 6 cm pit-ball of prop #4 back onto the rug with her shoe, and closes the white French door to finish her surprise tea — missing by one split second as Fin glides smoothly across the background on cloud cushion prop #6 trailing bouncing coral yoga ball prop #5!"
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Pinball View: From high overhead, the 70 cm coral Yoga Ball of prop #5 bounces off the sturdy right craft-table leg, ricochets across the colorful sea of 6 cm pit-balls of prop #4 and foam pins of prop #6, and heads smoothly toward the stacked foam blocks beside the back panoramic glass window!"
+      }
+    ]
+  },
+  {
+    "scene_id": "019-020",
+    "kb_trace": "KB re-read: kb_31.md lines 0136-0149 | kb location: env_08_sunny_craft_sunroom cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @020 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Straight-On Medium-Wide toward panoramic garden wall. Shot 2 (5-10s): TRUE 180-Degree Medium Shot toward craft table side.. Clip 019-020 (cell 2): smooth stylized 3D camera choreography tailored to rainbow domino archway locks together; straight hard cuts only. Shot 1 (0s-5s) (matching @019): Straight-On Medium-Wide toward panoramic garden wall: The 70 cm coral Yoga Ball of prop #5 rolls snugly into the center base of the spare foam stack, nudging a red and a blue 40-45 cm giant domino of prop #2 and the rainbow foam arch pieces cleanly together into the bright 115-125 cm tall Rainbow Domino Archway of prop #7! Shot 2 (5s-10s) (matching @020): TRUE 180-Degree Medium Shot toward craft table side: Vibrations from the settling archway nudge the pastel-yellow spring-bouncing toy drum of prop #3 — *BOING-TING!* — tossing light curly pink, yellow, green, and blue paper streamers of prop #7 into the sunlit air where they flutter gently around the rainbow arch! Lighting: Clip 019-020: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 2. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Whoa! It made a giant rainbow bridge!\" | Fin (5.4s–8.4s): \"Ooh! Pretty colorful ribbons in the air!\" (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in an expressive smile. Fin speaks clearly from t=5.4s to t=8.4s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Straight-On Medium-Wide toward panoramic garden wall: soft cushioned foam thump and magical ascending harp glissando.. TRUE 180-Degree Medium Shot toward craft table side: bouncy spring-drum boing and fluttering paper rustle.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 020.jpg (Spring Drum Launches Colorful Paper Streamers) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! It made a giant rainbow bridge! Ooh! Pretty colorful ribbons in the air!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide toward panoramic garden wall: The 70 cm coral Yoga Ball of prop #5 rolls snugly into the center base of the spare foam stack, nudging a red and a blue 40-45 cm giant domino of prop #2 and the rainbow foam arch pieces cleanly together into the bright 115-125 cm tall Rainbow Domino Archway of prop #7!"
+      },
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Medium Shot toward craft table side: Vibrations from the settling archway nudge the pastel-yellow spring-bouncing toy drum of prop #3 — *BOING-TING!* — tossing light curly pink, yellow, green, and blue paper streamers of prop #7 into the sunlit air where they flutter gently around the rainbow arch!"
+      }
+    ]
+  },
+  {
+    "scene_id": "021-022",
+    "kb_trace": "KB re-read: kb_31.md lines 0154-0167 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @022 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Heroic Comic Low-Angle Shot. Shot 2 (5-10s): Straight-On Medium Shot framed on the rainbow arch apex.. Clip 021-022 (cell 6): smooth stylized 3D camera choreography tailored to fin climbs safely onto the coral yoga ball; straight hard cuts only. Shot 1 (0s-5s) (matching @021): Low 65 cm Heroic Comic Low-Angle Shot: Fin balances cheerfully atop the ribbed 70 cm coral Yoga Ball of prop #5 stabilized by its cream floor ring inside Rainbow Domino Archway prop #7, lifting both smooth chunky wooden xylophone mallets of prop #3 high in the air like a tiny orchestra conductor! Shot 2 (5s-10s) (matching @022): Straight-On Medium Shot framed on the rainbow arch apex: One gentle final tap from Fin's wooden mallet makes the shiny sunny-yellow bell with its pink ribbon bow of prop #1 sitting right on the peak of Rainbow Domino Archway prop #7 chime a crisp, bright *DING!* while curly streamers drift past! Lighting: Clip 021-022: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Ta-da! I am the tiny music leader!\" | Fin (5.3s–8.5s): \"Ding! The yellow bell rang at the end!\" (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in an expressive smile. Fin speaks clearly from t=5.3s to t=8.5s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Heroic Comic Low-Angle Shot: cheerful playful xylophone flourish.. Straight-On Medium Shot framed on the rainbow arch apex: crystal-clear golden bell ring.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 022.jpg (Yellow Bow Bell Rings on Top of the Arch) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Ta-da! I am the tiny music leader! Ding! The yellow bell rang at the end!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Heroic Comic Low-Angle Shot: Fin balances cheerfully atop the ribbed 70 cm coral Yoga Ball of prop #5 stabilized by its cream floor ring inside Rainbow Domino Archway prop #7, lifting both smooth chunky wooden xylophone mallets of prop #3 high in the air like a tiny orchestra conductor!"
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium Shot framed on the rainbow arch apex: One gentle final tap from Fin's wooden mallet makes the shiny sunny-yellow bell with its pink ribbon bow of prop #1 sitting right on the peak of Rainbow Domino Archway prop #7 chime a crisp, bright *DING!* while curly streamers drift past!"
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "kb_trace": "KB re-read: kb_31.md lines 0168-0174 | kb location: env_08_sunny_craft_sunroom cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Master Wide Climax Hero Shot.. Clip 023 (cell 1): smooth stylized 3D camera choreography tailored to climax thumbnail: tiny maestro in the musical pinball sunroom; straight hard cuts only. Shot 1 (0s-8s): Master Wide Climax Hero Shot: Master showcase of the entire sunlit craft sunroom transformed into a giant musical pinball playground: prop #7 (125 cm red-and-blue giant domino rainbow archway topped with the ringing yellow bow bell and fluttering curly streamers) frames Fin on coral yoga ball prop #5, surrounded by sixty sparkling 6 cm rainbow pit-balls of prop #4, rainbow xylophone prop #3, and scattered foam bowling pins across the pale birch floor! Lighting: Clip 023: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 1. Dialogue & Lip-Sync: Fin (0.5s–5.8s): \"Whoa! Look at my GIANT musical pinball room!\" (Fin speaks clearly from t=0.5s to t=5.8s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Master Wide Climax Hero Shot: celebratory musical xylophone chord and sparkling chime cascade.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 023.jpg (CLIMAX THUMBNAIL: Tiny Maestro in the Musical Pinball Sunroom) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Whoa! Look at my GIANT musical pinball room!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Master Wide Climax Hero Shot: Master showcase of the entire sunlit craft sunroom transformed into a giant musical pinball playground: prop #7 (125 cm red-and-blue giant domino rainbow archway topped with the ringing yellow bow bell and fluttering curly streamers) frames Fin on coral yoga ball prop #5, surrounded by sixty sparkling 6 cm rainbow pit-balls of prop #4, rainbow xylophone prop #3, and scattered foam bowling pins across the pale birch floor!"
+      }
+    ]
+  },
+  {
+    "scene_id": "024-025",
+    "kb_trace": "KB re-read: kb_31.md lines 0175-0188 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @025 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Eye-Level Shot. Shot 2 (5-10s): High 60-Degree Overhead Shot.. Clip 024-025 (cell 6): smooth stylized 3D camera choreography tailored to fin slides down safely and surveys the mess; straight hard cuts only. Shot 1 (0s-5s) (matching @024): Low 65 cm Eye-Level Shot: Fin sets both wooden mallets down softly beside the xylophone, looks up at the towering 125 cm Rainbow Domino Archway of prop #7 and out across the sixty scattered rainbow 6 cm pit-balls of prop #4, and lets out a sheepish little toddler giggle. Shot 2 (5s-10s) (matching @025): High 60-Degree Overhead Shot: Fin lifts one coral-red 40-45 cm foam domino of prop #2 upright with both hands, but three rolling 6 cm pit-balls of prop #4 bump its base — *BOP!* — tipping the foam domino softly back down beside Rainbow Arch prop #7; Fin drops his arms in playful dismay. Lighting: Clip 024-025: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Uh-oh! Every single toy is on the floor!\" | Fin (5.2s–8.5s): \"Oh no! I cannot fix it all by myself!\" (Fin speaks clearly from t=0.4s to t=4.0s then closes lips in an expressive smile. Fin speaks clearly from t=5.2s to t=8.5s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Eye-Level Shot: soft plush cushion puff and comedic ukulele slide-down note.. High 60-Degree Overhead Shot: soft comical foam flop and gentle rolling ball clicks.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 025.jpg (Fin Tries to Stack Dominos Solo — Balls Roll Them Over) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Uh-oh! Every single toy is on the floor! Oh no! I cannot fix it all by myself!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Eye-Level Shot: Fin sets both wooden mallets down softly beside the xylophone, looks up at the towering 125 cm Rainbow Domino Archway of prop #7 and out across the sixty scattered rainbow 6 cm pit-balls of prop #4, and lets out a sheepish little toddler giggle."
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Shot: Fin lifts one coral-red 40-45 cm foam domino of prop #2 upright with both hands, but three rolling 6 cm pit-balls of prop #4 bump its base — *BOP!* — tipping the foam domino softly back down beside Rainbow Arch prop #7; Fin drops his arms in playful dismay."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_31.md lines 0189-0195 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @026:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Medium Direct-Address Teaching Shot.. Clip 026 (cell 6): smooth stylized 3D camera choreography tailored to grammar pattern 2 in-action; straight hard cuts only. Shot 1 (0s-8s): Medium Direct-Address Teaching Shot: Fin points with his right hand toward the giant foam dominos of prop #2, scattered pit-balls of prop #4, and Rainbow Domino Arch prop #7 behind him; a clean pastel-mint English teaching banner floats in the upper-right space reading `\"Because I pushed one domino, they all fell down!\"`. Lighting: Clip 026: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.6s–6.0s): \"Because I pushed one domino, they all fell down!\" (Fin speaks clearly from t=0.6s to t=6.0s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Medium Direct-Address Teaching Shot: clear gentle xylophone ding emphasizing \"Because\".. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 026.jpg (Grammar Pattern 2 In-Action) with crisp ~5500K daylight and stable framing. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "8s",
+    "dialogue": "Because I pushed one domino, they all fell down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Direct-Address Teaching Shot: Fin points with his right hand toward the giant foam dominos of prop #2, scattered pit-balls of prop #4, and Rainbow Domino Arch prop #7 behind him; a clean pastel-mint English teaching banner floats in the upper-right space reading `\"Because I pushed one domino, they all fell down!\"`."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "kb_trace": "KB re-read: kb_31.md lines 0196-0202 | kb location: env_08_sunny_craft_sunroom cell 2",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @027:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-10s): Clean Medium Teaching Framing.. Clip 027 (cell 2): smooth stylized 3D camera choreography tailored to grammar pattern 2 formula card; straight hard cuts only. Shot 1 (0s-10s): Clean Medium Teaching Framing: Beside Fin floats a crisp rounded pastel-blue-and-white ESL teaching card displaying exact English text: `\"Because + [subject] + [past verb], + [result]!\"` above the example `\"Because the big ball bounced, the blocks fell!\"`; prop #2 and prop #7 sit clearly in the sunlit background. Lighting: Clip 027: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 2. Dialogue & Lip-Sync: Fin (0.5s–8.3s): \"Say: Because I pushed one domino, they all fell down! Use Because to tell the reason!\" (Fin speaks clearly from t=0.5s to t=8.3s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Clean Medium Teaching Framing: warm educational chime on \"Because\".. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 027.jpg (Grammar Pattern 2 Formula Card) with crisp ~5500K daylight and stable framing. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "10s",
+    "dialogue": "Say: Because I pushed one domino, they all fell down! Use Because to tell the reason!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Clean Medium Teaching Framing: Beside Fin floats a crisp rounded pastel-blue-and-white ESL teaching card displaying exact English text: `\"Because + [subject] + [past verb], + [result]!\"` above the example `\"Because the big ball bounced, the blocks fell!\"`; prop #2 and prop #7 sit clearly in the sunlit background."
+      }
+    ]
+  },
+  {
+    "scene_id": "028-029",
+    "kb_trace": "KB re-read: kb_31.md lines 0203-0216 | kb location: env_08_sunny_craft_sunroom cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @029 @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): TRUE 180-Degree Reciprocal Shot toward French doors. Shot 2 (5-10s): Master Wide Dilemma Shot.. Clip 028-029 (cell 3): smooth stylized 3D camera choreography tailored to off-screen footsteps: ruby and alex returning; straight hard cuts only. Shot 1 (0s-5s) (matching @028): TRUE 180-Degree Reciprocal Shot toward French doors: Cheerful approaching footsteps and sibling voices echo from outside the closed white-framed glass French doors beneath the wooden cuckoo bird wall clock while prop #7 and scattered pit-balls remain visible on the floor. Shot 2 (5s-10s) (matching @029): Master Wide Dilemma Shot: Fin looks from the closed French doors to the towering 125 cm Rainbow Domino Archway of prop #7, the 70 cm coral yoga ball, and the sea of colorful 6 cm pit-balls, asking the audience for help. Lighting: Clip 028-029: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 3. Dialogue & Lip-Sync: Ruby (Off-screen) (0.4s–4.4s): \"We got the ribbon, Fin! Ready to count three, two, one?\" | Fin (5.2s–8.6s): \"Uh-oh! Ruby and Alex are coming! What should I do?\" (Off-screen Ruby voice speaks from t=0.4s to t=4.4s while Fin keeps lips closed reacting expressively. Fin speaks clearly from t=5.2s to t=8.6s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Shot toward French doors: lively muffled footsteps and playful suspense pizzicato.. Master Wide Dilemma Shot: curious ascending quiz-bell cue.. Voice direction (3-Force): Ruby (Off-screen): Warm bright US older-sister voice calling cheerfully from behind the glass French doors, clear friendly cadence. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 029.jpg (Fin's Big Dilemma Moment) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "We got the ribbon, Fin! Ready to count three, two, one? Uh-oh! Ruby and Alex are coming! What should I do?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Shot toward French doors: Cheerful approaching footsteps and sibling voices echo from outside the closed white-framed glass French doors beneath the wooden cuckoo bird wall clock while prop #7 and scattered pit-balls remain visible on the floor."
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Dilemma Shot: Fin looks from the closed French doors to the towering 125 cm Rainbow Domino Archway of prop #7, the 70 cm coral yoga ball, and the sea of colorful 6 cm pit-balls, asking the audience for help."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "kb_trace": "KB re-read: kb_31.md lines 0217-0223 | kb location: env_ui_quiz_board single",
+    "prompt": "3D stylized animated scene [QUIZ_BOARD] anchored from @030:start @env_ui_quiz_board; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-10s): Straight-On Static 16:9 UI Frame.. Clip 030 (single): smooth stylized 3D camera choreography tailored to interactive choice board — option a highlighted; straight hard cuts only. Shot 1 (0s-10s): Straight-On Static 16:9 UI Frame: On the pastel-blue interactive quiz board appear clean bold English texts: top header `\"What should Fin do?\"`, left card A `\"Hide the giant ball and dominos under a blanket\"`, right card B `\"Tell the truth & build a family music chain together\"`; the bottom orange countdown timer sweeps across as Option A glows bright yellow and pulses forward! Lighting: Clip 030: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across single. Dialogue & Lip-Sync: Narrator (VO) (0.4s–8.5s): \"What should Fin do? A: Hide the giant ball and dominos under a blanket. Or B: Tell the truth and build a family music chain together. Let's try A!\" (Voiceover narrator speaks clearly from t=0.4s to t=8.5s over crisp animated English UI board (zero on-screen faces, lips closed and silent off-camera). Clean >=1.5s silent visual tail margin.) Audio & Voice: Straight-On Static 16:9 UI Frame: cheerful ticking timer and bouncy pop highlight on A.. Voice direction (3-Force): Narrator (VO): Friendly bright US ESL teacher voice: clear, slow, welcoming A1-A2 cadence with upbeat quiz timing. End Frame: At 10s, cleanly completing production still 030.jpg (Interactive Choice Board — Option A Highlighted) with crisp ~5500K daylight and stable framing. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "10s",
+    "dialogue": "What should Fin do? A: Hide the giant ball and dominos under a blanket. Or B: Tell the truth and build a family music chain together. Let's try A!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Straight-On Static 16:9 UI Frame: On the pastel-blue interactive quiz board appear clean bold English texts: top header `\"What should Fin do?\"`, left card A `\"Hide the giant ball and dominos under a blanket\"`, right card B `\"Tell the truth & build a family music chain together\"`; the bottom orange countdown timer sweeps across as Option A glows bright yellow and pulses forward!"
+      }
+    ]
+  },
+  {
+    "scene_id": "031-032",
+    "kb_trace": "KB re-read: kb_31.md lines 0224-0237 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @031:start @032 @char_fin @char_ruby @char_alex @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Floor Shot. Shot 2 (5-10s): TRUE 180-Degree Reciprocal Wide Shot.. Clip 031-032 (cell 6): smooth stylized 3D camera choreography tailored to imagine a: fin hides everything under a blanket; straight hard cuts only. Shot 1 (0s-5s) (matching @031): Low 65 cm Floor Shot: In this funny imagination scenario, Fin has pulled prop #8 (large cozy pastel-striped knit blanket draped over the coral yoga ball and giant foam dominos with colorful 6 cm pit-balls peeking out under the bottom hem) tight over the pile and gives a cheeky satisfied grin. Shot 2 (5s-10s) (matching @032): TRUE 180-Degree Reciprocal Wide Shot: The instant Ruby and Alex open the French doors, the springy yoga ball underneath makes prop #8 (lumpy pastel-striped knit blanket mound) bounce *BOING-BOING!* across the pale birch floor like a giant striped hopping frog! Lighting: Clip 031-032: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"There! Nobody will see the giant ball now!\" | Alex (5.2s–8.5s): \"Whoa! Why is that giant striped blanket bouncing?\" (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in an expressive smile. Alex speaks clearly from t=5.2s to t=8.5s while Fin, Ruby keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Floor Shot: mischievous tiptoe pizzicato and soft knit fabric swish.. TRUE 180-Degree Reciprocal Wide Shot: comical giant rubbery boing-boing bounces and sibling gasps.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. Alex: Lively medium-high US older-brother voice: playful, energetic, supportive cadence with crisp A1-A2 enunciation. End Frame: At 10s, cleanly completing production still 032.jpg (Imagine A: The Giant Blanket Hops Like a Frog) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "There! Nobody will see the giant ball now! Whoa! Why is that giant striped blanket bouncing?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Floor Shot: In this funny imagination scenario, Fin has pulled prop #8 (large cozy pastel-striped knit blanket draped over the coral yoga ball and giant foam dominos with colorful 6 cm pit-balls peeking out under the bottom hem) tight over the pile and gives a cheeky satisfied grin."
+      },
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Wide Shot: The instant Ruby and Alex open the French doors, the springy yoga ball underneath makes prop #8 (lumpy pastel-striped knit blanket mound) bounce *BOING-BOING!* across the pale birch floor like a giant striped hopping frog!"
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "kb_trace": "KB re-read: kb_31.md lines 0238-0244 | kb location: env_08_sunny_craft_sunroom cell 1",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @033:start @char_fin @char_ruby @char_alex @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Master Wide Comedic Reveal Shot.. Clip 033 (cell 1): smooth stylized 3D camera choreography tailored to imagine a: blanket pops off into pit-ball shower; straight hard cuts only. Shot 1 (0s-8s): Master Wide Comedic Reveal Shot: With one big comical *BOING!*, prop #8 (pastel-striped knit blanket) slips right off the bouncing coral yoga ball, sending colorful 6 cm pit-balls of prop #4 hopping merrily across the floor; Ruby and Alex burst into warm laughter while Fin giggles nervously. Lighting: Clip 033: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 1. Dialogue & Lip-Sync: Ruby (0.6s–5.8s): \"Haha! Hiding a giant bouncy ball never works!\" (Ruby speaks clearly from t=0.6s to t=5.8s while Fin, Alex keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Master Wide Comedic Reveal Shot: bright playful boing, cascading balls, and warm sibling laughter.. Voice direction (3-Force): Ruby: Warm bright US older-sister voice: cheerful, encouraging, affectionate clarity with crisp A1-A2 enunciation. End Frame: At 8s, cleanly completing production still 033.jpg (Imagine A: Blanket Pops Off Into Pit-Ball Shower) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Haha! Hiding a giant bouncy ball never works!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Master Wide Comedic Reveal Shot: With one big comical *BOING!*, prop #8 (pastel-striped knit blanket) slips right off the bouncing coral yoga ball, sending colorful 6 cm pit-balls of prop #4 hopping merrily across the floor; Ruby and Alex burst into warm laughter while Fin giggles nervously."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "kb_trace": "KB re-read: kb_31.md lines 0245-0251 | kb location: env_ui_quiz_board single",
+    "prompt": "3D stylized animated scene [QUIZ_BOARD] anchored from @034:start @env_ui_quiz_board; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Straight-On Static 16:9 UI Frame.. Clip 034 (single): smooth stylized 3D camera choreography tailored to quiz result: x on a, green check on b; straight hard cuts only. Shot 1 (0s-8s): Straight-On Static 16:9 UI Frame: A friendly red X stamps cleanly over Option A (`\"Hide the giant ball and dominos under a blanket\"`), while Option B (`\"Tell the truth & build a family music chain together\"`) lights up bright cheerful green with a sparkling golden check mark! Lighting: Clip 034: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across single. Dialogue & Lip-Sync: Narrator (VO) (0.5s–6.5s): \"Oops! Not A! Option B is best: tell the truth and build a family music chain together!\" (Voiceover narrator speaks clearly from t=0.5s to t=6.5s over crisp animated English UI board (zero on-screen faces, lips closed and silent off-camera). Clean >=1.5s silent visual tail margin.) Audio & Voice: Straight-On Static 16:9 UI Frame: gentle comical buzz on A followed by triumphant sparkling ding on B.. Voice direction (3-Force): Narrator (VO): Friendly bright US ESL teacher voice: clear, slow, welcoming A1-A2 cadence with upbeat quiz timing. End Frame: At 8s, cleanly completing production still 034.jpg (Quiz Result: X on A, Green Check on B) with crisp ~5500K daylight and stable framing. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "8s",
+    "dialogue": "Oops! Not A! Option B is best: tell the truth and build a family music chain together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Straight-On Static 16:9 UI Frame: A friendly red X stamps cleanly over Option A (`\"Hide the giant ball and dominos under a blanket\"`), while Option B (`\"Tell the truth & build a family music chain together\"`) lights up bright cheerful green with a sparkling golden check mark!"
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "kb_trace": "KB re-read: kb_31.md lines 0252-0258 | kb location: env_08_sunny_craft_sunroom cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_fin @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Master Wide Reality-Anchor Shot.. Clip 035 (cell 1): smooth stylized 3D camera choreography tailored to back to reality: brave deep breath; straight hard cuts only. Shot 1 (0s-6s): Master Wide Reality-Anchor Shot: Back in real life with zero striped blanket anywhere in the sunroom, the 125 cm Rainbow Domino Archway of prop #7, coral yoga ball, and 60 pit-balls stand exactly as in scene 029; Fin takes a brave deep breath and smiles warmly toward the French doors. Lighting: Clip 035: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 1. Dialogue & Lip-Sync: Fin (0.5s–4.4s): \"I will tell the truth! Honesty is best!\" (Fin speaks clearly from t=0.5s to t=4.4s then closes lips in an expressive smile. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Master Wide Reality-Anchor Shot: warm gentle piano chord and confident toddler exhale.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 6s, cleanly completing production still 035.jpg (Back to Reality: Brave Deep Breath) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I will tell the truth! Honesty is best!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Master Wide Reality-Anchor Shot: Back in real life with zero striped blanket anywhere in the sunroom, the 125 cm Rainbow Domino Archway of prop #7, coral yoga ball, and 60 pit-balls stand exactly as in scene 029; Fin takes a brave deep breath and smiles warmly toward the French doors."
+      }
+    ]
+  },
+  {
+    "scene_id": "036-037",
+    "kb_trace": "KB re-read: kb_31.md lines 0259-0272 | kb location: env_08_sunny_craft_sunroom cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_fin @char_ruby @char_alex @char_emma @char_ben @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): TRUE 180-Degree Reciprocal Family Entrance Shot. Shot 2 (5-10s): Master Wide Reaction Shot.. Clip 036-037 (cell 3): smooth stylized 3D camera choreography tailored to whole family enters and marvels at the arch; straight hard cuts only. Shot 1 (0s-5s): TRUE 180-Degree Reciprocal Family Entrance Shot: The entire family steps into the bright sunroom and stops in warm comedic amazement — eyes wide, smiles curving up — taking in prop #7 (125 cm Rainbow Domino Archway framing the coral yoga ball) and the sparkling floor of sixty colorful pit-balls! Shot 2 (5s-10s): Master Wide Reaction Shot: Ruby points playfully at the yellow bow bell perched on top of prop #7 while Ben nods warmly with an amused grin — zero anger, pure warm family humor. Lighting: Clip 036-037: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 3. Dialogue & Lip-Sync: Alex (0.4s–4.3s): \"Whoa! Fin turned the sunroom into a GIANT pinball arch!\" | Ruby (5.2s–8.6s): \"Wait... did our tiny domino reach the giant yoga ball?\" (Alex speaks clearly from t=0.4s to t=4.3s while Fin, Ruby, Emma, Ben keep lips closed listening warmly. Ruby speaks clearly from t=5.2s to t=8.6s while Alex, Ben keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Family Entrance Shot: warm amazed gasps and cheerful string pizzicato.. Master Wide Reaction Shot: warm chuckles and gentle amused chime.. Voice direction (3-Force): Alex: Lively medium-high US older-brother voice: playful, energetic, supportive cadence with crisp A1-A2 enunciation. Ruby: Warm bright US older-sister voice: cheerful, encouraging, affectionate clarity with crisp A1-A2 enunciation. End Frame: At 10s, cleanly completing production still 037.jpg (Family Smiles at Fin's Giant Musical Creation) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! Fin turned the sunroom into a GIANT pinball arch! Wait... did our tiny domino reach the giant yoga ball?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Family Entrance Shot: The entire family steps into the bright sunroom and stops in warm comedic amazement — eyes wide, smiles curving up — taking in prop #7 (125 cm Rainbow Domino Archway framing the coral yoga ball) and the sparkling floor of sixty colorful pit-balls!"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Reaction Shot: Ruby points playfully at the yellow bow bell perched on top of prop #7 while Ben nods warmly with an amused grin — zero anger, pure warm family humor."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "kb_trace": "KB re-read: kb_31.md lines 0273-0279 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_fin @char_ruby @char_alex @char_emma @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Low 65 cm Heartwarming Confession Shot.. Clip 038 (cell 6): smooth stylized 3D camera choreography tailored to fin bravely tells the truth; straight hard cuts only. Shot 1 (0s-8s): Low 65 cm Heartwarming Confession Shot: Fin holds up one tiny pastel wooden domino of prop #1 with both small hands, looking straight up at Ruby and Alex with earnest, honest dark-brown eyes while Rainbow Arch prop #7 gleams behind him. Lighting: Clip 038: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–6.4s): \"I am sorry, Ruby and Alex. Because I pushed early, the big ball bounced everywhere!\" (Fin speaks clearly from t=0.5s to t=6.4s while Ruby, Alex, Emma keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Low 65 cm Heartwarming Confession Shot: gentle tender acoustic guitar warmth.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 038.jpg (Fin Bravely Tells the Truth) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "I am sorry, Ruby and Alex. Because I pushed early, the big ball bounced everywhere!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low 65 cm Heartwarming Confession Shot: Fin holds up one tiny pastel wooden domino of prop #1 with both small hands, looking straight up at Ruby and Alex with earnest, honest dark-brown eyes while Rainbow Arch prop #7 gleams behind him."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "kb_trace": "KB re-read: kb_31.md lines 0280-0286 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_fin @char_ruby @char_emma @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Low 65 cm Warm Family Close-Medium Shot.. Clip 039 (cell 6): smooth stylized 3D camera choreography tailored to warm forgiveness and big teamwork idea; straight hard cuts only. Shot 1 (0s-8s): Low 65 cm Warm Family Close-Medium Shot: Emma kisses the top of Fin's golden curls gently while Ruby pats Fin's hand excitedly, praising his honesty and loving his giant musical chain idea! Lighting: Clip 039: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Ruby (0.5s–6.4s): \"Thank you for telling the truth, Fin! Let's build a real family music chain together!\" (Ruby speaks clearly from t=0.5s to t=6.4s while Fin, Emma keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Low 65 cm Warm Family Close-Medium Shot: heartwarming harp swell and joyful toddler smile.. Voice direction (3-Force): Ruby: Warm bright US older-sister voice: cheerful, encouraging, affectionate clarity with crisp A1-A2 enunciation. End Frame: At 8s, cleanly completing production still 039.jpg (Warm Forgiveness and Big Teamwork Idea) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Thank you for telling the truth, Fin! Let's build a real family music chain together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low 65 cm Warm Family Close-Medium Shot: Emma kisses the top of Fin's golden curls gently while Ruby pats Fin's hand excitedly, praising his honesty and loving his giant musical chain idea!"
+      }
+    ]
+  },
+  {
+    "scene_id": "040-041",
+    "kb_trace": "KB re-read: kb_31.md lines 0291-0304 | kb location: env_08_sunny_craft_sunroom cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_fin @char_alex @char_ben @char_ruby @char_emma @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): TRUE 180-Degree Reciprocal Shot toward right craft table. Shot 2 (5-10s): High 60-Degree Overhead Cleanup Montage Shot.. Clip 040-041 (cell 5): smooth stylized 3D camera choreography tailored to dad unveils the cardboard funnel cleanup game; straight hard cuts only. Shot 1 (0s-5s): TRUE 180-Degree Reciprocal Shot toward right craft table: Ben positions prop #9 (clean folded brown corrugated cardboard zig-zag ball-funnel chute feeding directly into the sky-blue `\"BALLS\"` bin and sunny-yellow `\"BLOCKS\"` bin) beside the craft table and taps the funnel cheerfully. Shot 2 (5s-10s): High 60-Degree Overhead Cleanup Montage Shot: Fin, Ruby, and Emma giggle as they roll streams of bright 6 cm pit-balls of prop #4 down the zig-zag cardboard funnel chute of prop #9 — *PLOP-PLOP-PLOP!* — dropping cleanly into the sky-blue `\"BALLS\"` bin until the floor gleams tidy! Lighting: Clip 040-041: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 5. Dialogue & Lip-Sync: Ben (0.3s–4.5s): \"First we roll the balls down this funnel, then we build five music stations!\" | Fin (5.2s–8.6s): \"Plop, plop! All the balls go into the blue box!\" (Ben speaks clearly from t=0.3s to t=4.5s while Fin, Alex keep lips closed listening warmly. Fin speaks clearly from t=5.2s to t=8.6s while Ruby, Emma keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Shot toward right craft table: crisp cardboard tap and upbeat teamwork rhythm.. High 60-Degree Overhead Cleanup Montage Shot: lively rolling cardboard-chute sound and happy family giggles.. Voice direction (3-Force): Ben: Warm friendly US dad baritone: supportive, amused, steady encouraging cadence with crisp A1-A2 enunciation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 041.jpg (Super-Fast Pit-Ball Funnel Race) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "First we roll the balls down this funnel, then we build five music stations! Plop, plop! All the balls go into the blue box!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Shot toward right craft table: Ben positions prop #9 (clean folded brown corrugated cardboard zig-zag ball-funnel chute feeding directly into the sky-blue `\"BALLS\"` bin and sunny-yellow `\"BLOCKS\"` bin) beside the craft table and taps the funnel cheerfully."
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Cleanup Montage Shot: Fin, Ruby, and Emma giggle as they roll streams of bright 6 cm pit-balls of prop #4 down the zig-zag cardboard funnel chute of prop #9 — *PLOP-PLOP-PLOP!* — dropping cleanly into the sky-blue `\"BALLS\"` bin until the floor gleams tidy!"
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "kb_trace": "KB re-read: kb_31.md lines 0305-0311 | kb location: env_08_sunny_craft_sunroom cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_alex @char_ben @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): 45-Degree Diagonal Shot toward left shelving unit.. Clip 042 (cell 4): smooth stylized 3D camera choreography tailored to dad and alex reset yoga ball and giant dominos; straight hard cuts only. Shot 1 (0s-8s): 45-Degree Diagonal Shot toward left shelving unit: Ben stabilizes the 70 cm pastel-coral Yoga Ball of prop #5 on its cream ring beside the left white cubby shelf, while Alex aligns four bright 40-45 cm foam dominos of prop #2 evenly in a neat curve and stacks the remaining blocks cleanly into the yellow `\"BLOCKS\"` bin of prop #9! Lighting: Clip 042: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 4. Dialogue & Lip-Sync: Alex (0.6s–5.4s): \"Station two is ready! Nice and straight!\" (Alex speaks clearly from t=0.6s to t=5.4s while Ben keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: 45-Degree Diagonal Shot toward left shelving unit: crisp tidy foam placement taps.. Voice direction (3-Force): Alex: Lively medium-high US older-brother voice: playful, energetic, supportive cadence with crisp A1-A2 enunciation. End Frame: At 8s, cleanly completing production still 042.jpg (Dad and Alex Reset Yoga Ball and Giant Dominos) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Station two is ready! Nice and straight!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "45-Degree Diagonal Shot toward left shelving unit: Ben stabilizes the 70 cm pastel-coral Yoga Ball of prop #5 on its cream ring beside the left white cubby shelf, while Alex aligns four bright 40-45 cm foam dominos of prop #2 evenly in a neat curve and stacks the remaining blocks cleanly into the yellow `\"BLOCKS\"` bin of prop #9!"
+      }
+    ]
+  },
+  {
+    "scene_id": "043-044",
+    "kb_trace": "KB re-read: kb_31.md lines 0312-0325 | kb location: env_08_sunny_craft_sunroom cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_fin @char_ruby @char_emma @char_alex @char_ben @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Close-Medium Craft Table Corner Shot. Shot 2 (5-10s): Master Wide Ensemble Setup Shot.. Clip 043-044 (cell 8): smooth stylized 3D camera choreography tailored to ruby and mom finish the music chain track; straight hard cuts only. Shot 1 (0s-5s): Close-Medium Craft Table Corner Shot: Ruby aligns the curved pastel mini dominos of prop #1 leading cleanly into rainbow xylophone prop #3, while Emma adjusts the colorful paper pennant banner reading `\"MUSIC CHAIN\"` of prop #10 right above the spotless S-curve track! Shot 2 (5s-10s): Master Wide Ensemble Setup Shot: Every single loose toy is stored cleanly away; prop #10 (complete 5-station `\"MUSIC CHAIN\"` S-curve track from mini dominos to giant foam dominos, rainbow xylophone, low cardboard chute, and sunny-yellow bow bell) gleams in the sunlit sunroom as everyone smiles eagerly at Fin! Lighting: Clip 043-044: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 8. Dialogue & Lip-Sync: Emma (0.5s–3.8s): \"Our family Music Chain looks wonderful!\" | Ben (5.3s–8.5s): \"Five stations ready! Fin, you have the honor!\" (Emma speaks clearly from t=0.5s to t=3.8s while Fin, Ruby keep lips closed listening warmly. Ben speaks clearly from t=5.3s to t=8.5s while Fin, Ruby, Alex, Emma keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Close-Medium Craft Table Corner Shot: gentle banner rustle and soft celebratory chime.. Master Wide Ensemble Setup Shot: excited hushed drumroll anticipation.. Voice direction (3-Force): Emma: Gentle warm US mom voice: calm, encouraging, affectionate musical cadence with crystal-clear A1-A2 enunciation. Ben: Warm friendly US dad baritone: supportive, amused, steady encouraging cadence with crisp A1-A2 enunciation. End Frame: At 10s, cleanly completing production still 044.jpg (Full Family Ready at the Five-Station Track) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Our family Music Chain looks wonderful! Five stations ready! Fin, you have the honor!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Close-Medium Craft Table Corner Shot: Ruby aligns the curved pastel mini dominos of prop #1 leading cleanly into rainbow xylophone prop #3, while Emma adjusts the colorful paper pennant banner reading `\"MUSIC CHAIN\"` of prop #10 right above the spotless S-curve track!"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Ensemble Setup Shot: Every single loose toy is stored cleanly away; prop #10 (complete 5-station `\"MUSIC CHAIN\"` S-curve track from mini dominos to giant foam dominos, rainbow xylophone, low cardboard chute, and sunny-yellow bow bell) gleams in the sunlit sunroom as everyone smiles eagerly at Fin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "kb_trace": "KB re-read: kb_31.md lines 0326-0332 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_fin @char_ruby @char_alex @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Low 65 cm Hero Push Shot.. Clip 045 (cell 6): smooth stylized 3D camera choreography tailored to three, two, one — push, fin!; straight hard cuts only. Shot 1 (0s-6s): Low 65 cm Hero Push Shot: On the family's cheerful countdown, Fin beams with pride and gently pushes the first pastel wooden domino of prop #1 starting the spotless `\"MUSIC CHAIN\"` track of prop #10! Lighting: Clip 045: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–4.4s): \"Three, two, one... push! Go, Music Chain!\" (Fin speaks clearly from t=0.5s to t=4.4s while Ruby, Alex keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Low 65 cm Hero Push Shot: crisp wooden domino click launching a clean rhythmic wave.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 6s, cleanly completing production still 045.jpg (Three, Two, One — Push, Fin!) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Three, two, one... push! Go, Music Chain!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low 65 cm Hero Push Shot: On the family's cheerful countdown, Fin beams with pride and gently pushes the first pastel wooden domino of prop #1 starting the spotless `\"MUSIC CHAIN\"` track of prop #10!"
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "kb_trace": "KB re-read: kb_31.md lines 0333-0339 | kb location: env_08_sunny_craft_sunroom cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_ruby @char_alex @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): TRUE 180-Degree Reciprocal Medium Shot.. Clip 046 (cell 5): smooth stylized 3D camera choreography tailored to stations 1-2-3 play a sweet five-note melody; straight hard cuts only. Shot 1 (0s-8s): TRUE 180-Degree Reciprocal Medium Shot: Smoothly and cleanly, the mini dominos knock the four upright giant foam dominos of prop #2 in perfect rhythm, tapping the rainbow keys of xylophone prop #3 along the `\"MUSIC CHAIN\"` track of prop #10 — *DO-RE-MI-FA-SOL!* — filling the sunroom with a crystal-clear melody! Lighting: Clip 046: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 5. Dialogue & Lip-Sync: Ruby (0.5s–6.2s): \"Listen! First it hits the blocks, then it plays our song!\" (Ruby speaks clearly from t=0.5s to t=6.2s while Alex keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Medium Shot: bright harmonious five-note xylophone melody and joyful claps.. Voice direction (3-Force): Ruby: Warm bright US older-sister voice: cheerful, encouraging, affectionate clarity with crisp A1-A2 enunciation. End Frame: At 8s, cleanly completing production still 046.jpg (Stations 1-2-3 Play a Sweet Five-Note Melody) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Listen! First it hits the blocks, then it plays our song!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "TRUE 180-Degree Reciprocal Medium Shot: Smoothly and cleanly, the mini dominos knock the four upright giant foam dominos of prop #2 in perfect rhythm, tapping the rainbow keys of xylophone prop #3 along the `\"MUSIC CHAIN\"` track of prop #10 — *DO-RE-MI-FA-SOL!* — filling the sunroom with a crystal-clear melody!"
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "kb_trace": "KB re-read: kb_31.md lines 0340-0353 | kb location: env_08_sunny_craft_sunroom cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_fin @char_emma @char_ben @char_ruby @char_alex @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Straight-On Medium Shot toward panoramic garden wall. Shot 2 (5-10s): Master Wide Celebration Shot.. Clip 047-048 (cell 2): smooth stylized 3D camera choreography tailored to stations 4-5: last balls plop in & yellow bell rings; straight hard cuts only. Shot 1 (0s-5s): Straight-On Medium Shot toward panoramic garden wall: The coral Yoga Ball of prop #5 nudges cleanly along its guide, sending the final five colorful 6 cm pit-balls of prop #4 zipping down the low cardboard chute of prop #9 neatly into the sky-blue `\"BALLS\"` bin and tapping the sunny-yellow bow bell of prop #10 — *DING!* Shot 2 (5s-10s): Master Wide Celebration Shot: The entire family cheers and trades warm high-fives beside the spotless `\"MUSIC CHAIN\"` track of prop #10; Emma beams with joy at her birthday-worthy musical surprise! Lighting: Clip 047-048: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 2. Dialogue & Lip-Sync: Fin (0.5s–3.8s): \"Ding! Every ball is in the box!\" | Emma (5.2s–8.5s): \"Best surprise music chain ever! Great teamwork, everyone!\" (Fin speaks clearly from t=0.5s to t=3.8s while Emma, Ben keep lips closed listening warmly. Emma speaks clearly from t=5.2s to t=8.5s while Fin, Ruby, Alex, Ben keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Straight-On Medium Shot toward panoramic garden wall: five crisp plops followed by a bright triumphant bell ding!. Master Wide Celebration Shot: warm applause, joyful family cheers, bright uplifting guitar chord.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. Emma: Gentle warm US mom voice: calm, encouraging, affectionate musical cadence with crystal-clear A1-A2 enunciation. End Frame: At 10s, cleanly completing production still 048.jpg (Family Cheers for the Perfect Music Chain) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Ding! Every ball is in the box! Best surprise music chain ever! Great teamwork, everyone!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium Shot toward panoramic garden wall: The coral Yoga Ball of prop #5 nudges cleanly along its guide, sending the final five colorful 6 cm pit-balls of prop #4 zipping down the low cardboard chute of prop #9 neatly into the sky-blue `\"BALLS\"` bin and tapping the sunny-yellow bow bell of prop #10 — *DING!*"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Celebration Shot: The entire family cheers and trades warm high-fives beside the spotless `\"MUSIC CHAIN\"` track of prop #10; Emma beams with joy at her birthday-worthy musical surprise!"
+      }
+    ]
+  },
+  {
+    "scene_id": "049-050",
+    "kb_trace": "KB re-read: kb_31.md lines 0354-0367 | kb location: env_08_sunny_craft_sunroom cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @050 @char_fin @char_ruby @env_08_sunny_craft_sunroom @props_ep31_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low 65 cm Warm Hero Shot. Shot 2 (5-10s): Straight-On Warm Medium Close-Up.. Clip 049-050 (cell 6): smooth stylized 3D camera choreography tailored to fin holds the yellow bow bell; straight hard cuts only. Shot 1 (0s-5s) (matching @049): Low 65 cm Warm Hero Shot: Fin gently rings the shiny sunny-yellow desk bell with its pastel-pink bow of prop #1 once in his right hand — *DING!* — beside the tidy `\"MUSIC CHAIN\"` banner of prop #10. Shot 2 (5s-10s) (matching @050): Straight-On Warm Medium Close-Up: With the spotless `\"MUSIC CHAIN\"` track of prop #10 and sunlit green garden shining behind him, Fin nods cheerfully as he delivers the gentle episode takeaway. Lighting: Clip 049-050: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 6. Dialogue & Lip-Sync: Fin (0.5s–3.8s): \"Teamwork makes the music even sweeter!\" | Fin (5.1s–8.7s): \"Wait for the team before you push, and tell the truth when things fall down!\" (Fin speaks clearly from t=0.5s to t=3.8s while Ruby keep lips closed listening warmly. Fin speaks clearly from t=5.1s to t=8.7s then closes lips in an expressive smile. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: Low 65 cm Warm Hero Shot: single bright golden bell chime.. Straight-On Warm Medium Close-Up: gentle uplifting acoustic melody.. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 050.jpg (Fin Shares the Episode Lesson) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Teamwork makes the music even sweeter! Wait for the team before you push, and tell the truth when things fall down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Warm Hero Shot: Fin gently rings the shiny sunny-yellow desk bell with its pastel-pink bow of prop #1 once in his right hand — *DING!* — beside the tidy `\"MUSIC CHAIN\"` banner of prop #10."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Warm Medium Close-Up: With the spotless `\"MUSIC CHAIN\"` track of prop #10 and sunlit green garden shining behind him, Fin nods cheerfully as he delivers the gentle episode takeaway."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "kb_trace": "KB re-read: kb_31.md lines 0368-0374 | kb location: env_08_sunny_craft_sunroom cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_fin @char_ruby @char_alex @char_emma @char_ben @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Master Wide Calm Beat.. Clip 051 (cell 1): smooth stylized 3D camera choreography tailored to quiet applause after the finale; straight hard cuts only. Shot 1 (0s-8s): Master Wide Calm Beat: The family claps happily beside the completed `\"MUSIC CHAIN\"` track of prop #10, thinking every single musical sound in the sunroom has finally finished — a playful one-second comic pause! Lighting: Clip 051: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 1. Dialogue & Lip-Sync: Ben (0.6s–5.8s): \"And that is the very last ring of the day!\" (Ben speaks clearly from t=0.6s to t=5.8s while Fin, Ruby, Alex, Emma keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Master Wide Calm Beat: soft fading applause followed by funny expectant silence.. Voice direction (3-Force): Ben: Warm friendly US dad baritone: supportive, amused, steady encouraging cadence with crisp A1-A2 enunciation. End Frame: At 8s, cleanly completing production still 051.jpg (Quiet Applause After the Finale) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "And that is the very last ring of the day!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Master Wide Calm Beat: The family claps happily beside the completed `\"MUSIC CHAIN\"` track of prop #10, thinking every single musical sound in the sunroom has finally finished — a playful one-second comic pause!"
+      }
+    ]
+  },
+  {
+    "scene_id": "052-053",
+    "kb_trace": "KB re-read: kb_31.md lines 0375-0388 | kb location: env_08_sunny_craft_sunroom cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_fin @char_ruby @char_alex @char_emma @char_ben @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): TRUE 180-Degree Reciprocal Shot toward French doors & wall clock. Shot 2 (5-10s): TRUE 180-Degree Reciprocal Ensemble Laugh Shot.. Clip 052-053 (cell 3): smooth stylized 3D camera choreography tailored to button gag: wooden cuckoo bird clock chimes late; straight hard cuts only. Shot 1 (0s-5s): TRUE 180-Degree Reciprocal Shot toward French doors & wall clock: Right on comedic cue, the tiny round door of the carved light-wood cuckoo bird wall clock pops open and the cute little white wooden bird hops out right above Alex's tousled brown hair — *CUCKOO-DING!* — giving one cheerful late bonus chime! Shot 2 (5s-10s): TRUE 180-Degree Reciprocal Ensemble Laugh Shot: Everyone bursts into joyful laughter beneath the smiling little white bird in the wooden clock; Fin claps both small hands excitedly on Ben's shoulders pointing up at the bird clock! Lighting: Clip 052-053: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 3. Dialogue & Lip-Sync: Alex (0.5s–4.2s): \"Whoa! Even the bird clock joined our music chain!\" | Fin (5.4s–8.4s): \"Haha! One more bell! Cuckoo, ding!\" (Alex speaks clearly from t=0.5s to t=4.2s while Fin, Ruby keep lips closed listening warmly. Fin speaks clearly from t=5.4s to t=8.4s while Ruby, Alex, Emma, Ben keep lips closed listening warmly. Clean >=1.4s silent visual tail margin before clip end.) Audio & Voice: TRUE 180-Degree Reciprocal Shot toward French doors & wall clock: comical crisp spring-pop and cute Cuckoo-Ding!. TRUE 180-Degree Reciprocal Ensemble Laugh Shot: infectious warm family laughter and playful final xylophone note.. Voice direction (3-Force): Alex: Lively medium-high US older-brother voice: playful, energetic, supportive cadence with crisp A1-A2 enunciation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 053.jpg (Family Bursts Into Laughter — Dad Lifts Fin) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! Even the bird clock joined our music chain! Haha! One more bell! Cuckoo, ding!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Shot toward French doors & wall clock: Right on comedic cue, the tiny round door of the carved light-wood cuckoo bird wall clock pops open and the cute little white wooden bird hops out right above Alex's tousled brown hair — *CUCKOO-DING!* — giving one cheerful late bonus chime!"
+      },
+      {
+        "duration": "5s",
+        "description": "TRUE 180-Degree Reciprocal Ensemble Laugh Shot: Everyone bursts into joyful laughter beneath the smiling little white bird in the wooden clock; Fin claps both small hands excitedly on Ben's shoulders pointing up at the bird clock!"
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_31.md lines 0389-0394 | kb location: env_08_sunny_craft_sunroom cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_fin @char_ruby @char_alex @char_emma @char_ben @env_08_sunny_craft_sunroom; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Master Wide Warm Finale Shot.. Clip 054 (cell 1): smooth stylized 3D camera choreography tailored to warm family wave goodbye; straight hard cuts only. Shot 1 (0s-8s): Master Wide Warm Finale Shot: All five family members wave warmly with big radiant smiles in the spotless sunlit craft sunroom beside prop #10 (`\"MUSIC CHAIN\"` track), ending the episode on pure warmth and joy. Lighting: Clip 054: crisp ~5500K midday neutral sunroom daylight, soft natural bounce shadows, zero yellow cast across cell 1. Dialogue & Lip-Sync: Family (Ben & Fin) (0.6s–6.0s): \"See you next time! Let's learn English together!\" (Family (Ben & Fin) speaks clearly from t=0.6s to t=6.0s while Ruby, Alex, Emma keep lips closed listening warmly. Clean >=1.5s silent tail margin before clip end.) Audio & Voice: Master Wide Warm Finale Shot: cheerful upbeat acoustic outro chord fading cleanly.. Voice direction (3-Force): Ben & Fin: Warm joyful father-and-toddler unison farewell: upbeat, welcoming, crisp slow A1-A2 pronunciation. End Frame: At 8s, cleanly completing production still 054.jpg (Warm Family Wave Goodbye) with crisp ~5500K daylight and stable framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "See you next time! Let's learn English together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Master Wide Warm Finale Shot: All five family members wave warmly with big radiant smiles in the spotless sunlit craft sunroom beside prop #10 (`\"MUSIC CHAIN\"` track), ending the episode on pure warmth and joy."
+      }
+    ]
+  }
+]

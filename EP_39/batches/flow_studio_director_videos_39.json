@@ -1,0 +1,515 @@
+[
+  {
+    "scene_id": "001-002",
+    "kb_trace": "KB re-read: kb_39.md lines 0012–0025 | kb location: env_23_snowy_town_hill cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @001:start @002 @char_ruby_winter @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Medium Two-Shot at wooden fence post cutting cleanly at t=5.0s to Wide Hilltop Overview toward village archway. Subtle push-in toward the striped scarf on post in Shot 1; steady hilltop pull-back tracking sled in Shot 2 Shot 1 (0s-5s) (matching @001): Close-Medium Two-Shot at fence post, Eye Level, 35mm: Ruby drapes the red-white striped scarf (prop #5) neatly over the snow-topped wooden post with her left hand, grips the red sled rope (prop #9) in her right, and points urgently down toward the village while Fin pats the 35 cm snowball (prop #1). Shot 2 (5s-10s) (matching @002): Wide Hilltop Overview, Eye Level, 28mm: Ruby walks smoothly down the flat snowy side trail pulling her red wooden sled (prop #9) and glances back raising one warning finger while cheeky Fin grins beside the 35 cm snowball, red-bladed shovel (prop #6), and scarf on the post. Lighting: Crisp ~5500K bright winter morning sunlight across snow crest with soft cool-blue snow shadows and zero yellow color shift. Dialogue & Lip-Sync: Ruby (0.4s–4.1s): \"Don't pass the fence! The parade starts in ten minutes!\" | Ruby (5.4s–8.2s): \"Keep it tiny! Watch my striped scarf!\" (Ruby speaks clearly from t=0.4s to t=4.1s in Shot 1 and from t=5.4s to t=8.2s in Shot 2, then holds a closed-lips warning smile; Fin keeps closed lips in a mischievous grin throughout (>=1.8s tail margin).) Audio & Voice: Crisp morning winter breeze, soft knitted wool rustle on cedar wood, distant festive village bells, wooden sled runners gliding over powder snow, Ruby's clear medium-high girl voice (warm, protective, earnest big-sister urgency with crisp A1-A2 pacing). End Frame: At 10s, Ruby pauses safely down the flat side trail holding the sled rope while Fin stays steady on flat snow beside the fence post, striped scarf, 35 cm snowball, and red-bladed shovel. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Don't pass the fence! The parade starts in ten minutes! Keep it tiny! Watch my striped scarf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Close-Medium Two-Shot at fence post, Eye Level, 35mm: Ruby drapes the red-white striped scarf (prop #5) neatly over the snow-topped wooden post with her left hand, grips the red sled rope (prop #9) in her right, and points urgently down toward the village while Fin pats the 35 cm snowball (prop #1)."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Hilltop Overview, Eye Level, 28mm: Ruby walks smoothly down the flat snowy side trail pulling her red wooden sled (prop #9) and glances back raising one warning finger while cheeky Fin grins beside the 35 cm snowball, red-bladed shovel (prop #6), and scarf on the post."
+      }
+    ]
+  },
+  {
+    "scene_id": "003-004",
+    "kb_trace": "KB re-read: kb_39.md lines 0026–0039 | kb location: env_23_snowy_town_hill cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @003:start @004 @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Toddler Eye-Level Shot cutting cleanly at t=5.0s to Diagonal Mid-Crest Tracking Shot. Quick gentle tilt down following the scarf snag in Shot 1; energetic forward tracking along trail edge in Shot 2 Shot 1 (0s-5s) (matching @003): Low 65 cm Toddler Eye-Level Action Shot, 28mm: Fin gives the 35 cm snowball (prop #1) one proud extra pat with his right hand; it glides cleanly under the fence rail, hooks the cream fringe of the red-white striped scarf (prop #5) straight off the post, and zips onto the slope as Fin gasps. Shot 2 (5s-10s) (matching @004): Diagonal Mid-Crest Tracking Shot, 35mm: Fin snatches up his pale-wood D-handle toy shovel with red scoop blade (prop #6) in his right hand and dashes steadily along the flat trail edge chasing the runaway 55 cm snowball wrapped in the striped scarf. Lighting: Crisp ~5500K bright winter morning sunlight sparkling across snow crystals with clean cool-blue shadows. Dialogue & Lip-Sync: Fin (0.4s–4.1s): \"One tiny pat—uh-oh! It took Ruby's scarf!\" | Fin (5.4s–8.3s): \"Hey! Give back Ruby's scarf right now!\" (Fin articulates clearly from t=0.4s to t=4.1s in Shot 1 and from t=5.4s to t=8.3s in Shot 2, then seals closed lips with determined eyebrows (>=1.7s tail margin).) Audio & Voice: Soft snow pat, brisk wool scarf snatch off cedar post, playful downhill snow roll, quick toddler winter-boot crunches on flat trail, Fin's bright high-register toddler voice (playful pride shifting to startled urgency with clear A1-A2 delivery). End Frame: At 10s, Fin strides forward firmly along the flat snowy trail gripping the red-bladed toy shovel while the 55 cm scarf-wrapped snowball rolls cleanly down the open slope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "One tiny pat—uh-oh! It took Ruby's scarf! Hey! Give back Ruby's scarf right now!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Toddler Eye-Level Action Shot, 28mm: Fin gives the 35 cm snowball (prop #1) one proud extra pat with his right hand; it glides cleanly under the fence rail, hooks the cream fringe of the red-white striped scarf (prop #5) straight off the post, and zips onto the slope as Fin gasps."
+      },
+      {
+        "duration": "5s",
+        "description": "Diagonal Mid-Crest Tracking Shot, 35mm: Fin snatches up his pale-wood D-handle toy shovel with red scoop blade (prop #6) in his right hand and dashes steadily along the flat trail edge chasing the runaway 55 cm snowball wrapped in the striped scarf."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "kb_trace": "KB re-read: kb_39.md lines 0040–0046 | kb location: env_23_snowy_town_hill cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @005:start @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Slope Tracking Shot, Eye Level along the open hilltop trail. Smooth parallel lateral glide keeping pace with Fin jogging along the flat snowy edge Shot 1 (0s-6s): Wide Slope Tracking Shot, Eye Level, 35mm: Gripping his red-bladed toy shovel (prop #6) like a confident little rescuer, Fin trots briskly down the cleared flat trail edge beside the open lane where the 65 cm snowball wrapped in the striped scarf (prop #5) rolls cleanly ahead. Lighting: Crisp ~5500K bright winter sunlight casting soft cool-blue snow shadows along the rolling furrow. Dialogue & Lip-Sync: Fin (0.5s–4.1s): \"Easy! My red shovel can stop one snowball!\" (Fin speaks clearly from t=0.5s to t=4.1s while jogging, then holds closed lips in a confident grin (>=1.9s tail margin).) Audio & Voice: Rhythmic toddler winter-boot footsteps on packed snow, steady muffled snow-rolling rumble, fluttering wool scarf, Fin's bright high-register toddler voice (bouncy overconfidence, cheerful determination, crisp A1-A2 pacing). End Frame: At 6s, Fin aims his red-bladed toy shovel forward from the flat trail edge while the 65 cm scarf-wrapped snowball continues rolling steadily down the empty slope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Easy! My red shovel can stop one snowball!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Slope Tracking Shot, Eye Level, 35mm: Gripping his red-bladed toy shovel (prop #6) like a confident little rescuer, Fin trots briskly down the cleared flat trail edge beside the open lane where the 65 cm snowball wrapped in the striped scarf (prop #5) rolls cleanly ahead."
+      }
+    ]
+  },
+  {
+    "scene_id": "006-007",
+    "kb_trace": "KB re-read: kb_39.md lines 0047–0060 | kb location: env_23_snowy_town_hill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @006:start @007 @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Diagonal Mid-Slope Medium Shot cutting cleanly at t=5.0s to Low 65 cm Toddler Eye-Level Scale Shot. Steady hold catching the snow powder puff in Shot 1; gentle upward tilt emphasizing 95 cm vs 85 cm height in Shot 2 Shot 1 (0s-5s) (matching @006): Diagonal Mid-Slope Medium Shot, Eye Level, 35mm: Fin extends his red-bladed toy shovel (prop #6) in both hands to poke the 80 cm scarf-wrapped snowball stopped; it glides right past the red blade and puffs fluffy white snow powder straight onto Fin's green-cream pom-pom beanie. Shot 2 (5s-10s) (matching @007): Low 65 cm Toddler Eye-Level Scale Shot, 28mm: Fin switches the shovel to his left hand, brushes the white snow powder cleanly off his beanie pom-pom with his right hand, and gazes up in wide-eyed awe as the rolling sphere packs into the 95 cm medium snowball (prop #2) taller than him. Lighting: Crisp ~5500K bright winter morning sunlight catching sparkling airborne snow powder crystals cleanly without yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Hey! Snow on my beanie! Too fast!\" | Fin (5.5s–8.1s): \"Whoa! It is getting bigger!\" (Fin speaks clearly from t=0.5s to t=4.0s in Shot 1 and from t=5.5s to t=8.1s in Shot 2, then holds closed lips in open-eyed amazement (>=1.9s tail margin).) Audio & Voice: Comedic soft snow powder poof, plastic shovel swish, knitted wool brush-off, deep plush snow-packing roll, Fin's bright high-register toddler voice (playful surprise shifting to wide-eyed wonder with clear A1-A2 pacing). End Frame: At 10s, Fin's beanie pom-pom is brushed clean again while Fin stands steady on the flat trail staring upward beside the 95 cm scarf-wrapped snowball. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hey! Snow on my beanie! Too fast! Whoa! It is getting bigger!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Diagonal Mid-Slope Medium Shot, Eye Level, 35mm: Fin extends his red-bladed toy shovel (prop #6) in both hands to poke the 80 cm scarf-wrapped snowball stopped; it glides right past the red blade and puffs fluffy white snow powder straight onto Fin's green-cream pom-pom beanie."
+      },
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Toddler Eye-Level Scale Shot, 28mm: Fin switches the shovel to his left hand, brushes the white snow powder cleanly off his beanie pom-pom with his right hand, and gazes up in wide-eyed awe as the rolling sphere packs into the 95 cm medium snowball (prop #2) taller than him."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "kb_trace": "KB re-read: kb_39.md lines 0061–0067 | kb location: env_23_snowy_town_hill cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @008:start @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal 180-Degree Mid-Hill Wide Shot looking uphill behind the corridor. Smooth backward tracking glide keeping both Fin and the 95 cm snowball framed between pines Shot 1 (0s-6s): Reciprocal 180-Degree Mid-Hill Wide Shot, 35mm: Fin waves his red-bladed toy shovel (prop #6) urgently in his right hand along the safe flat edge while the 95 cm medium snowball (prop #2) wearing the striped scarf (prop #5) gathers smooth momentum between pines. Lighting: Crisp ~5500K bright winter sunlight across the 180-degree reverse slope with clean cool-blue shadows. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Wait! Stop rolling toward the village!\" (Fin speaks clearly from t=0.5s to t=3.9s while trotting, then keeps closed lips with urgent determined eyes (>=2.1s tail margin).) Audio & Voice: Brisk snow-boot steps on trail edge, deep rhythmic snow-packing roll, crisp winter pine breeze, Fin's bright high-register toddler voice (earnest playful alarm, clear slow A1-A2 articulation). End Frame: At 6s, the 95 cm scarf-wrapped snowball glides swiftly down the pine corridor ahead while Fin trots closely along the flat side edge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Wait! Stop rolling toward the village!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal 180-Degree Mid-Hill Wide Shot, 35mm: Fin waves his red-bladed toy shovel (prop #6) urgently in his right hand along the safe flat edge while the 95 cm medium snowball (prop #2) wearing the striped scarf (prop #5) gathers smooth momentum between pines."
+      }
+    ]
+  },
+  {
+    "scene_id": "009-010",
+    "kb_trace": "KB re-read: kb_39.md lines 0068–0081 | kb location: env_23_snowy_town_hill cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @009:start @010 @char_alex_winter @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Reciprocal Two-Shot at pine bend cutting cleanly at t=5.0s to Medium Two-Shot tracking downslope. Steady hold catching Alex's double-take in Shot 1; gentle lateral pan following Alex pointing downhill in Shot 2 Shot 1 (0s-5s) (matching @009): Medium-Wide Reciprocal Two-Shot, Eye Level, 35mm: Alex blinks in comic disbelief as the 105 cm snowball wrapped in the red-white striped scarf (prop #5) glides cleanly past him, turning sharply toward Fin who jogs up holding the red-bladed toy shovel (prop #6) in his left hand. Shot 2 (5s-10s) (matching @010): Medium Two-Shot, Eye Level, 35mm: Alex leans forward pointing energetically down the gentle snowy slope as the rolling sphere packs fresh white powder up to 115 cm while Fin nods urgently beside his older brother. Lighting: Crisp ~5500K bright winter sunlight keeping Alex's blue parka and snowy hillside crisp with zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–4.0s): \"Fin! Why is Ruby's scarf rolling downhill?\" | Alex (5.4s–8.3s): \"Whoa! It is getting bigger and heavier!\" (Alex speaks clearly from t=0.4s to t=4.0s in Shot 1 and from t=5.4s to t=8.3s in Shot 2, then holds closed lips with determined brotherly eyebrows; Fin keeps closed lips nodding throughout (>=1.7s tail margin).) Audio & Voice: Muffled low snow-rolling thrum, crisp pine needle rustle, boots crunching to a stop, Alex's lively medium-high boy voice (playful comic bewilderment turning into energetic problem-solving focus with crisp A1-A2 pacing). End Frame: At 10s, Alex points firmly down the gentle slope toward the 115 cm scarf-wrapped snowball while Fin stands ready beside him gripping the red-bladed shovel. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Fin! Why is Ruby's scarf rolling downhill? Whoa! It is getting bigger and heavier!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Reciprocal Two-Shot, Eye Level, 35mm: Alex blinks in comic disbelief as the 105 cm snowball wrapped in the red-white striped scarf (prop #5) glides cleanly past him, turning sharply toward Fin who jogs up holding the red-bladed toy shovel (prop #6) in his left hand."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot, Eye Level, 35mm: Alex leans forward pointing energetically down the gentle snowy slope as the rolling sphere packs fresh white powder up to 115 cm while Fin nods urgently beside his older brother."
+      }
+    ]
+  },
+  {
+    "scene_id": "011-012",
+    "kb_trace": "KB re-read: kb_39.md lines 0082–0095 | kb location: env_23_snowy_town_hill cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @011:start @012 @char_fin_winter @char_alex_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Diagonal Trail-Edge Two-Shot cutting cleanly at t=5.0s to Wide Trail-Edge Action Shot of snow bump build. Quick push-in on brothers' huddle in Shot 1; steady wide framing showing full slope bump construction in Shot 2 Shot 1 (0s-5s) (matching @011): Diagonal Trail-Edge Two-Shot, Eye Level, 35mm: Fin taps his red-bladed shovel (prop #6) urgently pointing down toward the village archway as the 120 cm snowball approaches upslope; Alex grins confidently, rolls his shoulders, and steps onto the soft snow lane. Shot 2 (5s-10s) (matching @012): Wide Trail-Edge Action Shot, 28mm: Alex quickly scoops and packs a neat cushiony white snow bump ridge across the gentle slope using both hands and snow boots while Fin pats the edge smoothly with his red-bladed shovel held in both hands. Lighting: Crisp ~5500K bright winter sunlight highlighting freshly packed white snow ridges with clean cool shadows. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Help! Stop it before the parade!\" | Alex (5.4s–8.3s): \"A soft snow bump will stop it cold!\" (Fin speaks clearly from t=0.5s to t=3.9s in Shot 1 while Alex listens with closed lips; Alex speaks from t=5.4s to t=8.3s in Shot 2 while Fin smiles with closed lips (>=1.7s tail margin).) Audio & Voice: Quick shovel tap on packed snow, energetic boot steps onto soft slope, brisk rhythmic snow-packing thumps, Fin's bright urgent toddler voice followed by Alex's confident playful boy voice (clear A1-A2 delivery). End Frame: At 10s, a neat cushiony snow bump spans the slope ahead of the brothers as both stand proudly ready along the flat trail edge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Help! Stop it before the parade! A soft snow bump will stop it cold!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Diagonal Trail-Edge Two-Shot, Eye Level, 35mm: Fin taps his red-bladed shovel (prop #6) urgently pointing down toward the village archway as the 120 cm snowball approaches upslope; Alex grins confidently, rolls his shoulders, and steps onto the soft snow lane."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Trail-Edge Action Shot, 28mm: Alex quickly scoops and packs a neat cushiony white snow bump ridge across the gentle slope using both hands and snow boots while Fin pats the edge smoothly with his red-bladed shovel held in both hands."
+      }
+    ]
+  },
+  {
+    "scene_id": "013-014",
+    "kb_trace": "KB re-read: kb_39.md lines 0096–0109 | kb location: env_23_snowy_town_hill cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @013:start @014 @char_alex_winter @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Suspense Angle cutting cleanly at t=5.0s to Reciprocal 180-Degree Mid-Hill Reveal Shot. Tight locked suspense framing in Shot 1; playful upward tilt tracking the buoyant hop in Shot 2 Shot 1 (0s-5s) (matching @013): Low 65 cm Suspense Angle, 28mm: Braced safely on the flat side trail while Fin grips his red shovel (prop #6) in his left hand, Alex and Fin watch the 125 cm snowball wrapped in the striped scarf (prop #5) glide directly into their cushiony white snow bump. Shot 2 (5s-10s) (matching @014): Reciprocal 180-Degree Mid-Hill Reveal Shot, 35mm: With a playful spring, the bump launches the 135 cm snowball into a soft buoyant marshmallow hop over the ridge—snagging two snow-dusted evergreen pine branches as arms and a loop of green pine garland as Alex and Fin gape in hilarious awe. Lighting: Crisp ~5500K bright winter sunlight glittering through airborne powder snowflakes during the playful hop. Dialogue & Lip-Sync: Alex (0.5s–3.9s): \"Here it comes! Ready, set, stop!\" | Fin (5.4s–8.3s): \"Boing! Now it has two pine arms!\" (Alex speaks clearly from t=0.5s to t=3.9s in Shot 1 while Fin holds closed lips; Fin speaks from t=5.4s to t=8.3s in Shot 2 while Alex drops his jaw silently then closes lips (>=1.7s tail margin).) Audio & Voice: Rising cushioned snow rumble, playful cartoon spring boing sound, soft evergreen pine rustle, sparkling snow spray, Alex's eager countdown cadence followed by Fin's delighted surprised toddler gasp (clear A1-A2 delivery). End Frame: At 10s, the 135 cm snowball wearing the striped scarf, two pine branch arms, and green garland lands softly downslope while Alex and Fin stare in comical amazement. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Here it comes! Ready, set, stop! Boing! Now it has two pine arms!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Suspense Angle, 28mm: Braced safely on the flat side trail while Fin grips his red shovel (prop #6) in his left hand, Alex and Fin watch the 125 cm snowball wrapped in the striped scarf (prop #5) glide directly into their cushiony white snow bump."
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal 180-Degree Mid-Hill Reveal Shot, 35mm: With a playful spring, the bump launches the 135 cm snowball into a soft buoyant marshmallow hop over the ridge—snagging two snow-dusted evergreen pine branches as arms and a loop of green pine garland as Alex and Fin gape in hilarious awe."
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "kb_trace": "KB re-read: kb_39.md lines 0110–0123 | kb location: env_23_snowy_town_hill cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @015:start @016 @char_emma_winter @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Walkway Framing cutting cleanly at t=5.0s to Medium Archway Two-Shot. Smooth gentle lateral glide alongside Emma's stroll in Shot 1; steady deep focus framing archway behind Emma in Shot 2 Shot 1 (0s-5s) (matching @015): Medium-Wide Walkway Framing, Eye Level, 35mm: Emma strolls happily along the flat stone path cradling the red-cream thermos and two marshmallow cocoa mugs (prop #10) in both hands, unaware as Fin peeks wide-eyed behind the bank where the 145 cm snowball rolls quietly. Shot 2 (5s-10s) (matching @016): Medium Archway Two-Shot, Eye Level, 35mm: Fin skids cleanly flat onto the stone path hiding his red shovel (prop #6) behind his back and waving both hands brightly to catch Emma's gaze while the 145 cm snowball (with striped scarf, pine arms, and garland) glides silently through the archway well behind her. Lighting: Crisp ~5500K bright winter sunlight casting soft neutral catchlights on Emma's glasses and festive archway wreaths. Dialogue & Lip-Sync: Emma (0.5s–3.9s): \"What a calm, sunny winter morning!\" | Fin (5.4s–8.3s): \"Hi, Mommy! Nothing giant behind you!\" (Emma speaks calmly from t=0.5s to t=3.9s in Shot 1 while Fin peeks with closed lips; Fin speaks brightly from t=5.4s to t=8.3s in Shot 2 while Emma turns smiling with closed lips (>=1.7s tail margin).) Audio & Voice: Soft unhurried footsteps on stone walkway, gentle hushed tiptoe snow glide behind bank, cheerful porcelain mug clink, Emma's warm medium-register mom voice (peaceful affectionate serenity) followed by Fin's bright innocent toddler tone. End Frame: At 10s, Emma faces Fin happily holding her cocoa thermos set securely while the 145 cm snowball slips smoothly out of view down the archway steps behind her. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "What a calm, sunny winter morning! Hi, Mommy! Nothing giant behind you!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Walkway Framing, Eye Level, 35mm: Emma strolls happily along the flat stone path cradling the red-cream thermos and two marshmallow cocoa mugs (prop #10) in both hands, unaware as Fin peeks wide-eyed behind the bank where the 145 cm snowball rolls quietly."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Archway Two-Shot, Eye Level, 35mm: Fin skids cleanly flat onto the stone path hiding his red shovel (prop #6) behind his back and waving both hands brightly to catch Emma's gaze while the 145 cm snowball (with striped scarf, pine arms, and garland) glides silently through the archway well behind her."
+      }
+    ]
+  },
+  {
+    "scene_id": "017-018",
+    "kb_trace": "KB re-read: kb_39.md lines 0124–0137 | kb location: env_23_snowy_town_hill cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @017:start @018 @char_emma_winter @char_fin_winter @env_23_snowy_town_hill @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Warm Medium Two-Shot along walkway cutting cleanly at t=5.0s to Medium Archway Transition Shot looking downhill. Gentle loving push-in on mother and son in Shot 1; steady deep composition through stone archway steps in Shot 2 Shot 1 (0s-5s) (matching @017): Warm Medium Two-Shot, Eye Level, 50mm: Emma glances briefly past empty sunlit pine trees behind her, then smiles affectionately down at Fin while cradling the cocoa thermos set (prop #10); Fin rocks happily on flat tan boots with the red shovel (prop #6) hidden behind his back. Shot 2 (5s-10s) (matching @018): Medium Archway Transition Shot, 35mm: Fin steps brightly toward the stone archway steps gripping his red-bladed shovel in his left hand and flashes a cheeky right-hand thumbs-up past chuckling Emma as the 145 cm snowball enters the distant village street below. Lighting: Crisp ~5500K bright winter sunlight warming rosy winter cheeks with clean archway shadows. Dialogue & Lip-Sync: Emma (0.5s–4.0s): \"Having fun with your tiny snowball, Fin?\" | Fin (5.4s–8.2s): \"Yes, Mommy! Very, very big fun!\" (Emma speaks warmly from t=0.5s to t=4.0s in Shot 1 while Fin beams with closed lips; Fin speaks brightly from t=5.4s to t=8.2s in Shot 2 while Emma chuckles gently with closed lips (>=1.8s tail margin).) Audio & Voice: Soft winter breeze through pines, affectionate motherly chuckle, quick toddler boot steps on flat archway stones, Emma's warm affectionate mom voice followed by Fin's cheeky bright toddler cadence (clear A1-A2 delivery). End Frame: At 10s, Fin heads cleanly onto the top flat archway stone step grinning back at Emma while the 145 cm snowball rolls down into the village street below. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Having fun with your tiny snowball, Fin? Yes, Mommy! Very, very big fun!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Warm Medium Two-Shot, Eye Level, 50mm: Emma glances briefly past empty sunlit pine trees behind her, then smiles affectionately down at Fin while cradling the cocoa thermos set (prop #10); Fin rocks happily on flat tan boots with the red shovel (prop #6) hidden behind his back."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Archway Transition Shot, 35mm: Fin steps brightly toward the stone archway steps gripping his red-bladed shovel in his left hand and flashes a cheeky right-hand thumbs-up past chuckling Emma as the 145 cm snowball enters the distant village street below."
+      }
+    ]
+  },
+  {
+    "scene_id": "019-020",
+    "kb_trace": "KB re-read: kb_39.md lines 0138–0151 | kb location: env_24_snowy_main_street cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @019:start @020 @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Street Reveal cutting cleanly at t=5.0s to Close-Medium Lamppost Planter Shot. Sweeping axial hold down open Main Street in Shot 1; snappy lateral tracking beside lamppost wreath in Shot 2 Shot 1 (0s-5s) (matching @019): Wide Master Street Reveal, Eye Level, 28mm: Fin trots safely onto the sunlit Bakery sidewalk gripping his red-bladed toy shovel (prop #6) in his left hand, gasping as the 155 cm snowball (with striped scarf prop #5, two pine arms, and green garland) rolls cleanly down empty Main Street. Shot 2 (5s-10s) (matching @020): Close-Medium Lamppost Planter Shot, Eye Level, 35mm: Brushing gently past a festive wrought-iron lamppost planter box, the 165 cm snowball loops an extra gleaming strand of green pine garland matching prop #7 neatly around its snowy shoulders while wide-eyed Fin watches from the sidewalk. Lighting: Crisp ~5500K bright winter sunlight illuminating painted Bakery and Toy Shop storefronts with bright red-and-green festive contrast. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Uh-oh! It rolled onto Main Street!\" | Fin (5.4s–8.3s): \"Ooh! It grabbed the shiny green garland!\" (Fin speaks with startled urgency from t=0.5s to t=3.9s in Shot 1, then delighted awe from t=5.4s to t=8.3s in Shot 2 before closing his lips in fascination (>=1.7s tail margin).) Audio & Voice: Crisp snow-dusted cobblestone roll, soft evergreen garland brush and festive foliage swish, quiet pre-parade town square ambience, Fin's bright high-register toddler voice (alarm shifting into amazed wonder with clear A1-A2 delivery). End Frame: At 10s, the 165 cm snowball wears an extra lush garland wrap on its shoulders as it glides down Main Street past delighted Fin on the Bakery sidewalk. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Uh-oh! It rolled onto Main Street! Ooh! It grabbed the shiny green garland!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Master Street Reveal, Eye Level, 28mm: Fin trots safely onto the sunlit Bakery sidewalk gripping his red-bladed toy shovel (prop #6) in his left hand, gasping as the 155 cm snowball (with striped scarf prop #5, two pine arms, and green garland) rolls cleanly down empty Main Street."
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Medium Lamppost Planter Shot, Eye Level, 35mm: Brushing gently past a festive wrought-iron lamppost planter box, the 165 cm snowball loops an extra gleaming strand of green pine garland matching prop #7 neatly around its snowy shoulders while wide-eyed Fin watches from the sidewalk."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "kb_trace": "KB re-read: kb_39.md lines 0152–0158 | kb location: env_24_snowy_main_street cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @021:start @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Toddler Eye-Level Scale Shot looking across cobblestones into town square. Slow upward tilt emphasizing the towering 175 cm snowball rising over twice Fin's 85 cm height Shot 1 (0s-6s): Low 65 cm Toddler Eye-Level Scale Shot, 24mm: From toddler eye height, Fin looks way up holding his red-bladed toy shovel (prop #6) in his left hand as the snowball swells to 175 cm—more than twice his 85 cm height—rolling smoothly with the striped scarf (prop #5), pine arms, and full green garland. Lighting: Crisp ~5500K bright winter sunlight gleaming across the towering white snow curve against clear blue sky. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"It is getting taller! So, so tall!\" (Fin articulates clearly from t=0.5s to t=4.0s gazing skyward, then holds closed lips in wide-eyed awe (>=2.0s tail margin).) Audio & Voice: Deep cozy snow-packing rumble along cobblestones, gentle pine garland sway, crisp winter breeze, Fin's bright high-register toddler voice (escalating wide-eyed amazement, clear slow A1-A2 emphasis on taller). End Frame: At 6s, the 175 cm scarf-and-garland snowball looms high above flat-footed Fin as it rolls into the center of Main Street. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It is getting taller! So, so tall!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low 65 cm Toddler Eye-Level Scale Shot, 24mm: From toddler eye height, Fin looks way up holding his red-bladed toy shovel (prop #6) in his left hand as the snowball swells to 175 cm—more than twice his 85 cm height—rolling smoothly with the striped scarf (prop #5), pine arms, and full green garland."
+      }
+    ]
+  },
+  {
+    "scene_id": "022-023",
+    "kb_trace": "KB re-read: kb_39.md lines 0159–0172 | kb location: env_24_snowy_main_street cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @022:start @023 @char_ruby_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Bakery Storefront Two-Shot cutting cleanly at t=5.0s to Diagonal 45-Degree Street Two-Shot. Quick reaction push toward Ruby's stunned face in Shot 1; smooth lateral glide tracking deceleration in Shot 2 Shot 1 (0s-5s) (matching @022): Medium-Wide Bakery Storefront Two-Shot, Eye Level, 35mm: Standing on the Bakery sidewalk beside her parked red wooden sled (prop #9), Ruby drops her jaw pointing at her red-white striped scarf (prop #5) gliding past on a colossal 185 cm snowball as Fin jogs up holding his red shovel (prop #6). Shot 2 (5s-10s) (matching @023): Diagonal 45-Degree Street Two-Shot, Eye Level, 35mm: Ruby presses both hands to her cheeks in comic shock while Fin lifts both shoulders in an adorable guilty shrug as the 188 cm giant snowball slows steadily across the cobblestones between Bakery and Toy Shop. Lighting: Crisp ~5500K bright winter sunlight balancing warm bakery window light with cool cobblestone shadows. Dialogue & Lip-Sync: Ruby (0.5s–3.9s): \"Wait! Is that my striped scarf?!\" | Fin (5.4s–8.3s): \"Your scarf went for a giant ride!\" (Ruby speaks clearly from t=0.5s to t=3.9s in Shot 1 while Fin holds closed lips; Fin speaks from t=5.4s to t=8.3s in Shot 2 while Ruby keeps closed lips in stunned disbelief (>=1.7s tail margin).) Audio & Voice: Comedic sharp big-sister gasp, decelerating heavy muffled cobblestone snow roll, soft shovel clack, Ruby's clear medium-high girl voice (startled disbelief) followed by Fin's sheepish cheerful toddler apology. End Frame: At 10s, Fin holds an innocent shrug on the cobblestones while stunned Ruby watches the 188 cm snowball coasting slowly into the town square center. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Wait! Is that my striped scarf?! Your scarf went for a giant ride!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Bakery Storefront Two-Shot, Eye Level, 35mm: Standing on the Bakery sidewalk beside her parked red wooden sled (prop #9), Ruby drops her jaw pointing at her red-white striped scarf (prop #5) gliding past on a colossal 185 cm snowball as Fin jogs up holding his red shovel (prop #6)."
+      },
+      {
+        "duration": "5s",
+        "description": "Diagonal 45-Degree Street Two-Shot, Eye Level, 35mm: Ruby presses both hands to her cheeks in comic shock while Fin lifts both shoulders in an adorable guilty shrug as the 188 cm giant snowball slows steadily across the cobblestones between Bakery and Toy Shop."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "kb_trace": "KB re-read: kb_39.md lines 0173–0181 | kb location: env_24_snowy_main_street cell 1",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @024:start @char_fin_winter @char_ruby_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Town Square Shot centering the blocked cobblestone plaza. Steady grand wide framing with tiny gentle settling hold as snowflakes drift softly down Shot 1 (0s-8s): Wide Master Town Square Shot, Eye Level, 24mm: With a soft comedic poof of sparkling white snowflakes, the colossal 190 cm snowball wearing the striped scarf (prop #5), pine arms, and green garland settles peacefully to a complete stop blocking Main Street while Fin rests his shovel (prop #6) and Ruby throws up both hands. Lighting: Crisp ~5500K bright winter sunlight glittering through the soft snowflake settling puff across the plaza. Dialogue & Lip-Sync: Ruby (0.6s–4.6s): \"Whoa! A giant snowball blocks Main Street!\" (Ruby speaks clearly from t=0.6s to t=4.6s raising both hands in amazement, then closes lips; Fin keeps closed lips staring at the mound (>=3.4s tail margin).) Audio & Voice: Plush comedic snow *poof-thump* settling sound, delicate drifting snowflake chime, quiet town square hush, Ruby's clear medium-high girl voice (dramatic comic awe, clear A1-A2 pacing emphasizing giant). End Frame: At 8s, the motionless 190 cm giant snow mound stands centered blocking Main Street while Ruby and Fin gaze from opposite sidewalks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Whoa! A giant snowball blocks Main Street!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Wide Master Town Square Shot, Eye Level, 24mm: With a soft comedic poof of sparkling white snowflakes, the colossal 190 cm snowball wearing the striped scarf (prop #5), pine arms, and green garland settles peacefully to a complete stop blocking Main Street while Fin rests his shovel (prop #6) and Ruby throws up both hands."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "kb_trace": "KB re-read: kb_39.md lines 0184–0190 | kb location: env_24_snowy_main_street cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @025:start @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Dramatic Low 65 cm Toddler Eye-Level Scale Shot beside the motionless 190 cm snow giant. Slow vertical tilt upward from Fin's tan boots past his beanie to the 190 cm snow crest against blue sky Shot 1 (0s-6s): Dramatic Low 65 cm Scale Shot, 24mm: Fin steps cautiously up beside the motionless 190 cm snow mound gripping his red-bladed shovel (prop #6) in his left hand and tilts his head all the way up—the scarf-and-garland giant towers over twice his 85 cm height. Lighting: Crisp ~5500K bright winter sunlight creating a clean bright silhouette edge along the 190 cm snow crown. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Whoa! It is really, really giant!\" (Fin speaks with hushed toddler awe from t=0.5s to t=3.9s, then keeps closed lips blinking up at the snow peak (>=2.1s tail margin).) Audio & Voice: Soft boot step on dusted cobblestone, quiet open square breeze, playful comedic scale silence, Fin's bright high-register toddler voice (breathless wonder, slow clear repetition of really, really giant). End Frame: At 6s, tiny 85 cm Fin remains planted flat beside the motionless 190 cm snow mound towering overhead under bright blue sky. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Whoa! It is really, really giant!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Dramatic Low 65 cm Scale Shot, 24mm: Fin steps cautiously up beside the motionless 190 cm snow mound gripping his red-bladed shovel (prop #6) in his left hand and tilts his head all the way up—the scarf-and-garland giant towers over twice his 85 cm height."
+      }
+    ]
+  },
+  {
+    "scene_id": "026-027",
+    "kb_trace": "KB re-read: kb_39.md lines 0191–0204 | kb location: env_24_snowy_main_street cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @026:start @027 @char_ben_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Diagonal 45-Degree Two-Shot toward Toy Shop cutting cleanly at t=5.0s to Reciprocal 180-Degree Reverse Street Two-Shot. Gentle push-in as Ben checks his watch in Shot 1; steady reverse two-shot contrasting tiny shovel vs mound in Shot 2 Shot 1 (0s-5s) (matching @026): Diagonal 45-Degree Two-Shot, Eye Level, 35mm: Ben steps out from the Toy Shop doorway, pushes up his round black glasses with his right hand, and checks his wristwatch on his left wrist with a playful gasp—noting the 190 cm mound towers even higher than Dad beside Fin. Shot 2 (5s-10s) (matching @027): Reciprocal 180-Degree Reverse Street Two-Shot, 35mm: Fin holds his tiny red-bladed toy shovel (prop #6) in both hands and taps its red scoop softly against the massive 190 cm snow base, making a tiny comical dent while giving calm Ben an honest sheepish look. Lighting: Crisp ~5500K bright winter sunlight casting clear crisp catchlights on Ben's glasses across the 180-degree reverse axis. Dialogue & Lip-Sync: Ben (0.5s–4.2s): \"Whoa! Parade lights turn on in five minutes!\" | Fin (5.4s–8.4s): \"Sorry, Daddy! My tiny shovel is too small!\" (Ben speaks clearly from t=0.5s to t=4.2s in Shot 1 while Fin listens with closed lips; Fin speaks honestly from t=5.4s to t=8.4s in Shot 2 while Ben listens warmly with closed lips (>=1.6s tail margin).) Audio & Voice: Crisp door chime from Toy Shop, wristwatch tap, tiny comedic plastic *plink* on packed snow, Ben's warm resonant dad baritone (good-humored urgency) followed by Fin's earnest gentle toddler apology (clear A1-A2 delivery). End Frame: At 10s, Fin holds his tiny red shovel sheepishly beside the untouched 190 cm mound base while Ben smiles warmly down at him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! Parade lights turn on in five minutes! Sorry, Daddy! My tiny shovel is too small!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Diagonal 45-Degree Two-Shot, Eye Level, 35mm: Ben steps out from the Toy Shop doorway, pushes up his round black glasses with his right hand, and checks his wristwatch on his left wrist with a playful gasp—noting the 190 cm mound towers even higher than Dad beside Fin."
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal 180-Degree Reverse Street Two-Shot, 35mm: Fin holds his tiny red-bladed toy shovel (prop #6) in both hands and taps its red scoop softly against the massive 190 cm snow base, making a tiny comical dent while giving calm Ben an honest sheepish look."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "kb_trace": "KB re-read: kb_39.md lines 0205–0211 | kb location: env_24_snowy_main_street cell 5",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @028:start @char_ben_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Eye-Level Diagonal Medium Two-Shot toward pastel-mint Bakery. Gentle warm push-in onto Ben crouched down at Fin's 85 cm eye level Shot 1 (0s-8s): Eye-Level Diagonal Medium Two-Shot, 50mm: Instead of scolding, Ben crouches kindly down to Fin's eye level with a mischievous twinkle behind his glasses, taps his temple playfully with his right index finger, and gestures warmly toward the scarf-and-garland 190 cm mound behind them. Lighting: Crisp ~5500K bright winter sunlight highlighting Ben's encouraging smile and Fin's sparking curious eyes. Dialogue & Lip-Sync: Ben (0.6s–5.4s): \"We can't shovel it away! How do we make it shine?\" (Ben speaks clearly and warmly from t=0.6s to t=5.4s while crouched beside Fin; Fin keeps closed lips as his eyebrows perk up in curiosity (>=2.6s tail margin).) Audio & Voice: Soft quilted jacket rustle as Ben crouches, gentle playful finger tap at temple, warm town square breeze, Ben's warm resonant dad baritone (patient, playful encouragement, inviting creative curiosity with clear A1-A2 pacing). End Frame: At 8s, Ben holds an encouraging playful grin crouched beside Fin, whose bright eyes shift eagerly toward the giant snow mound behind them. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "We can't shovel it away! How do we make it shine?",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Eye-Level Diagonal Medium Two-Shot, 50mm: Instead of scolding, Ben crouches kindly down to Fin's eye level with a mischievous twinkle behind his glasses, taps his temple playfully with his right index finger, and gestures warmly toward the scarf-and-garland 190 cm mound behind them."
+      }
+    ]
+  },
+  {
+    "scene_id": "029-030",
+    "kb_trace": "KB re-read: kb_39.md lines 0212–0225 | kb location: env_24_snowy_main_street cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @029:start @030 @char_fin_winter @char_ben_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot toward Toy Shop cutting cleanly at t=5.0s to Wide Festive Square Shot down Main Street. Upbeat bounce hold on Fin's lightbulb moment in Shot 1; sweeping festive pull-back linking mound to wreaths in Shot 2 Shot 1 (0s-5s) (matching @029): Medium Two-Shot, Eye Level, 35mm: Setting his red-bladed shovel (prop #6) cleanly on the cobblestones beside his boots, Fin bounces excitedly pointing both hands at the giant striped scarf (prop #5), pine arms, and green garland already on the 190 cm mound as Ben beams. Shot 2 (5s-10s) (matching @030): Wide Festive Square Shot, Eye Level, 28mm: Ben stands tall, snaps the fingers of his right hand with a delighted laugh, and sweeps his left hand toward the holiday lamppost wreaths while joyful Fin claps both small hands beside the mound. Lighting: Crisp ~5500K bright winter sunlight brightening both faces as excitement spreads across the holiday plaza. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Daddy! Let's turn it into a snowman!\" | Ben (5.4s–8.4s): \"Let's turn it into a Snowman Christmas Tree!\" (Fin speaks excitedly from t=0.4s to t=4.0s in Shot 1 while Ben smiles with closed lips; Ben speaks enthusiastically from t=5.4s to t=8.4s in Shot 2 while Fin claps with closed lips (>=1.6s tail margin).) Audio & Voice: Soft plastic shovel placed on cobblestone, cheerful lightbulb chime, crisp finger snap, bright toddler hand-claps, Fin's thrilled discovery voice followed by Ben's warm resonant dad baritone (delighted creative spark). End Frame: At 10s, Ben gestures warmly toward the festive Main Street wreaths while clapping Fin beams beside the stowed red shovel and 190 cm mound. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Daddy! Let's turn it into a snowman! Let's turn it into a Snowman Christmas Tree!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot, Eye Level, 35mm: Setting his red-bladed shovel (prop #6) cleanly on the cobblestones beside his boots, Fin bounces excitedly pointing both hands at the giant striped scarf (prop #5), pine arms, and green garland already on the 190 cm mound as Ben beams."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Festive Square Shot, Eye Level, 28mm: Ben stands tall, snaps the fingers of his right hand with a delighted laugh, and sweeps his left hand toward the holiday lamppost wreaths while joyful Fin claps both small hands beside the mound."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "kb_trace": "KB re-read: kb_39.md lines 0226–0232 | kb location: env_24_snowy_main_street cell 4",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @031:start @char_fin_winter @char_ben_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Action Two-Shot toward Toy Shop showing full 190 cm sculpting teamwork. Smooth slight upward tilt as Ben crowns the green velvet top hat onto the third snow tier Shot 1 (0s-6s): Medium-Wide Action Two-Shot, Eye Level, 35mm: Fin pats the lower snow tier cleanly with his red-bladed shovel (prop #6) in both hands while tall Ben shapes three neat white snowman tiers and pops a festive green velvet top hat with a red ribbon band onto the 190 cm snowman's head. Lighting: Crisp ~5500K bright winter sunlight highlighting clean sculpted snow curves and velvety green hat fabric. Dialogue & Lip-Sync: Fin (0.5s–4.1s): \"Smooth, smooth, smooth! What a cool hat!\" (Fin speaks rhythmically from t=0.5s to t=4.1s while smoothing snow, then closes lips smiling up at the green hat; Ben keeps closed lips smiling throughout (>=1.9s tail margin).) Audio & Voice: Brisk rhythmic plastic shovel pats smoothing packed snow, soft velvet hat pop onto snow crown, playful teamwork rhythm, Fin's bright high-register toddler voice (delighted pride and bouncy clear articulation). End Frame: At 6s, the three-tiered 190 cm snowman wears its green velvet top hat and striped scarf cleanly between smiling Ben and shovel-holding Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Smooth, smooth, smooth! What a cool hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium-Wide Action Two-Shot, Eye Level, 35mm: Fin pats the lower snow tier cleanly with his red-bladed shovel (prop #6) in both hands while tall Ben shapes three neat white snowman tiers and pops a festive green velvet top hat with a red ribbon band onto the 190 cm snowman's head."
+      }
+    ]
+  },
+  {
+    "scene_id": "032-033",
+    "kb_trace": "KB re-read: kb_39.md lines 0233–0246 | kb location: env_24_snowy_main_street cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @032:start @033 @char_ben_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up on snowman face & lifted Fin cutting cleanly at t=5.0s to Low 65 cm Upward Two-Shot. Warm steady close hold for carrot nose press in Shot 1; low upward admire angle in Shot 2 Shot 1 (0s-5s) (matching @032): Medium Close-Up on Snowman Face & Fin, 50mm: Supported steadily around his waist by Ben's strong hands, giggling Fin presses the bright orange carrot nose (prop #4) cleanly into the snowy face right between two round black coal-button eyes above a smiling button mouth. Shot 2 (5s-10s) (matching @033): Low 65 cm Upward Two-Shot, 28mm: Ben lowers Fin gently onto the snow-dusted cobblestones beside the stowed shovel (prop #6) as both beam upward at the giant snowman's cheerful black-button smile and bright orange carrot nose. Lighting: Crisp ~5500K bright winter sunlight making the fresh orange carrot nose pop vividly against crisp white snow. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Boop! One bright orange carrot nose!\" | Ben (5.4s–8.3s): \"Now that is a cheerful parade smile!\" (Fin speaks giggling from t=0.5s to t=3.9s in Shot 1 while Ben smiles with closed lips; Ben speaks warmly from t=5.4s to t=8.3s in Shot 2 while Fin admires with closed lips (>=1.7s tail margin).) Audio & Voice: Cute comedic snow *boop* press, bright toddler giggle, gentle boot landing on cobblestones, Fin's delighted playful voice followed by Ben's warm resonant dad baritone (affectionate pride, crisp A1-A2 pacing). End Frame: At 10s, Fin and Ben stand side by side on flat cobblestones smiling up at the cheerful carrot-nosed snowman in its green velvet top hat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Boop! One bright orange carrot nose! Now that is a cheerful parade smile!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Close-Up on Snowman Face & Fin, 50mm: Supported steadily around his waist by Ben's strong hands, giggling Fin presses the bright orange carrot nose (prop #4) cleanly into the snowy face right between two round black coal-button eyes above a smiling button mouth."
+      },
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Upward Two-Shot, 28mm: Ben lowers Fin gently onto the snow-dusted cobblestones beside the stowed shovel (prop #6) as both beam upward at the giant snowman's cheerful black-button smile and bright orange carrot nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "034-035",
+    "kb_trace": "KB re-read: kb_39.md lines 0247–0260 | kb location: env_24_snowy_main_street cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @034:start @035 @char_ruby_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Bakery Sidewalk Entry cutting cleanly at t=5.0s to Warm Eye-Level Sibling Two-Shot. Lively lateral glide tracking Ruby's red sled arrival in Shot 1; steady close two-shot on bauble handoff in Shot 2 Shot 1 (0s-5s) (matching @034): Medium-Wide Bakery Sidewalk Entry, Eye Level, 35mm: Ruby hurries up along the cleared Bakery sidewalk pulling her glossy red wooden sled (prop #9) loaded with the woven wicker basket (prop #7) brimming with glossy red, gold, and blue baubles and green pine garland, waving happily to Fin. Shot 2 (5s-10s) (matching @035): Warm Eye-Level Sibling Two-Shot, 50mm: Kneeling beside the wicker ornament basket on the parked sled, Ruby lifts one shiny red shatterproof bauble in her right hand and passes it cleanly into Fin's outstretched hands as both grin warmly beside the snowman base. Lighting: Crisp ~5500K bright winter sunlight glinting brightly off the glossy red, gold, and blue ornaments inside the basket. Dialogue & Lip-Sync: Ruby (0.4s–4.1s): \"I brought our holiday ornaments on the sled!\" | Ruby (5.4s–8.3s): \"Let's decorate our giant snowman fast!\" (Ruby speaks energetically from t=0.4s to t=4.1s in Shot 1 and from t=5.4s to t=8.3s in Shot 2, then smiles with closed lips; Fin keeps closed lips grinning excitedly throughout (>=1.7s tail margin).) Audio & Voice: Brisk wooden sled runners over light snow, festive shatterproof bauble clink inside wicker basket, cheerful footsteps, Ruby's clear medium-high girl voice (energetic big-sister teamwork enthusiasm with crisp A1-A2 rhythm). End Frame: At 10s, Fin holds the gleaming red shatterproof bauble with both hands beside kneeling Ruby and the open ornament basket on the red sled. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "I brought our holiday ornaments on the sled! Let's decorate our giant snowman fast!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Bakery Sidewalk Entry, Eye Level, 35mm: Ruby hurries up along the cleared Bakery sidewalk pulling her glossy red wooden sled (prop #9) loaded with the woven wicker basket (prop #7) brimming with glossy red, gold, and blue baubles and green pine garland, waving happily to Fin."
+      },
+      {
+        "duration": "5s",
+        "description": "Warm Eye-Level Sibling Two-Shot, 50mm: Kneeling beside the wicker ornament basket on the parked sled, Ruby lifts one shiny red shatterproof bauble in her right hand and passes it cleanly into Fin's outstretched hands as both grin warmly beside the snowman base."
+      }
+    ]
+  },
+  {
+    "scene_id": "036-037",
+    "kb_trace": "KB re-read: kb_39.md lines 0261–0274 | kb location: env_24_snowy_main_street cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @036:start @037 @char_fin_winter @char_ruby_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Action Two-Shot toward Toy Shop cutting cleanly at t=5.0s to Medium Two-Shot toward Bakery. Lively rhythmic push-in tracking bauble placement in Shot 1; steady warm framing on scarf straightening in Shot 2 Shot 1 (0s-5s) (matching @036): Medium-Wide Action Two-Shot, Eye Level, 35mm: Fin presses glossy red, blue, and gold shatterproof baubles from the wicker basket (prop #7) neatly around the lower snow tier while Ruby drapes coiled green pine garland gracefully across the middle tier beside the parked red sled (prop #9). Shot 2 (5s-10s) (matching @037): Medium Two-Shot, Eye Level, 35mm: Fin smooths the fluffy cream fringe while Ruby tucks her giant red-and-white striped scarf (prop #5) neatly around the smiling snowman's neck, stepping back half a pace with a warm forgiving big-sister laugh. Lighting: Crisp ~5500K bright winter sunlight sparking bright jewel reflections off red, gold, and blue baubles against crisp white snow. Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Red, blue, gold! So shiny and bright!\" | Ruby (5.4s–8.3s): \"My scarf looks even better on him!\" (Fin speaks joyfully from t=0.5s to t=4.0s in Shot 1 while Ruby smiles with closed lips; Ruby speaks warmly laughing from t=5.4s to t=8.3s in Shot 2 while Fin grins with closed lips (>=1.7s tail margin).) Audio & Voice: Soft snow-press clicks as baubles seat smoothly, rustling evergreen pine garland, cozy wool scarf tug, Fin's bright delighted toddler voice followed by Ruby's warm forgiving big-sister chuckle (clear A1-A2 phrasing). End Frame: At 10s, the decorated 190 cm snowman gleams with baubles, garland, carrot nose, green top hat, and neatly tucked striped scarf beside smiling siblings. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Red, blue, gold! So shiny and bright! My scarf looks even better on him!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Action Two-Shot, Eye Level, 35mm: Fin presses glossy red, blue, and gold shatterproof baubles from the wicker basket (prop #7) neatly around the lower snow tier while Ruby drapes coiled green pine garland gracefully across the middle tier beside the parked red sled (prop #9)."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot, Eye Level, 35mm: Fin smooths the fluffy cream fringe while Ruby tucks her giant red-and-white striped scarf (prop #5) neatly around the smiling snowman's neck, stepping back half a pace with a warm forgiving big-sister laugh."
+      }
+    ]
+  },
+  {
+    "scene_id": "038-039",
+    "kb_trace": "KB re-read: kb_39.md lines 0275–0288 | kb location: env_24_snowy_main_street cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @038:start @039 @char_alex_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal 180-Degree Street Two-Shot cutting cleanly at t=5.0s to Diagonal Medium Two-Shot toward Toy Shop. Smooth tracking follow as Alex jogs in from Toy Shop side in Shot 1; steady focus on pine bough placement in Shot 2 Shot 1 (0s-5s) (matching @038): Reciprocal 180-Degree Street Two-Shot, Eye Level, 35mm: Alex jogs in from the Toy Shop side carrying two full snow-dusted evergreen pine branches in both hands with an excited holiday grin while Fin waves him straight toward the decorated 190 cm snowman. Shot 2 (5s-10s) (matching @039): Diagonal Medium Two-Shot, Eye Level, 35mm: Alex tucks the two lush evergreen pine boughs firmly into both sides of the snowman's middle tier like symmetrical tree arms while Fin hangs a gleaming gold bauble from the basket (prop #7) onto the lower twig. Lighting: Crisp ~5500K bright winter sunlight highlighting deep evergreen pine needles and glossy metallic gold bauble reflections. Dialogue & Lip-Sync: Alex (0.4s–4.0s): \"Two fresh pine branches for tree arms!\" | Fin (5.4s–8.3s): \"Just like a real Christmas tree!\" (Alex speaks brightly from t=0.4s to t=4.0s in Shot 1 while Fin waves with closed lips; Fin speaks admiringly from t=5.4s to t=8.3s in Shot 2 while Alex smiles proudly with closed lips (>=1.7s tail margin).) Audio & Voice: Brisk boots on cobblestones, fresh pine needle swish, crisp snow-tuck crunch as boughs lock into sides, gentle ornament hook tap, Alex's energetic boy voice followed by Fin's delighted toddler cheer (clear A1-A2 delivery). End Frame: At 10s, both lush evergreen pine bough arms sparkle with a golden bauble on the decorated 190 cm snowman while Alex and Fin beam proudly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Two fresh pine branches for tree arms! Just like a real Christmas tree!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal 180-Degree Street Two-Shot, Eye Level, 35mm: Alex jogs in from the Toy Shop side carrying two full snow-dusted evergreen pine branches in both hands with an excited holiday grin while Fin waves him straight toward the decorated 190 cm snowman."
+      },
+      {
+        "duration": "5s",
+        "description": "Diagonal Medium Two-Shot, Eye Level, 35mm: Alex tucks the two lush evergreen pine boughs firmly into both sides of the snowman's middle tier like symmetrical tree arms while Fin hangs a gleaming gold bauble from the basket (prop #7) onto the lower twig."
+      }
+    ]
+  },
+  {
+    "scene_id": "040-041",
+    "kb_trace": "KB re-read: kb_39.md lines 0289–0302 | kb location: env_24_snowy_main_street cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @040:start @041 @char_emma_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Bakery Sidewalk Shot cutting cleanly at t=5.0s to Warm Medium Two-Shot by parked sled. Brisk tracking slide following Emma's countdown arrival in Shot 1; tender downward tilt onto star handoff in Shot 2 Shot 1 (0s-5s) (matching @040): Medium-Wide Bakery Sidewalk Shot, Eye Level, 35mm: Emma hurries cheerfully along the cleared Bakery sidewalk holding the gleaming golden 5-point topper star (prop #8) in her raised right hand and the red-cream cocoa thermos set (prop #10) safely under her left arm toward beaming Fin. Shot 2 (5s-10s) (matching @041): Warm Medium Two-Shot, Eye Level, 50mm: Emma places the snowflake thermos and two marshmallow cocoa mugs cleanly onto the parked red wooden sled (prop #9), then lowers the sparkling golden star gently into Fin's outstretched hands beside the bare green top hat snowman. Lighting: Crisp ~5500K bright winter sunlight sparkling vividly off the metallic gold star surfaces beside warm cream knitwear. Dialogue & Lip-Sync: Emma (0.4s–4.1s): \"One minute left! Time for the golden star!\" | Fin (5.4s–8.4s): \"Yay! I will put the star on top!\" (Emma speaks brightly from t=0.4s to t=4.1s in Shot 1 while Fin beams with closed lips; Fin speaks proudly from t=5.4s to t=8.4s in Shot 2 while Emma smiles with closed lips (>=1.6s tail margin).) Audio & Voice: Brisk winter boot footsteps along Bakery sidewalk, magical metallic star chime glint, gentle thermos thud set on painted wooden sled, Emma's warm energetic mom voice followed by Fin's eager proud toddler cheer. End Frame: At 10s, Fin grips the gleaming golden star proudly in both hands while the cocoa thermos and mugs sit securely on the parked red wooden sled beside smiling Emma. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "One minute left! Time for the golden star! Yay! I will put the star on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Bakery Sidewalk Shot, Eye Level, 35mm: Emma hurries cheerfully along the cleared Bakery sidewalk holding the gleaming golden 5-point topper star (prop #8) in her raised right hand and the red-cream cocoa thermos set (prop #10) safely under her left arm toward beaming Fin."
+      },
+      {
+        "duration": "5s",
+        "description": "Warm Medium Two-Shot, Eye Level, 50mm: Emma places the snowflake thermos and two marshmallow cocoa mugs cleanly onto the parked red wooden sled (prop #9), then lowers the sparkling golden star gently into Fin's outstretched hands beside the bare green top hat snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "042-043",
+    "kb_trace": "KB re-read: kb_39.md lines 0303–0316 | kb location: env_24_snowy_main_street cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @042:start @043 @char_fin_winter @char_alex_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Comedic Scale Shot cutting cleanly at t=5.0s to Diagonal Medium-Wide Two-Shot toward Toy Shop. Gentle upward reveal showing full meter gap in Shot 1; steady sight-gag two-shot on sled in Shot 2 Shot 1 (0s-5s) (matching @042): Low 65 cm Comedic Scale Shot, 24mm: Planting both tan boots flat on the cobblestones beside the 190 cm snowman, Fin stretches both short arms straight overhead gripping the golden star (prop #8)—yet reaches only the middle belly tier, a full meter below the bare green top hat. Shot 2 (5s-10s) (matching @043): Diagonal Medium-Wide Two-Shot, Eye Level, 35mm: Fin pulls the low 15 cm red wooden sled (prop #9) close, steps flat onto its stable center with both boots, and lifts the golden star high overhead while Alex crosses his arms chuckling as Fin remains 80 cm too short. Lighting: Crisp ~5500K bright winter sunlight highlighting the bright red wooden sled and dazzling gold star far below the green hat. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Uh-oh! Too tall! I cannot reach!\" | Alex (5.4s–8.3s): \"Nice try, Fin—still way too short!\" (Fin speaks with funny dismay from t=0.4s to t=3.8s in Shot 1; Alex speaks chuckling warmly from t=5.4s to t=8.3s in Shot 2 while Fin puffs his cheeks with closed lips (>=1.7s tail margin).) Audio & Voice: Soft puffer jacket stretch, funny wood sled slide and gentle boot thud on flat planks, playful comedic pause, Fin's comical toddler dismay followed by Alex's warm teasing big-brother chuckle. End Frame: At 10s, Fin stays balanced flat-footed on the low red wooden sled holding the golden star high while amused Alex laughs beside him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Uh-oh! Too tall! I cannot reach! Nice try, Fin—still way too short!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Comedic Scale Shot, 24mm: Planting both tan boots flat on the cobblestones beside the 190 cm snowman, Fin stretches both short arms straight overhead gripping the golden star (prop #8)—yet reaches only the middle belly tier, a full meter below the bare green top hat."
+      },
+      {
+        "duration": "5s",
+        "description": "Diagonal Medium-Wide Two-Shot, Eye Level, 35mm: Fin pulls the low 15 cm red wooden sled (prop #9) close, steps flat onto its stable center with both boots, and lifts the golden star high overhead while Alex crosses his arms chuckling as Fin remains 80 cm too short."
+      }
+    ]
+  },
+  {
+    "scene_id": "044-045",
+    "kb_trace": "KB re-read: kb_39.md lines 0317–0330 | kb location: env_24_snowy_main_street cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @044:start @045 @char_ben_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Heroic Low-Angle Upward Shot cutting cleanly at t=5.0s to Heroic Medium Two-Shot Thumbnail Climax. Smooth uplifting rise tracking Dad's team lift in Shot 1; radiant slow push-in onto golden star crowning in Shot 2 Shot 1 (0s-5s) (matching @044): Heroic Low-Angle Upward Shot, 28mm: Stepping smoothly off the sled after waving Ben over, Fin is lifted securely high above Ben's shoulders with both steady hands around his waist, aiming the gleaming golden star (prop #8) squarely toward the 190 cm green velvet top hat. Shot 2 (5s-10s) (matching @045): Heroic Medium Two-Shot Thumbnail Climax, 35mm: Supported safely in tall Ben's arms, triumphant Fin leans forward and presses the golden 5-point star snugly onto the green velvet top hat peak—completing the 190 cm Giant Snowman Christmas Tree (prop #3) with a radiant holiday glint. Lighting: Crisp ~5500K bright winter sunlight catching a dazzling sunlit golden star flare right on the crowning beat. Dialogue & Lip-Sync: Ben (0.5s–4.0s): \"Team lift, Captain Fin! Reach the top!\" | Fin (5.4s–8.3s): \"Ta-da! The golden star is on top!\" (Ben speaks encouragingly from t=0.5s to t=4.0s in Shot 1 while Fin aims with closed lips; Fin speaks triumphantly from t=5.4s to t=8.3s in Shot 2 while Ben beams proudly with closed lips (>=1.7s tail margin).) Audio & Voice: Uplifting gentle lift swoosh, crisp golden topper click settling snugly on velvet hat, magical sparkling holiday bell chime, Ben's warm resonant dad baritone followed by Fin's joyful triumphant toddler cheer. End Frame: At 10s, the completed 190 cm Giant Snowman Christmas Tree sparkles crowned with the golden star while Ben supports beaming Fin safely aloft. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Team lift, Captain Fin! Reach the top! Ta-da! The golden star is on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Heroic Low-Angle Upward Shot, 28mm: Stepping smoothly off the sled after waving Ben over, Fin is lifted securely high above Ben's shoulders with both steady hands around his waist, aiming the gleaming golden star (prop #8) squarely toward the 190 cm green velvet top hat."
+      },
+      {
+        "duration": "5s",
+        "description": "Heroic Medium Two-Shot Thumbnail Climax, 35mm: Supported safely in tall Ben's arms, triumphant Fin leans forward and presses the golden 5-point star snugly onto the green velvet top hat peak—completing the 190 cm Giant Snowman Christmas Tree (prop #3) with a radiant holiday glint."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "kb_trace": "KB re-read: kb_39.md lines 0331–0337 | kb location: env_24_snowy_main_street cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @046:start @char_ben_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Warm Eye-Level Celebration Two-Shot toward Bakery. Gentle push-in framing the celebratory high-five in front of the completed centerpiece Shot 1 (0s-6s): Warm Eye-Level Celebration Two-Shot, 35mm: Ben sets Fin safely back onto the snow-dusted cobblestones and meets Fin's raised right palm in a crisp joyful high-five while the completed 190 cm Giant Snowman Christmas Tree (prop #3) sparkles brilliantly behind them. Lighting: Crisp ~5500K bright winter sunlight reflecting off colorful ornaments and golden star behind father and son. Dialogue & Lip-Sync: Ben (0.5s–3.9s): \"Just in time! Best teamwork ever!\" (Ben speaks warmly laughing from t=0.5s to t=3.9s while clapping palms with Fin, then holds closed lips in a proud smile; Fin keeps closed lips beaming joyfully throughout (>=2.1s tail margin).) Audio & Voice: Soft boot touch on cobblestones, crisp joyful palm high-five clap, bright distant town parade bells ringing on cue, Ben's warm resonant dad baritone (proud celebration and loving encouragement). End Frame: At 6s, Ben and Fin grin proudly palm-to-palm beside the sparkling completed Giant Snowman Christmas Tree on sunlit Main Street. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Just in time! Best teamwork ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Warm Eye-Level Celebration Two-Shot, 35mm: Ben sets Fin safely back onto the snow-dusted cobblestones and meets Fin's raised right palm in a crisp joyful high-five while the completed 190 cm Giant Snowman Christmas Tree (prop #3) sparkles brilliantly behind them."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "kb_trace": "KB re-read: kb_39.md lines 0338–0344 | kb location: env_24_snowy_main_street cell 9",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @047:start @char_fin_winter @char_ruby_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Grand Symmetrical Hero Wide Shot down the center cobblestone plaza. Smooth majestic backward pull-back revealing the entire sunlit holiday centerpiece between both shops Shot 1 (0s-8s): Grand Symmetrical Hero Wide Shot, Eye Level, 24mm: Grand sunlit Hero Reveal along snowy Main Street: the completed 190 cm Giant Snowman Christmas Tree (prop #3) reigns majestically between Bakery and Toy Shop as proud Fin poses with hands on hips and Ruby clasps both hands beaming beside it. Lighting: Crisp ~5500K bright winter sunlight pouring symmetrically across Main Street ornaments and golden topper star. Dialogue & Lip-Sync: Ruby (0.6s–4.6s): \"Look! Our giant snowman is the parade star!\" (Ruby speaks with radiant proud awe from t=0.6s to t=4.6s gesturing toward the centerpiece, then smiles with closed lips; Fin keeps closed lips beaming proudly throughout (>=3.4s tail margin).) Audio & Voice: Joyful festive village bells resonating down Main Street, crisp winter breeze rustling pine garlands, soft holiday chime sparkle, Ruby's clear medium-high girl voice (radiant pride and celebratory joy). End Frame: At 8s, the sparkling 190 cm Giant Snowman Christmas Tree stands majestically centered between Bakery and Toy Shop beside proud Fin and Ruby. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Look! Our giant snowman is the parade star!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Grand Symmetrical Hero Wide Shot, Eye Level, 24mm: Grand sunlit Hero Reveal along snowy Main Street: the completed 190 cm Giant Snowman Christmas Tree (prop #3) reigns majestically between Bakery and Toy Shop as proud Fin poses with hands on hips and Ruby clasps both hands beaming beside it."
+      }
+    ]
+  },
+  {
+    "scene_id": "048-049",
+    "kb_trace": "KB re-read: kb_39.md lines 0345–0358 | kb location: env_24_snowy_main_street cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @048:start @049 @char_emma_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Cozy Medium Two-Shot beside Bakery sled cutting cleanly at t=5.0s to Close-Medium Warm Two-Shot. Gentle intimate push-in as cocoa pours in Shot 1; close comedic hold on marshmallow-foam nose dot in Shot 2 Shot 1 (0s-5s) (matching @048): Cozy Medium Two-Shot, Eye Level, 50mm: Beside the parked red wooden sled (prop #9), Emma pours warm steaming cocoa from the red-cream snowflake thermos (prop #10) into a matching cream-red mug topped with fluffy mini-marshmallows and hands it lovingly to Fin. Shot 2 (5s-10s) (matching @049): Close-Medium Warm Two-Shot, Eye Level, 50mm: Fin takes a cozy happy sip from his marshmallow cocoa mug with both hands, lowering it with a cute tiny white marshmallow-foam dot centered on the tip of his nose as Emma laughs softly beside the snowman (prop #3). Lighting: Crisp ~5500K bright winter sunlight catching cozy cocoa steam wisps and warm rosy winter cheeks naturally. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"Warm marshmallow cocoa for our star builder!\" | Fin (5.5s–8.2s): \"Mmm! Warm and yummy cocoa!\" (Emma speaks affectionately from t=0.4s to t=4.0s in Shot 1 while Fin watches with closed lips; Fin sips then speaks happily from t=5.5s to t=8.2s in Shot 2 while Emma chuckles softly with closed lips (>=1.8s tail margin).) Audio & Voice: Soothing warm liquid pour into ceramic mug, cozy toddler *slurp-ahh* sigh, warm maternal giggle, gentle winter chimes, Emma's warm affectionate mom voice followed by Fin's cozy delighted toddler voice. End Frame: At 10s, Fin holds his marshmallow cocoa mug happily with one tiny white marshmallow-foam dot centered on his nose tip while Emma smiles warmly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Warm marshmallow cocoa for our star builder! Mmm! Warm and yummy cocoa!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Cozy Medium Two-Shot, Eye Level, 50mm: Beside the parked red wooden sled (prop #9), Emma pours warm steaming cocoa from the red-cream snowflake thermos (prop #10) into a matching cream-red mug topped with fluffy mini-marshmallows and hands it lovingly to Fin."
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Medium Warm Two-Shot, Eye Level, 50mm: Fin takes a cozy happy sip from his marshmallow cocoa mug with both hands, lowering it with a cute tiny white marshmallow-foam dot centered on the tip of his nose as Emma laughs softly beside the snowman (prop #3)."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "kb_trace": "KB re-read: kb_39.md lines 0359–0365 | kb location: env_24_snowy_main_street cell 4",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @050:start @char_alex_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Diagonal Medium Two-Shot toward Toy Shop in front of completed centerpiece. Snappy friendly push-in onto the proud brothers' fist-bump Shot 1 (0s-6s): Diagonal Medium Two-Shot, Eye Level, 35mm: With his nose wiped completely clean and his cocoa mug (prop #10) resting safely on the parked red sled (prop #9), Fin bumps right fists proudly with Alex directly in front of the completed 190 cm Giant Snowman Christmas Tree (prop #3). Lighting: Crisp ~5500K bright winter sunlight highlighting both brothers' grins and the glowing golden star overhead. Dialogue & Lip-Sync: Alex (0.5s–4.2s): \"One tiny snowball became a giant Christmas tree!\" (Alex speaks with proud amazement from t=0.5s to t=4.2s while bumping fists with Fin, then smiles with closed lips; Fin keeps closed lips grinning proudly throughout (>=1.8s tail margin).) Audio & Voice: Crisp friendly fist-bump tap, cheerful puffer jacket rustle, twinkling holiday parade ambience, Alex's lively warm boy voice (amazed brotherly pride, crisp slow A1-A2 delivery). End Frame: At 6s, Alex and clean-faced Fin smile side by side in front of the Giant Snowman Christmas Tree while the cocoa mug stays parked safely on the sled. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "One tiny snowball became a giant Christmas tree!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Diagonal Medium Two-Shot, Eye Level, 35mm: With his nose wiped completely clean and his cocoa mug (prop #10) resting safely on the parked red sled (prop #9), Fin bumps right fists proudly with Alex directly in front of the completed 190 cm Giant Snowman Christmas Tree (prop #3)."
+      }
+    ]
+  },
+  {
+    "scene_id": "051-052",
+    "kb_trace": "KB re-read: kb_39.md lines 0366–0379 | kb location: env_24_snowy_main_street cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @051:start @052 @char_fin_winter @char_ben_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Mischievous Close-Medium Shot cutting cleanly at t=5.0s to Medium Two-Shot with foreground/background staging. Cheeky close lean-in beside curb in Shot 1; crisp rack reveal catching Dad spotting Fin behind in Shot 2 Shot 1 (0s-5s) (matching @051): Low 65 cm Mischievous Close-Medium Shot, 35mm: Glancing side-to-side with a hilarious cheeky twinkle while his cocoa mug (prop #10) rests on the red sled (prop #9) behind him, Fin crouches by the cobblestone curb and pats one tiny 15 cm snowball neat and round beside a gentle slope. Shot 2 (5s-10s) (matching @052): Medium Two-Shot Comedy Staging, Eye Level, 35mm: Fin gives the tiny 15 cm snowball a playful wiggle at the curb edge eyeing the gentle cobblestone slope—just as tall Ben spots him from behind and widens his eyes behind round black glasses in amused recognition. Lighting: Crisp ~5500K bright winter sunlight casting crisp playful shadows across the curb slope and Ben's amused expression. Dialogue & Lip-Sync: Fin (0.5s–3.9s): \"Hee-hee! Just one more tiny snowball!\" | Fin (5.5s–8.1s): \"Pat, pat! Ready to roll?\" (Fin speaks giggling mischievously from t=0.5s to t=3.9s in Shot 1 and from t=5.5s to t=8.1s in Shot 2, then grins with closed lips; Ben keeps closed lips widening his eyes in funny alarm (>=1.9s tail margin).) Audio & Voice: Sneaky toddler giggle, soft compact snow pats, playful pizzicato-like boot tiptoe crunch behind, humorous Dad double-take breath, Fin's bright high-register toddler voice (playful comic mischief with clear A1-A2 rhythm). End Frame: At 10s, Fin grins cheekily beside the tiny 15 cm snowball at the curb edge as wide-eyed smiling Ben steps swiftly forward behind him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hee-hee! Just one more tiny snowball! Pat, pat! Ready to roll?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low 65 cm Mischievous Close-Medium Shot, 35mm: Glancing side-to-side with a hilarious cheeky twinkle while his cocoa mug (prop #10) rests on the red sled (prop #9) behind him, Fin crouches by the cobblestone curb and pats one tiny 15 cm snowball neat and round beside a gentle slope."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot Comedy Staging, Eye Level, 35mm: Fin gives the tiny 15 cm snowball a playful wiggle at the curb edge eyeing the gentle cobblestone slope—just as tall Ben spots him from behind and widens his eyes behind round black glasses in amused recognition."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "kb_trace": "KB re-read: kb_39.md lines 0380–0386 | kb location: env_24_snowy_main_street cell 5",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @053:start @char_ben_winter @char_fin_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Warm Medium Two-Shot toward pastel-mint Bakery beside Giant Snowman Christmas Tree base. Smooth gentle pan following Ben swooping the tiny snowball safely from Fin's curb spot to the flat snowman base Shot 1 (0s-8s): Warm Medium Two-Shot, Eye Level, 35mm: Laughing warmly, Ben swoops gently in, scoops the tiny 15 cm snowball cleanly into both hands before it can roll an inch, and parks it safely flat beside the sturdy base of the 190 cm Giant Snowman Christmas Tree (prop #3) while Fin giggles. Lighting: Crisp ~5500K bright winter sunlight glowing warmly over father and son laughing beside the snowy base. Dialogue & Lip-Sync: Ben (0.6s–4.8s): \"Not near a slope this time, Captain Snowball!\" (Ben speaks chuckling warmly from t=0.6s to t=4.8s while setting the tiny snowball beside the snowman base, then smiles with closed lips; Fin keeps closed lips giggling brightly (>=3.2s tail margin).) Audio & Voice: Gentle swift footsteps, soft snow scoop and safe flat pat beside snowman base, affectionate toddler giggles, Ben's warm resonant dad baritone (good-humored teasing warmth and crisp playful callback delivery). End Frame: At 8s, the tiny 15 cm baby snowball rests safely flat beside the giant snowman's base while Ben and Fin laugh together on cobblestones. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Not near a slope this time, Captain Snowball!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Warm Medium Two-Shot, Eye Level, 35mm: Laughing warmly, Ben swoops gently in, scoops the tiny 15 cm snowball cleanly into both hands before it can roll an inch, and parks it safely flat beside the sturdy base of the 190 cm Giant Snowman Christmas Tree (prop #3) while Fin giggles."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_39.md lines 0387–0392 | kb location: env_24_snowy_main_street cell 9",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @054:start @char_fin_winter @char_ben_winter @env_24_snowy_main_street @props_ep39_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Grand Symmetrical Wide Finale framing snowy Main Street plaza. Smooth gentle celebratory pull-back offering warm closing breathing room Shot 1 (0s-8s): Grand Symmetrical Wide Finale, Eye Level, 24mm: Warm sunlit finale on snowy Main Street: Fin and Ben wave cheerfully toward the camera right beside the sparkling 190 cm Giant Snowman Christmas Tree (prop #3) and the tiny 15 cm baby snowball resting safely flat on the cobblestones. Lighting: Crisp ~5500K bright winter sunlight glittering joyfully across floating winter sparkles and golden topper star. Dialogue & Lip-Sync: Fin (0.6s–5.0s): \"Happy snow day, everyone! See you next time!\" (Fin speaks warmly waving from t=0.6s to t=5.0s, then holds a bright closed-lips smile waving gently; Ben keeps closed lips laughing and waving steadily throughout (>=3.0s tail margin).) Audio & Voice: Joyful melodic winter parade bells, warm gentle fatherly laugh, festive holiday sparkle chime, Fin's bright high-register toddler voice (warm celebratory sign-off with clear slow A1-A2 farewell). End Frame: At 8s, Fin and Ben hold friendly waves beside the sparkling Giant Snowman Christmas Tree and tiny baby snowball in clean symmetrical framing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Happy snow day, everyone! See you next time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Grand Symmetrical Wide Finale, Eye Level, 24mm: Warm sunlit finale on snowy Main Street: Fin and Ben wave cheerfully toward the camera right beside the sparkling 190 cm Giant Snowman Christmas Tree (prop #3) and the tiny 15 cm baby snowball resting safely flat on the cobblestones."
+      }
+    ]
+  }
+]

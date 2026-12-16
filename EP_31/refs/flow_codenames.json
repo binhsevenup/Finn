@@ -1,0 +1,130 @@
+{
+  "version": "5.20",
+  "projectDir": "E:\\Finn\\EP_31\\refs",
+  "registryPath": "E:\\Finn\\EP_31\\refs\\flow_codenames.json",
+  "updatedAt": "2026-12-11T08:08:07.477Z",
+  "summary": {
+    "total": 9,
+    "fixedCount": 9,
+    "sceneCount": 0
+  },
+  "assets": [
+    {
+      "id": "asset_char_alex",
+      "codeName": "char_alex",
+      "tag": "@char_alex",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "char_alex.png",
+      "fileName": "char_alex.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\char_alex.png",
+      "relativePath": "char_alex.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_char_ben",
+      "codeName": "char_ben",
+      "tag": "@char_ben",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "char_ben.png",
+      "fileName": "char_ben.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\char_ben.png",
+      "relativePath": "char_ben.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_char_emma",
+      "codeName": "char_emma",
+      "tag": "@char_emma",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "char_emma.png",
+      "fileName": "char_emma.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\char_emma.png",
+      "relativePath": "char_emma.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_char_fin",
+      "codeName": "char_fin",
+      "tag": "@char_fin",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "char_fin.png",
+      "fileName": "char_fin.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\char_fin.png",
+      "relativePath": "char_fin.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_char_ruby",
+      "codeName": "char_ruby",
+      "tag": "@char_ruby",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "char_ruby.png",
+      "fileName": "char_ruby.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\char_ruby.png",
+      "relativePath": "char_ruby.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_env_08_sunny_craft_sunroom",
+      "codeName": "env_08_sunny_craft_sunroom",
+      "tag": "@env_08_sunny_craft_sunroom",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "env_08_sunny_craft_sunroom.png",
+      "fileName": "env_08_sunny_craft_sunroom.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\env_08_sunny_craft_sunroom.png",
+      "relativePath": "env_08_sunny_craft_sunroom.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_env_ui_quiz_board",
+      "codeName": "env_ui_quiz_board",
+      "tag": "@env_ui_quiz_board",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "env_ui_quiz_board.png",
+      "fileName": "env_ui_quiz_board.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\env_ui_quiz_board.png",
+      "relativePath": "env_ui_quiz_board.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_props_ep31_grid",
+      "codeName": "props_ep31_grid",
+      "tag": "@props_ep31_grid",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "props_ep31_grid.png",
+      "fileName": "props_ep31_grid.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\props_ep31_grid.png",
+      "relativePath": "props_ep31_grid.png",
+      "mediaId": ""
+    },
+    {
+      "id": "asset_props_scale_ep31",
+      "codeName": "props_scale_ep31",
+      "tag": "@props_scale_ep31",
+      "group": "fixed",
+      "groupLabel": "Cố định",
+      "description": "",
+      "name": "props_scale_ep31.png",
+      "fileName": "props_scale_ep31.png",
+      "filePath": "E:\\Finn\\EP_31\\refs\\props_scale_ep31.png",
+      "relativePath": "props_scale_ep31.png",
+      "mediaId": ""
+    }
+  ]
+}

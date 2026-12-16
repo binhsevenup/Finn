@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "criteria": [
+    {
+      "position": 1,
+      "source_label": "Tính sáng tạo và khác biệt",
+      "weight": 20,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 2,
+      "source_label": "Hook và khả năng giữ chân",
+      "weight": 20,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 3,
+      "source_label": "Cao trào và bất ngờ",
+      "weight": 15,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 4,
+      "source_label": "Vật lý hoạt hình",
+      "weight": 15,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 5,
+      "source_label": "Khả năng sản xuất AI",
+      "weight": 10,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 6,
+      "source_label": "Nhất quán nhân vật và môi trường",
+      "weight": 10,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 7,
+      "source_label": "Giá trị giáo dục ESL",
+      "weight": 5,
+      "earned_points": null,
+      "evidence": []
+    },
+    {
+      "position": 8,
+      "source_label": "Tiềm năng thumbnail",
+      "weight": 5,
+      "earned_points": null,
+      "evidence": []
+    }
+  ],
+  "scoring": "Chấm từng tiêu chí từ 0 tới trọng số tối đa và ghi nguồn. Chỉ cộng khi cả tám hàng có điểm và bằng chứng.",
+  "total": null,
+  "proposed_threshold": 90,
+  "threshold_ratified": false,
+  "veto": {
+    "decision": null,
+    "reason": null,
+    "authority": "Chủ dự án",
+    "independent_of_score": true
+  },
+  "missing_evidence": [
+    "Frame có phiên bản",
+    "Kết quả QC và phản biện"
+  ],
+  "batch_authorized": false
+}

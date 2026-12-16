@@ -1,0 +1,30 @@
+# VEO OMNI FLASH 2.1 / INDEXED MULTI-REF VIDEO ADAPTER TEMPLATE (<= 6 REFS, ZERO @TAGS)
+
+## 1. KIỂM NGHĨA TIẾNG VIỆT & ÁNH XẠ ẢNH ĐÍNH KÈM ( tối đa 6 ảnh — không gắn group_scale )
+- **Thời lượng & Chế độ cắt:** `[8s / 10s — Flow Extend nếu cần 15s]` · `[Without cutting (1 cú máy liền) / Hard cut at 5.0s]`
+- **Danh sách ảnh nạp theo thứ tự (`Image 1..N`):**
+  - `Image 1 (<IMAGE_REF_0>):` [Ảnh bối cảnh góc đơn sạch viền từ `refs_single/`]
+  - `Image 2 (<IMAGE_REF_1>):` [Ảnh Character Sheet nhân vật chính]
+  - `Image 3 (<IMAGE_REF_2>):` [Ảnh phương tiện / đạo cụ hoặc tấm bố cục nếu có]
+- **Tóm tắt nhịp tiếng Việt (5s QC):** [Ai làm gì, tay nào, hướng đi ra/vào, kiểm lề cuối thoại >= 1.5s]
+
+---
+
+## 2. ENGLISH PROMPT (Sạch 100% ký tự `@code_name` và dấu gạch dưới mã file)
+
+Photorealistic 16:9 live-action cinema sequence, [DURATION] seconds, single full-screen frame throughout with zero split-screen or borders.
+
+Reference Mapping:
+- Image 1 (<IMAGE_REF_0>) defines the exact environment architecture, lighting direction, and color temperature.
+- Image 2 (<IMAGE_REF_1>) defines the exact facial identity, hair, proportions, and asymmetric wardrobe of [Character Name].
+
+Visual & Camera Timeline:
+- 0.0s to 5.0s ([Without cutting / Shot 1]): Framed in a 35mm medium shot, [Character Name] from Image 2 stands in the space of Image 1 at Screen-Left and performs [ONE clear present-tense physical action with origin->destination direction].
+- 5.0s to [DURATION]s ([Hard cut to Shot 2 / Without cutting continuous camera push]): Camera shifts to a 50mm medium close-up as [Character Name] reacts to [physical cue and consequence, remaining in natural motion through the final frame].
+
+Native Synchronized Audio & Dialogue:
+- Diegetic Sound Effects: [Specific environmental air, footsteps, mechanical contact, surface texture sounds — no background music].
+- Spoken English Dialogue ([1.5s to 5.0s, leaving >= 1.5s tail margin]): [Character Name] says, "[Short natural English line]" with a [quality 1, quality 2, quality 3] vocal tone and [subtle breath/hesitation cue], accurate lip-sync on [Character Name] only while other visible faces keep mouths closed.
+
+Technical Locks & Avoidances:
+Maintain locked ~5500K lighting, natural matte human irises (no glowing eyes), abstract geometric displays only (no readable HUD text overlays, no real-world Earth maps), exact headcount with no extra background people, no camera equipment in frame, and no morphing transitions.

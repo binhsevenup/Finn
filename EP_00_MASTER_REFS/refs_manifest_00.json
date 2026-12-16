@@ -1,0 +1,19 @@
+{
+  "episode": "EP_00_MASTER_REFS",
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "status": "master_canon_vault",
+  "assets": [
+    {"code": "char_fin", "grid": "4-view-16x9", "planned_single_crops": ["refs_single/char_fin_front.jpg", "refs_single/char_fin_portrait.jpg"]},
+    {"code": "char_ben", "grid": "4-view-16x9", "planned_single_crops": ["refs_single/char_ben_front.jpg", "refs_single/char_ben_portrait.jpg"]},
+    {"code": "char_emma", "grid": "4-view-16x9", "planned_single_crops": ["refs_single/char_emma_front.jpg", "refs_single/char_emma_portrait.jpg"]},
+    {"code": "char_ruby", "grid": "4-view-16x9", "planned_single_crops": ["refs_single/char_ruby_front.jpg", "refs_single/char_ruby_portrait.jpg"]},
+    {"code": "char_alex", "grid": "4-view-16x9", "planned_single_crops": ["refs_single/char_alex_front.jpg", "refs_single/char_alex_portrait.jpg"]},
+    {"code": "group_scale_ep00", "grid": "single", "review_only": true, "planned_single_crops": []},
+    {"code": "veh_01_family_suv", "grid": "2x2", "intended_views": ["sub_1_ext_3q", "sub_2_side_doors", "sub_3_lhd_cabin", "sub_4_rear_cargo"]},
+    {"code": "env_01_family_kitchen", "grid": "3x3", "intended_views": ["cell_1_master_wide", "cell_2_island_front", "cell_3_reciprocal_to_fridge", "cell_4_to_dining_arch", "cell_5_reciprocal_from_dining_arch", "cell_6_toddler_low", "cell_7_overhead_island", "cell_8_sink_window", "cell_9_floor_pantry"]},
+    {"code": "env_02_family_bathroom", "grid": "3x3", "intended_views": ["cell_1_door_wide", "cell_2_tub_side", "cell_3_reciprocal_to_door", "cell_4_vanity_mirror", "cell_5_reciprocal_to_tub", "cell_6_floor_low", "cell_7_overhead_tub", "cell_8_faucet_rim", "cell_9_towel_nook"]},
+    {"code": "env_03_garden_driveway", "grid": "2x2", "intended_views": ["sub_1_wide_entrance", "sub_2_flat_driveway", "sub_3_spigot_shelf", "sub_4_reverse_from_garage"]},
+    {"code": "env_ui_quiz_board", "grid": "single", "intended_views": ["single_16x9_quiz_ui"]},
+    {"code": "env_ui_vocab_card", "grid": "single", "intended_views": ["single_16x9_vocab_ui"]}
+  ]
+}

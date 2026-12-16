@@ -1,0 +1,174 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_38",
+  "episode_dir": "E:\\Finn\\EP_38",
+  "scene_count": 54,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin Fixes the Giant Windmill! Racing the First Frost to Bake Warm Bread!",
+  "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": false,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "files": {
+    "tag_registry": "tag_registry_38.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_38.md",
+    "idea": "idea_38.md",
+    "ref_prompts": "ref_prompts_38.md",
+    "kb": "kb_38.md",
+    "image": "image_38.md",
+    "video": "video_38.md",
+    "thoai": "thoai_38.md",
+    "direct_video": "direct_video_38.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_38.md",
+    "storyboard_video": "storyboard_video_38.md",
+    "continuity_ledger": "continuity_ledger_38.md",
+    "decisions": "decisions_38.md",
+    "lessons": "lessons_38.md",
+    "qc_notes": "qc_notes_38.md",
+    "overview_report": "overview_38.html",
+    "video_seedance": "video_prompts_seedance_38.md",
+    "youtube_pack": "youtube_pack_38.md"
+  },
+  "batches": {
+    "kb_batches_done": [],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Gate 0 errors = text structure only. Only a human check of every rendered frame/video changes this.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-14T09:52:40+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31",
+      "EP_32",
+      "EP_33",
+      "EP_34",
+      "EP_35",
+      "EP_36",
+      "EP_37"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_37",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_37\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_38\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_37",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_37\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_38\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_37",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_37\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_38\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_37",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_37\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_38\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_37",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_37\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_38\\refs\\char_ruby.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_21_autumn_maple_hill",
+      "env_22_wooden_windmill_mill",
+      "props_ep38_grid",
+      "props_scale_ep38"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:14+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:14+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:14+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:14+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:14+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:14+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:33:55+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:33:55+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:33:55+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-15T10:33:55+07:00"
+}

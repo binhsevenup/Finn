@@ -1,0 +1,49 @@
+[
+  {
+    "scene_id": "036-037",
+    "kb_trace": "KB re-read: kb_30.md lines 0256-0268 | kb location: env_07_kids_playroom cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @036:start @env_07_kids_playroom @char_ruby @char_emma @char_ben @char_alex @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-degree Wide toward white doorway (Whole Family Enters and Looks Up!). Steady eye-level framing with subtle breathing push-in across clip 036-037 Shot 1 (0s-5s): 180-degree Wide toward white doorway (Whole Family Enters and Looks Up!): The white playroom door swings wide open — Ruby (pink bow on anatomical left), Mom Emma carrying a cookie plate, Dad Ben, and Alex step inside and freeze together looking straight up toward the tall white ceiling with huge delighted comedic amazement! Shot 2 (5s-10s): Master Wide Low-to-High framing (Alex & Dad Laugh in Amazement): Alex points excitedly up at prop #7 (Fin waving shyly beside Ruby's floating Pink Castle under 100 rainbow balloons), Ruby covers her mouth giggling in delight, and Dad Ben smiles warmly pushing up his round black glasses. Lighting: Crisp ~5500K natural playroom daylight for clip 036-037, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ruby: \"Whoa! Look up! My castle is in the sky!\" | (5.4s-8.6s) Alex: \"Awesome! It is a real flying castle!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: door opening, synchronized amazed family gasps. Cut. | warm family chuckles, bright gentle woodwind comedy motif. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Emma: warm calm US mom voice with gentle reassuring clarity; Ben: warm resonant US dad baritone with good-humored steady guidance; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 036-037 concludes cleanly on Alex & Dad Laugh in Amazement (Family reacts with warm wonder and humor instead of anger). Strictly zero on-screen text, subtitles, captions, or watermarks. STRICT ANTI-CLONE LOCK: Exactly FOUR people enter in Shot 1 (ONE Ben, ONE Emma, ONE Ruby, ONE Alex — ZERO duplicate Ben, ZERO duplicate Ruby, ZERO duplicate Alex). At t=5.0s STRAIGHT HARD CUT to @037 showing ONLY THREE people on the cloud rug (Alex, Ruby, Ben) looking up at ONE Fin floating high in the wicker basket.",
+    "duration": "[10s]",
+    "dialogue": "Whoa! Look up! My castle is in the sky! Awesome! It is a real flying castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "180-degree Wide toward white doorway (Whole Family Enters and Looks Up!): The white playroom door swings wide open — Ruby (pink bow on anatomical left), Mom Emma carrying a cookie plate, Dad Ben, and Alex step inside and freeze together looking straight up toward the tall white ceiling with huge delighted comedic amazement!"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Low-to-High framing (Alex & Dad Laugh in Amazement): Alex points excitedly up at prop #7 (Fin waving shyly beside Ruby's floating Pink Castle under 100 rainbow balloons), Ruby covers her mouth giggling in delight, and Dad Ben smiles warmly pushing up his round black glasses."
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "kb_trace": "KB re-read: kb_30.md lines 0335-0347 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @047:start @env_07_kids_playroom @char_ben @char_emma @char_alex @char_ruby @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: Master Wide warm family celebration (Family Cloud Tea Party Together). Steady eye-level framing with subtle breathing push-in across clip 047-048 Shot 1 (0s-5s): Master Wide warm family celebration (Family Cloud Tea Party Together): The whole family gathers joyfully around the Floating Cloud Tea Party (prop #10) under the sunny rainbow balloon window arch, sharing crunchy cookies and pastel toy teacups alongside teddy and bunny! Shot 2 (5s-10s): 45-degree Medium Three-Shot (Siblings Clink Toy Teacups): Alex, Fin, and Ruby happily clink their tiny pastel toy teacups together beside the Floating Cloud Tea Party (prop #10) with bright sibling grins. Lighting: Crisp ~5500K natural playroom daylight for clip 047-048, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ben: \"Cheers to our sunny Cloud Party, everyone!\" | (5.4s-8.6s) Ruby: \"Best floating castle party ever, Fin!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: gentle teacup clinks, joyful laughter. Cut. | cute plastic teacup clink, happy sibling giggles. Cut.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 047-048 concludes cleanly on Siblings Clink Toy Teacups (Siblings celebrate together praising Fin's creative honesty). Strictly zero on-screen text, subtitles, captions, or watermarks. STRICT IDENTITY LOCK: In Shot 2 (5s-10s matching @048), keep Alex strictly as a 9-year-old boy with NO beard and NO glasses (never morph Alex into Dad Ben!), keep Fin (85 cm, green frog romper) seated in the center between Alex and Ruby clinking tiny toy teacups!",
+    "duration": "[10s]",
+    "dialogue": "Cheers to our sunny Cloud Party, everyone! Best floating castle party ever, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Master Wide warm family celebration (Family Cloud Tea Party Together): The whole family gathers joyfully around the Floating Cloud Tea Party (prop #10) under the sunny rainbow balloon window arch, sharing crunchy cookies and pastel toy teacups alongside teddy and bunny!"
+      },
+      {
+        "duration": "5s",
+        "description": "45-degree Medium Three-Shot (Siblings Clink Toy Teacups): Alex, Fin, and Ruby happily clink their tiny pastel toy teacups together beside the Floating Cloud Tea Party (prop #10) with bright sibling grins."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_30.md lines 0384-0389 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @054:start @env_07_kids_playroom @char_ben @char_emma @char_alex @char_ruby @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide warm ~5500K finale frame (Warm Family Wave Outro). Crisp stationary frame allowing lively character acting to shine across clip 054 Shot 1 (0s-8s): Medium-Wide warm ~5500K finale frame (Warm Family Wave Outro): Warm sunlit finale frame: all five family members gather behind the Floating Cloud Tea Party (prop #10) under the glowing rainbow balloon arch framing the sunny window, waving happily together at the audience as Fin holds the gold star balloon! Lighting: Crisp ~5500K natural playroom daylight for clip 054, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) Family: \"See you next time! Let's learn English together!\" (Active speaker articulates cleanly from t=0.4s to t=6.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 8s).) Audio & Voice: bright cheerful outro jingle, warm synchronized family wave. End of episode.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 8s, clip 054 concludes cleanly on Warm Family Wave Outro (Warm sunlit 5-member family wave outro closing Milestone EP_30). Strictly zero on-screen text, subtitles, captions, or watermarks. STRICT SINGLE-FIN LOCK: Exactly FIVE family members total (ONE Ben holding ONE Fin on his hip, ONE Emma, ONE Alex, ONE Ruby — strictly ZERO extra toddler standing on the rug in front of the table, ZERO duplicate Fin!).",
+    "duration": "[8s]",
+    "dialogue": "See you next time! Let's learn English together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium-Wide warm ~5500K finale frame (Warm Family Wave Outro): Warm sunlit finale frame: all five family members gather behind the Floating Cloud Tea Party (prop #10) under the glowing rainbow balloon arch framing the sunny window, waving happily together at the audience as Fin holds the gold star balloon!"
+      }
+    ]
+  }
+]

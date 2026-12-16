@@ -1,0 +1,21 @@
+### CLIP [NNN] · [10s / 15s] · `[MM:SS–MM:SS]` · [primary_env_code]
+- **Kiểm nghĩa nhanh (VN — 5s QC):** [CỠ CẢNH · GÓC MÁY] [Tóm tắt tiếng Việt 1-2 câu về hành động vật lý, hướng màn hình, bên bất đối xứng] | Thoại: [SPEAKER (1.5s–5.5s): "Short English line." / No spoken words.]
+- **Ảnh Ref đính kèm (`N` ảnh, tối đa 6 ảnh gốc, cấm gắn group_scale):** `env_code char_code [veh_or_props_code]`
+
+```text
+[NNN] |
+[10/15]-second photorealistic 16:9 live-action multi-shot Reference2Video cinema sequence generated directly from locked design references (single full-screen cinema image at every frame, zero split-screen, zero comic/grid borders).
+[Subject & Reference Locks] @env_code anchors [concise locked geometry, lighting, and surface details from single-room/vista ref]; @char_code anchors [character plain name, height, exact face/hair, asymmetric mark/gear strictly on anatomical LEFT/RIGHT, natural matte irises]. [Optional: Off-screen audio channel only (do not render speaker body in frame): RADIO_SPEAKER.]
+[Opening Frame] At 0s [focal length, shot size, angle, environment zone, Proxemics zone e.g. Personal 1.1m, Open/Closed & Loose/Tight]: [Exact starting posture, holding hand, Screen-Left/Right placement, and pre-trigger OFF state if applicable].
+[Action]
+- 0–5s (Shot 1): [Present tense — ONE primary visible movement with clear origin->destination vector, physical contact before sparks/effects].
+- 5–10s (Shot 2 — Straight hard cut): [Present tense — ONE primary reaction or consequence movement with persistent physical state change].
+[Beat Timeline (4 beats)]
+  * 0.0–2.5s: [Concrete physical beat 1 — verb + target + path].
+  * 2.5–5.0s: [Concrete physical beat 2 — state progression].
+  * 5.0–7.5s: [Concrete physical beat 3 — cut/reaction cue].
+  * 7.5–10.0s: [Concrete physical beat 4 — ongoing motion at cut out, no frozen waiting pose].
+[Camera] Shot 1 (0–5s): [Lens mm + framing + Proxemics + Open/Closed]. Shot 2 (5–10s): [Lens mm + framing + angle shift >=45 deg]. Movement: Stabilized purposeful cinema motion cutting cleanly on action. Lenses: Practical cinema primes (24mm–85mm) matched to shot scale. Straight hard cuts only.
+[Style & Audio] [~5500K Kelvin lighting lock & shadow vector]. Natural matte human irises on every person, zero glowing eyes, zero real-Earth continent maps. Diegetic soundscape: [specific footsteps, wind, mechanical/surface foley], zero background music. English dialogue: [SPEAKER (1.5s–5.5s): "Exact 2-6 word line!" OR No spoken words.] Voice direction (3-Force): [Speaker: quality_1, quality_2, quality_3 + subtle vocal micro-expression; OR Silent — pure diegetic soundscape]. Lip-sync: [Exact mouth movement window for on-screen speaker only; OR Off-screen radio audio only — all visible on-screen characters keep lips naturally closed with zero mouth movement].
+[Constraints] End frame lock: At [10/15]s [exact ongoing physical state at final frame]. Photorealistic live-action 16:9 cinema, grounded physical lighting and authentic material textures. Negative Prompt: panel borders, captions, black gutters, storyboard grid, split screen, lineup, frontal ensemble portrait, reference-sheet pose, misaligned eyelines, wipes, dissolves, tripod, camera stand, film crew, morphing between shots, plastic skin, glowing red eyes, real-world Earth continents, seated background staff in empty rooms, modern street sedans, watermark.
+```

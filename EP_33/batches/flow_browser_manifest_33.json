@@ -1,0 +1,1105 @@
+{
+  "episode_id": "EP_33",
+  "generated_at": "2026-12-12T08:23:25+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_05_backyard_garden",
+        "tool_tag": "@env_05_backyard_garden",
+        "plain_name": "the backyard garden",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\env_05_backyard_garden.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_03_garden_driveway",
+        "tool_tag": "@env_03_garden_driveway",
+        "plain_name": "the garden driveway",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\env_03_garden_driveway.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "props_ep33_grid",
+        "tool_tag": "@props_ep33_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_33]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\props_ep33_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_11_sunny_neighborhood_lane",
+        "tool_tag": "@env_11_sunny_neighborhood_lane",
+        "plain_name": "the neighborhood lane",
+        "source": "[NEW: EP_33]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\env_11_sunny_neighborhood_lane.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_grocer_leo",
+        "tool_tag": "@char_grocer_leo",
+        "plain_name": "Grocer Leo",
+        "source": "[NEW: EP_33]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_grocer_leo.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_12_weekend_fruit_market",
+        "tool_tag": "@env_12_weekend_fruit_market",
+        "plain_name": "the fruit market",
+        "source": "[NEW: EP_33]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\env_12_weekend_fruit_market.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin",
+        "char_grocer_leo",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "021",
+        "022",
+        "023",
+        "024",
+        "025"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "char_grocer_leo",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "026",
+        "027",
+        "028",
+        "029",
+        "030"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "011",
+        "012",
+        "013",
+        "014",
+        "015"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "016",
+        "017",
+        "018",
+        "019",
+        "020"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "033",
+        "034",
+        "035",
+        "036",
+        "037"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "038",
+        "039",
+        "040"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "051"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "010"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "052",
+        "053",
+        "054"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "042",
+        "043",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "031",
+        "032",
+        "041"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "050"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1989,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Emma loops the curly sunny-yellow tether ribbon of prop #10 (95 cm pastel sky-blue helium toy blimp with horizontal sunny-yellow center stripe, four rounded yellow tail fins, and empty rounded yellow plastic clip) lightly onto the wooden patio post while Fin hugs prop #9 (22 cm smiling kelly-green velour plush frog with rosy cheeks and pale-yellow belly) against his chest with wide dark-brown eyes. **Environment:** @env_05_backyard_garden cell 1 (row 1, col 1, single full-frame view): master wide sunlit family backyard with manicured emerald lawn, raised two-step light-oak patio deck and white-trimmed sliding glass door, left leafy oak tree and wooden bench, right cream wooden deck box and pastel-sage garden shed along white picket fence and blooming flowerbeds. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Master Wide Shot from back-left lawn, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: clean sunny morning backyard. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1905,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Emma gently ruffles Fin's fluffy golden-blonde curls with her right hand and slides open the white-trimmed glass patio door with her left hand to fetch a plate of apple slices inside while prop #10 (pastel sky-blue helium toy blimp) bobs softly beside the deck step and Fin cradles prop #9 (smiling green plush frog) in both small arms. **Environment:** @env_05_backyard_garden cell 2 (row 1, col 2, single full-frame view): straight-on view across emerald grass toward raised two-step light-oak patio deck, three-panel white-trimmed sliding glass door, right brass wall faucet and black U-hook on cream siding, and blooming daisy-tulip flowerbeds. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium Two-Shot toward wooden patio deck, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: clean sunny backyard, blimp tethered lightly at deck. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1643,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin lifts prop #9 (22 cm smiling green velour plush frog) up with both hands right beside the dangling rounded yellow plastic clip loop of prop #10 (95 cm pastel sky-blue helium toy blimp), tilting Froggy playfully through the air like a cheerful little airplane captain. **Environment:** @env_05_backyard_garden cell 6 (row 2, col 3, single full-frame view): low toddler-eye-level (65 cm) view close to green backyard grass looking toward two-step light-oak patio deck, white-trimmed sliding glass door, and right brass wall faucet. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Grass Shot (65 cm), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: clean sunny backyard, sliding glass door closed. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1849,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: A playful morning breeze flutters across the lawn, slipping the curly yellow ribbon off the wooden corner so the rounded yellow plastic clip hooks neatly onto the fabric back loop of Fin's plush frog — transforming into prop #1 (95 cm pastel sky-blue helium toy blimp carrying the 22 cm smiling green plush frog dangling safely underneath) and lifting gently out of Fin's open hands toward the backyard fence! **Environment:** @env_05_backyard_garden cell 3 (row 1, col 3, single full-frame view): true 180-degree reciprocal view looking from light-oak patio deck across green grass lawn toward white wooden picket fence and gate, blooming yellow daisies, coral tulips, purple lavender, and clear blue sky. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Wide Shot from patio deck toward white picket fence, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: morning breeze slips blimp tether off deck post. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1740,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin grasps prop #3 (75 cm wooden-handled butterfly net with sky-blue grip, sunny-yellow hoop, and soft white mesh bag) resting against the wooden oak bench with both hands and runs eagerly across the emerald grass after prop #1 (pastel sky-blue helium toy blimp carrying Froggy) drifting toward the right picket gate. **Environment:** @env_05_backyard_garden cell 4 (row 2, col 1, single full-frame view): 45-degree medium view toward sturdy leafy oak tree trunk, light-oak wooden garden bench, white wooden picket fence, and sunny yellow-daisy and coral-tulip flowerbeds on left side of lawn. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 45-Degree Medium Shot toward oak tree and wooden bench, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin grabs pastel butterfly net #3 from oak tree bench chasing blimp #1. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1773,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin leaps up swinging prop #3 (75 cm pastel butterfly net) at hovering prop #1 (sky-blue toy blimp carrying Froggy), misses cleanly as the blimp drifts over the white picket gate, and the soft white mesh net lands gently upside-down right over Fin's own curly golden head like a funny net hat while Fin blinks with comical confusion! **Environment:** @env_05_backyard_garden cell 9 (row 3, col 3, single full-frame view): right backyard corner showing white wooden picket fence and 120 cm wooden gate latch beside closed cream wooden deck box, colorful daisy-tulip-lavender flowerbed, and pastel-sage wooden garden shed. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Corner Shot at white picket gate beside sage shed, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin misses leap, soft white mesh net lands upside-down over his curly head. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1715,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Lifting prop #3 (pastel butterfly net) off his head into his left hand, 85 cm Fin stretches his right arm straight up toward the horizontal wooden gate latch bar mounted at 120 cm height, his small fingertips still falling 15 cm short as prop #1 floats beyond the fence. **Environment:** @env_05_backyard_garden cell 9 (row 3, col 3, single full-frame view): right backyard corner showing white wooden picket fence and 120 cm wooden gate latch beside closed cream wooden deck box, colorful daisy-tulip-lavender flowerbed, and pastel-sage wooden garden shed. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Corner Shot at white picket gate beside sage shed, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin lifts net off head in left hand, stretches 15 cm short of 120 cm gate latch. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1725,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Keeping prop #3 (pastel butterfly net) tucked in his left arm, Fin spots the sturdy molded mint-green plastic garden watering bucket of prop #2 (28 cm tall with yellow handle) under the brass wall faucet, tips the last trickle of clean water gently onto the yellow daisy flowerbed, and beams with a smart toddler idea. **Environment:** @env_05_backyard_garden cell 8 (row 3, col 2, single full-frame view): close-medium corner of two-step light-oak patio deck, brass wall faucet and black U-hook on cream siding, white picket fence, and blooming yellow daisies, coral tulips, and purple lavender. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Close-Medium Patio Corner Shot, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: mint garden bucket resting by brass patio faucet, Fin holds net in left hand. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1775,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin flips prop #2 (28 cm sturdy ribbed mint-green plastic bucket with wide flat rim base and folded yellow handle) upside-down flush on the level grass against the white wooden gate, steps firmly onto the wide flat top with both feet while holding prop #3 in his left hand, and slides the 120 cm wooden gate latch open with a crisp *CLICK!* using his right hand. **Environment:** @env_05_backyard_garden cell 9 (row 3, col 3, single full-frame view): right backyard corner showing white wooden picket fence and 120 cm wooden gate latch beside closed cream wooden deck box, colorful daisy-tulip-lavender flowerbed, and pastel-sage wooden garden shed. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Low-Angle Shot at white picket gate, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: inverted mint bucket placed flat at gate base, latch unlocked. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1781,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Leaving prop #2 neatly beside the gate post and holding prop #3 (pastel-yellow and sky-blue butterfly net) securely in his right hand, Fin pushes the white wooden picket gate gently open with his left hand and steps out onto the sunlit pedestrian path where prop #1 (sky-blue toy blimp carrying smiling green plush frog) floats ahead. **Environment:** @env_05_backyard_garden cell 3 (row 1, col 3, single full-frame view): true 180-degree reciprocal view looking from light-oak patio deck across green grass lawn toward white wooden picket fence and gate, blooming yellow daisies, coral tulips, purple lavender, and clear blue sky. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9, 28 cm mint step bucket #2, 75 cm butterfly net #3). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium-Wide Reciprocal Threshold Shot toward white picket gate, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: white picket gate swinging open onto sunlit neighborhood sidewalk. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1875,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Carrying prop #3 (75 cm pastel butterfly net) in both hands, Fin jogs along the wide car-free cream-stone sidewalk past the left white picket fence with pastel daisy-and-lavender flower boxes and the right emerald grass verge with its pastel-mint park bench, tracking prop #1 (pastel sky-blue helium toy blimp carrying Froggy) toward the overarching red apple tree. **Environment:** @env_11_sunny_neighborhood_lane cell 1 (row 1, col 1, single full-frame view): master wide car-free cream-stone suburban sidewalk lane looking forward toward pastel-terracotta bunting market archway, with left white picket fence, pastel flower boxes, and 200 cm overhanging red apple tree branch, plus right emerald grass verge and pastel-mint wooden park bench. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Master Wide Shot down tree-lined neighborhood lane, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: car-free sunlit neighborhood sidewalk with blimp floating ahead. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1788,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: *SWISH-TUG!* As prop #1 (sky-blue helium toy blimp carrying the smiling green plush frog) drifts beneath the leafy apple tree, its curly yellow ribbon loop catches neatly around a smooth small twig of the sturdy 200 cm overhanging branch laden with glossy red apples, halting Froggy gently in mid-air while Fin pauses below holding prop #3. **Environment:** @env_11_sunny_neighborhood_lane cell 2 (row 1, col 2, single full-frame view): straight-on medium-wide down center of smooth cream-stone pedestrian sidewalk directly beneath the sturdy 200 cm overhanging red apple tree branch toward the colorful bunting-draped wooden market archway ahead. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium-Wide Sidewalk Shot toward market archway, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: yellow blimp ribbon caught on 200 cm overhanging red apple branch. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1706,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin extends prop #3 (75 cm wooden-handled yellow-hoop butterfly net) vertically as high as his tiptoes allow, yet the soft white mesh hoop still stops 40 cm below the dangling plush green toes of prop #1 (toy blimp and clipped Froggy swaying at 200 cm under the red apple branch). **Environment:** @env_11_sunny_neighborhood_lane cell 6 (row 2, col 3, single full-frame view): low toddler-eye-level (65 cm) view from smooth cream-stone sidewalk paving looking upward toward the high 200 cm overhanging red apple tree branch, left picket fence flower boxes, and distant market bunting archway. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Upward Shot (65 cm), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: butterfly net hoop still 40 cm below dangling plush frog. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1712,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin gives two tiny safe hops on the stone walkway waving prop #3 (pastel butterfly net) gently upward, then lowers the wooden handle to his waist and puffs out his rosy cheeks in adorable concentration while gazing up at prop #1 among the glossy red apples. **Environment:** @env_11_sunny_neighborhood_lane cell 4 (row 2, col 1, single full-frame view): 45-degree upward-angled medium view toward left white wooden picket fence, pastel mint-pink-lavender flower boxes of daisies and petunias, and overarching leafy apple bough heavy with glossy red apples over the cream-stone sidewalk. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 45-Degree Upward Medium Shot toward picket fence and apple bough, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp still snagged on overhanging apple twig. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1743,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: High among the sunlit green leaves right beside the snagged yellow ribbon of prop #1, prop #4 (24 cm adorable fluffy russet-red squirrel with curled bushy tail and big friendly dark cartoon eyes) pokes its Whiskered nose out and sniffs eagerly at a big glossy red apple hanging near the tip of the flexible twig! **Environment:** @env_11_sunny_neighborhood_lane cell 8 (row 3, col 2, single full-frame view): close-medium upward canopy view of the flexible overhanging apple tree branch laden with glossy red apples and sunlit green leaves against crisp sky-blue sky just above white picket fence tops. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Upward Canopy Medium-Close Shot above white picket fence, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: friendly red squirrel appears beside snagged yellow ribbon in canopy. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1734,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Hugging the wooden shaft of prop #3 (pastel butterfly net) quietly against his chest with his left arm and cupping his right hand softly beside his rosy cheek, Fin whispers gentle encouragement upward toward prop #4 perched in the overhanging apple branch. **Environment:** @env_11_sunny_neighborhood_lane cell 5 (row 2, col 2, single full-frame view): true 180-degree reciprocal view from beside the left apple tree picket fence looking across the cream-stone sidewalk toward the right emerald grass verge, pastel-mint wooden park bench, rounded boxwood shrubs, and sunny suburban cottages. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Medium Shot toward grass verge and mint bench, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin standing very still on sidewalk so squirrel stays brave. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1714,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: prop #4 (fluffy russet-red squirrel) bounds lightly out along the flexible apple twig and hugs the glossy red apple with both front paws — *BOING-DIP, BOING-DIP!* The squirrel's gentle weight bends the springy apple twig downward in two smooth elastic bounces right beside the yellow ribbon loop of prop #1! **Environment:** @env_11_sunny_neighborhood_lane cell 8 (row 3, col 2, single full-frame view): close-medium upward canopy view of the flexible overhanging apple tree branch laden with glossy red apples and sunlit green leaves against crisp sky-blue sky just above white picket fence tops. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Close-Medium Canopy Action Shot, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: squirrel hops onto outer twig hugging red apple, dipping branch twice. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1809,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: On the second elastic dip of the branch, the curly yellow ribbon loop of prop #1 (pastel sky-blue helium toy blimp with smiling green plush frog dangling underneath) slides smoothly off the smooth apple twig into open air while prop #4 (fluffy red squirrel) sits happily on the bough nibbling its glossy red apple and Fin beams below with prop #3! **Environment:** @env_11_sunny_neighborhood_lane cell 4 (row 2, col 1, single full-frame view): 45-degree upward-angled medium view toward left white wooden picket fence, pastel mint-pink-lavender flower boxes of daisies and petunias, and overarching leafy apple bough heavy with glossy red apples over the cream-stone sidewalk. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 45-Degree Medium-Wide Shot showing canopy and sidewalk, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: ribbon slips off dipped twig, blimp glides clear down sidewalk. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1787,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Holding prop #3 (pastel butterfly net) securely in his left hand, Fin waves his right hand cheerfully back toward the red apple tree as a light breeze wafts prop #1 (sky-blue toy blimp carrying Froggy) down the center of the sidewalk toward the market entrance behind him. **Environment:** @env_11_sunny_neighborhood_lane cell 3 (row 1, col 3, single full-frame view): true 180-degree reciprocal reverse wide from near the market archway looking straight back up the cream-stone sidewalk with the white picket fence, pastel flower boxes, and overhanging red apple tree on viewer-right and the emerald grass verge with pastel-mint bench on viewer-left. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Wide Shot from near archway looking back up sidewalk, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp drifting smoothly toward market archway. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_11_sunny_neighborhood_lane",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1742,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: prop #1 (95 cm pastel sky-blue helium toy blimp carrying the smiling green plush frog) glides gracefully beneath the colorful triangular bunting flags of the wooden market archway into the sunny weekend fruit market plaza while Fin jogs right behind carrying prop #3 (pastel butterfly net) in both hands. **Environment:** @env_11_sunny_neighborhood_lane cell 9 (row 3, col 3, single full-frame view): clean medium-wide threshold view of the pastel-terracotta and cream wooden pedestrian archway draped with colorful triangular bunting pennants framing the sunny entrance into the weekend fruit market stalls. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp w/ 22 cm plush frog #1, 75 cm butterfly net #3, 24 cm red squirrel w/ apple #4). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium-Wide Threshold Shot framing colorful bunting archway, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp passing beneath bunting-draped wooden market archway. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_grocer_leo",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2062,
+      "prompt": "**Identity Anchor:** use attached references for @char_grocer_leo, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Grocer Leo lifts a slatted light-oak wooden crate filled with bright round oranges onto the front corner of his sage-and-cream canopy fruit stall while Fin trots into the sunny flagstone plaza holding prop #3 (pastel butterfly net) and gazing up at prop #1 (sky-blue toy blimp carrying Froggy) overhead. **Environment:** @env_12_weekend_fruit_market cell 1 (row 1, col 1, single full-frame view): master wide open-air weekend pedestrian fruit market plaza paved with warm buff flagstones under pastel bunting flags, left sage-and-cream striped canopy oak fruit stall with orange crates, right 215 cm yellow-and-white striped awning lemonade stall, and sunny grassy parklet exit ahead. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Master Wide Plaza Shot looking down buff-stone market aisle, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: tidy buff-stone market plaza with stacked orange crates. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_grocer_leo",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2064,
+      "prompt": "**Identity Anchor:** use attached references for @char_grocer_leo, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: As prop #1 (pastel sky-blue helium toy blimp with dangling green plush frog) swoops playfully past the sage-and-cream canopy edge, its drifting blue shadow surprises Grocer Leo into setting the wooden crate crookedly on the corner — *RUMBLE-TUMBLE!* Twenty bright round navel oranges from prop #5 tip out and roll swiftly across the buff-stone market aisle! **Environment:** @env_12_weekend_fruit_market cell 4 (row 2, col 1, single full-frame view): 45-degree medium view of left light-oak wooden fruit stall (85 cm counter) under sage-and-cream striped canvas canopy with stacked slatted wooden orange crates and angled display bins of red apples, yellow bananas, and purple plums. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 45-Degree Medium Shot on wooden fruit stall corner, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: wooden orange crate tips, 20 bright oranges roll across stone aisle. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_grocer_leo",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2037,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_grocer_leo ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos). Action & Staging: Fin lowers prop #3 (75 cm pastel butterfly net) trying to scoop one rolling bright navel orange from prop #5 — *BOING!* The round orange bounces cleanly off the taut white mesh hoop right back onto the smooth buff flagstones while prop #1 (sky-blue toy blimp carrying Froggy) floats onward toward the striped lemonade stall ahead! **Environment:** @env_12_weekend_fruit_market cell 6 (row 2, col 3, single full-frame view): low toddler-eye-level (65 cm) view close to warm buff flagstones along central market aisle between wooden orange crates on viewer-left and oak lemonade stall counter on viewer-right looking toward grassy parklet. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Stone-Aisle Shot (65 cm), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin tries scooping a rolling orange with net #3, orange bounces cleanly off taut mesh hoop. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_grocer_leo",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1970,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_grocer_leo ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos). Action & Staging: Instead of stepping carelessly through the scattered fruit to chase his blimp, Fin rests prop #3 (pastel butterfly net) neatly against the wooden fruit stall base, crouches down to scoop two bright round oranges from prop #5 in both small hands, and holds them up helpfully to Grocer Leo. **Environment:** @env_12_weekend_fruit_market cell 2 (row 1, col 2, single full-frame view): straight-on medium-wide down central warm buff-stone market aisle toward sunny grassy parklet exit and curved stone path, framing oak fruit stall on viewer-left and yellow-white striped lemonade stall on viewer-right. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium-Wide Market Aisle Shot, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: oranges scattered across buff flagstones, Fin stops to pick two up. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_grocer_leo",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1965,
+      "prompt": "**Identity Anchor:** use attached references for @char_grocer_leo, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Grocer Leo beams warmly beneath his olive flat cap and sets down the wide wooden-framed cream-canvas V-funnel catch crate of prop #5 on the buff flagstones, patting its wide soft canvas mouth with his right hand as Fin drops both bright oranges gently inside. **Environment:** @env_12_weekend_fruit_market cell 4 (row 2, col 1, single full-frame view): 45-degree medium view of left light-oak wooden fruit stall (85 cm counter) under sage-and-cream striped canvas canopy with stacked slatted wooden orange crates and angled display bins of red apples, yellow bananas, and purple plums. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Eye-Level Two-Shot beside fruit stall, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Leo kneels to Fin's 85 cm height holding cream-canvas funnel catch crate. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_grocer_leo",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2000,
+      "prompt": "**Identity Anchor:** use attached references for @char_grocer_leo, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Grocer Leo presses the wide front lip of prop #5 (cream-canvas V-funnel catch crate) flat against the slight slope of the buff flagstones with both hands while Fin holds a smooth rounded wooden crate board diagonally with both hands on the right to guide the rolling oranges straight toward the soft canvas mouth! **Environment:** @env_12_weekend_fruit_market cell 6 (row 2, col 3, single full-frame view): low toddler-eye-level (65 cm) view close to warm buff flagstones along central market aisle between wooden orange crates on viewer-left and oak lemonade stall counter on viewer-right looking toward grassy parklet. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Low Ground-Level Two-Shot along buff flagstones, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: canvas V-funnel crate and angled wooden board guiding rolling oranges. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_grocer_leo",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1969,
+      "prompt": "**Identity Anchor:** use attached references for @char_grocer_leo, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: *PLOP-PLOP-PLOP-POP!* Guided smoothly along Fin's angled wooden board and the gentle stone slope, over a dozen bright round oranges of prop #5 roll neatly one after another right into the cushioned pocket of the cream-canvas V-funnel catch crate until the stone market aisle gleams clean and clear! **Environment:** @env_12_weekend_fruit_market cell 7 (row 3, col 1, single full-frame view): high 60-degree overhead view looking down onto warm buff-stone market aisle, left sage-and-cream fruit stall canopy, right yellow-and-white striped lemonade awning, festive bunting streamers, and grassy parklet exit. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** High 60-Degree Overhead Plaza Shot, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: rolling oranges funneling cleanly into cream-canvas catch crate. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_grocer_leo",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1957,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_grocer_leo ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos). Action & Staging: Fin places the last bright round orange gently atop prop #5 (brimming cream-canvas catch crate) with his left hand, then raises his right palm to meet Grocer Leo's open right hand in a joyful friendly high-five while Leo's eyes crinkle warmly above his salt-and-pepper mustache. **Environment:** @env_12_weekend_fruit_market cell 4 (row 2, col 1, single full-frame view): 45-degree medium view of left light-oak wooden fruit stall (85 cm counter) under sage-and-cream striped canvas canopy with stacked slatted wooden orange crates and angled display bins of red apples, yellow bananas, and purple plums. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Two-Shot at fruit stall, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: all 20 oranges gathered safely in canvas crate, aisle clean. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_grocer_leo",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2054,
+      "prompt": "**Identity Anchor:** use attached references for @char_grocer_leo, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Noticing prop #3 (75 cm butterfly net) resting short beside the counter, Grocer Leo tucks the butterfly net safely behind his apple bin for safekeeping with his left hand and presents prop #6 (smooth 110 cm light-wood market balloon-hook pole topped with a soft curved pastel-orange foam shepherd hook, rising 25 cm taller than Fin) into Fin's two small hands. **Environment:** @env_12_weekend_fruit_market cell 2 (row 1, col 2, single full-frame view): straight-on medium-wide down central warm buff-stone market aisle toward sunny grassy parklet exit and curved stone path, framing oak fruit stall on viewer-left and yellow-white striped lemonade stall on viewer-right. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium Two-Shot in clean stone aisle, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Leo keeps Fin's short butterfly net safe and hands Fin 110 cm hook pole. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_grocer_leo",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2045,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_grocer_leo ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Grocer Leo (175 cm friendly fruit vendor, olive flat cap, curly salt-and-pepper hair, friendly mustache & short beard, green-cream striped apron over cream shirt, brown chinos). Action & Staging: Holding prop #6 (110 cm light-wood pole with soft pastel-orange foam hook) upright securely with both hands, Fin jogs across the spotless stone aisle toward the lemonade counter where prop #1 (sky-blue toy blimp carrying Froggy) is rising while Grocer Leo waves encouragingly from his stall. **Environment:** @env_12_weekend_fruit_market cell 3 (row 1, col 3, single full-frame view): true 180-degree reciprocal reverse wide from grassy parklet threshold looking back down clean buff-stone market aisle toward wooden entrance archway, with yellow-white striped lemonade stall on viewer-left and sage-cream oak fruit stall on viewer-right. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Wide Shot looking back toward market entrance archway, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: stone aisle spotless, blimp floating up near striped lemonade awning. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1944,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Buoyant in the warm market air, prop #1 (95 cm pastel sky-blue helium toy blimp with smiling green plush frog clipped below its curly yellow ribbon) floats upward and nestles snugly right behind the 215 cm scalloped front valance of the yellow-and-white vertical-striped canvas lemonade awning while Fin stands before the counter gripping prop #6. **Environment:** @env_12_weekend_fruit_market cell 5 (row 2, col 2, single full-frame view): true 180-degree reciprocal straight-on medium view across buff-stone aisle facing the 85 cm oak lemonade counter (glass lemon dispenser, pastel paper cup stacks, white daisy planters) and 215 cm scalloped yellow-and-white striped retractable awning with brass toothed gear crank on right wooden post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium-Wide Shot facing lemonade stall across aisle, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: toy blimp tucked high beneath 215 cm yellow-white striped awning valance. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1885,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin stretches prop #6 (110 cm light-wood pole with soft curved pastel-orange foam hook tip) straight overhead and hooks the soft orange foam tip onto a yellow-and-white striped awning scallop by mistake, tugging gently with puzzled rosy cheeks while prop #1 (sky-blue toy blimp carrying Froggy) swings safely just out of reach! **Environment:** @env_12_weekend_fruit_market cell 8 (row 3, col 2, single full-frame view): upward-angled medium-close view of the 215 cm scalloped pastel yellow-and-white striped lemonade canvas awning valance, pastel bunting, and exposed brass toothed gear wheel with wooden hand-crank rod mounted on the right oak post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Upward-Angled Medium-Close Shot on striped awning valance and brass gear post, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin hooks orange foam tip onto awning scallop by mistake while Froggy swings out of reach. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2004,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Holding a pastel-pink paper lemonade cup in her left hand, Ruby steps cheerily around the daisy planter of the wooden lemonade counter, glances straight up at prop #1 (sky-blue toy blimp carrying Froggy) tucked under the 215 cm striped valance, and looks sympathetically at Fin holding prop #6. **Environment:** @env_12_weekend_fruit_market cell 5 (row 2, col 2, single full-frame view): true 180-degree reciprocal straight-on medium view across buff-stone aisle facing the 85 cm oak lemonade counter (glass lemon dispenser, pastel paper cup stacks, white daisy planters) and 215 cm scalloped yellow-and-white striped retractable awning with brass toothed gear crank on right wooden post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium Two-Shot facing lemonade stall, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Ruby spots Fin reaching toward blimp under high striped awning. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2082,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Ruby sets her pastel paper lemonade cup neatly down onto the 85 cm light-oak counter near the glass lemon dispenser with her left hand and points her right index finger brightly at prop #7 (smooth brass-and-wood awning hand-crank rod connected to the brass toothed gear bracket on the right wooden post) while Fin nods excitedly gripping prop #6. **Environment:** @env_12_weekend_fruit_market cell 5 (row 2, col 2, single full-frame view): true 180-degree reciprocal straight-on medium view across buff-stone aisle facing the 85 cm oak lemonade counter (glass lemon dispenser, pastel paper cup stacks, white daisy planters) and 215 cm scalloped yellow-and-white striped retractable awning with brass toothed gear crank on right wooden post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Two-Shot framing lemonade counter and right wooden post, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Ruby sets cup on 85 cm counter and points to brass gear crank on right post. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1944,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Ruby grasps the smooth rounded wooden grip of prop #7 (brass-and-wood awning hand crank) with both hands and turns it steadily clockwise in smooth circles, causing the shiny brass toothed gear wheel on the wooden post to spin neatly with a rhythmic mechanical click. **Environment:** @env_12_weekend_fruit_market cell 8 (row 3, col 2, single full-frame view): upward-angled medium-close view of the 215 cm scalloped pastel yellow-and-white striped lemonade canvas awning valance, pastel bunting, and exposed brass toothed gear wheel with wooden hand-crank rod mounted on the right oak post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Upward Medium-Close Shot on right wooden post, brass gear wheel, and awning edge, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: brass gear wheel turning smoothly as Ruby rotates wooden crank handle. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2037,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: As Ruby continues cranking prop #7 on the right post, the scalloped yellow-and-white striped retractable canvas awning tilts smoothly downward, gently pressing prop #1 (pastel sky-blue helium toy blimp and dangling smiling green plush frog) lower and lower toward the curved orange foam hook of prop #6 in Fin's hands! **Environment:** @env_12_weekend_fruit_market cell 5 (row 2, col 2, single full-frame view): true 180-degree reciprocal straight-on medium view across buff-stone aisle facing the 85 cm oak lemonade counter (glass lemon dispenser, pastel paper cup stacks, white daisy planters) and 215 cm scalloped yellow-and-white striped retractable awning with brass toothed gear crank on right wooden post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium-Wide Two-Shot at lemonade stall, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: yellow-white striped awning tilting downward from 215 cm toward 175 cm. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1904,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers). Action & Staging: Bracing his feet steadily on the level buff flagstones, Fin holds prop #6 (110 cm light-wood pole with soft curved pastel-orange foam hook tip) straight up with both hands, lining the cushioned orange hook up just centimeters beneath the curly yellow ribbon loop of prop #1! **Environment:** @env_12_weekend_fruit_market cell 6 (row 2, col 3, single full-frame view): low toddler-eye-level (65 cm) view close to warm buff flagstones along central market aisle between wooden orange crates on viewer-left and oak lemonade stall counter on viewer-right looking toward grassy parklet. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Low Toddler-Level Medium Action Shot upward toward awning, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: orange foam hook poised inches beneath dangling yellow ribbon. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1965,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: As the scalloped yellow-and-white striped awning of prop #7 reaches its lowered tilt angle, the rounded sky-blue nose of prop #1 (helium toy blimp carrying Froggy) slides smoothly out from beneath the fabric valance just as the soft orange foam tip of Fin's hook pole prop #6 brushes lightly against the yellow ribbon! **Environment:** @env_12_weekend_fruit_market cell 8 (row 3, col 2, single full-frame view): upward-angled medium-close view of the 215 cm scalloped pastel yellow-and-white striped lemonade canvas awning valance, pastel bunting, and exposed brass toothed gear wheel with wooden hand-crank rod mounted on the right oak post. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Upward Medium-Close Shot at awning valance, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp nose slides out past lowered striped valance, foam hook touches ribbon. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1991,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers). Action & Staging: At that exact instant, a playful cool breeze sweeps down the open market aisle, fluttering the overhead pastel bunting flags and lifting prop #1 (pastel sky-blue helium toy blimp with smiling green plush frog clipped below) cleanly away from the soft orange foam tip of prop #6 so it sails forward toward the sunny grassy parklet exit! **Environment:** @env_12_weekend_fruit_market cell 2 (row 1, col 2, single full-frame view): straight-on medium-wide down central warm buff-stone market aisle toward sunny grassy parklet exit and curved stone path, framing oak fruit stall on viewer-left and yellow-white striped lemonade stall on viewer-right. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Straight-On Medium-Wide Shot down market aisle toward grassy parklet, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: market breeze lifts blimp off foam hook toward sunny grassy parklet exit. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2001,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Ruby (115 cm girl, wavy chestnut hair w/ left pastel pink bow, white puff blouse, pink daisy pinafore, pink-white sneakers). Action & Staging: Responsible even in a hurry, Fin leans prop #6 (110 cm light-wood orange-foam hook pole) securely upright in the wooden side rack of the stall for safekeeping, waves a quick thank-you over his left shoulder to Ruby, and sprints eagerly toward the grassy parklet exit chasing prop #1! **Environment:** @env_12_weekend_fruit_market cell 3 (row 1, col 3, single full-frame view): true 180-degree reciprocal reverse wide from grassy parklet threshold looking back down clean buff-stone market aisle toward wooden entrance archway, with yellow-white striped lemonade stall on viewer-left and sage-cream oak fruit stall on viewer-right. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Medium-Wide Shot from parklet threshold looking back at stalls, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin leans borrowed hook pole upright against wooden stall rack and runs to parklet. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1834,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Carried smoothly at 195 cm height by the gentle breeze, prop #1 (95 cm pastel sky-blue helium toy blimp with yellow center stripe and smiling green plush frog dangling happily underneath) glides above the blooming daisy planters along the curved stone footpath leading toward Fin's home lane while Fin pumps his small legs below! **Environment:** @env_12_weekend_fruit_market cell 9 (row 3, col 3, single full-frame view): clean wide-medium view of sunny grassy market-exit parklet featuring two rectangular stone-trimmed white-and-yellow daisy planters flanking a gently curving buff-stone footpath across lush green turf toward neighborhood houses. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Wide-Medium Parklet Exit Shot along curved stone path, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp floating above daisy planters along curved stone footpath. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1917,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Twirling prop #8 (soft lightweight 28 cm coral-red and sky-blue EVA foam ring frisbee with a wide hollow center hole) casually on his right index finger, Alex halts cheerfully on the curved stone parklet path as he spots Fin rushing up and glances upward at prop #1 floating overhead! **Environment:** @env_12_weekend_fruit_market cell 9 (row 3, col 3, single full-frame view): clean wide-medium view of sunny grassy market-exit parklet featuring two rectangular stone-trimmed white-and-yellow daisy planters flanking a gently curving buff-stone footpath across lush green turf toward neighborhood houses. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium-Wide Two-Shot on curved stone parklet path, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Alex arrives from home footpath holding soft coral-blue EVA foam ring. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1880,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers). Action & Staging: Fin points eagerly upward as prop #1 (pastel sky-blue helium toy blimp carrying the smiling green plush frog) drifts smoothly out over the parklet lawn toward their red-brick house next door while Alex holds prop #8 (soft coral-red and sky-blue EVA foam ring) ready in both hands. **Environment:** @env_12_weekend_fruit_market cell 7 (row 3, col 1, single full-frame view): high 60-degree overhead view looking down onto warm buff-stone market aisle, left sage-and-cream fruit stall canopy, right yellow-and-white striped lemonade awning, festive bunting streamers, and grassy parklet exit. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** High 60-Degree Overhead Parklet-Edge Shot, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp drifting from parklet exit toward front home lawn. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_12_weekend_fruit_market",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1924,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Alex holds prop #8 (soft lightweight 28 cm coral-red and sky-blue EVA foam ring with wide open circular center) up like a gentle viewfinder toward prop #1, winks reassuringly at Fin, and waves his left arm forward as both brothers dash side by side down the stone footpath onto their front lawn! **Environment:** @env_12_weekend_fruit_market cell 9 (row 3, col 3, single full-frame view): clean wide-medium view of sunny grassy market-exit parklet featuring two rectangular stone-trimmed white-and-yellow daisy planters flanking a gently curving buff-stone footpath across lush green turf toward neighborhood houses. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm blimp w/ frog #1, 75 cm net #3, oranges & cream-canvas funnel crate #5, 110 cm orange-foam hook pole #6, brass-wood crank #7, 28 cm foam ring #8). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Two-Shot on sunny grassy parklet path, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Alex aims hollow soft EVA foam ring and leads Fin toward home driveway. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1935,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers). Action & Staging: Against the sunny red-brick two-story family home and cream paneled garage door, prop #1 (95 cm pastel sky-blue helium toy blimp carrying the smiling green plush frog at 190 cm height) drifts gently across the emerald front lawn while Fin positions himself below on the soft grass and Alex lines up his toss on the stone driveway gripping prop #8! **Environment:** @env_03_garden_driveway sub_1 (top-left panel, single full-frame view): master wide front view of Fin's two-story red-brick family house with lush green front lawn on viewer-left, light-grey stone-paver driveway on viewer-right, covered wooden front porch on back-left, and cream paneled garage door on back-right. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Master Wide Front-House Shot (`sub_1`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: blimp drifting at 190 cm over front green lawn before red-brick house. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1908,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: With a calm measured smile, Alex steps forward on the grey stone pavers and flicks his right wrist smoothly, sending prop #8 (soft 28 cm coral-red and sky-blue hollow EVA foam ring frisbee) gliding in a graceful level curve straight toward the dangling curly yellow clip loop underneath prop #1—well below the soft vinyl blimp body! **Environment:** @env_03_garden_driveway sub_2 (top-right panel, single full-frame view): across-driveway view from beside cream garage door looking across light-grey stone-paver driveway and wooden front porch steps toward lush green front lawn, white picket perimeter fence, and sunny neighborhood trees. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium-Wide Driveway-Across-Lawn Shot (`sub_2`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: soft EVA foam ring gliding in smooth upward arc toward yellow ribbon loop. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1999,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers). Action & Staging: *SWOOSH-LOOP!* The wide open circular center of prop #8 (soft coral-red and sky-blue EVA foam ring) slips cleanly around the rounded yellow plastic clip and frog feet of prop #1 without even bumping the sky-blue helium blimp — adding just enough gentle feather-soft EVA weight to turn into a safe floating anchor that guides the blimp and smiling green plush frog smoothly downward toward Fin! **Environment:** @env_03_garden_driveway sub_4 (bottom-right panel, single full-frame view): diagonal reverse view from beside cream paneled garage door on viewer-left looking out across grey stone pavers and bright green front lawn toward white picket fence on left and wooden front porch steps on viewer-right. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Dynamic Diagonal Reverse Wide-Medium Shot from garage corner (`sub_4`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: hollow foam ring hooks yellow ribbon loop, gently weighting blimp downward. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1879,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers). Action & Staging: Descending like a slow feather parachute, prop #8 (coral-red and sky-blue EVA foam ring) and the smiling green plush frog clipped beneath prop #1 (pastel sky-blue helium toy blimp) settle softly right into Fin's two small open hands on the emerald grass as Alex jogs over cheering! **Environment:** @env_03_garden_driveway sub_1 (top-left panel, single full-frame view): master wide front view of Fin's two-story red-brick family house with lush green front lawn on viewer-left, light-grey stone-paver driveway on viewer-right, covered wooden front porch on back-left, and cream paneled garage door on back-right. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Two-Shot on front green lawn (`sub_1`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: foam-weighted blimp ribbon settles safely into Fin's hands on front lawn. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1967,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Holding the curly yellow ribbon of prop #10 (solo 95 cm pastel sky-blue helium toy blimp with empty yellow clip) steady under his left arm, Alex slides off prop #8 (coral-red and sky-blue EVA foam ring), gently opens the rounded yellow plastic clip, and places prop #9 (clean smiling 22 cm kelly-green velour plush frog) safely back into Fin's two small hands! **Environment:** @env_03_garden_driveway sub_3 (bottom-left panel, single full-frame view): medium corner view beside red-brick house wall showing brass garden faucet, two-tier light-wood garden shelf bench on grey stone pavers, and raised red-brick green shrub planter leading to wooden front porch railing. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Two-Shot beside red-brick wall and two-tier wooden shelf (`sub_3`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Froggy unclipped clean as prop #9, foam ring #8 and solo blimp #10 separated. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1723,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Fin hugs prop #9 (22 cm smiling kelly-green velour plush frog with rosy stitched cheeks and pale-yellow belly) snugly against his own rosy right cheek with both small arms, swaying side to side with sparkling dark-brown eyes and the happiest radiant toddler smile. **Environment:** @env_03_garden_driveway sub_1 (top-left panel, single full-frame view): master wide front view of Fin's two-story red-brick family house with lush green front lawn on viewer-left, light-grey stone-paver driveway on viewer-right, covered wooden front porch on back-left, and cream paneled garage door on back-right. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Warm Medium Close-Up Shot on front lawn (`sub_1`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Fin hugging rescued plush frog #9 happily on sunny lawn. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1959,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Resting prop #8 (coral-red and sky-blue EVA foam ring) neatly against his knee while holding the curly yellow ribbon of prop #10 (solo pastel sky-blue helium toy blimp) in his left hand, Alex taps his right fist gently against Fin's small right fist as Fin cradles prop #9 (smiling green plush frog) and nods toward the side path back to the yard gate. **Environment:** @env_03_garden_driveway sub_4 (bottom-right panel, single full-frame view): diagonal reverse view from beside cream paneled garage door on viewer-left looking out across grey stone pavers and bright green front lawn toward white picket fence on left and wooden front porch steps on viewer-right. Single full frame from this angle, no 2x2 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 28 cm hollow coral-blue EVA foam ring #8, 22 cm smiling green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Two-Shot from garage lawn angle (`sub_4`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Alex and Fin sharing proud fist-bump on lawn with solo blimp #10 before walking back to yard gate. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1866,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers). Action & Staging: Back at the white wooden picket gate (006 callback), Fin hugs prop #9 (smiling green plush frog) snugly in his left arm and reaches up with his right hand to tie the curly sunny-yellow ribbon of prop #10 (solo 95 cm pastel sky-blue helium toy blimp) neatly onto the tall 120 cm wooden gate latch bar while Alex watches with a warm smile! **Environment:** @env_05_backyard_garden cell 9 (row 3, col 3, single full-frame view): right backyard corner showing white wooden picket fence and 120 cm wooden gate latch beside closed cream wooden deck box, colorful daisy-tulip-lavender flowerbed, and pastel-sage wooden garden shed. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Corner Shot at white picket gate beside sage shed (`cell 9`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: callback to 006: Fin ties solo blimp #10 ribbon onto 120 cm wooden gate latch. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1841,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper); Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers). Action & Staging: Buoyant with helium, prop #10 (95 cm pastel sky-blue toy blimp) gently floats straight UP, pulling the yellow ribbon taut — *CLICK!* The blimp lifts the tall 120 cm wooden gate latch clean out of its catch and swings the white wooden picket gate wide open all by itself as Fin claps hugging prop #9 and Alex grins in amazement! **Environment:** @env_05_backyard_garden cell 9 (row 3, col 3, single full-frame view): right backyard corner showing white wooden picket fence and 120 cm wooden gate latch beside closed cream wooden deck box, colorful daisy-tulip-lavender flowerbed, and pastel-sage wooden garden shed. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** Medium Corner Shot at white picket gate (`cell 9`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: buoyant blimp #10 floats straight up, lifting 120 cm latch & swinging gate open. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    },
+    {
+      "scene_id": "054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_05_backyard_garden",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1901,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, blue denim jacket over green T-Rex tee, khaki shorts, blue-white sneakers); Fin (85 cm curly blonde toddler boy, rosy cheeks, big dark eyes, kelly-green frog romper). Action & Staging: Staying 100% naturally inside their story world without looking at the camera, Alex walks right up holding a small plate of crisp red apple slices just as prop #10 (pastel sky-blue helium toy blimp) bobs merrily above the open 120 cm wooden gate latch, laughing warmly with Fin (hugging prop #9) across the sunlit emerald backyard! **Environment:** @env_05_backyard_garden cell 3 (row 1, col 3, single full-frame view): true 180-degree reciprocal view looking from light-oak patio deck across green grass lawn toward open white wooden picket fence and gate, blooming yellow daisies, coral tulips, purple lavender, and clear blue sky. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid — locked cm scale (95 cm sky-blue blimp #1/#10, 22 cm green plush frog #9). **Lighting:** crisp ~5500K midday outdoor sunlight, soft natural shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Wide Shot from patio deck toward open white picket gate (`cell 3`), full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp micro-textures, single 16:9 frame. **Consistency Lock:** 85/115/130/167/175 cm scale, Ruby left pink bow, Leo olive cap & mustache. State: Alex walks up holding plate of apple slices right as blimp-opened gate swings wide. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, watermark, text overlays, subtitles, captions."
+    }
+  ]
+}

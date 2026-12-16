@@ -1,0 +1,126 @@
+[
+  {
+    "scene_id": "001",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] RAW GREEN-SCREEN STUDIO FOOTAGE for STYLE 1 COLOR-SWAP DRILL. Locked-off vertical 9:16 tripod camera, completely flat uniform bright chroma-key green screen background (#00FF00) with zero shadows, zero wrinkles, and zero props. Even, flat shadowless studio lighting with zero green spill on hair or clothes. A cheerful live-action young female English teacher with a dark bob haircut, wearing a crisp white crew-neck t-shirt and light warm-cream overalls (strictly NO green clothing), stands waist-up in the lower center of the frame. The entire upper 40 percent above her head is completely empty solid green screen reserved for post-production compositing. She performs 8 crisp expressive poses in continuous studio takes with clean spoken voice ONLY — strictly NO background music, NO sound effects, NO text, NO captions, NO icons, NO animations, and NO background color changes. Negative prompt: background changes, graphics, floating text, subtitles, emojis, icons, music, sound effects, green clothing, camera movement, uneven shadows on green screen, watermark.",
+    "duration": "15s",
+    "dialogue": "Big! Big! Small! Small! Happy! Happy! Sad! Sad! Hot! Hot! Cold! Cold! Fast! Fast! Slow... slow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher spreads both arms wide smiling huge, saying clearly: Big! Big! At 2s she smoothly shifts pose, pinching her fingers tiny and squinting cutely, saying: Small! Small!"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher beams brightly giving two thumbs up, saying: Happy! Happy! At 6s she pouts dramatically with slumped shoulders and sad eyes, saying: Sad! Sad!"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher fans her face looking warm and wiping her brow, saying: Hot! Hot! At 10s she hugs her arms tightly shivering playfully, saying: Cold! Cold!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher pumps both arms running quickly in place smiling, saying: Fast! Fast! At 13.5s she waves one hand in exaggerated slow motion smiling, saying: Slow... slow!"
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] RAW GREEN-SCREEN STUDIO FOOTAGE for STYLE 2 GAME-UI TRANSFORMATION. Locked-off vertical 9:16 tripod camera, completely flat uniform bright chroma-key green screen background (#00FF00) with zero shadows and zero props. Even flat studio key lighting with zero green edge spill. A friendly live-action young female English teacher with a dark bob haircut, wearing a white t-shirt and royal-blue overalls (strictly NO green clothing), stands waist-up positioned in the lower-right area of the frame, leaving the entire upper 60 percent and left side completely empty solid green screen for post-production 3D character compositing. She looks warmly toward camera and gestures/points toward the empty upper-left green space on each beat. Clean dry studio voice ONLY — strictly NO 3D cartoon boy, NO snow, NO winter clothes, NO pointer hand, NO checkmarks, NO text, NO music, and NO sound effects. Negative prompt: 3D characters, cartoon overlays, snow, pointer hand, green checkmarks, text, subtitles, music, sound effects, green clothing, camera zoom, shadows on green screen, watermark.",
+    "duration": "15s",
+    "dialogue": "Oh no, it's freezing! Let's dress up! Hat! Scarf! Coat! Gloves! All warm! Yay!",
+    "multi_shot_sequence": [
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher in lower-right looks up-left toward the empty green space with a sympathetic concerned face, hugging herself briefly, then smiles encouragingly at camera: Oh no, it's freezing! Let's dress up!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher points brightly toward the upper-left green space and taps the top of her own head with a cheerful smile, saying clearly: Hat!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher points upper-left and mimes wrapping a cozy scarf around her neck smiling warmly, saying clearly: Scarf!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher mimes putting on a jacket and wiggles both hands cheerfully like wearing mittens, saying clearly: Coat! Gloves!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher looks up-left beaming proudly, claps both hands enthusiastically, and gives a big celebratory wave to camera: All warm! Yay!"
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] RAW GREEN-SCREEN STUDIO FOOTAGE for STYLE 3 BEAT-CARD RHYTHM MODULE. Locked-off vertical 9:16 tripod camera, completely flat uniform bright chroma-key green screen background (#00FF00) with zero shadows and zero props. Even flat studio lighting with zero green spill. An expressive live-action young female English teacher with her hair in neat pigtails, wearing a white crew-neck t-shirt and bright sunshine-yellow overalls (strictly NO green clothing), stands waist-up strictly inside the bottom 60 percent of the frame. The entire top 40 percent above her head is completely empty solid green screen reserved for post-production rhythm flashcards. She performs crisp, rhythmic animal hand-mimes on a steady 100 BPM tempo with clean dry spoken voice ONLY — strictly NO flashcards, NO animal icons, NO musical notes, NO red borders, NO text, NO music, and NO sound effects. Negative prompt: flashcards, top UI panels, animal icons, red borders, music notes, text, captions, background music, marimba, sound effects, green clothing, camera motion, watermark.",
+    "duration": "15s",
+    "dialogue": "Dog! Cat! Dog! Cat! Duck! Duck! Cat! Dog! Dog! Duck! Cat! Shhh! Duck! Dog! Duck! Shhh!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher stays waist-up in the lower 60 percent, alternating floppy-ear hands beside her head and cat-whisker fingers by her cheeks on a steady 4-beat rhythm, chanting clearly: Dog! Cat! Dog! Cat!"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher flaps bent elbows like cute duck wings twice, then shows cat whiskers, then floppy dog ears on steady rhythm, chanting clearly: Duck! Duck! Cat! Dog!"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher mimes dog ears, duck wings, cat whiskers, then freezes suddenly on beat 4 holding one index finger gently to her lips with a playful smile: Dog! Duck! Cat! Shhh!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher mimes duck wings, dog ears, duck wings, and freezes cleanly on the final finger-to-lips pose with a cheeky wink: Duck! Dog! Duck! Shhh!"
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] RAW GREEN-SCREEN STUDIO FOOTAGE for STYLE 4 STORY-STAGE SING-ALONG. Locked-off vertical 9:16 continuous single-take studio camera, completely flat uniform bright chroma-key green screen background (#00FF00) with zero shadows and zero props. Even flat studio lighting with zero green spill. A warm enthusiastic live-action young female English teacher wearing a medium denim-blue short-sleeve jumpsuit, a bright yellow knotted neckerchief, and twin mini-buns (strictly NO green clothing so chroma-key stays clean) stands waist-up in the lower-center foreground. The entire upper 40 percent and left side are completely empty solid green screen reserved for post-production 3D farm and dinosaur compositing. She sings clearly acapella with natural warm voice ONLY — strictly NO farm background, NO duck, NO dinosaur, NO text, NO captions, NO guitar or backing music, and NO sound effects. Negative prompt: farm scenery, cartoon animals, dinosaur, barn, sky, floating text, karaoke captions, background music, ukulele, sound effects, green or olive clothing, jump cuts, camera movement, watermark.",
+    "duration": "15s",
+    "dialogue": "Old MacDonald had a farm, E-I-E-I-O! And on that farm he had a... DINOSAUR?! With a ROAR, ROAR here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher smiles warmly at camera, clapping rhythmically in continuous take as she sings clearly acapella from the very first beat: Old MacDonald had a farm, E-I-E-I-O!"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher leans slightly forward with playful curiosity, cupping one hand to her ear as she sings clearly: And on that farm he had a..."
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: teacher glances up toward the empty upper-left green space, gasps in funny exaggerated surprise with wide eyes and both hands on her cheeks, then looks back to camera singing excitedly: DINOSAUR?!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: teacher laughs warmly, raises both hands curled like playful little dinosaur claws in front of her, and sings happily: With a ROAR, ROAR here!"
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] RAW GREEN-SCREEN STUDIO FOOTAGE for STYLE 5 TWIN-CLONE SKIT. Locked-off vertical 9:16 static tripod camera, completely flat uniform bright chroma-key green screen background (#00FF00) behind a simple clean light-wood table edge at the bottom holding one plain pink-frosted cupcake on a small white plate. Even flat studio lighting with zero green spill. The exact same cheerful young female actor appears cloned side-by-side behind the table: left clone wears bubblegum-pink overalls over a white tee; right clone wears sky-blue overalls over a white tee (strictly NO green clothing). The entire upper 45 percent above their heads is completely empty solid green screen reserved for post-production comic speech bubbles and background compositing. Clean dry studio dialogue ONLY — strictly NO speech bubbles, NO text, NO kitchen background, NO background music, and NO sound effects. Negative prompt: kitchen background, speech bubbles, text, captions, subtitles, music, sound effects, green clothing, mismatched faces between the two clones, camera movement, shadows on green screen, watermark.",
+    "duration": "15s",
+    "dialogue": "Look! One cupcake left! Ooh, I love cupcakes! Can I have it, please? No!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen behind the table: both clones look down at the single cupcake. Left clone in pink overalls points excitedly at the cupcake saying clearly in slow friendly English: Look! One cupcake left!"
+      },
+      {
+        "duration": "3s",
+        "description": "On flat solid green screen: right clone in sky-blue overalls leans eagerly toward the plate with a big delighted grin, saying clearly: Ooh, I love cupcakes!"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: left clone gently slides the plate slightly toward herself with clasped hands and a sweet smile, asking politely: Can I have it, please?"
+      },
+      {
+        "duration": "4s",
+        "description": "On flat solid green screen: right clone immediately reaches out, slides the plate right back in front of herself, turns straight to camera with a deadpan cheeky smile and says clearly: No! Both hold completely still for a funny final beat as left clone drops her jaw in playful shock."
+      }
+    ]
+  }
+]

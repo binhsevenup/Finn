@@ -1,0 +1,86 @@
+{
+  "episode": "EP_28",
+  "refs": [
+    {
+      "code": "char_alex",
+      "tag": "@char_alex",
+      "file": "refs/char_alex.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_00_MASTER_REFS"
+    },
+    {
+      "code": "char_ben",
+      "tag": "@char_ben",
+      "file": "refs/char_ben.png",
+      "width": 1820,
+      "height": 1024,
+      "aspect": 1.777,
+      "source": "EP_00_MASTER_REFS"
+    },
+    {
+      "code": "char_emma",
+      "tag": "@char_emma",
+      "file": "refs/char_emma.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_00_MASTER_REFS"
+    },
+    {
+      "code": "char_fin",
+      "tag": "@char_fin",
+      "file": "refs/char_fin.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_00_MASTER_REFS"
+    },
+    {
+      "code": "char_ruby",
+      "tag": "@char_ruby",
+      "file": "refs/char_ruby.png",
+      "width": 1671,
+      "height": 941,
+      "aspect": 1.776,
+      "source": "EP_00_MASTER_REFS"
+    },
+    {
+      "code": "env_05_backyard_garden",
+      "tag": "@env_05_backyard_garden",
+      "file": "refs/env_05_backyard_garden.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_28"
+    },
+    {
+      "code": "env_ui_quiz_board",
+      "tag": "@env_ui_quiz_board",
+      "file": "refs/env_ui_quiz_board.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_00_MASTER_REFS"
+    },
+    {
+      "code": "props_ep28_grid",
+      "tag": "@props_ep28_grid",
+      "file": "refs/props_ep28_grid.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_28"
+    },
+    {
+      "code": "props_scale_ep28",
+      "tag": "@props_scale_ep28",
+      "file": "refs/props_scale_ep28.png",
+      "width": 1672,
+      "height": 941,
+      "aspect": 1.777,
+      "source": "EP_28"
+    }
+  ]
+}

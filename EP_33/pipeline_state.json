@@ -1,0 +1,196 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_33",
+  "episode_dir": "E:\\Finn\\EP_33",
+  "scene_count": 54,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin & The Runaway Toy Blimp: 4-space 5-obstacle rescue quest from backyard through neighborhood lane and weekend fruit market (100% REAL Teacher-Reaction format, <=2 chars/scene)",
+  "current_phase": "PHASE_5_RENDER_APPROVED_READY_FOR_EDIT",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true
+  },
+  "files": {
+    "tag_registry": "tag_registry_33.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_33.md",
+    "idea": "idea_33.md",
+    "ref_prompts": "ref_prompts_33.md",
+    "kb": "kb_33.md",
+    "image": "image_33.md",
+    "video": "video_33.md",
+    "thoai": "thoai_33.md",
+    "direct_video": "direct_video_33.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_33.md",
+    "storyboard_video": "storyboard_video_33.md",
+    "continuity_ledger": "continuity_ledger_33.md",
+    "decisions": "decisions_33.md",
+    "lessons": "lessons_33.md",
+    "qc_notes": "qc_notes_33.md",
+    "overview_report": "overview_33.html",
+    "video_seedance": "video_prompts_seedance_33.md",
+    "youtube_pack": "youtube_pack_33.md"
+  },
+  "batches": {
+    "kb_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4a_image_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4a_video_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "approved",
+    "note": "54/54 production images (image/ + 4K AI image_4k_ai/) and 33/33 rendered video clips (video/) verified 100% visually & aurally and approved by user on 2026-12-12.",
+    "reviewed_ids": [
+      "001", "002", "003", "004", "005-006", "007-008", "009-010", "011-012", "013-014",
+      "015-016", "017-018", "019-020", "021-022", "023", "024-025", "026-027", "028",
+      "029-030", "031-032", "033-034", "035-036", "037-038", "039-040", "041", "042",
+      "043-044", "045-046", "047", "048", "049-050", "051", "052-053", "054"
+    ]
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-10T08:47:44+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31",
+      "EP_32"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_32",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_32\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_33\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_32",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_32\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_33\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_32",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_32\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_33\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_32",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_32\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_33\\refs\\char_ruby.png"
+          }
+        ]
+      },
+      "env_03_garden_driveway": {
+        "source_ep": "EP_32",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_32\\refs\\env_03_garden_driveway.png",
+            "to": "E:\\Finn\\EP_33\\refs\\env_03_garden_driveway.png"
+          }
+        ]
+      },
+      "env_05_backyard_garden": {
+        "source_ep": "EP_28",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_28\\refs\\env_05_backyard_garden.png",
+            "to": "E:\\Finn\\EP_33\\refs\\env_05_backyard_garden.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "char_grocer_leo",
+      "env_11_sunny_neighborhood_lane",
+      "env_12_weekend_fruit_market",
+      "props_ep33_grid",
+      "props_scale_ep33"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:38+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:38+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:38+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-12T13:56:00+07:00"
+}

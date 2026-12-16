@@ -1,0 +1,542 @@
+[
+  {
+    "scene_id": "001",
+    "kb_trace": "KB re-read: kb_27.md lines 0010-0015 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @char_alex @char_emma @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Ultra-Low Floor-Level Worm's-Eye POV (15 cm height, 24mm). Clip 001 (cell 6): steady stylized 3D framing tailored to living room play & knitting setup with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-6s): Ultra-Low Floor-Level Worm's-Eye POV (15 cm height, 24mm): Emma loops soft coral-pink yarn by hand beside the EP_27 living-room prop set prop #2 (wicker basket holding coral-pink, sunny-yellow, and sky-blue chunky yarn balls, 38 cm tall) with three pastel cushions (prop #4) resting neatly on the sofa; Alex sets prop #1 (28x10 cm pastel-teal smiling mini robot vacuum, powered OFF) onto the rug beside prop #5 (70 cm EVA foam block tower, right to Fin's chin); Fin claps excitedly looking at the cute robot. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K midday-bright daylight from back bay window, soft neutral shadows, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (0.5s-4.2s): `\"Look, Fin! My mini robot helper!\"` (Alex speaks clearly from t=0.5s to t=4.2s while Fin, Emma keep lips naturally closed in attentive reactions. Clean 1.8s silent visual tail margin before clip end.) Audio & Voice: Wide Master Shot, Eye Level; soft cheerful living-room ambience, gentle toy set-down tap. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. End Frame: At 6s, cleanly completing production still 001.jpg (Living Room Play & Knitting Setup) with spotless living room, clean cream sofa in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Look, Fin! My mini robot helper!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Ultra-Low Floor-Level Worm's-Eye POV (15 cm height, 24mm): Emma loops soft coral-pink yarn by hand beside the EP_27 living-room prop set prop #2 (wicker basket holding coral-pink, sunny-yellow, and sky-blue chunky yarn balls, 38 cm tall) with three pastel cushions (prop #4) resting neatly on the sofa; Alex sets prop #1 (28x10 cm pastel-teal smiling mini robot vacuum, powered OFF) onto the rug beside prop #5 (70 cm EVA foam block tower, right to Fin's chin); Fin claps excitedly looking at the cute robot."
+      }
+    ]
+  },
+  {
+    "scene_id": "002-003",
+    "kb_trace": "KB re-read: kb_27.md lines 0017-0029 | kb location: env_04_living_room cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @003 @char_fin @char_alex @char_emma @char_ruby @char_ben; keep exact character faces, proportions, outfits, and room geometry. Camera: Dynamic High-Angle 45-Degree Over-The-Shoulder Close-Up. Clip 002-003 (cell 7): steady stylized 3D framing tailored to alex explains the green button with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @002): Dynamic High-Angle 45-Degree Over-The-Shoulder Close-Up: Alex points clearly toward the chunky round emerald-green power button centered on the EP_27 living-room prop set prop #1 without pressing it, smiling warmly at Fin; behind them, Emma gently sets prop #2 (wicker yarn basket) safely beside the left end of the cream sofa, with one short coral-pink yarn tail resting unnoticed near the rug edge. Shot 2 (5s-10s) (matching @003): Low-Angle 45-Degree Diagonal Wide (55 cm height) toward right hallway arch: Ben waves from the bright hallway arch with Ruby smiling beside him; Emma walks out cheerfully toward tea and snacks, and Alex jogs out right behind her to fetch his orange play cones; Fin waves both small hands happily. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral bay-window daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (0.4s-4.2s): `\"Don't push the green button yet! Wait for me!\"` | Fin (5.4s-8.3s): `\"Okay, Alex! I will wait!\"` (Alex speaks clearly from t=0.4s to t=4.2s while Fin, Emma keep lips naturally closed in attentive reactions. Fin speaks clearly from t=5.4s to t=8.3s while Alex, Emma, Ruby, Ben keep lips naturally closed in attentive reactions. Clean 1.7s silent visual tail margin before clip end.) Audio & Voice: Straight-On Medium-Wide across oak coffee table; soft gentle finger-point whoosh, warm brotherly tone. Cut. 45-Degree Diagonal Wide toward right hallway arch; light fading footsteps, upbeat toddler giggle. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 003.jpg (Family Steps Out to Hallway) with spotless living room, robot OFF in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Don't push the green button yet! Wait for me! Okay, Alex! I will wait!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Dynamic High-Angle 45-Degree Over-The-Shoulder Close-Up: Alex points clearly toward the chunky round emerald-green power button centered on the EP_27 living-room prop set prop #1 without pressing it, smiling warmly at Fin; behind them, Emma gently sets prop #2 (wicker yarn basket) safely beside the left end of the cream sofa, with one short coral-pink yarn tail resting unnoticed near the rug edge."
+      },
+      {
+        "duration": "5s",
+        "description": "Low-Angle 45-Degree Diagonal Wide (55 cm height) toward right hallway arch: Ben waves from the bright hallway arch with Ruby smiling beside him; Emma walks out cheerfully toward tea and snacks, and Alex jogs out right behind her to fetch his orange play cones; Fin waves both small hands happily."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_27.md lines 0031-0036 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye-Level Shot (65 cm) across rug and coffee table. Clip 004 (cell 6): steady stylized 3D framing tailored to fin spots the trailing yarn with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-6s): Low Toddler-Eye-Level Shot (65 cm) across rug and coffee table: Fin spots the loose coral-pink yarn strand from the EP_27 living-room prop set prop #2 (wicker basket) trailing right next to prop #1 (mini teal robot vacuum, 10 cm tall); Fin's eyes light up with proud toddler logic as he decides to help Mom clean up the stray strand. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K low bay-window light, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.5s): `\"Oh! Mom's yarn fell! I can help clean!\"` (Fin speaks clearly from t=0.5s to t=4.5s then closes lips in a lively expressive smile. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: Low Toddler-Eye-Level Shot (65 cm) across rug and coffee table; playful curious pizzicato note. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 6s, cleanly completing production still 004.jpg (Fin Spots the Trailing Yarn) with spotless rug, one loose pink yarn strand near robot in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Oh! Mom's yarn fell! I can help clean!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye-Level Shot (65 cm) across rug and coffee table: Fin spots the loose coral-pink yarn strand from the EP_27 living-room prop set prop #2 (wicker basket) trailing right next to prop #1 (mini teal robot vacuum, 10 cm tall); Fin's eyes light up with proud toddler logic as he decides to help Mom clean up the stray strand."
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "kb_trace": "KB re-read: kb_27.md lines 0038-0050 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @006 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close-Medium Floor Shot. Clip 005-006 (cell 6): steady stylized 3D framing tailored to pushing the glowing green button with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @005): Low Close-Medium Floor Shot: Fin gently drapes the loose coral-pink yarn end from the EP_27 living-room prop set prop #3 onto the smooth bumper of prop #1 (teal robot vacuum), grins proudly, and presses his right index finger straight down onto the big round green power button! Shot 2 (5s-10s) (matching @006): High 60-Degree Overhead Shot: *WHIRR-ZOOM!* the EP_27 living-room prop set prop #1 (teal robot vacuum) zips smoothly across the cream-mint rug, yanking the entire coral-pink yarn ball (prop #3) spinning right out of prop #2 (wicker basket) and painting a bright vibrant coral-pink loop trail across the floor! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright living-room light, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.0s): `\"Push the green button! Go, robot!\"` | Fin (5.5s-8.4s): `\"Whoa! So fast! Wait, robot!\"` (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.5s to t=8.4s then closes lips in a lively expressive smile. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Low Close-Medium Floor Shot; bright cheerful *BEEP-CLICK!* followed by lively electric whirr as the glowing green `^ᴗ^` smiley face lights up. Cut. High 60-Degree Overhead Shot; zippy cartoon whirr, spinning yarn whoosh. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 006.jpg (Coral-Pink Yarn Speed Trail) with pink yarn ball spinning out of basket in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Push the green button! Go, robot! Whoa! So fast! Wait, robot!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Close-Medium Floor Shot: Fin gently drapes the loose coral-pink yarn end from the EP_27 living-room prop set prop #3 onto the smooth bumper of prop #1 (teal robot vacuum), grins proudly, and presses his right index finger straight down onto the big round green power button!"
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Shot: *WHIRR-ZOOM!* the EP_27 living-room prop set prop #1 (teal robot vacuum) zips smoothly across the cream-mint rug, yanking the entire coral-pink yarn ball (prop #3) spinning right out of prop #2 (wicker basket) and painting a bright vibrant coral-pink loop trail across the floor!"
+      }
+    ]
+  },
+  {
+    "scene_id": "007-008",
+    "kb_trace": "KB re-read: kb_27.md lines 0052-0064 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @008 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye-Level Floor Shot (65 cm). Clip 007-008 (cell 6): steady stylized 3D framing tailored to zooming under the cream sofa with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @007): Low Toddler-Eye-Level Floor Shot (65 cm): the EP_27 living-room prop set prop #1 (10 cm tall teal robot vacuum) glides effortlessly right UNDER the 12 cm clearance gap beneath the plush cream sofa, pulling the taut coral-pink yarn strand (prop #3) straight under the sofa legs; Fin peeks underneath with huge dark-brown eyes. Shot 2 (5s-10s) (matching @008): Straight-On Medium-Wide across oak coffee table: the EP_27 living-room prop set prop #1 pops out the far side of the cream sofa, banks sharply AROUND the round oak coffee table legs with playful speed-lines, and snags the sunny-yellow yarn ball (prop #3) out of prop #2 (wicker basket), now dragging twin coral-pink and sunny-yellow trails! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K low daylight showing clear 12 cm under-sofa gap, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.2s): `\"Hey! Come out from under the sofa!\"` | Fin (5.2s-8.6s): `\"Oh no! Now it has the yellow yarn too!\"` (Fin speaks clearly from t=0.5s to t=4.2s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.2s to t=8.6s then closes lips in a lively expressive smile. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: Low Toddler-Eye-Level Floor Shot (65 cm); playful muffled robot hum under sofa, comic cartoon slide whistle. Cut. Straight-On Medium-Wide across oak coffee table; fast comical zip-zoom, cheerful marimba sprint. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 008.jpg (Zipping Around the Coffee Table & Grabbing Yellow Yarn) with pink + yellow yarn looping around oak table in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hey! Come out from under the sofa! Oh no! Now it has the yellow yarn too!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye-Level Floor Shot (65 cm): the EP_27 living-room prop set prop #1 (10 cm tall teal robot vacuum) glides effortlessly right UNDER the 12 cm clearance gap beneath the plush cream sofa, pulling the taut coral-pink yarn strand (prop #3) straight under the sofa legs; Fin peeks underneath with huge dark-brown eyes."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide across oak coffee table: the EP_27 living-room prop set prop #1 pops out the far side of the cream sofa, banks sharply AROUND the round oak coffee table legs with playful speed-lines, and snags the sunny-yellow yarn ball (prop #3) out of prop #2 (wicker basket), now dragging twin coral-pink and sunny-yellow trails!"
+      }
+    ]
+  },
+  {
+    "scene_id": "009-010",
+    "kb_trace": "KB re-read: kb_27.md lines 0066-0078 | kb location: env_04_living_room cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @010 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Reciprocal Wide Shot (3 prints wall behind). Clip 009-010 (cell 3): steady stylized 3D framing tailored to barefoot chase past the three prints wall with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @009): 180-Degree Reciprocal Wide Shot (3 prints wall behind): Seen in 180-degree reciprocal view against the 3 framed botanical prints (lavender, hydrangea, coneflower) and white 3-door storage bench, Fin dashes playfully after the EP_27 living-room prop set prop #1 as bright coral-pink and sunny-yellow yarn loops (prop #3) crisscross around the coffee table and low white bench. Shot 2 (5s-10s) (matching @010): High 60-Degree Overhead Shot: the EP_27 living-room prop set prop #1 orbits rapidly around the oak coffee table and sky-blue armchair, weaving a vivid pink-and-yellow yarn geometric star pattern (prop #3) across the entire rug while Fin spins trying to track it. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight on sage-green opposite wall with 3 botanical prints, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-3.8s): `\"Stop! Stop! Come back here!\"` | Fin (5.4s-8.6s): `\"Round and round! Whoa, I am dizzy!\"` (Fin speaks clearly from t=0.5s to t=3.8s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.4s to t=8.6s then closes lips in a lively expressive smile. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: 180-Degree Reciprocal Wide Shot (3 prints wall behind); patter of bare toddler feet, brisk cartoon chase pluck. Cut. High 60-Degree Overhead Shot; whirring loop buzz, funny comic twirl chime. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 010.jpg (Dizzy Spiral Around the Table) with geometric pink and yellow floor web around Fin in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Stop! Stop! Come back here! Round and round! Whoa, I am dizzy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Wide Shot (3 prints wall behind): Seen in 180-degree reciprocal view against the 3 framed botanical prints (lavender, hydrangea, coneflower) and white 3-door storage bench, Fin dashes playfully after the EP_27 living-room prop set prop #1 as bright coral-pink and sunny-yellow yarn loops (prop #3) crisscross around the coffee table and low white bench."
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Shot: the EP_27 living-room prop set prop #1 orbits rapidly around the oak coffee table and sky-blue armchair, weaving a vivid pink-and-yellow yarn geometric star pattern (prop #3) across the entire rug while Fin spins trying to track it."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "kb_trace": "KB re-read: kb_27.md lines 0080-0085 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @011:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Direct-Address Teaching Shot. Clip 011 (cell 6): steady stylized 3D framing tailored to grammar 1 visual example with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Low Direct-Address Teaching Shot: Fin points cheerfully with his right hand toward the EP_27 living-room prop set prop #1 gliding beneath the cream sofa pulling pink and yellow yarn (prop #3); a crisp rounded pastel-blue English banner pops smoothly at top-right reading `\"It is going under the sofa!\"` (English text only, exact spelling). Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.6s-5.8s): `\"Look! It is going under the sofa!\"` (Fin speaks clearly from t=0.6s to t=5.8s then closes lips in a lively expressive smile. Clean 2.2s silent visual tail margin before clip end.) Audio & Voice: Low Direct-Address Teaching Shot; cheerful educational chime as English banner appears, clear slow A1 pronunciation. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 011.jpg (Grammar 1 Visual Example) with pink and yellow yarn trails across rug, robot zipping under sofa in crisp ~5500K lighting. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "8s",
+    "dialogue": "Look! It is going under the sofa!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Direct-Address Teaching Shot: Fin points cheerfully with his right hand toward the EP_27 living-room prop set prop #1 gliding beneath the cream sofa pulling pink and yellow yarn (prop #3); a crisp rounded pastel-blue English banner pops smoothly at top-right reading `\"It is going under the sofa!\"` (English text only, exact spelling)."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "kb_trace": "KB re-read: kb_27.md lines 0087-0092 | kb location: env_04_living_room cell 2",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @012:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Teaching Frame. Clip 012 (cell 2): steady stylized 3D framing tailored to grammar 1 formula card with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-10s): Medium Close-Up Teaching Frame: Fin gestures happily toward a clean rounded pastel-white English grammar card floating on Screen-Right displaying: `\"It is going + [under / around / over]\"` with clean examples `\"under the sofa\"` and `\"around the table\"`, accompanied by tiny crisp icons of the EP_27 living-room prop set prop #1 and prop #3 (English text only, exact spelling). Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K clean bright living-room light, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.6s-8.2s): `\"Say it with me! Under the sofa! Around the table!\"` (Fin speaks clearly from t=0.6s to t=8.2s then closes lips in a lively expressive smile. Clean 1.8s silent visual tail margin before clip end.) Audio & Voice: Medium Close-Up Teaching Frame; bright xylophone ding on each highlighted phrase, calm slow ESL cadence. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 012.jpg (Grammar 1 Formula Card) with yarn-looped living room softly defocused behind in crisp ~5500K lighting. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "10s",
+    "dialogue": "Say it with me! Under the sofa! Around the table!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Medium Close-Up Teaching Frame: Fin gestures happily toward a clean rounded pastel-white English grammar card floating on Screen-Right displaying: `\"It is going + [under / around / over]\"` with clean examples `\"under the sofa\"` and `\"around the table\"`, accompanied by tiny crisp icons of the EP_27 living-room prop set prop #1 and prop #3 (English text only, exact spelling)."
+      }
+    ]
+  },
+  {
+    "scene_id": "013-014",
+    "kb_trace": "KB re-read: kb_27.md lines 0094-0106 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @014 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Shot. Clip 013-014 (cell 1): steady stylized 3D framing tailored to fin's big cushion trap idea with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @013): Wide Master Shot: Fin gets a bright \"aha!\" grin, grabs the plush 42 cm sky-blue square sofa cushion from the EP_27 living-room prop set prop #4 off the cream sofa with both arms, and waddles determinedly toward the path of the zooming robot. Shot 2 (5s-10s) (matching @014): Low Floor-Level Medium Shot: *POOF!* Fin drops the plush sky-blue sofa cushion ( the EP_27 living-room prop set prop #4) squarely over the moving prop #1 (teal robot vacuum) on the rug; for one beat everything stops moving and Fin grins proudly dusting both small hands together. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.2s): `\"Aha! A big blue cushion can stop it!\"` | Fin (5.6s-8.4s): `\"Gotcha! Phew! All stopped!\"` (Fin speaks clearly from t=0.5s to t=4.2s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.6s to t=8.4s then closes lips in a lively expressive smile. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Wide Master Shot; bright cartoon lightbulb ding, soft plush cushion rustle. Cut. Low Floor-Level Medium Shot; soft muffled cushion *THUMP!*, brief triumphant silence. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 014.jpg (Dropping the Sky-Blue Cushion Over the Robot) with blue cushion covering robot on rug in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Aha! A big blue cushion can stop it! Gotcha! Phew! All stopped!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Master Shot: Fin gets a bright \"aha!\" grin, grabs the plush 42 cm sky-blue square sofa cushion from the EP_27 living-room prop set prop #4 off the cream sofa with both arms, and waddles determinedly toward the path of the zooming robot."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Floor-Level Medium Shot: *POOF!* Fin drops the plush sky-blue sofa cushion ( the EP_27 living-room prop set prop #4) squarely over the moving prop #1 (teal robot vacuum) on the rug; for one beat everything stops moving and Fin grins proudly dusting both small hands together."
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "kb_trace": "KB re-read: kb_27.md lines 0108-0120 | kb location: env_04_living_room cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @016 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium-Wide across coffee table. Clip 015-016 (cell 2): steady stylized 3D framing tailored to the moving cushion-turtle awakens with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @015): Straight-On Medium-Wide across coffee table: *BEEP-WHIRR!* The sky-blue cushion suddenly rises slightly and glides smoothly forward across the rug as the EP_27 living-room prop set prop #6 (Cushion-Turtle: 42x24 cm sky-blue cushion riding atop the smiling teal robot with glowing green `^ᴗ^` eyes peeking out underneath and trailing yellow yarn)! Shot 2 (5s-10s) (matching @016): 180-Degree Reciprocal Wide from hallway arch: Framed from inside the hallway archway (180-degree reciprocal view), the EP_27 living-room prop set prop #6 (Cushion-Turtle) glides briskly across the rug and bumps right into prop #5 (Alex's 70 cm colorful soft EVA foam block tower), sending the lightweight red, blue, yellow, and green foam blocks cascading gently through the air! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright living-room daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.6s-3.8s): `\"Whoa! A moving blue turtle?!\"` | Fin (5.5s-8.4s): `\"Uh-oh! Alex's block tower!\"` (Fin speaks clearly from t=0.6s to t=3.8s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.5s to t=8.4s then closes lips in a lively expressive smile. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Straight-On Medium-Wide across coffee table; cheerful robot beep, comical sliding whoosh. Cut. 180-Degree Reciprocal Wide from hallway arch; soft bouncy foam-block clatter, playful descending xylophone tumble. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 016.jpg (Cushion-Turtle Bulldozes Alex's Foam Block Tower) with foam block tower tumbling softly in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! A moving blue turtle?! Uh-oh! Alex's block tower!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide across coffee table: *BEEP-WHIRR!* The sky-blue cushion suddenly rises slightly and glides smoothly forward across the rug as the EP_27 living-room prop set prop #6 (Cushion-Turtle: 42x24 cm sky-blue cushion riding atop the smiling teal robot with glowing green `^ᴗ^` eyes peeking out underneath and trailing yellow yarn)!"
+      },
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Wide from hallway arch: Framed from inside the hallway archway (180-degree reciprocal view), the EP_27 living-room prop set prop #6 (Cushion-Turtle) glides briskly across the rug and bumps right into prop #5 (Alex's 70 cm colorful soft EVA foam block tower), sending the lightweight red, blue, yellow, and green foam blocks cascading gently through the air!"
+      }
+    ]
+  },
+  {
+    "scene_id": "017-018",
+    "kb_trace": "KB re-read: kb_27.md lines 0122-0134 | kb location: env_04_living_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @018 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Left Armchair Corner Medium Shot. Clip 017-018 (cell 8): steady stylized 3D framing tailored to armchair bump snags the third sky-blue yarn ball with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @017): Left Armchair Corner Medium Shot: the EP_27 living-room prop set prop #6 bumps softly against the wooden leg of the pastel sky-blue accent armchair, flipping the blue cushion cleanly onto the floor while the freed teal robot (prop #1) hooks the third **sky-blue** chunky yarn ball (prop #3) from the tipped wicker basket (prop #2) — now zooming off with ALL THREE rainbow colors trailing behind! Shot 2 (5s-10s) (matching @018): Wide Master Shot: Fin lunges playfully to catch the EP_27 living-room prop set prop #1, grabs a sweeping sunny-yellow yarn loop (prop #3) instead, and twirls in a funny cartoon spin that loosely wraps two soft colorful loops of yellow and coral-pink yarn around his frog-romper tummy and ankles, scattering pastel cushions (prop #4) nearby. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight beside sky-blue armchair & arched lamp, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.0s): `\"No, not the blue yarn too!\"` | Fin (5.4s-8.5s): `\"Whoa! I am wrapped in yarn!\"` (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.4s to t=8.5s then closes lips in a lively expressive smile. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: Left Armchair Corner Medium Shot; gentle bump, triple yarn unraveling zip. Cut. Wide Master Shot; comic spinning top whirr, lighthearted toddler laugh-gasp. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 018.jpg (Fin Spins Like a Giggling Yarn Top) with loose yellow & pink yarn loops around Fin's ankles/waist in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "No, not the blue yarn too! Whoa! I am wrapped in yarn!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Left Armchair Corner Medium Shot: the EP_27 living-room prop set prop #6 bumps softly against the wooden leg of the pastel sky-blue accent armchair, flipping the blue cushion cleanly onto the floor while the freed teal robot (prop #1) hooks the third **sky-blue** chunky yarn ball (prop #3) from the tipped wicker basket (prop #2) — now zooming off with ALL THREE rainbow colors trailing behind!"
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Master Shot: Fin lunges playfully to catch the EP_27 living-room prop set prop #1, grabs a sweeping sunny-yellow yarn loop (prop #3) instead, and twirls in a funny cartoon spin that loosely wraps two soft colorful loops of yellow and coral-pink yarn around his frog-romper tummy and ankles, scattering pastel cushions (prop #4) nearby."
+      }
+    ]
+  },
+  {
+    "scene_id": "019-020",
+    "kb_trace": "KB re-read: kb_27.md lines 0136-0152 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @020 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Floor-Level Shot (65 cm). Clip 019-020 (cell 6): steady stylized 3D framing tailored to robot launches up the tilted coral cushion ramp with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @019): Low Floor-Level Shot (65 cm): the EP_27 living-room prop set prop #1 (teal robot vacuum) zips smoothly up the tilted coral-pink sofa cushion (prop #4) leaning against the edge of the 42 cm round oak coffee table like a mini ramp, gliding right onto the smooth wooden tabletop dragging pink, yellow, and sky-blue yarn strands (prop #3)! Shot 2 (5s-10s) (matching @020): High 60-Degree Overhead Shot: High 60-degree overhead: the EP_27 living-room prop set prop #1 zips across the oak coffee table, loops smoothly over the cream sofa arm and past the sky-blue armchair, pulling the coral-pink, sunny-yellow, and sky-blue yarn strands taut into a giant colorful crisscrossing spiderweb (prop #7) stretching across the living room! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K low bay-window light, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.2s): `\"Whoa! It is going over the cushion!\"` | Fin (5.3s-8.6s): `\"It looks like a giant rainbow web!\"` (Fin speaks clearly from t=0.5s to t=4.2s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.3s to t=8.6s then closes lips in a lively expressive smile. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: Low Floor-Level Shot (65 cm); playful upward slide-whistle *WHOOSH!*, soft bump onto oak wood. Cut. High 60-Degree Overhead Shot; musical harp-like plucks as taut rainbow yarn lines weave across frame. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 020.jpg (Weaving the Giant Rainbow Spiderweb) with giant rainbow yarn web #7 weaving across whole room in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! It is going over the cushion! It looks like a giant rainbow web!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Floor-Level Shot (65 cm): the EP_27 living-room prop set prop #1 (teal robot vacuum) zips smoothly up the tilted coral-pink sofa cushion (prop #4) leaning against the edge of the 42 cm round oak coffee table like a mini ramp, gliding right onto the smooth wooden tabletop dragging pink, yellow, and sky-blue yarn strands (prop #3)!"
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Shot: High 60-degree overhead: the EP_27 living-room prop set prop #1 zips across the oak coffee table, loops smoothly over the cream sofa arm and past the sky-blue armchair, pulling the coral-pink, sunny-yellow, and sky-blue yarn strands taut into a giant colorful crisscrossing spiderweb (prop #7) stretching across the living room!"
+      }
+    ]
+  },
+  {
+    "scene_id": "021-022",
+    "kb_trace": "KB re-read: kb_27.md lines 0154-0166 | kb location: env_04_living_room cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @022 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium-Wide across coffee table. Clip 021-022 (cell 2): steady stylized 3D framing tailored to tightrope tip-toe toward the green button with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @021): Straight-On Medium-Wide across coffee table: Fin steps cautiously like a tiny tightrope walker over the taut coral-pink and sunny-yellow yarn strands of the EP_27 living-room prop set prop #7, reaching bravely toward the glowing green power button on prop #1 spinning gently on the oak coffee table. Shot 2 (5s-10s) (matching @022): Wide Master Shot: Fin's little bare toe snags a bright sky-blue yarn loop — *BOING!* With safe cartoon elasticity, Fin bounces gently backward onto the soft pile of coral-pink, yellow, and sky-blue sofa cushions ( the EP_27 living-room prop set prop #4), landing snug and completely unharmed right inside the bouncy rainbow yarn hammock web (prop #7)! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral bay-window daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.6s-3.6s): `\"Careful... almost there...\"` | Fin (5.5s-8.2s): `\"Oops! Boing! Whoa!\"` (Fin speaks clearly from t=0.6s to t=3.6s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.5s to t=8.2s then closes lips in a lively expressive smile. Clean 1.8s silent visual tail margin before clip end.) Audio & Voice: Straight-On Medium-Wide across coffee table; tip-toe pizzicato strings, playful suspense. Cut. Wide Master Shot; springy cartoon *BOING!* and soft plush cushion landing poof. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 022.jpg (Soft Boing Bounce Into the Yarn Hammock) with Fin bouncing softly onto cushions & yarn hammock #7 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Careful... almost there... Oops! Boing! Whoa!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide across coffee table: Fin steps cautiously like a tiny tightrope walker over the taut coral-pink and sunny-yellow yarn strands of the EP_27 living-room prop set prop #7, reaching bravely toward the glowing green power button on prop #1 spinning gently on the oak coffee table."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Master Shot: Fin's little bare toe snags a bright sky-blue yarn loop — *BOING!* With safe cartoon elasticity, Fin bounces gently backward onto the soft pile of coral-pink, yellow, and sky-blue sofa cushions ( the EP_27 living-room prop set prop #4), landing snug and completely unharmed right inside the bouncy rainbow yarn hammock web (prop #7)!"
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "kb_trace": "KB re-read: kb_27.md lines 0168-0173 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Hero Wide-Medium Climax Shot. Clip 023 (cell 1): steady stylized 3D framing tailored to climax / thumbnail: fin in the giant rainbow yarn web with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Hero Wide-Medium Climax Shot: **HERO CLIMAX:** Fin sits cradled inside the EP_27 living-room prop set prop #7 (giant crisscrossing coral-pink, sunny-yellow, and sky-blue yarn spiderweb hammock) surrounded by tumbled pastel cushions (prop #4) and scattered soft EVA foam blocks (prop #5), while prop #1 (smiling teal robot vacuum) spins in tiny happy circles on the oak coffee table right in front of him; Fin lifts both small hands holding colorful yarn strands with an irresistibly funny wide-eyed \"uh-oh!\" grin! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright bay-window daylight, vivid rainbow separation, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.8s-6.0s): `\"Uh-oh! The whole living room is tangled!\"` (Fin speaks clearly from t=0.8s to t=6.0s then closes lips in a lively expressive smile. Clean 2.0s silent visual tail margin before clip end.) Audio & Voice: Hero Wide-Medium Climax Shot; playful comic brass sting, gentle twinkling yarn tension hum. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 023.jpg (CLIMAX / THUMBNAIL: Fin in the Giant Rainbow Yarn Web) with PEAK CLIMAX — giant rainbow yarn web #7 + cushions #4 + foam blocks #5 + robot #1 on table in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Uh-oh! The whole living room is tangled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Hero Wide-Medium Climax Shot: **HERO CLIMAX:** Fin sits cradled inside the EP_27 living-room prop set prop #7 (giant crisscrossing coral-pink, sunny-yellow, and sky-blue yarn spiderweb hammock) surrounded by tumbled pastel cushions (prop #4) and scattered soft EVA foam blocks (prop #5), while prop #1 (smiling teal robot vacuum) spins in tiny happy circles on the oak coffee table right in front of him; Fin lifts both small hands holding colorful yarn strands with an irresistibly funny wide-eyed \"uh-oh!\" grin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "024-025",
+    "kb_trace": "KB re-read: kb_27.md lines 0175-0187 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @025 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Coffee-Table Shot. Clip 024-025 (cell 6): steady stylized 3D framing tailored to robot stops with a cute beep with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @024): Low Eye-Level Coffee-Table Shot: *BEEP-boop...* the EP_27 living-room prop set prop #1 (teal robot vacuum) gently nudges the last loose yarn tail on the oak coffee table and comes to a quiet stop with its green button softly pulsing; a tiny loose loop of sunny-yellow yarn settles comically right on top of Fin's golden curls, making him giggle softly. Shot 2 (5s-10s) (matching @025): Straight-On Medium-Wide across oak coffee table: Fin gently lifts the yellow yarn loop off his curls, steps carefully out of the soft yarn hammock onto the plush sunny-yellow cushion ( the EP_27 living-room prop set prop #4), and gazes around at the entire colorful tangled room (prop #7) with a cute sheepish sigh. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (1.2s-4.0s): `\"Boop! It finally stopped!\"` | Fin (5.4s-8.5s): `\"Phew! What a big rainbow mess!\"` (Fin speaks clearly from t=1.2s to t=4.0s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.4s to t=8.5s then closes lips in a lively expressive smile. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: Low Eye-Level Coffee-Table Shot; cute descending electronic *beep-boop*, tiny comic giggle. Cut. Straight-On Medium-Wide across oak coffee table; soft fabric rustle, gentle comic sigh. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 025.jpg (Wiggling Free Onto the Yellow Cushion) with Fin free on yellow cushion, full web #7 intact around room in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Boop! It finally stopped! Phew! What a big rainbow mess!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Eye-Level Coffee-Table Shot: *BEEP-boop...* the EP_27 living-room prop set prop #1 (teal robot vacuum) gently nudges the last loose yarn tail on the oak coffee table and comes to a quiet stop with its green button softly pulsing; a tiny loose loop of sunny-yellow yarn settles comically right on top of Fin's golden curls, making him giggle softly."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide across oak coffee table: Fin gently lifts the yellow yarn loop off his curls, steps carefully out of the soft yarn hammock onto the plush sunny-yellow cushion ( the EP_27 living-room prop set prop #4), and gazes around at the entire colorful tangled room (prop #7) with a cute sheepish sigh."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_27.md lines 0189-0194 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @026:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Direct-Address Teaching Shot. Clip 026 (cell 6): steady stylized 3D framing tailored to grammar 2 visual example with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Low Direct-Address Teaching Shot: Fin holds up a bright tangled bunch of pink, yellow, and blue yarn strands from the EP_27 living-room prop set prop #3 with both hands looking earnestly at the viewer; a clean pastel-blue English banner pops smoothly at top-right reading `\"I tried to stop it, but it went faster!\"` (English text only, exact spelling). Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.6s-6.0s): `\"I tried to stop it, but it went faster!\"` (Fin speaks clearly from t=0.6s to t=6.0s then closes lips in a lively expressive smile. Clean 2.0s silent visual tail margin before clip end.) Audio & Voice: Low Direct-Address Teaching Shot; cheerful educational chime as English banner appears, clear slow A1–A2 pronunciation. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 026.jpg (Grammar 2 Visual Example) with rainbow yarn web #7 across room, robot stopped on table in crisp ~5500K lighting. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "8s",
+    "dialogue": "I tried to stop it, but it went faster!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Direct-Address Teaching Shot: Fin holds up a bright tangled bunch of pink, yellow, and blue yarn strands from the EP_27 living-room prop set prop #3 with both hands looking earnestly at the viewer; a clean pastel-blue English banner pops smoothly at top-right reading `\"I tried to stop it, but it went faster!\"` (English text only, exact spelling)."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "kb_trace": "KB re-read: kb_27.md lines 0196-0201 | kb location: env_04_living_room cell 2",
+    "prompt": "3D stylized animated scene [TEACH] anchored from @027:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Teaching Frame. Clip 027 (cell 2): steady stylized 3D framing tailored to grammar 2 formula card with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-10s): Medium Close-Up Teaching Frame: Fin points cheerfully toward a crisp rounded pastel-white English grammar card floating on Screen-Right displaying: `\"I tried to + [verb], but...\"` with clean examples `\"I tried to stop it, but it went faster.\"` and `\"I tried to catch it, but I tripped.\"`, paired with tiny icons of the EP_27 living-room prop set prop #1 and prop #3 (English text only, exact spelling). Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K clean bright light, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-8.4s): `\"Repeat with me! I tried to stop it, but it went faster!\"` (Fin speaks clearly from t=0.5s to t=8.4s then closes lips in a lively expressive smile. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Medium Close-Up Teaching Frame; bright xylophone ding on each phrase, steady slow ESL cadence. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 027.jpg (Grammar 2 Formula Card) with tangled rainbow living room softly defocused behind in crisp ~5500K lighting. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "10s",
+    "dialogue": "Repeat with me! I tried to stop it, but it went faster!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Medium Close-Up Teaching Frame: Fin points cheerfully toward a crisp rounded pastel-white English grammar card floating on Screen-Right displaying: `\"I tried to + [verb], but...\"` with clean examples `\"I tried to stop it, but it went faster.\"` and `\"I tried to catch it, but I tripped.\"`, paired with tiny icons of the EP_27 living-room prop set prop #1 and prop #3 (English text only, exact spelling)."
+      }
+    ]
+  },
+  {
+    "scene_id": "028-029",
+    "kb_trace": "KB re-read: kb_27.md lines 0203-0215 | kb location: env_04_living_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @029 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 45-Degree Diagonal Shot toward empty sunlit hallway arch. Clip 028-029 (cell 4): steady stylized 3D framing tailored to off-screen voices from the hallway with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @028): 45-Degree Diagonal Shot toward empty sunlit hallway arch: Cheerful approaching footsteps echo from outside the sunlit right hallway archway as Alex calls warmly from off-screen; Fin's dark-brown eyes widen and his hands freeze gently holding a yellow yarn strand of the EP_27 living-room prop set prop #7. Shot 2 (5s-10s) (matching @029): Wide Master Shot: Fin glances from the giant rainbow yarn web ( the EP_27 living-room prop set prop #7) and stopped robot (prop #1) on the oak coffee table toward the hallway arch, tilting his curly head curiously. Notice the cream-mint rug lies completely flat and normal (master reality anchor before Quiz). Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K sunlit hallway archway, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (OS) (0.4s-4.4s): `\"Hey Fin! I got the orange cones! Ready to play?\"` | Fin (5.1s-8.7s): `\"Oh no! Alex and Mom are coming! What should I do now?\"` (Alex speaks off-screen from t=0.4s to t=4.4s while visible characters (Fin) keep lips closed in alert listening expressions. Fin speaks clearly from t=5.1s to t=8.7s then closes lips in a lively expressive smile. Clean 1.3s silent visual tail margin before clip end.) Audio & Voice: 45-Degree Diagonal Shot toward empty sunlit hallway arch; approaching footsteps, warm off-screen voice. Cut. Wide Master Shot; playful curious questioning harp arpeggio. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 029.jpg (Pre-Quiz Dilemma Anchor) with PRE-QUIZ REALITY ANCHOR — rug FLAT, robot #1 stopped on coffee table, full web #7 intact in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hey Fin! I got the orange cones! Ready to play? Oh no! Alex and Mom are coming! What should I do now?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "45-Degree Diagonal Shot toward empty sunlit hallway arch: Cheerful approaching footsteps echo from outside the sunlit right hallway archway as Alex calls warmly from off-screen; Fin's dark-brown eyes widen and his hands freeze gently holding a yellow yarn strand of the EP_27 living-room prop set prop #7."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Master Shot: Fin glances from the giant rainbow yarn web ( the EP_27 living-room prop set prop #7) and stopped robot (prop #1) on the oak coffee table toward the hallway arch, tilting his curly head curiously. Notice the cream-mint rug lies completely flat and normal (master reality anchor before Quiz)."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "kb_trace": "KB re-read: kb_27.md lines 0217-0222 | kb location: env_ui_quiz_board single",
+    "prompt": "3D stylized animated scene [QUIZ_BOARD] anchored from @030:start @env_ui_quiz_board @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Full-Screen Clean 16:9 UI Motion Graphic. Clip 030 (single): steady stylized 3D framing tailored to interactive quiz a vs b with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-10s): Full-Screen Clean 16:9 UI Motion Graphic: The top white banner displays `\"What should Fin do?\"`; Left yellow-badge card **A** reads `\"Hide the robot under the rug\"` with a tiny icon of the EP_27 living-room prop set prop #8; Right sky-blue-badge card **B** reads `\"Tell the truth & untangle together\"` with a tiny icon of prop #9; a friendly glowing cursor highlights **A** as the progress bar smoothly fills (English text only, exact spelling). Lighting: Crisp ~5500K neutral bay-window living-room daylight (even ~5500K studio graphic lighting, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: VO (0.4s-8.5s): `\"What should Fin do? A: Hide the robot under the rug. B: Tell the truth. Let's try A!\"` (Narrator VO speaks clearly from t=0.4s to t=8.5s synced to animated UI highlights (zero human characters, all silent graphic cards with lips closed off-screen). Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: Full-Screen Clean 16:9 UI Motion Graphic; friendly game-show chimes, crisp selection pop on A. Cut. Voice direction (3-Force): Narrator VO: Bright friendly US ESL teacher voice: clear, upbeat, slow A1-A2 articulation with warm encouraging pauses. End Frame: At 10s, cleanly completing production still 030.jpg (Interactive Quiz A vs B) with clean 16:9 pastel Quiz Board in crisp ~5500K lighting. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "10s",
+    "dialogue": "What should Fin do? A: Hide the robot under the rug. B: Tell the truth. Let's try A!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Full-Screen Clean 16:9 UI Motion Graphic: The top white banner displays `\"What should Fin do?\"`; Left yellow-badge card **A** reads `\"Hide the robot under the rug\"` with a tiny icon of the EP_27 living-room prop set prop #8; Right sky-blue-badge card **B** reads `\"Tell the truth & untangle together\"` with a tiny icon of prop #9; a friendly glowing cursor highlights **A** as the progress bar smoothly fills (English text only, exact spelling)."
+      }
+    ]
+  },
+  {
+    "scene_id": "031-032",
+    "kb_trace": "KB re-read: kb_27.md lines 0224-0236 | kb location: env_04_living_room cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @031:start @032 @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Corner Floor Shot near white storage bench. Clip 031-032 (cell 9): steady stylized 3D framing tailored to imagined option a: stuffing robot under the rug with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @031): Corner Floor Shot near white storage bench: Fin lifts the pastel-mint corner of the area rug and hastily shoves the EP_27 living-room prop set prop #1 (teal robot) and a big colorful bundle of yarn (prop #3) underneath, creating a giant comical bumpy dome lump (prop #8) in the rug! Shot 2 (5s-10s) (matching @032): Low Floor-Level Shot (65 cm): Fin pats the bumpy rug mound ( the EP_27 living-room prop set prop #8) and stands right on top whistling innocently — accidentally pressing his bare heel straight down onto the hidden green button inside! *BEEP!* A bright emerald-green smile glows right beneath the ruffled rug edge! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright daylight (slightly playful daydream clarity), zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.0s): `\"Hurry! Hide everything under the rug!\"` | Fin (5.5s-8.4s): `\"Phew! Nobody can see—uh-oh!\"` (Fin speaks clearly from t=0.5s to t=4.0s then closes lips in a lively expressive smile. Fin speaks clearly from t=5.5s to t=8.4s then closes lips in a lively expressive smile. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Corner Floor Shot near white storage bench; hurried comic shuffling rustle, muffled yarn squish. Cut. Low Floor-Level Shot (65 cm); innocent whistle cut short by bright *BEEP-WHIRR!* Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 032.jpg (Imagined Option A: Accidentally Stepping on the Green Button) with `[SCEN_A]` IMAGINED ONLY — Fin standing atop glowing rug dome #8 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hurry! Hide everything under the rug! Phew! Nobody can see—uh-oh!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Corner Floor Shot near white storage bench: Fin lifts the pastel-mint corner of the area rug and hastily shoves the EP_27 living-room prop set prop #1 (teal robot) and a big colorful bundle of yarn (prop #3) underneath, creating a giant comical bumpy dome lump (prop #8) in the rug!"
+      },
+      {
+        "duration": "5s",
+        "description": "Low Floor-Level Shot (65 cm): Fin pats the bumpy rug mound ( the EP_27 living-room prop set prop #8) and stands right on top whistling innocently — accidentally pressing his bare heel straight down onto the hidden green button inside! *BEEP!* A bright emerald-green smile glows right beneath the ruffled rug edge!"
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "kb_trace": "KB re-read: kb_27.md lines 0238-0243 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @033:start @char_fin @char_alex @char_emma @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Shot. Clip 033 (cell 1): steady stylized 3D framing tailored to imagined option a: magic carpet surf toward mom & alex with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Wide Master Shot: *WHIRR-WHOOSH!* The bumpy mint rug dome ( the EP_27 living-room prop set prop #8) with glowing green eyes peeking underneath zooms straight across the hardwood floor like a runaway magic carpet carrying surprised giggling Fin right up to Alex and Emma at the archway! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (1.5s-5.8s): `\"Whoa! Why is the rug moving?!\"` (Alex speaks clearly from t=1.5s to t=5.8s while Fin, Emma keep lips naturally closed in attentive reactions. Clean 2.2s silent visual tail margin before clip end.) Audio & Voice: Wide Master Shot; funny surfing whoosh, comical sliding brake sound, light family laugh. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 033.jpg (Imagined Option A: Magic Carpet Surf Toward Mom & Alex) with `[SCEN_A]` IMAGINED ONLY — flying rug dome #8 zooming across room in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Whoa! Why is the rug moving?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Wide Master Shot: *WHIRR-WHOOSH!* The bumpy mint rug dome ( the EP_27 living-room prop set prop #8) with glowing green eyes peeking underneath zooms straight across the hardwood floor like a runaway magic carpet carrying surprised giggling Fin right up to Alex and Emma at the archway!"
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "kb_trace": "KB re-read: kb_27.md lines 0245-0250 | kb location: env_ui_quiz_board single",
+    "prompt": "3D stylized animated scene [QUIZ_BOARD] anchored from @034:start @env_ui_quiz_board @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Full-Screen Clean 16:9 UI Motion Graphic. Clip 034 (single): steady stylized 3D framing tailored to quiz confirms option b with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Full-Screen Clean 16:9 UI Motion Graphic: A friendly soft red **X** stamps over card **A** (`\"Hide the robot under the rug\"`); card **B** (`\"Tell the truth & untangle together\"`) glows bright emerald-green with a celebratory golden checkmark and gentle confetti sparkles (English text only, exact spelling). Lighting: Crisp ~5500K neutral bay-window living-room daylight (even ~5500K studio graphic lighting, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: VO (0.4s-6.6s): `\"Oh no, A makes a sillier mess! B is right: Tell the truth and untangle together!\"` (Narrator VO speaks clearly from t=0.4s to t=6.6s synced to animated UI highlights (zero human characters, all silent graphic cards with lips closed off-screen). Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: Full-Screen Clean 16:9 UI Motion Graphic; gentle comedic buzzer on A, bright celebratory chime on B. Cut. Voice direction (3-Force): Narrator VO: Bright friendly US ESL teacher voice: clear, upbeat, slow A1-A2 articulation with warm encouraging pauses. End Frame: At 8s, cleanly completing production still 034.jpg (Quiz Confirms Option B) with Red X on A, Green Checkmark on B in crisp ~5500K lighting. Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "8s",
+    "dialogue": "Oh no, A makes a sillier mess! B is right: Tell the truth and untangle together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Full-Screen Clean 16:9 UI Motion Graphic: A friendly soft red **X** stamps over card **A** (`\"Hide the robot under the rug\"`); card **B** (`\"Tell the truth & untangle together\"`) glows bright emerald-green with a celebratory golden checkmark and gentle confetti sparkles (English text only, exact spelling)."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "kb_trace": "KB re-read: kb_27.md lines 0252-0257 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Shot. Clip 035 (cell 1): steady stylized 3D framing tailored to back to reality — brave decision with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-6s): Wide Master Shot: *STRICT RACCORD LOCK:* The cream-mint rug lies 100% flat (zero rug-dome prop #8!), the EP_27 living-room prop set prop #7 (rainbow yarn web) spans the room and prop #1 (robot vacuum) rests quietly on the oak coffee table exactly as in scene 029; Fin takes a brave deep breath, puts hands on hips, and nods firmly. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.5s-4.5s): `\"I will tell the truth! I can be brave!\"` (Fin speaks clearly from t=0.5s to t=4.5s then closes lips in a lively expressive smile. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: Wide Master Shot; warm uplifting piano chord, confident toddler nod. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 6s, cleanly completing production still 035.jpg (Back to Reality — Brave Decision) with REALITY RESTORED — rug 100% FLAT (ZERO #8!), web #7 & stopped robot #1 on table exactly as in 029 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I will tell the truth! I can be brave!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Master Shot: *STRICT RACCORD LOCK:* The cream-mint rug lies 100% flat (zero rug-dome prop #8!), the EP_27 living-room prop set prop #7 (rainbow yarn web) spans the room and prop #1 (robot vacuum) rests quietly on the oak coffee table exactly as in scene 029; Fin takes a brave deep breath, puts hands on hips, and nods firmly."
+      }
+    ]
+  },
+  {
+    "scene_id": "036-037",
+    "kb_trace": "KB re-read: kb_27.md lines 0259-0271 | kb location: env_04_living_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @037 @char_fin @char_alex @char_emma @char_ruby @char_ben; keep exact character faces, proportions, outfits, and room geometry. Camera: 45-Degree Diagonal Wide toward hallway arch. Clip 036-037 (cell 4): steady stylized 3D framing tailored to whole family arrives at the hallway archway with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @036): 45-Degree Diagonal Wide toward hallway arch: Alex, Emma, Ben, and Ruby enter the sunlit hallway archway and freeze together in warm comedic amazement looking at the giant coral-pink, yellow, and sky-blue yarn web ( the EP_27 living-room prop set prop #7) filling the living room — zero anger, pure playful awe! Shot 2 (5s-10s) (matching @037): 180-Degree Reciprocal Medium-Wide from hallway arch: Ruby covers her mouth giggling in delight at the colorful yarn spiderweb ( the EP_27 living-room prop set prop #7), Alex grins amazed spotting his little teal robot (prop #1) sitting innocently atop the oak coffee table, and Emma adjusts her thin round glasses smiling gently. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright sunlit archway, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Emma (0.5s-4.2s): `\"Oh my goodness! Look at the living room!\"` | Ruby (5.4s-8.4s): `\"Whoa! A giant rainbow spiderweb!\"` (Emma speaks clearly from t=0.5s to t=4.2s while Fin, Alex, Ruby, Ben keep lips naturally closed in attentive reactions. Ruby speaks clearly from t=5.4s to t=8.4s while Alex, Emma keep lips naturally closed in attentive reactions. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: 45-Degree Diagonal Wide toward hallway arch; synchronized warm family gasp, twinkling comedic chime. Cut. 180-Degree Reciprocal Medium-Wide from hallway arch; cheerful sisterly giggle, upbeat warm guitar pluck. Cut. Voice direction (3-Force): Emma: Warm medium-register US mom voice: affectionate, patient, calm reassuring melody with clear A1-A2 enunciation. Ruby: Cheerful light US 7yo older-sister voice: sparkly, friendly, amused giggle with clear A1-A2 rhythm. End Frame: At 10s, cleanly completing production still 037.jpg (Ruby & Alex Marvel at the Rainbow Web) with rainbow yarn web #7 & stopped robot #1 on table in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Oh my goodness! Look at the living room! Whoa! A giant rainbow spiderweb!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "45-Degree Diagonal Wide toward hallway arch: Alex, Emma, Ben, and Ruby enter the sunlit hallway archway and freeze together in warm comedic amazement looking at the giant coral-pink, yellow, and sky-blue yarn web ( the EP_27 living-room prop set prop #7) filling the living room — zero anger, pure playful awe!"
+      },
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Medium-Wide from hallway arch: Ruby covers her mouth giggling in delight at the colorful yarn spiderweb ( the EP_27 living-room prop set prop #7), Alex grins amazed spotting his little teal robot (prop #1) sitting innocently atop the oak coffee table, and Emma adjusts her thin round glasses smiling gently."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "kb_trace": "KB re-read: kb_27.md lines 0273-0278 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_fin @char_alex @char_emma @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Master Shot. Clip 038 (cell 1): steady stylized 3D framing tailored to fin's honest apology with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Medium-Wide Master Shot: Fin carefully lifts the EP_27 living-room prop set prop #1 (stopped teal robot vacuum) off the coffee table with both hands, steps neatly past a loose yellow strand to stand before Alex and Emma, and speaks clearly and honestly with earnest big brown eyes. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.4s-6.6s): `\"I am sorry, Alex and Mom. I pushed the button. I tried to stop it!\"` (Fin speaks clearly from t=0.4s to t=6.6s while Alex, Emma keep lips naturally closed in attentive reactions. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: Medium-Wide Master Shot; gentle warm acoustic underscore, clear slow A1–A2 apology. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 038.jpg (Fin's Honest Apology) with Fin holding stopped robot #1, web #7 behind in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "I am sorry, Alex and Mom. I pushed the button. I tried to stop it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium-Wide Master Shot: Fin carefully lifts the EP_27 living-room prop set prop #1 (stopped teal robot vacuum) off the coffee table with both hands, steps neatly past a loose yellow strand to stand before Alex and Emma, and speaks clearly and honestly with earnest big brown eyes."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "kb_trace": "KB re-read: kb_27.md lines 0280-0289 | kb location: env_04_living_room cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_fin @char_alex @char_emma @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Warm Medium Shot. Clip 039 (cell 2): steady stylized 3D framing tailored to warm forgiveness & brotherly high-five with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Straight-On Warm Medium Shot: Emma places a gentle loving hand on Fin's shoulder smiling warmly, while Alex sets the robot safely aside and gives Fin a proud, cheerful brotherly high-five; Fin's cheeks glow with happy relief. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K warm bright bay-window daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (0.5s-6.2s): `\"Thank you for telling the truth, Fin! Let's untangle it together!\"` (Alex speaks clearly from t=0.5s to t=6.2s while Fin, Emma keep lips naturally closed in attentive reactions. Clean 1.8s silent visual tail margin before clip end.) Audio & Voice: Straight-On Warm Medium Shot; soft cheerful high-five *CLAP!*, heartwarming family piano melody. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 039.jpg (Warm Forgiveness & Brotherly High-Five) with Fin hugged by Mom & high-fived by Alex in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Thank you for telling the truth, Fin! Let's untangle it together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Straight-On Warm Medium Shot: Emma places a gentle loving hand on Fin's shoulder smiling warmly, while Alex sets the robot safely aside and gives Fin a proud, cheerful brotherly high-five; Fin's cheeks glow with happy relief."
+      }
+    ]
+  },
+  {
+    "scene_id": "040-041",
+    "kb_trace": "KB re-read: kb_27.md lines 0291-0303 | kb location: env_04_living_room cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @041 @char_fin @char_alex @char_ruby @char_ben @char_emma; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Reciprocal Wide Shot. Clip 040-041 (cell 3): steady stylized 3D framing tailored to dad launches the rainbow string race with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @040): 180-Degree Reciprocal Wide Shot: Seen in 180-degree reciprocal view against the 3 botanical prints, Ben claps cheerfully pointing to the three bright yarn colors (coral-pink, sunny-yellow, sky-blue) of the EP_27 living-room prop set prop #7, turning cleanup into an exciting family game! Shot 2 (5s-10s) (matching @041): High 60-Degree Overhead Shot: High 60-degree overhead teamwork choreography: Alex follows the sky-blue strand ( the EP_27 living-room prop set prop #3) around the oak table, Ruby rolls the coral-pink strand near the cream sofa, and Emma guides Fin rolling the sunny-yellow strand smoothly as the giant web (prop #7) shrinks away! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight on 3-prints opposite wall, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Ben (0.5s-4.4s): `\"Team! Let's play the Rainbow String Race! Pick one color!\"` | Ruby (5.3s-8.5s): `\"I have the pink yarn! Roll, roll, roll!\"` (Ben speaks clearly from t=0.5s to t=4.4s while Fin, Alex, Ruby keep lips naturally closed in attentive reactions. Ruby speaks clearly from t=5.3s to t=8.5s while Fin, Alex, Emma keep lips naturally closed in attentive reactions. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: 180-Degree Reciprocal Wide Shot; energetic hand-clap, bouncy playful teamwork rhythm. Cut. High 60-Degree Overhead Shot; upbeat marimba teamwork tempo, cheerful family laughter. Cut. Voice direction (3-Force): Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with clear A1-A2 pacing. Ruby: Cheerful light US 7yo older-sister voice: sparkly, friendly, amused giggle with clear A1-A2 rhythm. End Frame: At 10s, cleanly completing production still 041.jpg (Teamwork Overhead: Rolling Three Rainbow Colors) with yarn web #7 actively shrinking into neat balls in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Team! Let's play the Rainbow String Race! Pick one color! I have the pink yarn! Roll, roll, roll!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Wide Shot: Seen in 180-degree reciprocal view against the 3 botanical prints, Ben claps cheerfully pointing to the three bright yarn colors (coral-pink, sunny-yellow, sky-blue) of the EP_27 living-room prop set prop #7, turning cleanup into an exciting family game!"
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Shot: High 60-degree overhead teamwork choreography: Alex follows the sky-blue strand ( the EP_27 living-room prop set prop #3) around the oak table, Ruby rolls the coral-pink strand near the cream sofa, and Emma guides Fin rolling the sunny-yellow strand smoothly as the giant web (prop #7) shrinks away!"
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "kb_trace": "KB re-read: kb_27.md lines 0305-0310 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_fin @char_ruby @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye-Level Shot (65 cm). Clip 042 (cell 6): steady stylized 3D framing tailored to fin & ruby finish rolling under the table edge with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Low Toddler-Eye-Level Shot (65 cm): Fin proudly finishes rolling his sunny-yellow yarn into a neat fluffy sphere matching the EP_27 living-room prop set prop #9 while Ruby finishes rolling the coral-pink ball right under the oak coffee table edge; both siblings hold up their tidy yarn balls grinning wide! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K low bay-window daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.6s-6.0s): `\"Look, Ruby! My yellow yarn is neat and round!\"` (Fin speaks clearly from t=0.6s to t=6.0s while Ruby keep lips naturally closed in attentive reactions. Clean 2.0s silent visual tail margin before clip end.) Audio & Voice: Low Toddler-Eye-Level Shot (65 cm); bright triumphant ding, warm sibling laughter. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 042.jpg (Fin & Ruby Finish Rolling Under the Table Edge) with floor almost completely clear, neat balls #9 forming in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Look, Ruby! My yellow yarn is neat and round!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Toddler-Eye-Level Shot (65 cm): Fin proudly finishes rolling his sunny-yellow yarn into a neat fluffy sphere matching the EP_27 living-room prop set prop #9 while Ruby finishes rolling the coral-pink ball right under the oak coffee table edge; both siblings hold up their tidy yarn balls grinning wide!"
+      }
+    ]
+  },
+  {
+    "scene_id": "043-044",
+    "kb_trace": "KB re-read: kb_27.md lines 0312-0324 | kb location: env_04_living_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @044 @char_alex @char_ben @char_fin @char_emma @env_04_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Left Armchair Corner Medium Shot. Clip 043-044 (cell 8): steady stylized 3D framing tailored to dad & alex tidy cushions and foam blocks with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @043): Left Armchair Corner Medium Shot: Ben neatly arranges the three plush pastel cushions ( the EP_27 living-room prop set prop #4) back along the cream sofa while Alex stacks the red triangle peak back atop his 70 cm soft EVA foam tower (prop #5) with all four bright-orange cones lined neatly in front. Shot 2 (5s-10s) (matching @044): Straight-On Medium-Wide across oak coffee table: Fin carefully places the three neatly re-rolled rainbow yarn balls ( the EP_27 living-room prop set prop #9) cleanly into Mom's cream canvas tote beside the wicker basket (prop #2), while Alex presses the green button on prop #1 cleanly OFF (lights dimming with a crisp *click!*) and pats Fin's shoulder. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K neutral daylight beside sky-blue armchair, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Ben (0.5s-4.2s): `\"Nice teamwork, Alex! Look how tidy it is!\"` | Emma (5.3s-8.6s): `\"Good job, Fin! Everything is clean and tidy!\"` (Ben speaks clearly from t=0.5s to t=4.2s while Alex keep lips naturally closed in attentive reactions. Emma speaks clearly from t=5.3s to t=8.6s while Fin, Alex keep lips naturally closed in attentive reactions. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: Left Armchair Corner Medium Shot; crisp cushion fluff pat, neat soft foam block tap. Cut. Straight-On Medium-Wide across oak coffee table; crisp switch-off *CLICK!*, warm chime. Cut. Voice direction (3-Force): Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with clear A1-A2 pacing. Emma: Warm medium-register US mom voice: affectionate, patient, calm reassuring melody with clear A1-A2 enunciation. End Frame: At 10s, cleanly completing production still 044.jpg (Putting Tidy Yarn Away & Turning Robot Off) with spotless living room restored, yarn neatly stowed, robot OFF in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Nice teamwork, Alex! Look how tidy it is! Good job, Fin! Everything is clean and tidy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Left Armchair Corner Medium Shot: Ben neatly arranges the three plush pastel cushions ( the EP_27 living-room prop set prop #4) back along the cream sofa while Alex stacks the red triangle peak back atop his 70 cm soft EVA foam tower (prop #5) with all four bright-orange cones lined neatly in front."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium-Wide across oak coffee table: Fin carefully places the three neatly re-rolled rainbow yarn balls ( the EP_27 living-room prop set prop #9) cleanly into Mom's cream canvas tote beside the wicker basket (prop #2), while Alex presses the green button on prop #1 cleanly OFF (lights dimming with a crisp *click!*) and pats Fin's shoulder."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "kb_trace": "KB re-read: kb_27.md lines 0326-0331 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_fin @char_alex @char_emma @char_ruby @char_ben @env_04_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Shot. Clip 045 (cell 1): steady stylized 3D framing tailored to mom's creative rainbow pillow fort idea with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-6s): Wide Master Shot: Looking across the spotless sunlit living room, Emma gestures cheerfully toward the plush pastel cushions ( the EP_27 living-room prop set prop #4) on the cream sofa, pitching a fun creative family reward; all three kids bounce excitedly! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright sunlit living room, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Emma (0.5s-4.6s): `\"Now let's build a real Rainbow Pillow Fort together!\"` (Emma speaks clearly from t=0.5s to t=4.6s while Fin, Alex, Ruby, Ben keep lips naturally closed in attentive reactions. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: Wide Master Shot; bright joyful chime, happy kids' cheers. Cut. Voice direction (3-Force): Emma: Warm medium-register US mom voice: affectionate, patient, calm reassuring melody with clear A1-A2 enunciation. End Frame: At 6s, cleanly completing production still 045.jpg (Mom's Creative Rainbow Pillow Fort Idea) with spotless living room, family smiling together in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Now let's build a real Rainbow Pillow Fort together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Master Shot: Looking across the spotless sunlit living room, Emma gestures cheerfully toward the plush pastel cushions ( the EP_27 living-room prop set prop #4) on the cream sofa, pitching a fun creative family reward; all three kids bounce excitedly!"
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "kb_trace": "KB re-read: kb_27.md lines 0333-0338 | kb location: env_04_living_room cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_fin @char_alex @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium-Wide Shot. Clip 046 (cell 2): steady stylized 3D framing tailored to building the fort & learning the button rule with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Straight-On Medium-Wide Shot: Alex and Fin finish draping the chunky pastel-rainbow knit blanket over the stacked pastel cushions of the EP_27 living-room prop set prop #10 (Rainbow Pillow Fort); Alex points kindly to the powered-OFF robot (prop #1) beside them, reviewing the simple rule as Fin nods and gives a joyful thumbs-up! Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright bay-window daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (0.5s-6.4s): `\"Remember: ask first, press once to start, and press again to stop!\"` (Alex speaks clearly from t=0.5s to t=6.4s while Fin keep lips naturally closed in attentive reactions. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Straight-On Medium-Wide Shot; gentle cozy blanket drape rustle, warm teaching tone. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 046.jpg (Building the Fort & Learning the Button Rule) with cozy Rainbow Pillow Fort #10 built on rug in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Remember: ask first, press once to start, and press again to stop!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Straight-On Medium-Wide Shot: Alex and Fin finish draping the chunky pastel-rainbow knit blanket over the stacked pastel cushions of the EP_27 living-room prop set prop #10 (Rainbow Pillow Fort); Alex points kindly to the powered-OFF robot (prop #1) beside them, reviewing the simple rule as Fin nods and gives a joyful thumbs-up!"
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "kb_trace": "KB re-read: kb_27.md lines 0340-0352 | kb location: env_04_living_room cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @048 @char_fin @char_ruby @char_ben @char_alex @env_04_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Reciprocal Medium-Wide from hallway arch. Clip 047-048 (cell 5): steady stylized 3D framing tailored to ruby & dad bring storybooks to the fort with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @047): 180-Degree Reciprocal Medium-Wide from hallway arch: Ruby and Ben set the three open colorful picture storybooks (castle, friendly green dinosaur, space rocket — the EP_27 living-room prop set prop #10) neatly on the cream-mint rug right in front of the Rainbow Pillow Fort entrance as Ruby cheers warmly. Shot 2 (5s-10s) (matching @048): Low Cozy Floor Shot (65 cm): All three siblings laugh warmly inside the cozy Rainbow Pillow Fort ( the EP_27 living-room prop set prop #10) pointing at the green dinosaur picture book, while the turned-off cute teal robot vacuum (prop #1) sits neatly parked right outside the fort entrance as their funny \"fort guard\". Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K hallway-arch reciprocal light, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Ruby (0.5s-4.2s): `\"Best rainbow fort ever, Fin! Story time!\"` | Alex (5.3s-8.5s): `\"And our robot is our tiny fort guard!\"` (Ruby speaks clearly from t=0.5s to t=4.2s while Fin, Ben keep lips naturally closed in attentive reactions. Alex speaks clearly from t=5.3s to t=8.5s while Fin, Ruby keep lips naturally closed in attentive reactions. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: 180-Degree Reciprocal Medium-Wide from hallway arch; crisp storybook page flutter, joyful giggle. Cut. Low Cozy Floor Shot (65 cm); warm sibling chuckles, lighthearted playful glockenspiel. Cut. Voice direction (3-Force): Ruby: Cheerful light US 7yo older-sister voice: sparkly, friendly, amused giggle with clear A1-A2 rhythm. Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 048.jpg (Three Siblings Inside the Rainbow Pillow Fort) with siblings inside Rainbow Fort #10, robot #1 parked OFF outside in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Best rainbow fort ever, Fin! Story time! And our robot is our tiny fort guard!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Medium-Wide from hallway arch: Ruby and Ben set the three open colorful picture storybooks (castle, friendly green dinosaur, space rocket — the EP_27 living-room prop set prop #10) neatly on the cream-mint rug right in front of the Rainbow Pillow Fort entrance as Ruby cheers warmly."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Cozy Floor Shot (65 cm): All three siblings laugh warmly inside the cozy Rainbow Pillow Fort ( the EP_27 living-room prop set prop #10) pointing at the green dinosaur picture book, while the turned-off cute teal robot vacuum (prop #1) sits neatly parked right outside the fort entrance as their funny \"fort guard\"."
+      }
+    ]
+  },
+  {
+    "scene_id": "049-050",
+    "kb_trace": "KB re-read: kb_27.md lines 0354-0366 | kb location: env_04_living_room cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @050 @char_fin @char_alex @char_emma @char_ruby @char_ben; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Reciprocal Wide Shot. Clip 049-050 (cell 3): steady stylized 3D framing tailored to mom & dad join story time on the rug with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @049): 180-Degree Reciprocal Wide Shot: Emma opens the castle storybook from the EP_27 living-room prop set prop #10 with Ben smiling warmly beside her as all three kids lean in happily around the Rainbow Pillow Fort; the living room behind them is spotless and bright. Shot 2 (5s-10s) (matching @050): Medium Close-Up on Fort Entrance: Fin pauses adorably at the pastel-rainbow blanket arch of the EP_27 living-room prop set prop #10, resting his rosy chin lightly on his small hands as he turns to smile brightly at the audience. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright neutral daylight (3 prints wall behind), zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Emma (0.5s-4.4s): `\"Once upon a time, there was a happy rainbow castle...\"` | Fin (5.3s-8.6s): `\"Hey friends! I learned something super important today!\"` (Emma speaks clearly from t=0.5s to t=4.4s while Fin, Alex, Ruby, Ben keep lips naturally closed in attentive reactions. Fin speaks clearly from t=5.3s to t=8.6s then closes lips in a lively expressive smile. Clean 1.4s silent visual tail margin before clip end.) Audio & Voice: 180-Degree Reciprocal Wide Shot; soft storybook reading tone, cozy family laughter. Cut. Medium Close-Up on Fort Entrance; bright gentle harp chime, warm direct-to-viewer sparkle. Cut. Voice direction (3-Force): Emma: Warm medium-register US mom voice: affectionate, patient, calm reassuring melody with clear A1-A2 enunciation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 050.jpg (Fin Peeks Out to Greet Viewers) with Fin peeking happily from Rainbow Fort #10 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Once upon a time, there was a happy rainbow castle... Hey friends! I learned something super important today!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Wide Shot: Emma opens the castle storybook from the EP_27 living-room prop set prop #10 with Ben smiling warmly beside her as all three kids lean in happily around the Rainbow Pillow Fort; the living room behind them is spotless and bright."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Close-Up on Fort Entrance: Fin pauses adorably at the pastel-rainbow blanket arch of the EP_27 living-room prop set prop #10, resting his rosy chin lightly on his small hands as he turns to smile brightly at the audience."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "kb_trace": "KB re-read: kb_27.md lines 0368-0373 | kb location: env_04_living_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_fin @env_04_living_room @props_ep27_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Direct-Address Medium Shot. Clip 051 (cell 6): steady stylized 3D framing tailored to fin's closing lesson with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): Low Direct-Address Medium Shot: Fin speaks slowly and clearly to the audience beside the colorful open storybooks of the EP_27 living-room prop set prop #10, gently gesturing with both small hands as he shares the episode's heart-warming moral. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright neutral daylight, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Fin (0.4s-6.5s): `\"Always ask before you push a button, and tell the truth when things get tangled!\"` (Fin speaks clearly from t=0.4s to t=6.5s then closes lips in a lively expressive smile. Clean 1.5s silent visual tail margin before clip end.) Audio & Voice: Low Direct-Address Medium Shot; warm clear slow A1–A2 voice, gentle uplifting music swell. Cut. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 8s, cleanly completing production still 051.jpg (Fin's Closing Lesson) with Fin smiling brightly in front of Rainbow Fort #10 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Always ask before you push a button, and tell the truth when things get tangled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Direct-Address Medium Shot: Fin speaks slowly and clearly to the audience beside the colorful open storybooks of the EP_27 living-room prop set prop #10, gently gesturing with both small hands as he shares the episode's heart-warming moral."
+      }
+    ]
+  },
+  {
+    "scene_id": "052-053",
+    "kb_trace": "KB re-read: kb_27.md lines 0375-0387 | kb location: env_04_living_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @053 @char_alex @char_emma @char_ruby @char_ben @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Shot. Clip 052-053 (cell 1): steady stylized 3D framing tailored to family calls fin back to story time with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-5s) (matching @052): Wide Master Shot: Alex holds up the green dinosaur picture book ( the EP_27 living-room prop set prop #10) while Ruby, Emma, and Ben wave cheerfully calling Fin back inside their cozy Rainbow Pillow Fort. Shot 2 (5s-10s) (matching @053): Straight-On Warm Medium Shot: Fin giggles brightly and hops straight into a warm loving family hug with Ben and Alex right inside the Rainbow Pillow Fort ( the EP_27 living-room prop set prop #10), surrounded by colorful cushions and storybooks. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K bright sunlit living room, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Alex (0.5s-4.2s): `\"Come on, Fin! The dinosaur story is starting!\"` | Fin (5.4s-8.4s): `\"Yay! Coming, Alex! Coming, Dad!\"` (Alex speaks clearly from t=0.5s to t=4.2s while Emma, Ruby, Ben keep lips naturally closed in attentive reactions. Fin speaks clearly from t=5.4s to t=8.4s while Alex, Ben keep lips naturally closed in attentive reactions. Clean 1.6s silent visual tail margin before clip end.) Audio & Voice: Wide Master Shot; cheerful sibling call, warm playful string bounce. Cut. Straight-On Warm Medium Shot; joyful toddler laugh, cozy family hug rustle. Cut. Voice direction (3-Force): Alex: Energetic bright US 9yo big-brother voice: playful, warm, encouraging tone with crisp A1-A2 articulation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive giggles and clear slow A1-A2 pacing. End Frame: At 10s, cleanly completing production still 053.jpg (Fin Hops Into Dad & Alex's Hug) with warm family hug at Rainbow Fort #10 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Come on, Fin! The dinosaur story is starting! Yay! Coming, Alex! Coming, Dad!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Master Shot: Alex holds up the green dinosaur picture book ( the EP_27 living-room prop set prop #10) while Ruby, Emma, and Ben wave cheerfully calling Fin back inside their cozy Rainbow Pillow Fort."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Warm Medium Shot: Fin giggles brightly and hops straight into a warm loving family hug with Ben and Alex right inside the Rainbow Pillow Fort ( the EP_27 living-room prop set prop #10), surrounded by colorful cushions and storybooks."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_27.md lines 0389-0394 | kb location: env_04_living_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_fin @char_alex @char_emma @char_ruby @char_ben @env_04_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: 45-Degree Warm Closing Wide Shot. Clip 054 (cell 4): steady stylized 3D framing tailored to warm family wave closing hero frame with smooth gentle motion following the physical action; straight hard cuts only. Shot 1 (0s-8s): 45-Degree Warm Closing Wide Shot: All five family members beam together around their cozy Rainbow Pillow Fort ( the EP_27 living-room prop set prop #10) with the three open storybooks in front and the neatly turned-off teal robot (prop #1) beside them, waving warmly toward the camera to close the episode. Lighting: Crisp ~5500K neutral bay-window living-room daylight (crisp ~5500K sunlit bay window & hallway arch, zero yellow cast), zero yellow cast, zero color shift across cuts. Dialogue & Lip-Sync: Ben & Family (0.6s-5.8s): `\"See you next time! Let's learn English together!\"` (Ben and family chorus speak joyfully together from t=0.6s to t=5.8s, then keep lips closed in warm beaming smiles during the closing wave. Clean 2.2s silent visual tail margin before clip end.) Audio & Voice: 45-Degree Warm Closing Wide Shot; cheerful upbeat outro music chord, warm family chorus wave. End of episode. Voice direction (3-Force): Ben & Family chorus: Warm joyful synchronized family voices: bright celebratory harmony with crystal-clear A1-A2 phrasing. End Frame: At 8s, cleanly completing production still 054.jpg (Warm Family Wave Closing Hero Frame) with final spotless living room + cozy Rainbow Fort #10 in crisp ~5500K lighting. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "See you next time! Let's learn English together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "45-Degree Warm Closing Wide Shot: All five family members beam together around their cozy Rainbow Pillow Fort ( the EP_27 living-room prop set prop #10) with the three open storybooks in front and the neatly turned-off teal robot (prop #1) beside them, waving warmly toward the camera to close the episode."
+      }
+    ]
+  }
+]

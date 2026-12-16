@@ -1,0 +1,24 @@
+# BILINGUAL VIDEO PROMPT TEMPLATE (5-PART DIRECTOR FRAMEWORK)
+
+## 1. THÔNG SỐ ĐẦU VÀO & DUYỆT NGHĨA TIẾNG VIỆT (Đọc duyệt trước khi render)
+- **Thời lượng mục tiêu:** [10s / 15s] *(đã khớp với số biến cố thật)*
+- **Chế độ & Engine đích:** [Reference2Video / Frame2Video] — [Seedance 2.0 / Veo 3.1 / Open-Source]
+- **Tài sản tham chiếu:** `[ref_1 = ... | ref_2 = ... | ref_3 = ...]`
+- **Phân rã nhịp hành động (mỗi shot chỉ 1 trục chuyển động chính):**
+  - `0–5s (Shot 1):` [Mô tả tiếng Việt ngắn gọn: ai làm gì, tay nào, hướng màn hình, tín hiệu âm thanh]
+  - `5–10s (Shot 2):` [Mô tả tiếng Việt ngắn gọn: phản ứng/hậu quả vật lý, thay đổi trạng thái]
+- **Kiểm tra nhanh trước khi chạy:**
+  - [ ] Không xung đột từ khóa cỡ cảnh (Wide/Medium không nhồi đặc tả mắt/lỗ chân lông).
+  - [ ] Không dùng 1 cảm xúc phẳng cho thoại (dùng Voice Trigger 2–3 lực cảm xúc).
+  - [ ] Không còn thẻ `[PLACEHOLDER]` chưa điền và không có từ khóa rác (`8k`, `--ar`).
+
+---
+
+## 2. ENGLISH PROMPT (Bôi đen và dán trực tiếp vào mô hình Video)
+
+[DURATION] seconds [Reference2Video / Frame2Video] cinematic sequence.
+[Subject] [Specific age, build, wardrobe, posture, expression, and exact reference anchor such as @(img1) or @char_code].
+[Action] 0-5s: [Present tense — ONE primary visible movement with clear target, holding hand, screen direction, and physical state change]. 5-10s: [Present tense — ONE primary consequence/reaction movement; if dialogue occurs, include exact short line + 3-force voice trigger such as "exhausted, guarded, controlled" + one subtle vocal/physical micro-acting cue].
+[Camera] [Shot size + motivated camera movement — no camera-gear nouns like tripod/dolly rig; use smooth continuous tracking if crowds appear in wide framing].
+[Style] [Motivated lighting direction, color temperature/grade, atmospheric depth, authentic material textures, and audio cue / sound switch].
+[Constraints] Maintain exact facial identity, body proportions, and wardrobe matching reference images; steady physically plausible motion; no visual distortion; no extra limbs; no panel borders or on-screen text.

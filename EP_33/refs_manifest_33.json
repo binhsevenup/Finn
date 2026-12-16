@@ -1,0 +1,127 @@
+{
+  "episode": "EP_33",
+  "architecture": "TEACHER_REACTION_QUEST_100_REAL",
+  "refs": [
+    {
+      "file": "char_alex.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1890953,
+      "sha256": "C86A19E719067DFB67ED962225FD9BE9F84AB450BD72B94E96178D1D9F2B3EC5",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1783498,
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1759828,
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_grocer_leo.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2305110,
+      "sha256": "3637EFC2C882B46E16BC7372A0816CCD6B8935B18113FD86FE7C560F55280602",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ruby.png",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 1945801,
+      "sha256": "999E1635A81253108A0BA860A5AB354B54D543B61632E726E9591152D039594B",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_03_garden_driveway.png",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 2658819,
+      "sha256": "B1B3F550D1B730F0E0504C80179C5F24FE399C1D7C7AF6A7BD7CA3F653BFD370",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_05_backyard_garden.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3349230,
+      "sha256": "32A540FA53146EB9062E308EE0B9CD6A0366CB3AE08E43278A0E5C9F546C69B0",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_11_sunny_neighborhood_lane.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3616441,
+      "sha256": "53A8E67B64F51C23E641BDF6B07593CFB70878AC51822B8045A42D4BFAFF1463",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_12_weekend_fruit_market.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3285261,
+      "sha256": "451493CE0E185932CCB7EE2248DC771315500EE698F49EE91079367B42530EFF",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep33_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1784211,
+      "sha256": "1430122CE7999E4B81C0BD20B7D118C9DB48479B98C2C73E7D4F6AF326AA519E",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep33.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1377730,
+      "sha256": "46498FA4FE1BE8901B23E062F12C85D9C1E63CB9E6D2A6A73DAF5A18DF8C4C72",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED"
+    }
+  ]
+}

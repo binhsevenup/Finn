@@ -1,0 +1,704 @@
+[
+  {
+    "scene_id": "001",
+    "kb_trace": "KB re-read: kb_32.md lines 0006-0010 | kb location: env_09_shadow_corner_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 001: Dramatic Low-Angle Over-The-Shoulder Beam Shot (55 cm height, 28mm lens) behind Fin toward the looming wall shadow, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 001. Shot 1 (0s-6s): Shot 1 (001): Dramatic Low-Angle Over-The-Shoulder Beam Shot (55 cm height, 28mm lens) behind Fin toward the looming wall shadow, full 16:9 cinema frame.: [REAL] Dramatic low-angle over-the-shoulder beam shot (55 cm height) from behind Fin (85 cm, golden-blonde curls, kelly-green frog romper) looking past him and the glowing white LED desk lamp cone toward the sunlit matte-white corner wall, where a towering playful dark-grey paper-whale shadow nose looms crisp on the left wall! Emma (167 cm mom, cream cardigan, lavender top, round glasses) holds prop #1 (12 cm navy paper whale on 15 cm wooden stick) at the beam edge. Lighting: crisp ~5500K neutral indoor daylight fill with dramatic lamp beam contrast, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Half a whale!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 001: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 001 settles cleanly inside env_09_shadow_corner_room cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Half a whale!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (001): Dramatic Low-Angle Over-The-Shoulder Beam Shot (55 cm height, 28mm lens) behind Fin toward the looming wall shadow, full 16:9 cinema frame.: [REAL] Dramatic low-angle over-the-shoulder beam shot (55 cm height) from behind Fin (85 cm, golden-blonde curls, kelly-green frog romper) looking past him and the glowing white LED desk lamp cone toward the sunlit matte-white corner wall, where a towering playful dark-grey paper-whale shadow nose looms crisp on the left wall! Emma (167 cm mom, cream cardigan, lavender top, round glasses) holds prop #1 (12 cm navy paper whale on 15 cm wooden stick) at the beam edge."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "kb_trace": "KB re-read: kb_32.md lines 0012-0016 | kb location: env_09_shadow_corner_room cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 002: Dynamic High-Angle 45-Degree Tabletop Shot (35mm lens) looking down past the lamp and cutout toward Fin and the wall shadow, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 002. Shot 1 (0s-6s): Shot 1 (002): Dynamic High-Angle 45-Degree Tabletop Shot (35mm lens) looking down past the lamp and cutout toward Fin and the wall shadow, full 16:9 frame.: [REAL] Dynamic 45-degree high-angle tabletop shot looking down past Emma's hand holding prop #1 (12 cm navy cardstock whale on 15 cm stick) beside the bright white lamp cone as Fin (85 cm, golden-blonde curls, frog romper) tilts his head quizzically searching along the left matte-white wall for the missing whale tail! Lighting: crisp ~5500K neutral indoor daylight fill with clean lamp beam contrast, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Where is the tail?\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 002: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 002 settles cleanly inside env_09_shadow_corner_room cell 7. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Where is the tail?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (002): Dynamic High-Angle 45-Degree Tabletop Shot (35mm lens) looking down past the lamp and cutout toward Fin and the wall shadow, full 16:9 frame.: [REAL] Dynamic 45-degree high-angle tabletop shot looking down past Emma's hand holding prop #1 (12 cm navy cardstock whale on 15 cm stick) beside the bright white lamp cone as Fin (85 cm, golden-blonde curls, frog romper) tilts his head quizzically searching along the left matte-white wall for the missing whale tail!"
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "kb_trace": "KB re-read: kb_32.md lines 0018-0022 | kb location: env_09_shadow_corner_room cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 003: Dramatic Low-Angle Reverse Close-Up (65 cm height, 35mm lens) capturing Fin's wide-eyed surprise, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 003. Shot 1 (0s-6s): Shot 1 (003): Dramatic Low-Angle Reverse Close-Up (65 cm height, 35mm lens) capturing Fin's wide-eyed surprise, full 16:9 frame.: [REAL] Dramatic low-angle 180-degree reverse close-up (65 cm height) from near the blank wall looking back at Fin (85 cm, golden curls, frog romper) blinking in playful surprise as Emma (167 cm mom, cream cardigan, round glasses) smoothly lowers prop #1 down out of the bright LED lamp cone so the shadow vanishes completely! Lighting: crisp ~5500K neutral indoor daylight fill with clean lamp beam rim-light, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"It is gone.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 003: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 003 settles cleanly inside env_09_shadow_corner_room cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It is gone.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (003): Dramatic Low-Angle Reverse Close-Up (65 cm height, 35mm lens) capturing Fin's wide-eyed surprise, full 16:9 frame.: [REAL] Dramatic low-angle 180-degree reverse close-up (65 cm height) from near the blank wall looking back at Fin (85 cm, golden curls, frog romper) blinking in playful surprise as Emma (167 cm mom, cream cardigan, round glasses) smoothly lowers prop #1 down out of the bright LED lamp cone so the shadow vanishes completely!"
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_32.md lines 0024-0028 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 004: Table-Height Medium Close-Up focused cleanly on Emma's open palm, the small paper whale, and Fin's delighted reaction, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 004. Shot 1 (0s-6s): Shot 1 (004): Table-Height Medium Close-Up focused cleanly on Emma's open palm, the small paper whale, and Fin's delighted reaction, full 16:9 frame.: [REAL] Table-height close view of Emma (167 cm mom, round glasses, lavender top under cream cardigan) extending her open palm warmly above the low round oak table to show the whole flat paper whale cutout up close while Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) leans eagerly in from the left with sparkling dark eyes admiring the tiny figure. Lighting: crisp ~5500K neutral indoor daylight fill, soft natural shading on palm and paper texture, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Here it is.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 004: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 004 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Here it is.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (004): Table-Height Medium Close-Up focused cleanly on Emma's open palm, the small paper whale, and Fin's delighted reaction, full 16:9 frame.: [REAL] Table-height close view of Emma (167 cm mom, round glasses, lavender top under cream cardigan) extending her open palm warmly above the low round oak table to show the whole flat paper whale cutout up close while Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) leans eagerly in from the left with sparkling dark eyes admiring the tiny figure."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "kb_trace": "KB re-read: kb_32.md lines 0030-0034 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 005: Table-Height Close-Up on Emma's palm, the small forked-tail whale cutout, and Fin's pointing finger, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 005. Shot 1 (0s-6s): Shot 1 (005): Table-Height Close-Up on Emma's palm, the small forked-tail whale cutout, and Fin's pointing finger, full 16:9 frame.: [REAL] Table-height close view above the low oak table as Fin (85 cm young boy, fluffy golden-blonde curls, rosy cheeks, kelly-green frog romper) gently touches and traces the curved forked tail of the small paper whale resting flat on the open palm of Emma (167 cm mom, cream cardigan, round glasses) with one tiny index finger, smiling in happy recognition. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"One tail.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 005: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 005 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "One tail.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (005): Table-Height Close-Up on Emma's palm, the small forked-tail whale cutout, and Fin's pointing finger, full 16:9 frame.: [REAL] Table-height close view above the low oak table as Fin (85 cm young boy, fluffy golden-blonde curls, rosy cheeks, kelly-green frog romper) gently touches and traces the curved forked tail of the small paper whale resting flat on the open palm of Emma (167 cm mom, cream cardigan, round glasses) with one tiny index finger, smiling in happy recognition."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "kb_trace": "KB re-read: kb_32.md lines 0036-0040 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 006: Table-Height Close-Up focusing on the narrow wooden stick attaching cleanly beneath the navy whale belly, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 006. Shot 1 (0s-6s): Shot 1 (006): Table-Height Close-Up focusing on the narrow wooden stick attaching cleanly beneath the navy whale belly, full 16:9 frame.: [REAL] Table-height close view above the low oak table as Emma (167 cm mom, cream cardigan, lavender top, round glasses) carefully clips and secures the narrow wooden craft stick upright beneath the belly of the small paper whale cutout while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches eagerly from the left with small hands resting by the table rim. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Hold it here.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 006: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 006 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Hold it here.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (006): Table-Height Close-Up focusing on the narrow wooden stick attaching cleanly beneath the navy whale belly, full 16:9 frame.: [REAL] Table-height close view above the low oak table as Emma (167 cm mom, cream cardigan, lavender top, round glasses) carefully clips and secures the narrow wooden craft stick upright beneath the belly of the small paper whale cutout while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches eagerly from the left with small hands resting by the table rim."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "kb_trace": "KB re-read: kb_32.md lines 0042-0046 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 007: Table-Level Medium Profile Shot, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 007. Shot 1 (0s-6s): Shot 1 (007): Table-Level Medium Profile Shot, Eye Level, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) leans brightly toward the left side of the low round oak table outside the beam pointing eagerly at the small fixed white LED desk lamp glowing toward the 90-degree corner; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) stands on the right holding the stick-mounted paper whale low outside the beam. Lighting: crisp ~5500K neutral indoor daylight fill with clean lamp beam cone on the corner walls, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"The light is here.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 007: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 007 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "The light is here.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (007): Table-Level Medium Profile Shot, Eye Level, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) leans brightly toward the left side of the low round oak table outside the beam pointing eagerly at the small fixed white LED desk lamp glowing toward the 90-degree corner; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) stands on the right holding the stick-mounted paper whale low outside the beam."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "kb_trace": "KB re-read: kb_32.md lines 0048-0052 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 008: Table-Level Medium-Wide Shot across the low oak table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 008. Shot 1 (0s-6s): Shot 1 (008): Table-Level Medium-Wide Shot across the low oak table, full 16:9 frame.: [REAL] Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, lavender top, floral skirt) stands on the right outside the light beam lifting the wooden stick cleanly upward into the lamp cone while gesturing warmly toward the left wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) leans excitedly on the left outside the beam watching the shadow appear. Lighting: crisp ~5500K neutral daylight fill with crisp lamp-projected silhouette shadow, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Look at the wall.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 008: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 008 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Look at the wall.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (008): Table-Level Medium-Wide Shot across the low oak table, full 16:9 frame.: [REAL] Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, lavender top, floral skirt) stands on the right outside the light beam lifting the wooden stick cleanly upward into the lamp cone while gesturing warmly toward the left wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) leans excitedly on the left outside the beam watching the shadow appear."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "kb_trace": "KB re-read: kb_32.md lines 0054-0058 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 009: Table-Level Medium-Wide Shot locked to fixed master lamp and corner setup, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 009. Shot 1 (0s-6s): Shot 1 (009): Table-Level Medium-Wide Shot locked to fixed master lamp and corner setup, full 16:9 frame.: [REAL] Matching the fixed master camera, table, small white lamp, and 90-degree corner geometry from scene 001, Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) stands on the left outside the light beam placing one small fingertip right beside the tiny opaque paper whale cutout to compare its small size, while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) stands on the right outside the beam smiling warmly. Lighting: crisp ~5500K neutral daylight fill with clean directional lamp shadow, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"It is still small.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 009: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 009 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It is still small.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (009): Table-Level Medium-Wide Shot locked to fixed master lamp and corner setup, full 16:9 frame.: [REAL] Matching the fixed master camera, table, small white lamp, and 90-degree corner geometry from scene 001, Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) stands on the left outside the light beam placing one small fingertip right beside the tiny opaque paper whale cutout to compare its small size, while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) stands on the right outside the beam smiling warmly."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "kb_trace": "KB re-read: kb_32.md lines 0060-0064 | kb location: env_09_shadow_corner_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 010: Over-the-Shoulder Fin-Axis Medium-Wide Shot, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 010. Shot 1 (0s-6s): Shot 1 (010): Over-the-Shoulder Fin-Axis Medium-Wide Shot, Eye Level, full 16:9 frame.: [REAL] Over-the-shoulder Fin-axis view from the left side looking past Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) toward the 90-degree corner and Emma (167 cm mom, round glasses, cream cardigan, floral skirt), who smoothly pulls the wooden stick handle sideways out of the light beam so both matte-white corner walls become completely empty again. Lighting: crisp ~5500K neutral indoor daylight fill with clean empty lamp cone on walls, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"The wall is empty.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 010: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 010 settles cleanly inside env_09_shadow_corner_room cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "The wall is empty.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (010): Over-the-Shoulder Fin-Axis Medium-Wide Shot, Eye Level, full 16:9 frame.: [REAL] Over-the-shoulder Fin-axis view from the left side looking past Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) toward the 90-degree corner and Emma (167 cm mom, round glasses, cream cardigan, floral skirt), who smoothly pulls the wooden stick handle sideways out of the light beam so both matte-white corner walls become completely empty again."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "kb_trace": "KB re-read: kb_32.md lines 0066-0070 | kb location: env_09_shadow_corner_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 011: Over-the-Shoulder Fin-Axis Medium-Wide Shot, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 011. Shot 1 (0s-6s): Shot 1 (011): Over-the-Shoulder Fin-Axis Medium-Wide Shot, full 16:9 frame.: [REAL] Over-the-shoulder Fin-axis view from the left as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) takes the wooden stick handle in his small hand and brings the small opaque whale cutout right back into the white lamp cone, beaming happily as one crisp dark whale shadow reappears on the left wall while Emma (167 cm mom, round glasses, cream cardigan) watches warmly from the right. Lighting: crisp ~5500K neutral indoor daylight fill, clean dark left-wall shadow, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I see a whale.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 011: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 011 settles cleanly inside env_09_shadow_corner_room cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I see a whale.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (011): Over-the-Shoulder Fin-Axis Medium-Wide Shot, full 16:9 frame.: [REAL] Over-the-shoulder Fin-axis view from the left as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) takes the wooden stick handle in his small hand and brings the small opaque whale cutout right back into the white lamp cone, beaming happily as one crisp dark whale shadow reappears on the left wall while Emma (167 cm mom, round glasses, cream cardigan) watches warmly from the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "kb_trace": "KB re-read: kb_32.md lines 0072-0076 | kb location: env_09_shadow_corner_room cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 012: Over-the-Shoulder Fin-Axis Medium-Wide Shot keeping Fin, Emma's pointing hand, cutout, shadow, and vertical seam readable, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 012. Shot 1 (0s-6s): Shot 1 (012): Over-the-Shoulder Fin-Axis Medium-Wide Shot keeping Fin, Emma's pointing hand, cutout, shadow, and vertical seam readable, full 16:9 frame.: [REAL] Over-the-shoulder Fin-axis view from the left as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) keeps the paper whale cutout steady in the beam casting its dark shadow on the left wall, while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) extends one gentle pointing finger toward the crisp vertical 90-degree inside corner seam. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Can it go there?\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 012: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 012 settles cleanly inside env_09_shadow_corner_room cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Can it go there?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (012): Over-the-Shoulder Fin-Axis Medium-Wide Shot keeping Fin, Emma's pointing hand, cutout, shadow, and vertical seam readable, full 16:9 frame.: [REAL] Over-the-shoulder Fin-axis view from the left as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) keeps the paper whale cutout steady in the beam casting its dark shadow on the left wall, while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) extends one gentle pointing finger toward the crisp vertical 90-degree inside corner seam."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "kb_trace": "KB re-read: kb_32.md lines 0078-0082 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 013: Locked Wide Master Shot behind the low oak table facing the 90-degree inside corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 013. Shot 1 (0s-6s): Shot 1 (013): Locked Wide Master Shot behind the low oak table facing the 90-degree inside corner, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) stands on the left outside the light beam sliding the wooden stick handle horizontally one steady beat rightward, gliding the crisp dark whale shadow smoothly across the left matte-white wall toward the 90-degree corner seam; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) watches encouragingly from the right outside the beam. Lighting: crisp ~5500K neutral indoor daylight fill with clean directional shadow, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"It can swim.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 013: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 013 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It can swim.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (013): Locked Wide Master Shot behind the low oak table facing the 90-degree inside corner, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) stands on the left outside the light beam sliding the wooden stick handle horizontally one steady beat rightward, gliding the crisp dark whale shadow smoothly across the left matte-white wall toward the 90-degree corner seam; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) watches encouragingly from the right outside the beam."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "kb_trace": "KB re-read: kb_32.md lines 0084-0088 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 014: Locked Wide Master Shot behind the low oak table, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 014. Shot 1 (0s-6s): Shot 1 (014): Locked Wide Master Shot behind the low oak table, Eye Level, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) pauses holding the stick handle steady on the left outside the beam right as the whale shadow's nose tip touches the crisp vertical 90-degree corner seam; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) raises one gentle palm from the right in a warm stop signal. Lighting: crisp ~5500K neutral indoor daylight fill, crisp shadow edge against corner seam, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Stop here.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 014: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 014 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Stop here.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (014): Locked Wide Master Shot behind the low oak table, Eye Level, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) pauses holding the stick handle steady on the left outside the beam right as the whale shadow's nose tip touches the crisp vertical 90-degree corner seam; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) raises one gentle palm from the right in a warm stop signal."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "kb_trace": "KB re-read: kb_32.md lines 0090-0094 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 015: Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 015. Shot 1 (0s-6s): Shot 1 (015): Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.: [REAL] Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) playfully covers her eyes with one hand on the right outside the beam and peeks excitedly between her fingers toward the corner, while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) nudges the stick slightly farther right so the whale shadow nose tip slips onto the right wall. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I see the nose.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 015: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 015 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I see the nose.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (015): Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.: [REAL] Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) playfully covers her eyes with one hand on the right outside the beam and peeks excitedly between her fingers toward the corner, while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) nudges the stick slightly farther right so the whale shadow nose tip slips onto the right wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "kb_trace": "KB re-read: kb_32.md lines 0096-0100 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 016: Corner-Focused Medium Shot matching scene 001 framing, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 016. Shot 1 (0s-6s): Shot 1 (016): Corner-Focused Medium Shot matching scene 001 framing, full 16:9 frame.: [REAL] Matching the fixed corner geometry and lamp placement from scene 001, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) pushes the narrow wooden stick handle slightly farther rightward from the left outside the beam, bringing the dark whale shadow's nose and front head clearly onto the right wall while its dorsal fin and tail remain on the left wall; Emma (167 cm mom, round glasses, cream cardigan) watches intently from the right. Lighting: crisp ~5500K neutral indoor daylight fill, crisp continuous shadow outline across the corner seam, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"There is the nose.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 016: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 016 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "There is the nose.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (016): Corner-Focused Medium Shot matching scene 001 framing, full 16:9 frame.: [REAL] Matching the fixed corner geometry and lamp placement from scene 001, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) pushes the narrow wooden stick handle slightly farther rightward from the left outside the beam, bringing the dark whale shadow's nose and front head clearly onto the right wall while its dorsal fin and tail remain on the left wall; Emma (167 cm mom, round glasses, cream cardigan) watches intently from the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "kb_trace": "KB re-read: kb_32.md lines 0102-0106 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 017: Locked Master Corner Medium-Wide Shot behind the fixed white lamp, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 017. Shot 1 (0s-6s): Shot 1 (017): Locked Master Corner Medium-Wide Shot behind the fixed white lamp, full 16:9 frame.: [REAL] Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the light beam holding the stick handle steady as ONE single continuous dark whale shadow spans seamlessly across the 90-degree vertical corner seam, while Emma (167 cm mom, round glasses, lavender top, cream cardigan, floral skirt) stands right outside the beam pointing gently toward the forked tail on the left wall. Lighting: crisp ~5500K neutral daylight fill with crisp lamp shadow contrast, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Here is the tail.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 017: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 017 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Here is the tail.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (017): Locked Master Corner Medium-Wide Shot behind the fixed white lamp, full 16:9 frame.: [REAL] Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the light beam holding the stick handle steady as ONE single continuous dark whale shadow spans seamlessly across the 90-degree vertical corner seam, while Emma (167 cm mom, round glasses, lavender top, cream cardigan, floral skirt) stands right outside the beam pointing gently toward the forked tail on the left wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "kb_trace": "KB re-read: kb_32.md lines 0108-0112 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 018: Corner-Focused Medium Shot matching scene 017 framing, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 018. Shot 1 (0s-6s): Shot 1 (018): Corner-Focused Medium Shot matching scene 017 framing, full 16:9 frame.: [REAL] Matching the fixed camera, lamp, and corner seam of scene 017, Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) pauses holding the narrow wooden stick handle dead center at the seam so the single continuous dark whale shadow straddles evenly across the 90-degree corner, tilting his head with a puzzled curious look; Emma (167 cm mom, round glasses, cream cardigan) watches patiently from the right outside the beam. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Is it one whale?\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 018: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 018 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Is it one whale?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (018): Corner-Focused Medium Shot matching scene 017 framing, full 16:9 frame.: [REAL] Matching the fixed camera, lamp, and corner seam of scene 017, Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) pauses holding the narrow wooden stick handle dead center at the seam so the single continuous dark whale shadow straddles evenly across the 90-degree corner, tilting his head with a puzzled curious look; Emma (167 cm mom, round glasses, cream cardigan) watches patiently from the right outside the beam."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "kb_trace": "KB re-read: kb_32.md lines 0114-0118 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 019: Medium Two-Shot near the 90-degree corner and low oak table, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 019. Shot 1 (0s-6s): Shot 1 (019): Medium Two-Shot near the 90-degree corner and low oak table, Eye Level, full 16:9 frame.: [REAL] Keeping the room, lamp, and spanning corner whale shadow from scene 017, Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) reaches gently from the right outside the beam to hold the narrow 15 cm wooden stick handle steady in place for Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper), freeing Fin's hands so he can inspect the corner shadow up close. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"My turn.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 019: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 019 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "My turn.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (019): Medium Two-Shot near the 90-degree corner and low oak table, Eye Level, full 16:9 frame.: [REAL] Keeping the room, lamp, and spanning corner whale shadow from scene 017, Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) reaches gently from the right outside the beam to hold the narrow 15 cm wooden stick handle steady in place for Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper), freeing Fin's hands so he can inspect the corner shadow up close."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "kb_trace": "KB re-read: kb_32.md lines 0120-0124 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 020: Medium Two-Shot near the 90-degree corner and table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 020. Shot 1 (0s-6s): Shot 1 (020): Medium Two-Shot near the 90-degree corner and table, full 16:9 frame.: [REAL] Continuing the spanning corner shadow and Emma's grip on the stick from scene 017, Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the 15 cm wooden stick steady from the right while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the beam pointing his small index finger at the shadow nose on the right wall and gliding it back toward the dorsal fin near the seam. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Follow my finger.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 020: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 020 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Follow my finger.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (020): Medium Two-Shot near the 90-degree corner and table, full 16:9 frame.: [REAL] Continuing the spanning corner shadow and Emma's grip on the stick from scene 017, Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the 15 cm wooden stick steady from the right while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the beam pointing his small index finger at the shadow nose on the right wall and gliding it back toward the dorsal fin near the seam."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "kb_trace": "KB re-read: kb_32.md lines 0126-0130 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 021: Medium Two-Shot focusing on Fin's fingertip at the bent corner crease and his worried look toward Emma, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 021. Shot 1 (0s-6s): Shot 1 (021): Medium Two-Shot focusing on Fin's fingertip at the bent corner crease and his worried look toward Emma, full 16:9 frame.: [REAL] Keeping the spanning corner shadow from scene 017, Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the stick handle steady from the right while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stops his small index finger right on the 90-degree vertical corner seam where the continuous whale shadow bends across the two angled walls, looking at Emma with adorable comic worry. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"It looks bent.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 021: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 021 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It looks bent.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (021): Medium Two-Shot focusing on Fin's fingertip at the bent corner crease and his worried look toward Emma, full 16:9 frame.: [REAL] Keeping the spanning corner shadow from scene 017, Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the stick handle steady from the right while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stops his small index finger right on the 90-degree vertical corner seam where the continuous whale shadow bends across the two angled walls, looking at Emma with adorable comic worry."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "kb_trace": "KB re-read: kb_32.md lines 0132-0136 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 022: Straight-On Wide Master Shot facing the 90-degree inside corner behind the low oak table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 022. Shot 1 (0s-6s): Shot 1 (022): Straight-On Wide Master Shot facing the 90-degree inside corner behind the low oak table, full 16:9 frame.: [REAL] Straight-on master view facing the 90-degree corner as Emma (167 cm mom, round glasses, cream cardigan, lavender top, floral skirt) gently glides the narrow 15 cm stick handle leftward from the right side, bringing the dark whale shadow completely back off the corner seam onto the flat left matte-white wall while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches eagerly from the left. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Back we go.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 022: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 022 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Back we go.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (022): Straight-On Wide Master Shot facing the 90-degree inside corner behind the low oak table, full 16:9 frame.: [REAL] Straight-on master view facing the 90-degree corner as Emma (167 cm mom, round glasses, cream cardigan, lavender top, floral skirt) gently glides the narrow 15 cm stick handle leftward from the right side, bringing the dark whale shadow completely back off the corner seam onto the flat left matte-white wall while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches eagerly from the left."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "kb_trace": "KB re-read: kb_32.md lines 0138-0142 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 023: Straight-On Wide Master Shot facing the 90-degree corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 023. Shot 1 (0s-6s): Shot 1 (023): Straight-On Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Straight-on master view facing the 90-degree corner as Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the stick steady in the left position so the dark shadow's dorsal fin moves completely clear of the vertical corner seam onto the flat left wall, while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) points happily at the crisp dorsal fin shape. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I see the fin.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 023: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 023 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I see the fin.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (023): Straight-On Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Straight-on master view facing the 90-degree corner as Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the stick steady in the left position so the dark shadow's dorsal fin moves completely clear of the vertical corner seam onto the flat left wall, while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) points happily at the crisp dorsal fin shape."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "kb_trace": "KB re-read: kb_32.md lines 0144-0148 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 024: Straight-On Wide Master Shot facing the 90-degree corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 024. Shot 1 (0s-6s): Shot 1 (024): Straight-On Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Straight-on master view facing the 90-degree corner as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) steps smoothly to his straight-on viewing spot on the left outside the beam, beaming with delighted relief at the whole unbent whale shadow on the left wall; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the stick steady from the right outside the beam. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I can see it.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 024: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 024 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I can see it.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (024): Straight-On Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Straight-on master view facing the 90-degree corner as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) steps smoothly to his straight-on viewing spot on the left outside the beam, beaming with delighted relief at the whole unbent whale shadow on the left wall; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the stick steady from the right outside the beam."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "kb_trace": "KB re-read: kb_32.md lines 0150-0154 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 025: Locked Wide Master Shot facing the 90-degree inside corner behind the low oak table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 025. Shot 1 (0s-6s): Shot 1 (025): Locked Wide Master Shot facing the 90-degree inside corner behind the low oak table, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, lavender top, floral skirt) stands on the right outside the light beam gliding the wooden stick handle smoothly one step rightward so the dark whale shadow's nose crosses the vertical 90-degree corner seam onto the right wall first while its dorsal fin and tail follow on the left wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches attentively from the left. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Nose first.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 025: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 025 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Nose first.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (025): Locked Wide Master Shot facing the 90-degree inside corner behind the low oak table, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, lavender top, floral skirt) stands on the right outside the light beam gliding the wooden stick handle smoothly one step rightward so the dark whale shadow's nose crosses the vertical 90-degree corner seam onto the right wall first while its dorsal fin and tail follow on the left wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches attentively from the left."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_32.md lines 0156-0160 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 026: Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 026. Shot 1 (0s-6s): Shot 1 (026): Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, floral skirt) slides the stick handle a second smooth step rightward so the dark whale shadow's dorsal fin reaches and crosses the vertical 90-degree corner seam while its forked tail remains clearly visible on the left wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) points gently from the left outside the beam with happy understanding. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Now the fin.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 026: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 026 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Now the fin.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (026): Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, floral skirt) slides the stick handle a second smooth step rightward so the dark whale shadow's dorsal fin reaches and crosses the vertical 90-degree corner seam while its forked tail remains clearly visible on the left wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) points gently from the left outside the beam with happy understanding."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "kb_trace": "KB re-read: kb_32.md lines 0162-0166 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 027: Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 027. Shot 1 (0s-6s): Shot 1 (027): Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, floral skirt) finishes gliding the wooden stick handle rightward so the forked tail finally clears the vertical corner seam, bringing ONE complete crisp dark whale shadow safely onto the right matte-white wall; Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) cheers joyfully on the left raising both small arms in triumph. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"One whole whale!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 027: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 027 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "One whole whale!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (027): Locked Wide Master Shot facing the 90-degree inside corner, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, floral skirt) finishes gliding the wooden stick handle rightward so the forked tail finally clears the vertical corner seam, bringing ONE complete crisp dark whale shadow safely onto the right matte-white wall; Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) cheers joyfully on the left raising both small arms in triumph."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "kb_trace": "KB re-read: kb_32.md lines 0168-0172 | kb location: env_09_shadow_corner_room cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 028: Over-the-Shoulder Emma-Axis Reciprocal Medium-Wide Shot from right of the table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 028. Shot 1 (0s-6s): Shot 1 (028): Over-the-Shoulder Emma-Axis Reciprocal Medium-Wide Shot from right of the table, full 16:9 frame.: [REAL] Over-the-shoulder Emma-axis reciprocal view from the right looking past Emma (167 cm mom, wavy honey-blonde hair, round glasses, cream cardigan) toward Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) on the left outside the light beam holding the 15 cm wooden stick handle steady with both small hands so the complete dark whale shadow stands calmly on the right wall. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Stay there.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 028: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 028 settles cleanly inside env_09_shadow_corner_room cell 5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Stay there.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (028): Over-the-Shoulder Emma-Axis Reciprocal Medium-Wide Shot from right of the table, full 16:9 frame.: [REAL] Over-the-shoulder Emma-axis reciprocal view from the right looking past Emma (167 cm mom, wavy honey-blonde hair, round glasses, cream cardigan) toward Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) on the left outside the light beam holding the 15 cm wooden stick handle steady with both small hands so the complete dark whale shadow stands calmly on the right wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "kb_trace": "KB re-read: kb_32.md lines 0174-0178 | kb location: env_09_shadow_corner_room cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 029: Over-the-Shoulder Emma-Axis Reciprocal Medium Shot, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 029. Shot 1 (0s-6s): Shot 1 (029): Over-the-Shoulder Emma-Axis Reciprocal Medium Shot, full 16:9 frame.: [REAL] Over-the-shoulder Emma-axis reciprocal view from the right as Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) holds the wooden stick handle steady on the left keeping the whale shadow motionless on the right wall, while Emma (167 cm mom, round glasses, cream cardigan, lavender top) raises both hands in the right foreground forming a playful little rectangular hand-window around the right-wall whale shadow. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"My little window.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 029: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 029 settles cleanly inside env_09_shadow_corner_room cell 5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "My little window.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (029): Over-the-Shoulder Emma-Axis Reciprocal Medium Shot, full 16:9 frame.: [REAL] Over-the-shoulder Emma-axis reciprocal view from the right as Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) holds the wooden stick handle steady on the left keeping the whale shadow motionless on the right wall, while Emma (167 cm mom, round glasses, cream cardigan, lavender top) raises both hands in the right foreground forming a playful little rectangular hand-window around the right-wall whale shadow."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "kb_trace": "KB re-read: kb_32.md lines 0180-0184 | kb location: env_09_shadow_corner_room cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 030: Over-the-Shoulder Emma-Axis Reciprocal Medium Shot, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 030. Shot 1 (0s-6s): Shot 1 (030): Over-the-Shoulder Emma-Axis Reciprocal Medium Shot, full 16:9 frame.: [REAL] Over-the-shoulder Emma-axis reciprocal view from the right as Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) gently lowers her hands with a warm smile while Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) holds the stick handle steady at the right mark (keeping the whole dark whale shadow on the right wall) and softly closes both eyes in happy imagination. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Imagine the sea.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 030: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 030 settles cleanly inside env_09_shadow_corner_room cell 5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Imagine the sea.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (030): Over-the-Shoulder Emma-Axis Reciprocal Medium Shot, full 16:9 frame.: [REAL] Over-the-shoulder Emma-axis reciprocal view from the right as Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) gently lowers her hands with a warm smile while Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) holds the stick handle steady at the right mark (keeping the whole dark whale shadow on the right wall) and softly closes both eyes in happy imagination."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "kb_trace": "KB re-read: kb_32.md lines 0186-0190 | kb location: env_09_shadow_corner_room cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @031:start @env_09_shadow_corner_room @char_fin @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 031: Close Paper-Craft Daydream Insert Shot looking across the folded pastel-blue paper sea pop-up card, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 031. Shot 1 (0s-6s): Shot 1 (031): Close Paper-Craft Daydream Insert Shot looking across the folded pastel-blue paper sea pop-up card, full 16:9 frame.: [SCEN_A] Soft daydream vignette glow around a gentle 3D stylized paper-craft miniature sea world with zero human characters or hands visible: the cute opaque navy paper whale glides happily across layered folded pastel-blue paper ocean waves toward the raised central crease of a pastel-blue pop-up storybook card. Lighting: crisp ~5500K soft luminous daydream glow with gentle pastel paper shadows, zero yellow cast. Dialogue & Lip-Sync: No spoken dialogue; expressive animated reaction only. (All characters keep lips closed in natural expressive smiles.) Audio & Voice: Clean diegetic room acoustics for 031: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 031 settles cleanly inside env_09_shadow_corner_room cell 9. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No spoken dialogue; expressive animated reaction only.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (031): Close Paper-Craft Daydream Insert Shot looking across the folded pastel-blue paper sea pop-up card, full 16:9 frame.: [SCEN_A] Soft daydream vignette glow around a gentle 3D stylized paper-craft miniature sea world with zero human characters or hands visible: the cute opaque navy paper whale glides happily across layered folded pastel-blue paper ocean waves toward the raised central crease of a pastel-blue pop-up storybook card."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "kb_trace": "KB re-read: kb_32.md lines 0192-0196 | kb location: env_09_shadow_corner_room cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @032:start @env_09_shadow_corner_room @char_fin @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 032: Close Paper-Craft Daydream Insert Shot centered on the book fold, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 032. Shot 1 (0s-6s): Shot 1 (032): Close Paper-Craft Daydream Insert Shot centered on the book fold, full 16:9 frame.: [SCEN_A] Soft daydream vignette glow around the pure 3D stylized paper-craft daydream scene (zero human characters or hands visible): the cute opaque navy paper whale curves gracefully as its nose and rounded head slip smoothly right across the raised central book fold of the pastel-blue paper sea pop-up card. Lighting: crisp ~5500K soft dreamy glow across textured pastel paper waves, zero yellow cast. Dialogue & Lip-Sync: No spoken dialogue; expressive animated reaction only. (All characters keep lips closed in natural expressive smiles.) Audio & Voice: Clean diegetic room acoustics for 032: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 032 settles cleanly inside env_09_shadow_corner_room cell 9. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No spoken dialogue; expressive animated reaction only.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (032): Close Paper-Craft Daydream Insert Shot centered on the book fold, full 16:9 frame.: [SCEN_A] Soft daydream vignette glow around the pure 3D stylized paper-craft daydream scene (zero human characters or hands visible): the cute opaque navy paper whale curves gracefully as its nose and rounded head slip smoothly right across the raised central book fold of the pastel-blue paper sea pop-up card."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "kb_trace": "KB re-read: kb_32.md lines 0198-0202 | kb location: env_09_shadow_corner_room cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @033:start @env_09_shadow_corner_room @char_fin @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 033: Close Paper-Craft Daydream Insert Shot showing the paper whale past the book crease, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 033. Shot 1 (0s-6s): Shot 1 (033): Close Paper-Craft Daydream Insert Shot showing the paper whale past the book crease, full 16:9 frame.: [SCEN_A] Soft daydream vignette glow around the pure 3D stylized paper-craft daydream scene (zero human characters or hands visible): the cute opaque navy paper whale emerges happily onto the right page of the folded pastel-blue paper sea pop-up card, curving its forked paper tail in a cheerful goodbye wave past the center crease. Lighting: crisp ~5500K soft luminous daydream glow, zero yellow cast. Dialogue & Lip-Sync: No spoken dialogue; expressive animated reaction only. (All characters keep lips closed in natural expressive smiles.) Audio & Voice: Clean diegetic room acoustics for 033: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 033 settles cleanly inside env_09_shadow_corner_room cell 9. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No spoken dialogue; expressive animated reaction only.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (033): Close Paper-Craft Daydream Insert Shot showing the paper whale past the book crease, full 16:9 frame.: [SCEN_A] Soft daydream vignette glow around the pure 3D stylized paper-craft daydream scene (zero human characters or hands visible): the cute opaque navy paper whale emerges happily onto the right page of the folded pastel-blue paper sea pop-up card, curving its forked paper tail in a cheerful goodbye wave past the center crease."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "kb_trace": "KB re-read: kb_32.md lines 0204-0208 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 034: Locked Wide Master Shot facing the 90-degree corner behind the low oak table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 034. Shot 1 (0s-6s): Shot 1 (034): Locked Wide Master Shot facing the 90-degree corner behind the low oak table, full 16:9 frame.: [REAL] Returning directly from scene 030 into the exact same corner room layout and prop state: Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) opens his huge dark-brown eyes wide with a bright thrilled grin while still standing left outside the beam holding the 15 cm wooden stick handle steady at the right mark; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) smiles warmly from the right. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Back in our room.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 034: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 034 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Back in our room.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (034): Locked Wide Master Shot facing the 90-degree corner behind the low oak table, full 16:9 frame.: [REAL] Returning directly from scene 030 into the exact same corner room layout and prop state: Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) opens his huge dark-brown eyes wide with a bright thrilled grin while still standing left outside the beam holding the 15 cm wooden stick handle steady at the right mark; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) smiles warmly from the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "kb_trace": "KB re-read: kb_32.md lines 0210-0214 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 035: Locked Wide Master Shot facing the 90-degree corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 035. Shot 1 (0s-6s): Shot 1 (035): Locked Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Locked wide master view as Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) holds the stick handle steady keeping the whole dark whale shadow on the right wall, while Emma (167 cm mom, round glasses, cream cardigan, lavender top, floral skirt) stands on the right outside the beam pointing gently toward the intact dark whale silhouette on the right matte-white wall. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"There it is.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 035: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 035 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "There it is.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (035): Locked Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Locked wide master view as Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) holds the stick handle steady keeping the whole dark whale shadow on the right wall, while Emma (167 cm mom, round glasses, cream cardigan, lavender top, floral skirt) stands on the right outside the beam pointing gently toward the intact dark whale silhouette on the right matte-white wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "kb_trace": "KB re-read: kb_32.md lines 0216-0220 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 036: Locked Wide Master Shot behind the low oak table and fixed white lamp, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 036. Shot 1 (0s-6s): Shot 1 (036): Locked Wide Master Shot behind the low oak table and fixed white lamp, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the 15 cm wooden stick handle steady at the far 50 cm mark from the white LED lamp while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) reaches gently toward the right matte-white wall placing two tiny removable pale-grey paper size-tick markers right at the top and bottom edges of the whale shadow's belly. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"This is the size.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 036: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 036 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "This is the size.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (036): Locked Wide Master Shot behind the low oak table and fixed white lamp, full 16:9 frame.: [REAL] Emma (167 cm mom, round glasses, cream cardigan, floral skirt) holds the 15 cm wooden stick handle steady at the far 50 cm mark from the white LED lamp while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) reaches gently toward the right matte-white wall placing two tiny removable pale-grey paper size-tick markers right at the top and bottom edges of the whale shadow's belly."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "kb_trace": "KB re-read: kb_32.md lines 0222-0226 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 037: Table-Level Side Ray Shot with locked focal length showing lamp, stick cutout, corner seam, and right-wall ticks together, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 037. Shot 1 (0s-6s): Shot 1 (037): Table-Level Side Ray Shot with locked focal length showing lamp, stick cutout, corner seam, and right-wall ticks together, full 16:9 frame.: [REAL] Keeping the exact camera position, fixed white LED lamp, 90-degree vertical corner seam, and the two small right-wall size-tick markers from scene 036 completely locked (do NOT zoom camera), Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the beam gently sliding the 15 cm wooden stick straight toward the fixed lamp along the central ray toward the near 35 cm spot; Emma (167 cm mom, round glasses, cream cardigan) watches curiously from the right. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Come closer.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 037: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 037 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Come closer.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (037): Table-Level Side Ray Shot with locked focal length showing lamp, stick cutout, corner seam, and right-wall ticks together, full 16:9 frame.: [REAL] Keeping the exact camera position, fixed white LED lamp, 90-degree vertical corner seam, and the two small right-wall size-tick markers from scene 036 completely locked (do NOT zoom camera), Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the beam gently sliding the 15 cm wooden stick straight toward the fixed lamp along the central ray toward the near 35 cm spot; Emma (167 cm mom, round glasses, cream cardigan) watches curiously from the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "kb_trace": "KB re-read: kb_32.md lines 0228-0232 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 038: Locked Side Ray Shot at identical focal length showing fixed wall seams, Fin's fingertips beside the cutout, and enlarged shadow past ticks, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 038. Shot 1 (0s-6s): Shot 1 (038): Locked Side Ray Shot at identical focal length showing fixed wall seams, Fin's fingertips beside the cutout, and enlarged shadow past ticks, full 16:9 frame.: [REAL] Keeping the fixed camera, 90-degree corner seam, baseboard seams, fixed white LED lamp, and previous right-wall size ticks from scene 036 locked (no zoom, no cutout enlargement), Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the beam holding the tiny cutout nearer the lamp (35 cm) along the central ray with his fingertips beside it, while Emma (167 cm mom, round glasses, cream cardigan) points from the right at the larger shadow belly extending past the ticks. Lighting: crisp ~5500K neutral daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"It looks bigger.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 038: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 038 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It looks bigger.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (038): Locked Side Ray Shot at identical focal length showing fixed wall seams, Fin's fingertips beside the cutout, and enlarged shadow past ticks, full 16:9 frame.: [REAL] Keeping the fixed camera, 90-degree corner seam, baseboard seams, fixed white LED lamp, and previous right-wall size ticks from scene 036 locked (no zoom, no cutout enlargement), Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stands left outside the beam holding the tiny cutout nearer the lamp (35 cm) along the central ray with his fingertips beside it, while Emma (167 cm mom, round glasses, cream cardigan) points from the right at the larger shadow belly extending past the ticks."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "kb_trace": "KB re-read: kb_32.md lines 0234-0238 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 039: Locked Table-Level Side Ray Shot matching scene 036 camera and fixed corner seams, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 039. Shot 1 (0s-6s): Shot 1 (039): Locked Table-Level Side Ray Shot matching scene 036 camera and fixed corner seams, full 16:9 frame.: [REAL] Keeping the fixed unzoomed camera and right-wall size ticks from scene 036 locked, while the larger dark whale shadow still extends well beyond both ticks on the right wall, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) holds his small fingers right alongside the tiny 12 cm paper whale cutout near the lamp looking happily at how small the real paper whale still is; Emma (167 cm mom, round glasses, cream cardigan) smiles approvingly on the right. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Same little whale.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 039: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 039 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Same little whale.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (039): Locked Table-Level Side Ray Shot matching scene 036 camera and fixed corner seams, full 16:9 frame.: [REAL] Keeping the fixed unzoomed camera and right-wall size ticks from scene 036 locked, while the larger dark whale shadow still extends well beyond both ticks on the right wall, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) holds his small fingers right alongside the tiny 12 cm paper whale cutout near the lamp looking happily at how small the real paper whale still is; Emma (167 cm mom, round glasses, cream cardigan) smiles approvingly on the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "kb_trace": "KB re-read: kb_32.md lines 0240-0244 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 040: Close Handle and Ray Medium Shot keeping fixed lamp, stick movement, and right-wall ticks sharp, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 040. Shot 1 (0s-6s): Shot 1 (040): Close Handle and Ray Medium Shot keeping fixed lamp, stick movement, and right-wall ticks sharp, full 16:9 frame.: [REAL] Keeping the locked camera, fixed lamp, and right-wall size ticks from scene 036, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) smoothly draws the 15 cm wooden stick handle backward away from the lamp along the same central ray toward the original 50 cm far mark; Emma (167 cm mom, round glasses, cream cardigan) watches the whale shadow on the right wall shrink back down. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Back a little.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 040: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 040 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Back a little.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (040): Close Handle and Ray Medium Shot keeping fixed lamp, stick movement, and right-wall ticks sharp, full 16:9 frame.: [REAL] Keeping the locked camera, fixed lamp, and right-wall size ticks from scene 036, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) smoothly draws the 15 cm wooden stick handle backward away from the lamp along the same central ray toward the original 50 cm far mark; Emma (167 cm mom, round glasses, cream cardigan) watches the whale shadow on the right wall shrink back down."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "kb_trace": "KB re-read: kb_32.md lines 0246-0250 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 041: Close Handle and Ray Medium Shot showing cutout back at 50 cm and shadow aligned inside wall ticks, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 041. Shot 1 (0s-6s): Shot 1 (041): Close Handle and Ray Medium Shot showing cutout back at 50 cm and shadow aligned inside wall ticks, full 16:9 frame.: [REAL] Keeping the locked camera, fixed lamp, and right-wall size ticks from scene 036, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stops the stick handle neatly back at the original 50 cm mark, and Emma (167 cm mom, round glasses, cream cardigan, floral skirt) smiles pointing warmly as the crisp dark whale shadow fits cleanly inside the two original wall size ticks again. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Small again.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 041: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 041 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Small again.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (041): Close Handle and Ray Medium Shot showing cutout back at 50 cm and shadow aligned inside wall ticks, full 16:9 frame.: [REAL] Keeping the locked camera, fixed lamp, and right-wall size ticks from scene 036, Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) stops the stick handle neatly back at the original 50 cm mark, and Emma (167 cm mom, round glasses, cream cardigan, floral skirt) smiles pointing warmly as the crisp dark whale shadow fits cleanly inside the two original wall size ticks again."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "kb_trace": "KB re-read: kb_32.md lines 0252-0256 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 042: Close Handle and Wall Medium Shot clearly showing the twisted edge-on paper whale and thin sliver shadow, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 042. Shot 1 (0s-6s): Shot 1 (042): Close Handle and Wall Medium Shot clearly showing the twisted edge-on paper whale and thin sliver shadow, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) playfully twists the narrow 15 cm wooden stick handle slightly too far sideways so the flat paper whale turns nearly edge-on to the lamp beam, shrinking the whale shadow on the right wall into a thin skinny line between the wall ticks while Fin blinks with comic surprise; Emma (167 cm mom, round glasses, cream cardigan) chuckles warmly from the right. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Where is its tummy?\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 042: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 042 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Where is its tummy?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (042): Close Handle and Wall Medium Shot clearly showing the twisted edge-on paper whale and thin sliver shadow, full 16:9 frame.: [REAL] Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) playfully twists the narrow 15 cm wooden stick handle slightly too far sideways so the flat paper whale turns nearly edge-on to the lamp beam, shrinking the whale shadow on the right wall into a thin skinny line between the wall ticks while Fin blinks with comic surprise; Emma (167 cm mom, round glasses, cream cardigan) chuckles warmly from the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "kb_trace": "KB re-read: kb_32.md lines 0258-0262 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 043: Medium Two-Shot beside the low oak table and 90-degree corner, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 043. Shot 1 (0s-6s): Shot 1 (043): Medium Two-Shot beside the low oak table and 90-degree corner, Eye Level, full 16:9 frame.: [REAL] Medium two-shot beside the low oak table as Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, floral skirt) gently places her fingers over Fin's on the narrow wooden stick handle and turns the flat navy paper whale face parallel back toward the master lamp direction while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches intently. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Turn it back.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 043: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 043 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Turn it back.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (043): Medium Two-Shot beside the low oak table and 90-degree corner, Eye Level, full 16:9 frame.: [REAL] Medium two-shot beside the low oak table as Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, floral skirt) gently places her fingers over Fin's on the narrow wooden stick handle and turns the flat navy paper whale face parallel back toward the master lamp direction while Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) watches intently."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "kb_trace": "KB re-read: kb_32.md lines 0264-0268 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 044: Medium Two-Shot beside the table and corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 044. Shot 1 (0s-6s): Shot 1 (044): Medium Two-Shot beside the table and corner, full 16:9 frame.: [REAL] Medium two-shot beside the low oak table as the rotated paper whale finishes turning squarely parallel to the lamp beam, restoring the full plump belly, dorsal fin, and forked tail of the crisp dark whale shadow on the right matte-white wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) beams happily beside Emma (167 cm mom, round glasses, cream cardigan). Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"There is its tummy.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 044: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 044 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "There is its tummy.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (044): Medium Two-Shot beside the table and corner, full 16:9 frame.: [REAL] Medium two-shot beside the low oak table as the rotated paper whale finishes turning squarely parallel to the lamp beam, restoring the full plump belly, dorsal fin, and forked tail of the crisp dark whale shadow on the right matte-white wall; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) beams happily beside Emma (167 cm mom, round glasses, cream cardigan)."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "kb_trace": "KB re-read: kb_32.md lines 0270-0274 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 045: Medium Two-Shot beside the table and corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 045. Shot 1 (0s-6s): Shot 1 (045): Medium Two-Shot beside the table and corner, full 16:9 frame.: [REAL] Medium two-shot beside the low oak table as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) makes one tiny careful adjustment on the 15 cm stick handle until the dark whale shadow on the right matte-white wall reaches its sharpest crispest silhouette showing nose, dorsal fin, and forked tail, smiling proudly up at Emma (167 cm mom, round glasses, cream cardigan) who nods warmly. Lighting: crisp ~5500K neutral indoor daylight fill, razor-sharp shadow edges, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I see the tail.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 045: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 045 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I see the tail.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (045): Medium Two-Shot beside the table and corner, full 16:9 frame.: [REAL] Medium two-shot beside the low oak table as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) makes one tiny careful adjustment on the 15 cm stick handle until the dark whale shadow on the right matte-white wall reaches its sharpest crispest silhouette showing nose, dorsal fin, and forked tail, smiling proudly up at Emma (167 cm mom, round glasses, cream cardigan) who nods warmly."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "kb_trace": "KB re-read: kb_32.md lines 0276-0280 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 046: Wide Master Shot facing the 90-degree corner behind the low oak table, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 046. Shot 1 (0s-6s): Shot 1 (046): Wide Master Shot facing the 90-degree corner behind the low oak table, full 16:9 frame.: [REAL] Wide master view of the 90-degree corner room as Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) steps warmly back on the right outside the beam and gestures encouragingly toward the left wall inviting Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) to guide the whale shadow home by himself; Fin smiles confidently holding the stick at the right-wall position. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Take it home.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 046: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 046 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Take it home.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (046): Wide Master Shot facing the 90-degree corner behind the low oak table, full 16:9 frame.: [REAL] Wide master view of the 90-degree corner room as Emma (167 cm mom, honey-blonde hair, round glasses, cream cardigan, floral skirt) steps warmly back on the right outside the beam and gestures encouragingly toward the left wall inviting Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) to guide the whale shadow home by himself; Fin smiles confidently holding the stick at the right-wall position."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "kb_trace": "KB re-read: kb_32.md lines 0282-0286 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 047: Wide Master Shot facing the 90-degree corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 047. Shot 1 (0s-6s): Shot 1 (047): Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Wide master view of the 90-degree corner room as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) smoothly slides the 15 cm stick handle leftward on his own, steering the dark whale shadow across the vertical 90-degree corner seam tail-first onto the left wall while its nose still glides smoothly across from the right wall; Emma (167 cm mom, round glasses, cream cardigan) claps gently in encouragement on the right. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Tail first now.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 047: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 047 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Tail first now.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (047): Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Wide master view of the 90-degree corner room as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) smoothly slides the 15 cm stick handle leftward on his own, steering the dark whale shadow across the vertical 90-degree corner seam tail-first onto the left wall while its nose still glides smoothly across from the right wall; Emma (167 cm mom, round glasses, cream cardigan) claps gently in encouragement on the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "kb_trace": "KB re-read: kb_32.md lines 0288-0292 | kb location: env_09_shadow_corner_room cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 048: Wide Master Shot facing the 90-degree corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 048. Shot 1 (0s-6s): Shot 1 (048): Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Wide master view of the 90-degree corner room as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) finishes guiding the stick handle cleanly to the left position so the whale shadow's nose leaves the right wall completely, bringing one whole crisp dark whale shadow safely home onto the left matte-white wall; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) smiles proudly from the right. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"It is home.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 048: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 048 settles cleanly inside env_09_shadow_corner_room cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "It is home.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (048): Wide Master Shot facing the 90-degree corner, full 16:9 frame.: [REAL] Wide master view of the 90-degree corner room as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) finishes guiding the stick handle cleanly to the left position so the whale shadow's nose leaves the right wall completely, bringing one whole crisp dark whale shadow safely home onto the left matte-white wall; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) smiles proudly from the right."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "kb_trace": "KB re-read: kb_32.md lines 0294-0298 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 049: Table-Level Left-Wall Medium Shot showing lamp, Fin, stick cutout, and lower left-wall shadow, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 049. Shot 1 (0s-6s): Shot 1 (049): Table-Level Left-Wall Medium Shot showing lamp, Fin, stick cutout, and lower left-wall shadow, full 16:9 frame.: [REAL] Closer left-wall table profile view as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) gently lowers the 15 cm wooden stick handle slightly downward, guiding the crisp dark whale shadow calmly lower onto the peaceful lower portion of the left matte-white wall; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) watches warmly from the right outside the beam. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Down we go.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 049: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 049 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Down we go.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (049): Table-Level Left-Wall Medium Shot showing lamp, Fin, stick cutout, and lower left-wall shadow, full 16:9 frame.: [REAL] Closer left-wall table profile view as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) gently lowers the 15 cm wooden stick handle slightly downward, guiding the crisp dark whale shadow calmly lower onto the peaceful lower portion of the left matte-white wall; Emma (167 cm mom, round glasses, cream cardigan, floral skirt) watches warmly from the right outside the beam."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "kb_trace": "KB re-read: kb_32.md lines 0300-0304 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 050: Table-Level Left-Wall Medium Shot focusing on the whale shadow nose meeting the tiny round dot shadow, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 050. Shot 1 (0s-6s): Shot 1 (050): Table-Level Left-Wall Medium Shot focusing on the whale shadow nose meeting the tiny round dot shadow, full 16:9 frame.: [REAL] Closer left-wall table profile view as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) holds the lowered paper whale steady while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) reaches one gentle fingertip into the side of the lamp beam, casting one tiny round dark dot shadow floating playfully right in front of the whale shadow's nose on the left matte-white wall. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"One little dot.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 050: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 050 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "One little dot.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (050): Table-Level Left-Wall Medium Shot focusing on the whale shadow nose meeting the tiny round dot shadow, full 16:9 frame.: [REAL] Closer left-wall table profile view as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) holds the lowered paper whale steady while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) reaches one gentle fingertip into the side of the lamp beam, casting one tiny round dark dot shadow floating playfully right in front of the whale shadow's nose on the left matte-white wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "kb_trace": "KB re-read: kb_32.md lines 0306-0310 | kb location: env_09_shadow_corner_room cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 051: Table-Level Left-Wall Medium Shot capturing the bowing whale shadow and tiny dot shadow, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 051. Shot 1 (0s-6s): Shot 1 (051): Table-Level Left-Wall Medium Shot capturing the bowing whale shadow and tiny dot shadow, full 16:9 frame.: [REAL] Closer left-wall table profile view as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) gently tilts the wooden stick handle forward with a sweet delighted smile so the paper whale and its crisp shadow bow nose-down politely toward the tiny round dot shadow on the left wall; Emma (167 cm mom, round glasses, cream cardigan) watches warmly holding her fingertip steady. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Hello, dot!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 051: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 051 settles cleanly inside env_09_shadow_corner_room cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Hello, dot!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (051): Table-Level Left-Wall Medium Shot capturing the bowing whale shadow and tiny dot shadow, full 16:9 frame.: [REAL] Closer left-wall table profile view as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) gently tilts the wooden stick handle forward with a sweet delighted smile so the paper whale and its crisp shadow bow nose-down politely toward the tiny round dot shadow on the left wall; Emma (167 cm mom, round glasses, cream cardigan) watches warmly holding her fingertip steady."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "kb_trace": "KB re-read: kb_32.md lines 0312-0316 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 052: Warm Closing Medium Two-Shot beside the low oak table and corner, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 052. Shot 1 (0s-6s): Shot 1 (052): Warm Closing Medium Two-Shot beside the low oak table and corner, Eye Level, full 16:9 frame.: [REAL] Warm closing medium two-shot as Emma (167 cm mom, honey-blonde hair, round glasses, lavender top under cream cardigan, floral skirt) smoothly withdraws her fingertip completely out of the lamp beam, causing the tiny dot shadow to vanish from the empty white wall space in front of the whale shadow; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) still holds the bowing paper whale gently on the stick. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Goodbye, dot.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 052: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 052 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Goodbye, dot.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (052): Warm Closing Medium Two-Shot beside the low oak table and corner, Eye Level, full 16:9 frame.: [REAL] Warm closing medium two-shot as Emma (167 cm mom, honey-blonde hair, round glasses, lavender top under cream cardigan, floral skirt) smoothly withdraws her fingertip completely out of the lamp beam, causing the tiny dot shadow to vanish from the empty white wall space in front of the whale shadow; Fin (85 cm young boy, golden-blonde curls, kelly-green frog romper) still holds the bowing paper whale gently on the stick."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "kb_trace": "KB re-read: kb_32.md lines 0318-0322 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 053: Warm Closing Medium Two-Shot beside the low oak table and corner, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 053. Shot 1 (0s-6s): Shot 1 (053): Warm Closing Medium Two-Shot beside the low oak table and corner, full 16:9 frame.: [REAL] Warm closing medium two-shot as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) playfully tilts the stick handle down in one more adorable polite bow toward the blank empty wall spot where the dot used to be, while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) laughs softly with warm affection beside the low oak table. Lighting: crisp ~5500K neutral indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Still saying hello?\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 053: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 053 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Still saying hello?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (053): Warm Closing Medium Two-Shot beside the low oak table and corner, full 16:9 frame.: [REAL] Warm closing medium two-shot as Fin (85 cm young boy, fluffy golden-blonde curls, kelly-green frog romper) playfully tilts the stick handle down in one more adorable polite bow toward the blank empty wall spot where the dot used to be, while Emma (167 cm mom, round glasses, cream cardigan, floral skirt) laughs softly with warm affection beside the low oak table."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_32.md lines 0324-0328 | kb location: env_09_shadow_corner_room cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @env_09_shadow_corner_room @char_fin @char_emma @props_ep32_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 054: Warm Closing Medium Two-Shot beside the low round oak table and soft corner wall, Eye Level, full 16:9 frame.. Smooth purposeful animated camera move tracking clip 054. Shot 1 (0s-6s): Shot 1 (054): Warm Closing Medium Two-Shot beside the low round oak table and soft corner wall, Eye Level, full 16:9 frame.: [REAL] Warm closing medium two-shot beside the low oak table as Fin (85 cm young boy, fluffy golden-blonde curls, rosy round cheeks, kelly-green frog romper) and Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, floral skirt) lean warmly side by side outside the lamp beam looking fondly at the small navy paper whale cutout cradled gently in Fin's hands above its stick handle, nodding goodnight with cozy smiles. Lighting: crisp ~5500K warm cozy indoor daylight fill, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Good night, whale.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 054: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 054 settles cleanly inside env_09_shadow_corner_room cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Good night, whale.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (054): Warm Closing Medium Two-Shot beside the low round oak table and soft corner wall, Eye Level, full 16:9 frame.: [REAL] Warm closing medium two-shot beside the low oak table as Fin (85 cm young boy, fluffy golden-blonde curls, rosy round cheeks, kelly-green frog romper) and Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, floral skirt) lean warmly side by side outside the lamp beam looking fondly at the small navy paper whale cutout cradled gently in Fin's hands above its stick handle, nodding goodnight with cozy smiles."
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+# EP_34 — Decisions log (source of truth #1)
+
+Ghi mọi quyết định sáng tạo / kỹ thuật của người dùng. Khi tài liệu lệch nhau, sửa theo thứ tự ưu tiên trong
+`project_lock.md` Mục 0 (quyết định ở đây → canon → registry + ref đã duyệt → idea → kb + ledger → edit_plan → prompt).
+
+| Date | Decision | Scope (episode / series) | Affected files | Status |
+| --- | --- | --- | --- | --- |
+| 2026-12-10 | Reset & approve `EP_34` (`Fin's Lost Camping Lantern Quest! 5 Forest & Lakeside Obstacles!`) under the new **Teacher-Reaction Multi-Location Quest Architecture**: 100% `[REAL]` continuous 54-scene film (`001..054`, ZERO `[TEACH]`, ZERO `[QUIZ_BOARD]`, ZERO `[SCEN_A]`, ZERO `[VOCAB_CARD]`, ZERO 4th-wall breaks; keep `GR-01/02` & `VC-01..05` in Section 2 of `idea_34.md` as natural in-story English dialogue for Human Teacher Live Reaction). | `EP_34` | `decisions_34.md`, `idea_34.md`, `kb_34.md`, `thoai_34.md`, `edit_plan.json` | APPROVED |
+| 2026-12-10 | Enforce **AI-Video Safe Cast Rule (`MAX 1–2 Characters/Creatures Per Scene`)** across all 54 scenes (`001..054`): never stage 3, 4, or 5 family members together in one scene (pair Fin `85 cm` sequentially with Dad Ben `180 cm` in `001–018`, Ranger Dog `58 cm` in `019–031` & `052–053`, Brother Alex `130 cm` in `032–041`, and Mom Emma `167 cm` in `042–051` & `054`). | `EP_34` | `tag_registry_34.md`, `idea_34.md`, `kb_34.md`, `continuity_ledger_34.md` | APPROVED |
+| 2026-12-10 | Lock 4 Quest Spaces (`env_06_family_garage` `[REUSED: EP_29]`, Tier-1 vehicle `veh_01_family_suv` `[REUSED: EP_00]` `2x2`, `env_13_pine_forest_trail` `[NEW: EP_34]` `3x3` ~5500K bright pine trail & `90 cm` pebble creek & trail fork, `env_14_lakeside_campground` `[NEW: EP_34]` `3x3` ~5500K emerald lakeside meadow & `160 cm` A-frame tent), 1 Helper Creature (`creature_ranger_dog` `[NEW: EP_34]` `58 cm` 4-view 16:9 golden retriever), 5 kid-safe escalating obstacles, and strict Flow child-filter keyword hygiene. | `EP_34` | `tag_registry_34.md`, `idea_34.md`, `ref_prompts_34.md` | APPROVED |

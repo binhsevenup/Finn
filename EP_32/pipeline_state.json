@@ -1,0 +1,200 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_32",
+  "episode_dir": "E:\\Finn\\EP_32",
+  "scene_count": 54,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin's Impossible Birthday Cake Delivery: 4-space 5-obstacle quest from kitchen to hilltop picnic gazebo (100% REAL Teacher-Reaction format, <=2 chars/scene)",
+  "current_phase": "PHASE_5_COMPLETE_APPROVED",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true
+  },
+  "files": {
+    "tag_registry": "tag_registry_32.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_32.md",
+    "idea": "idea_32.md",
+    "ref_prompts": "ref_prompts_32.md",
+    "kb": "kb_32.md",
+    "image": "image_32.md",
+    "video": "video_32.md",
+    "thoai": "thoai_32.md",
+    "direct_video": "direct_video_32.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_32.md",
+    "storyboard_video": "storyboard_video_32.md",
+    "continuity_ledger": "continuity_ledger_32.md",
+    "decisions": "decisions_32.md",
+    "lessons": "lessons_32.md",
+    "qc_notes": "qc_notes_32.md",
+    "overview_report": "overview_32.html",
+    "video_seedance": "video_prompts_seedance_32.md",
+    "youtube_pack": "youtube_pack_32.md"
+  },
+  "batches": {
+    "kb_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4a_image_batches_done": [
+      "001-054"
+    ],
+    "mode_4a_video_batches_done": [
+      "001-054 (33 clips)"
+    ],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "approved",
+    "note": "Human-approved 54/54 images (USABLE_CLEAN), 33/33 videos (USABLE_CLEAN), and 33/33 AI SR 1080p masters in video_1080p_ai/. Project closed by user on 2026-12-12.",
+    "reviewed_ids": [
+      "001", "002-003", "004", "005", "006", "007-008", "009", "010-011",
+      "012-013", "014", "015-016", "017-018", "019-020", "021-022", "023-024",
+      "025-026", "027-028", "029-030", "031", "032-033", "034", "035-036",
+      "037-038", "039", "040", "041-042", "043-044", "045-046", "047",
+      "048-049", "050-051", "052-053", "054"
+    ]
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-10T08:47:31+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_31",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_31\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_32\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_31",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_31\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_32\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_31",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_31\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_32\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_31",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_31\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_32\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_31",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_31\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_32\\refs\\char_ruby.png"
+          }
+        ]
+      },
+      "env_01_family_kitchen": {
+        "source_ep": "EP_26",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_26\\refs\\env_01_family_kitchen.png",
+            "to": "E:\\Finn\\EP_32\\refs\\env_01_family_kitchen.png"
+          }
+        ]
+      },
+      "env_03_garden_driveway": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_00_MASTER_REFS\\refs\\env_03_garden_driveway.png",
+            "to": "E:\\Finn\\EP_32\\refs\\env_03_garden_driveway.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_09_park_creek_bridge",
+      "env_10_hilltop_picnic_gazebo",
+      "props_ep32_grid",
+      "props_scale_ep32"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:36+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-12T08:24:37+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-12T14:20:01+07:00"
+}

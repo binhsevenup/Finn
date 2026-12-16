@@ -1,0 +1,138 @@
+{
+  "episode": "EP_35",
+  "architecture": "TEACHER_REACTION_QUEST_100_REAL",
+  "refs": [
+    {
+      "file": "char_alex.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1890953,
+      "sha256": "C86A19E719067DFB67ED962225FD9BE9F84AB450BD72B94E96178D1D9F2B3EC5",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ben.png",
+      "size": [
+        1820,
+        1024
+      ],
+      "bytes": 1654553,
+      "sha256": "0CC5F5384DF417438B412C69A02FC10540E2A33CF18511BAA6F9DCB63A1A6200",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1783498,
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1759828,
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ruby.png",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 1945801,
+      "sha256": "999E1635A81253108A0BA860A5AB354B54D543B61632E726E9591152D039594B",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_03_garden_driveway.png",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 2658819,
+      "sha256": "B1B3F550D1B730F0E0504C80179C5F24FE399C1D7C7AF6A7BD7CA3F653BFD370",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_08_sunny_craft_sunroom.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2513114,
+      "sha256": "CC521B26C61C564E08FE5D253B79F0212F9B6F62505EB280A3E4B254E6D685C6",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_15_beach_boardwalk.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3287842,
+      "sha256": "FE3A71AF7967E256596FE4796E5951357C10DBAB3CF968C4672BECAC64461F56",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_16_shallow_sandy_cove.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2893618,
+      "sha256": "671FC6A971CC1A2AF70302C926D91C9AB94D552499AFEEAA45392B4FA4926BB6",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep35_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1909505,
+      "sha256": "BBB25ECFECE8AD2DF129084AA30AC419999E58DEC27F8A47CF5427214D852740",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep35.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1483342,
+      "sha256": "8B69F9A0C0C328BAEE5A815220ADE19D1A3139A2009CF5560047FD3F705A8418",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "veh_01_family_suv.png",
+      "size": [
+        1670,
+        941
+      ],
+      "bytes": 2426244,
+      "sha256": "93F778DECB00B271E97A420197CF552B2CE579FEDE9157C10B7DB06406381BD0",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_33",
+  "episode_dir": "E:\\Finn\\EP_33",
+  "scene_count": 54,
+  "cast_mode": "FIN_EMMA",
+  "raw_concept": "Ai gõ sau rèm? (Đáp nhịp) — Một tiếng gọi được trả bằng đúng một tiếng gõ. Fin muốn tìm người chơi mà chưa nhìn sau rèm. Tò mò → nghi ngờ tiếng dội → vui vì biết chờ lượt.",
+  "current_phase": "STEP_4_BATCH_54_IMAGES_RUNNING_NATIVE_FLOW",
+  "flow_authorization": {
+    "flow_authorized": true,
+    "credits_authorized": false,
+    "tool_required": "Flow Tool OHYEA!",
+    "native_composer_allowed": true,
+    "chatgpt_scene_image_allowed": false,
+    "batch_54_allowed": true,
+    "video_allowed": false,
+    "flow_project_name": "FWW_EP33",
+    "flow_tab": "agent-tab-6 (Google Flow - FWW_EP33)",
+    "flow_project_url": "https://flow.google.com/project/dc199333-cb9d-4717-a0a6-f63ac4a37274",
+    "ohyea_tool_url": "https://flow.google.com/project/dc199333-cb9d-4717-a0a6-f63ac4a37274/tool/b8f8365d-afbe-4d6f-8362-23cfcbff1f54?fromViewSource=tools",
+    "proof_order": [
+      "K1 003",
+      "K2 020",
+      "K3 027"
+    ]
+  },
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": false,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "files": {
+    "tag_registry": "tag_registry_33.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_33.md",
+    "idea": "idea_33.md",
+    "ref_prompts": "ref_prompts_33.md",
+    "kb": "kb_33.md",
+    "image": "image_33.md",
+    "video": "video_33.md",
+    "thoai": "thoai_33.md",
+    "direct_video": "direct_video_33.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_33.md",
+    "storyboard_video": "storyboard_video_33.md",
+    "continuity_ledger": "continuity_ledger_33.md",
+    "decisions": "decisions_33.md",
+    "lessons": "lessons_33.md",
+    "qc_notes": "qc_notes_33.md",
+    "overview_report": "overview_33.html",
+    "video_seedance": "video_prompts_seedance_33.md",
+    "youtube_pack": "youtube_pack_33.md",
+    "proof_prompts": "proof_prompts_33.md",
+    "ohyea_proof_batch": "batches/flow_ohyea_proofs_33.txt",
+    "handoff_episode_json": "episode.json",
+    "handoff_board": "BOARD.md"
+  },
+  "batches": {
+    "kb_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Awaiting OHYEA! 3-Proof gate verification before Step 4 54-scene batch.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-08T11:24:34+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00"
+    ],
+    "reused": {
+      "char_fin": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "to": "E:\\Finn\\EP_33\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "to": "E:\\Finn\\EP_33\\refs\\char_emma.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_10_curtain_listening_nook",
+      "props_ep33_grid",
+      "props_scale_ep33"
+    ]
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:42:17+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:42:17+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:42:17+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:42:17+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:42:17+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:42:17+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:07+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:07+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:08+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-09T08:50:08+07:00"
+}

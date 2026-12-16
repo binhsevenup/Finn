@@ -1,0 +1,676 @@
+{
+  "episode": 32,
+  "title": "Cá voi bơi qua góc tường",
+  "verb": "Dịch ngang",
+  "hook_objective_emotion": "Mũi biến mất ở mép; Fin muốn đưa nguyên một con cá sang bên kia. Ngơ ngác → sợ cá bị gãy → tự tin dẫn cá về.",
+  "escalations": [
+    "Mũi sang phải mà đuôi ở trái",
+    "Thân có vẻ gãy ở mép",
+    "Fin tự dẫn chuyến về bằng đuôi sau khi phân biệt đổi cỡ và đổi mặt"
+  ],
+  "button": "Cá cúi chào cái chấm dù bóng ngón tay đã đi.",
+  "blocking_props_camera": "Góc trong 90°, hai tường trắng lì. Đèn LED trắng cố định trên bàn, nguồn nhỏ hướng vào góc từ khoảng 120 cm; cá giấy đục dài 12 cm, đuôi chẻ, một vây, cán 15 cm; dấu xa đèn 50 cm, gần 35 cm. Fin trái, Emma phải ngoài chùm tia. Đặt máy sau đèn lệch vừa đủ thấy cán, tường và góc, khóa nét, zoom, phơi sáng. Chỉ đổi cỡ trên một mặt phải, dịch theo cùng tia tâm. Không chiếu vào mắt.",
+  "esl": {
+    "structures": [
+      "Is it …?",
+      "I see …"
+    ],
+    "words": [
+      "whale",
+      "light",
+      "wall",
+      "fin",
+      "tail"
+    ]
+  },
+  "references": {
+    "env_3x3": [
+      "master rộng",
+      "đảo góc kiểm layout",
+      "mặt bằng",
+      "trục Fin",
+      "trục Emma",
+      "ngang đạo cụ",
+      "chi tiết mốc cố định",
+      "hướng sáng nền",
+      "master trống khóa"
+    ],
+    "env_subject": "góc phòng hai tường trắng lì, nguồn trắng và bàn thấp",
+    "prop_5x2": {
+      "subject": "cá giấy trên cán",
+      "rows": [
+        "chính diện",
+        "nghiêng 3/4"
+      ],
+      "columns": [
+        "trái trước góc",
+        "mũi chạm góc",
+        "hai mặt",
+        "toàn thân bên phải",
+        "gần nguồn"
+      ]
+    },
+    "scale_qc": "Bảng riêng có thước cm và bàn tay chuẩn; loại khỏi mọi danh sách input sinh hình."
+  },
+  "proof": [
+    {
+      "id": "K1 009",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Show Fin and Emma, the small fixed white lamp and one opaque fork-tailed whale cutout between lamp and left wall, one crisp dark profile before the inside corner.",
+      "pass": "Nhận đầu, vây, đuôi và đúng thứ tự nguồn–vật–tường.",
+      "fail": "Cá sáng tự phát hoặc có hai đuôi.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K2 017",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Keep the master camera and white lamp fixed. Show the same single whale spanning an inside corner, nose on the right wall, tail on the left, outline meeting at the seam, card visible below its silhouette on a narrow handle.",
+      "pass": "Người xem lần liền từ đầu sang đuôi và gọi một con khi che thoại.",
+      "fail": "Hai cá, hình đứt đoạn hoặc góc tường bị giấu.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K3 038",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. On the right wall alone show a larger shadow around the previous size ticks, the same small cutout now nearer the fixed lamp on the same central ray; include fixed wall seams and Fin’s fingertips.",
+      "pass": "Bóng vượt mốc trong khi cá giấy và mốc tường giữ cỡ.",
+      "fail": "Camera zoom, đổi mặt nhận hoặc mất vây.",
+      "status": "chưa chạy"
+    }
+  ],
+  "creative_test": "Khung 017 phải cho thấy cán, cá và mép tường trong cùng khung; bỏ tiếng và hỏi người xem chỉ đường từ mũi đến đuôi.",
+  "fallback": "Nếu K2 khó đọc, nới góc máy để thấy cả hai mặt, giữ nguyên vị trí đèn và thử lại. Dự phòng một tường, chấm hai mốc cỡ; phải duyệt lại payoff vì gần EP28.",
+  "scenes": [
+    {
+      "id": "001",
+      "plane": "REAL",
+      "visual": "Toàn hai tường",
+      "action": "Mũi cá tối ló ở mép trái",
+      "dialogue": "Half a whale!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "START",
+      "speaker": "Fin"
+    },
+    {
+      "id": "002",
+      "plane": "REAL",
+      "visual": "Toàn hai tường",
+      "action": "Fin nghiêng đầu tìm đuôi",
+      "dialogue": "Where is the tail?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "001",
+      "speaker": "Fin"
+    },
+    {
+      "id": "003",
+      "plane": "REAL",
+      "visual": "Toàn hai tường",
+      "action": "Emma hạ cá giấy, mũi cá biến mất",
+      "dialogue": "It is gone.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "002",
+      "speaker": "Emma"
+    },
+    {
+      "id": "004",
+      "plane": "REAL",
+      "visual": "Cận bàn tay",
+      "action": "Emma đặt cá lên lòng tay",
+      "dialogue": "Here it is.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "003",
+      "speaker": "Emma"
+    },
+    {
+      "id": "005",
+      "plane": "REAL",
+      "visual": "Cận bàn tay",
+      "action": "Fin lần theo đuôi chẻ",
+      "dialogue": "One tail.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "004",
+      "speaker": "Fin"
+    },
+    {
+      "id": "006",
+      "plane": "REAL",
+      "visual": "Cận bàn tay",
+      "action": "Emma kẹp cán dưới bụng cá",
+      "dialogue": "Hold it here.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "005",
+      "speaker": "Emma"
+    },
+    {
+      "id": "007",
+      "plane": "REAL",
+      "visual": "Ngang bàn",
+      "action": "Fin tìm đèn trắng bên trái",
+      "dialogue": "The light is here.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "006",
+      "speaker": "Fin"
+    },
+    {
+      "id": "008",
+      "plane": "REAL",
+      "visual": "Ngang bàn",
+      "action": "Emma nhấc cá vào luồng sáng",
+      "dialogue": "Look at the wall.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "007",
+      "speaker": "Emma"
+    },
+    {
+      "id": "009",
+      "plane": "REAL",
+      "visual": "Ngang bàn",
+      "action": "Fin đặt ngón tay cạnh thân giấy",
+      "dialogue": "It is still small.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "008",
+      "speaker": "Fin"
+    },
+    {
+      "id": "010",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Emma đưa cá ra khỏi tia",
+      "dialogue": "The wall is empty.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "009",
+      "speaker": "Emma"
+    },
+    {
+      "id": "011",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Fin đưa cá vào lại",
+      "dialogue": "I see a whale.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "010",
+      "speaker": "Fin"
+    },
+    {
+      "id": "012",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Emma chỉ đường góc đứng",
+      "dialogue": "Can it go there?",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "011",
+      "speaker": "Emma"
+    },
+    {
+      "id": "013",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Fin dịch cá ngang một nhịp",
+      "dialogue": "It can swim.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "012",
+      "speaker": "Fin"
+    },
+    {
+      "id": "014",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Mũi bóng chạm góc",
+      "dialogue": "Stop here.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "013",
+      "speaker": "Emma"
+    },
+    {
+      "id": "015",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Emma che mắt mình rồi hé nhìn",
+      "dialogue": "I see the nose.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "014",
+      "speaker": "Fin"
+    },
+    {
+      "id": "016",
+      "plane": "REAL",
+      "visual": "Cận góc",
+      "action": "Fin đẩy thêm, mũi hiện bên phải",
+      "dialogue": "There is the nose.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "015",
+      "speaker": "Fin"
+    },
+    {
+      "id": "017",
+      "plane": "REAL",
+      "visual": "Cận góc",
+      "action": "Emma chỉ đuôi còn bên trái",
+      "dialogue": "Here is the tail.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "016",
+      "speaker": "Emma"
+    },
+    {
+      "id": "018",
+      "plane": "REAL",
+      "visual": "Cận góc",
+      "action": "Fin dừng ở giữa mép",
+      "dialogue": "Is it one whale?",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "017",
+      "speaker": "Fin"
+    },
+    {
+      "id": "019",
+      "plane": "REAL",
+      "visual": "Trung hai người",
+      "action": "Emma giữ cán thay Fin",
+      "dialogue": "My turn.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "018",
+      "speaker": "Emma"
+    },
+    {
+      "id": "020",
+      "plane": "REAL",
+      "visual": "Trung hai người",
+      "action": "Fin chỉ đầu rồi trượt ngón về vây",
+      "dialogue": "Follow my finger.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "019",
+      "speaker": "Fin"
+    },
+    {
+      "id": "021",
+      "plane": "REAL",
+      "visual": "Trung hai người",
+      "action": "Ngón Fin dừng ở chỗ thân trông gãy",
+      "dialogue": "It looks bent.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "020",
+      "speaker": "Fin"
+    },
+    {
+      "id": "022",
+      "plane": "REAL",
+      "visual": "Chính diện góc",
+      "action": "Emma lùi cá về tường trái",
+      "dialogue": "Back we go.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "021",
+      "speaker": "Emma"
+    },
+    {
+      "id": "023",
+      "plane": "REAL",
+      "visual": "Chính diện góc",
+      "action": "Vây lưng thoát hẳn đường mép",
+      "dialogue": "I see the fin.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "022",
+      "speaker": "Fin"
+    },
+    {
+      "id": "024",
+      "plane": "REAL",
+      "visual": "Chính diện góc",
+      "action": "Fin đứng vào dấu xem chính diện",
+      "dialogue": "I can see it.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "023",
+      "speaker": "Fin"
+    },
+    {
+      "id": "025",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Emma nhích ngang, mũi qua trước",
+      "dialogue": "Nose first.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "024",
+      "speaker": "Emma"
+    },
+    {
+      "id": "026",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Vây chạm góc trong khi đuôi ở trái",
+      "dialogue": "Now the fin.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "025",
+      "speaker": "Fin"
+    },
+    {
+      "id": "027",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Đuôi vượt mép cuối cùng",
+      "dialogue": "One whole whale!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "026",
+      "speaker": "Fin"
+    },
+    {
+      "id": "028",
+      "plane": "REAL",
+      "visual": "Qua vai Emma",
+      "action": "Fin nắm cán, cho bóng đứng yên",
+      "dialogue": "Stay there.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "027",
+      "speaker": "Fin"
+    },
+    {
+      "id": "029",
+      "plane": "REAL",
+      "visual": "Qua vai Emma",
+      "action": "Emma giơ hai tay làm khung cửa",
+      "dialogue": "My little window.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "028",
+      "speaker": "Emma"
+    },
+    {
+      "id": "030",
+      "plane": "REAL",
+      "visual": "Qua vai Emma",
+      "action": "Fin nhắm mắt tưởng tượng",
+      "dialogue": "Imagine the sea.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "029",
+      "speaker": "Fin"
+    },
+    {
+      "id": "031",
+      "plane": "SCEN_A",
+      "visual": "Tranh giấy xanh",
+      "action": "Cá tưởng tượng bơi tới trang sách gập",
+      "dialogue": "A paper sea!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-IMAG",
+      "state_from": "030",
+      "speaker": "Fin (VO)"
+    },
+    {
+      "id": "032",
+      "plane": "SCEN_A",
+      "visual": "Tranh giấy xanh",
+      "action": "Mũi cá lách qua nếp gấp",
+      "dialogue": "Through the fold.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-IMAG",
+      "state_from": "031",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "033",
+      "plane": "SCEN_A",
+      "visual": "Tranh giấy xanh",
+      "action": "Đuôi giấy vẫy chào bên kia",
+      "dialogue": "Bye, little tail.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-IMAG",
+      "state_from": "032",
+      "speaker": "Fin (VO)"
+    },
+    {
+      "id": "034",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Mở mắt, Fin vẫn giữ cá ở dấu phải",
+      "dialogue": "Back in our room.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "030",
+      "speaker": "Fin"
+    },
+    {
+      "id": "035",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Emma chỉ bóng nguyên con trên tường phải",
+      "dialogue": "There it is.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "034",
+      "speaker": "Emma"
+    },
+    {
+      "id": "036",
+      "plane": "REAL",
+      "visual": "Toàn khóa",
+      "action": "Fin đặt mốc nền cạnh mép bóng",
+      "dialogue": "This is the size.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "035",
+      "speaker": "Fin"
+    },
+    {
+      "id": "037",
+      "plane": "REAL",
+      "visual": "Ngang tia",
+      "action": "Fin nhích cá gần đèn theo tia qua tâm",
+      "dialogue": "Come closer.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "036",
+      "speaker": "Fin"
+    },
+    {
+      "id": "038",
+      "plane": "REAL",
+      "visual": "Ngang tia",
+      "action": "Emma chỉ bụng bóng vượt mốc",
+      "dialogue": "It looks bigger.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "037",
+      "speaker": "Emma"
+    },
+    {
+      "id": "039",
+      "plane": "REAL",
+      "visual": "Ngang tia",
+      "action": "Fin so thân giấy với ngón tay",
+      "dialogue": "Same little whale.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "038",
+      "speaker": "Fin"
+    },
+    {
+      "id": "040",
+      "plane": "REAL",
+      "visual": "Cận cán",
+      "action": "Fin trả cán về dấu cũ",
+      "dialogue": "Back a little.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "039",
+      "speaker": "Fin"
+    },
+    {
+      "id": "041",
+      "plane": "REAL",
+      "visual": "Cận cán",
+      "action": "Emma thấy bóng vừa mốc cũ",
+      "dialogue": "Small again.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "040",
+      "speaker": "Emma"
+    },
+    {
+      "id": "042",
+      "plane": "REAL",
+      "visual": "Cận cán",
+      "action": "Fin quay cán quá tay thành bóng mảnh",
+      "dialogue": "Where is its tummy?",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "041",
+      "speaker": "Fin"
+    },
+    {
+      "id": "043",
+      "plane": "REAL",
+      "visual": "Trung cạnh bàn",
+      "action": "Emma xoay mặt cá song song vị trí master",
+      "dialogue": "Turn it back.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "042",
+      "speaker": "Emma"
+    },
+    {
+      "id": "044",
+      "plane": "REAL",
+      "visual": "Trung cạnh bàn",
+      "action": "Bụng bóng đầy lại",
+      "dialogue": "There is its tummy.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "043",
+      "speaker": "Fin"
+    },
+    {
+      "id": "045",
+      "plane": "REAL",
+      "visual": "Trung cạnh bàn",
+      "action": "Fin chọn vị trí nét nhất",
+      "dialogue": "I see the tail.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "044",
+      "speaker": "Fin"
+    },
+    {
+      "id": "046",
+      "plane": "REAL",
+      "visual": "Toàn hai tường",
+      "action": "Emma mời Fin dẫn chuyến về",
+      "dialogue": "Take it home.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "045",
+      "speaker": "Emma"
+    },
+    {
+      "id": "047",
+      "plane": "REAL",
+      "visual": "Toàn hai tường",
+      "action": "Fin kéo ngang, đuôi về trái trước",
+      "dialogue": "Tail first now.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "046",
+      "speaker": "Fin"
+    },
+    {
+      "id": "048",
+      "plane": "REAL",
+      "visual": "Toàn hai tường",
+      "action": "Mũi rời tường phải hoàn tất chuyến về",
+      "dialogue": "It is home.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "047",
+      "speaker": "Fin"
+    },
+    {
+      "id": "049",
+      "plane": "REAL",
+      "visual": "Cận tường trái",
+      "action": "Fin đặt cá thấp hơn một chút",
+      "dialogue": "Down we go.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "048",
+      "speaker": "Fin"
+    },
+    {
+      "id": "050",
+      "plane": "REAL",
+      "visual": "Cận tường trái",
+      "action": "Emma đưa ngón tay tạo bóng nhỏ trên mũi",
+      "dialogue": "One little dot.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "049",
+      "speaker": "Emma"
+    },
+    {
+      "id": "051",
+      "plane": "REAL",
+      "visual": "Cận tường trái",
+      "action": "Fin khẽ xoay cán cho mũi cúi",
+      "dialogue": "Hello, dot!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "050",
+      "speaker": "Fin"
+    },
+    {
+      "id": "052",
+      "plane": "REAL",
+      "visual": "Trung kết",
+      "action": "Emma rút ngón, chấm biến mất",
+      "dialogue": "Goodbye, dot.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP32-REAL",
+      "state_from": "051",
+      "speaker": "Emma"
+    },
+    {
+      "id": "053",
+      "plane": "REAL",
+      "visual": "Trung kết",
+      "action": "Fin cho cá cúi thêm dù chấm đã đi",
+      "dialogue": "Still saying hello?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP32-REAL",
+      "state_from": "052",
+      "speaker": "Fin"
+    },
+    {
+      "id": "054",
+      "plane": "REAL",
+      "visual": "Trung kết",
+      "action": "Hai bạn cúi chào cá giấy trên tay",
+      "dialogue": "Good night, whale.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP32-REAL",
+      "state_from": "053",
+      "speaker": "Emma"
+    }
+  ]
+}

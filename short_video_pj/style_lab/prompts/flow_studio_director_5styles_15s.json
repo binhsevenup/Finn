@@ -1,0 +1,126 @@
+[
+  {
+    "scene_id": "001",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] STYLE 1 COLOR-SWAP DRILL. Locked-off vertical 9:16 studio shot, bright flat shadowless lighting, zero intro. A cheerful young female English teacher with a dark bob haircut, wearing a white t-shirt and colorful overalls, stands waist-up in the lower center of a vibrant 2D doodle-patterned backdrop. Every 1.8 to 2 seconds, a hard beat-synced jump cut swaps BOTH the pastel background color and her overalls color simultaneously, while giant bold rounded white uppercase words with thick black outlines pop cleanly in the upper third. Upbeat bouncy nursery-rhyme rhythm, crisp pop SFX on every color cut, super clear slow English pronunciation, clean loopable cut at 15s. Negative prompt: camera shake, dissolve transition, dark moody shadows, blurred text, misspelled words, watermark, end screen.",
+    "duration": "15s",
+    "dialogue": "Big! Big! Small! Small! Happy! Happy! Sad! Sad! Hot! Hot! Cold! Cold! Fast! Fast! Slow... slow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Yellow star-doodle backdrop and yellow overalls: teacher spreads arms wide smiling huge with giant text BIG, chanting Big! Big! At 2s hard cut to sky-blue backdrop and blue overalls: teacher pinches fingers tiny squinting cutely with giant text SMALL, chanting Small! Small!"
+      },
+      {
+        "duration": "4s",
+        "description": "Pink heart backdrop and pink overalls: teacher beams with both thumbs up and giant text HAPPY, chanting Happy! Happy! At 6s hard cut to lavender backdrop and purple overalls: teacher pouts with cartoon tears and giant text SAD, chanting Sad! Sad!"
+      },
+      {
+        "duration": "4s",
+        "description": "Coral-red backdrop and red overalls: teacher fans her face with cartoon steam puffs and giant text HOT, chanting Hot! Hot! At 10s hard cut to icy-cyan backdrop and cyan overalls: teacher hugs herself shivering with snowflakes and giant text COLD, chanting Cold! Cold!"
+      },
+      {
+        "duration": "3s",
+        "description": "Lime-green backdrop and green overalls: teacher pumps arms running in place with giant text FAST, chanting Fast! Fast! At 13.5s hard cut to warm orange backdrop and orange overalls: teacher moves in slow motion smiling with giant text SLOW, saying Slow... slow!"
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] STYLE 2 GAME-UI TRANSFORMATION. Locked-off vertical 9:16 static frame, bright vibrant studio lighting, zero intro. Upper 70 percent features an adorable 3D stylized little boy with wavy brown hair standing in a snowy icy-blue winter scene. Lower-right corner shows a friendly live-action young female English teacher in a white tee and blue overalls, keyed cleanly in waist-up framing, smiling and pointing upward as she teaches. Gamified UI overlays: a giant white cartoon pointer hand taps floating winter clothing items with bold white outlined labels, triggering a bright green circle checkmark and snapping each item onto the 3D boy. Playful kids music, crisp click pop SFX on each tap, bright ding on each green checkmark, warm sparkle chime at 12s, clear slow English voice. Negative prompt: camera movement, cut-off text, misspelled English labels, scary expressions, watermark, outro screen.",
+    "duration": "15s",
+    "dialogue": "Oh no, it's freezing! Let's dress up! Hat! Scarf! Coat! Gloves! All warm! Yay!",
+    "multi_shot_sequence": [
+      {
+        "duration": "3s",
+        "description": "Cold icy-blue lighting with falling snow. The 3D boy shivers in a thin t-shirt looking chilly. Teacher in lower-right corner looks concerned and says clearly: Oh no, it's freezing! Let's dress up!"
+      },
+      {
+        "duration": "3s",
+        "description": "A white cartoon pointer hand taps a floating red knitted beanie labeled HAT; bright green circle checkmark pops in and the beanie snaps onto the 3D boy's head. Teacher cheers: Hat!"
+      },
+      {
+        "duration": "3s",
+        "description": "The white pointer hand taps a cozy yellow scarf labeled SCARF; green checkmark pops in and the scarf wraps warmly around the boy's neck as he smiles. Teacher says clearly: Scarf!"
+      },
+      {
+        "duration": "3s",
+        "description": "The white pointer hand taps a puffy blue winter jacket labeled COAT and mittens labeled GLOVES; green checkmarks pop in as both snap onto the 3D boy. Teacher says: Coat! Gloves!"
+      },
+      {
+        "duration": "3s",
+        "description": "Background smoothly shifts from icy-blue to warm golden-peach sunlight with gentle sparkles. The 3D boy jumps happily waving with a huge smile. Teacher claps proudly: All warm! Yay!"
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] STYLE 3 BEAT-CARD AND MUSIC MODULE. Locked-off vertical 9:16 studio tripod camera, bright pastel mint-green backdrop, zero intro. Horizontal split layout: top 35 percent displays 4 clean white rounded-square flashcards in a neat horizontal row from left to right, each showing a cute 3D animal icon or crescent moon rest symbol with a simple musical beat note underneath. Bottom 65 percent shows an expressive live-action young female English teacher in a white tee and bright yellow overalls, waist-up, clapping and miming each beat on time. A glowing red square border highlights each top card left-to-right in exact 100 BPM rhythm. Tight quantized marimba and woodblock 4/4 beat, crisp pop synced to every red card highlight, playful clear English vocal chant, clean loopable cut at 15s. Negative prompt: shaky camera, off-beat highlights, blurry icons, extra text clutter, watermark, outro.",
+    "duration": "15s",
+    "dialogue": "Dog! Cat! Dog! Cat! Duck! Duck! Cat! Dog! Dog! Duck! Cat! Shhh! Duck! Dog! Duck! Shhh!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Top 4 cards show DOG, CAT, DOG, CAT. Glowing red border steps left to right on each beat while teacher joyfully mimes floppy dog ears and cat whiskers, chanting: Dog! Cat! Dog! Cat!"
+      },
+      {
+        "duration": "4s",
+        "description": "Top 4 cards flip to DUCK, DUCK, CAT, DOG. Red highlight steps cleanly left to right while teacher flaps bent arms like duck wings twice, then cat whiskers, then dog ears, chanting: Duck! Duck! Cat! Dog!"
+      },
+      {
+        "duration": "4s",
+        "description": "Top 4 cards flip to DOG, DUCK, CAT, CRESCENT MOON rest. Teacher chants Dog! Duck! Cat! then freezes instantly on the 4th moon card with one finger on her lips smiling playfully: Shhh!"
+      },
+      {
+        "duration": "3s",
+        "description": "Final bar cards show DUCK, DOG, DUCK, CRESCENT MOON rest. Red highlight steps left to right; teacher chants Duck! Dog! Duck! and holds the final Shhh! finger-to-lips pose with a playful wink."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] STYLE 4 STORY-STAGE SING-ALONG. Locked-off vertical 9:16 continuous single-take studio performance, bright sunny lighting, zero intro. A warm enthusiastic live-action young female English teacher wearing an olive-green jumpsuit, yellow neckerchief, and twin mini-buns stands waist-up in the lower-center foreground, composited seamlessly onto a vibrant 3D cartoon farm with blue sky, puffy clouds, red barn, and green hills. Single-word bold white rounded captions with thick black outlines pop cleanly above her head synced to her singing, turning bright yellow on key action words. Bright acoustic ukulele and guitar nursery-rhyme melody, cute duck quack, gentle playful baby dinosaur roar, warm clear singing voice, seamless upbeat ending. Negative prompt: jarring jump cuts on teacher, dark shadows, scary monster look, misspelled captions, watermark, outro.",
+    "duration": "15s",
+    "dialogue": "Old MacDonald had a farm, E-I-E-I-O! And on that farm he had a... DINOSAUR?! With a ROAR, ROAR here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Teacher smiles warmly clapping to the classic farm tune as a cute 3D yellow duck slides into the left background quacking happily; caption highlights FARM in bright yellow while she sings: Old MacDonald had a farm, E-I-E-I-O!"
+      },
+      {
+        "duration": "4s",
+        "description": "Teacher leans slightly forward with excited curiosity cupping a hand to her ear as playful footsteps shake the grass behind her; caption highlights HAD A in yellow while she sings: And on that farm he had a..."
+      },
+      {
+        "duration": "4s",
+        "description": "Comedic twist: a huge adorable bright-green 3D baby T-Rex dinosaur peeks out from behind the red barn on the left with a friendly roar; teacher gasps in funny exaggerated surprise with hands on cheeks singing: DINOSAUR?! Giant yellow text DINOSAUR?! pops above with sparkles."
+      },
+      {
+        "duration": "3s",
+        "description": "Teacher laughs warmly raising both hands like playful little dinosaur claws while singing happily: With a ROAR, ROAR here! as the cute 3D dinosaur bounces joyfully behind her."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "prompt": "[video] [9:16] [15s] [360p] [omni] STYLE 5 TWIN-CLONE SKIT. Locked-off vertical 9:16 static tripod camera, bright cozy pastel kitchen tabletop background, zero intro. The exact same cheerful young female actor is cleanly cloned side-by-side behind a wooden table holding a single delicious pink-frosted cupcake on a small plate right between them. Left clone wears pink overalls; right clone wears sky-blue overalls. Crisp white comic speech bubbles with thick colored outlines (pink border on left, blue border on right) pop directly above each speaker's head as they talk. Light playful pizzicato comedy music drops completely silent right at 11s before the deadpan punchline, crisp bubble-pop SFX on each speech bubble, clear Slow English A2 voices, clean loopable cut at 15s. Negative prompt: camera motion, mismatched faces between the two clones, extra people, garbled text inside bubbles, watermark, outro.",
+    "duration": "15s",
+    "dialogue": "Look! One cupcake left! Ooh, I love cupcakes! Can I have it, please? No!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Both clones look down excitedly at the single cupcake. Left clone in pink overalls points at the plate with wide eyes; pink speech bubble pops above her reading Look! One cupcake left! as she speaks clearly in slow friendly English."
+      },
+      {
+        "duration": "3s",
+        "description": "Right clone in blue overalls leans eagerly toward the plate with a big grin; blue speech bubble pops above her reading Ooh, I love cupcakes! as she speaks clearly."
+      },
+      {
+        "duration": "4s",
+        "description": "Left clone gently slides the plate slightly toward herself smiling sweetly; pink speech bubble pops above her reading Can I have it, please? as she asks politely."
+      },
+      {
+        "duration": "4s",
+        "description": "Comedic music drop to silence: right clone instantly slides the plate right back in front of herself, gives a deadpan cheeky smile straight to camera, and a bold blue speech bubble pops above her reading No! Both freeze for a funny beat as left clone drops her jaw in mock shock."
+      }
+    ]
+  }
+]

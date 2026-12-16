@@ -1,0 +1,58 @@
+[
+  {
+    "scene_id": "002",
+    "kb_trace": "KB re-read: kb_34.md lines 0017-0022 | kb location: env_06_family_garage cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_ben @char_fin @env_06_family_garage @props_ep34_grid; keep exact character faces, proportions, outfits, and garage geometry. STRICTLY ZERO lantern on the wooden workbench — the workbench is clean and empty; Fin does NOT pick up any lantern in this clip! Camera: Shot 1 (0-8s): TRUE 180-Degree Reciprocal Wide Shot looking out open garage door. Shot 1 (0s-8s): Wearing prop #2 (mint-green explorer backpack with yellow straps and yellow star patch), Fin raises his right hand to his curly golden forehead in an enthusiastic little scout salute as Ben waves back with a warm encouraging smile and walks steadily out onto the sunny brick-paver driveway carrying the folding camp chair; after Ben walks out, Fin lowers his salute with a proud determined grin and turns toward the pastel-blue metal shelf on the right wall (never picking up a lantern yet!). Lighting: crisp ~5500K neutral daylight indoors and outdoors, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.1s): \"Yes, Daddy. I will get the lantern right now.\" (Fin speaks clearly from t=0.4s to t=4.1s while Ben keeps lips naturally closed smiling warmly. Clean silent visual tail margin before clip end.) Audio & Voice: gentle sneaker footsteps on brick pavers, upbeat wooden marimba note. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with clear slow A1-A2 pacing. Strictly zero on-screen text, subtitles, captions, watermarks, or lantern on the workbench.",
+    "duration": "8s",
+    "dialogue": "Yes, Daddy. I will get the lantern right now.",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "TRUE 180-Degree Reciprocal Wide Shot looking out open garage door: Fin salutes cheerfully as Ben waves and walks out to the sunlit driveway with the folding chair, then Fin turns toward the pastel-blue shelf on the right wall (strictly zero lantern on the workbench)."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "kb_trace": "KB re-read: kb_34.md lines 0136-0141 | kb location: env_13_pine_forest_trail cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_fin @env_13_pine_forest_trail @props_ep34_grid; keep exact character face, proportions, outfit, and pine trail geometry. STRICTLY stay on the DRY sandy-tan dirt pine footpath — Fin NEVER steps onto any stepping stones or into any creek water in this clip! Camera: Shot 1 (0-8s): Medium Tracking Shot pulling gently backward along the dry sunny pine trail. Shot 1 (0s-8s): Wearing prop #2 (mint-green explorer backpack with yellow star patch) on his back and the wooden whistle of prop #4 on its sky-blue lanyard, Fin holds the round sky-blue toy compass of prop #4 level in both small hands, watching the chunky red pointer needle jiggle as he marches happily forward along the dry sunlit sandy-tan footpath lined with green ferns and yellow wildflowers. Lighting: crisp ~5500K bright pine-park daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"North... north. Follow the sunny pine trail.\" (Fin speaks clearly from t=0.4s to t=3.8s then closes lips in a happy explorer grin while continuing to march along the dry dirt trail.) Audio & Voice: bouncy explorer marching rhythm on woodwinds, soft dry dirt footsteps, happy birdsong. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with clear slow A1-A2 pacing. Strictly zero creek crossing, zero stepping stones under feet, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "North... north. Follow the sunny pine trail.",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Tracking Shot along dry sunlit sandy-tan pine trail: Fin marches happily holding his sky-blue red-arrow compass in both hands, staying strictly on the dry dirt path (never stepping into creek or onto river stepping stones)."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "kb_trace": "KB re-read: kb_34.md lines 0143-0148 | kb location: env_13_pine_forest_trail cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_fin @env_13_pine_forest_trail @props_ep34_grid; keep exact character face, proportions, outfit, and creekside geometry. STRICTLY ONLY ONE toddler boy (Fin) in frame at all times — NEVER duplicate, clone, or show two boys! Camera: Shot 1 (0-8s): 45-Degree Creekside Medium-Wide Shot, steady calm framing. Shot 1 (0s-8s): Standing alone on the near-bank flat gray slab stone wearing prop #2 and holding the sky-blue toy compass of prop #4 in his left hand, the SINGLE Fin leans slightly forward peering down at the colorful smooth river pebbles shimmering beneath ten centimeters of crystal-clear flowing water — ninety centimeters across from gray slab to gray slab, wider than his entire 85 cm height! Fin lifts his right hand to his rosy cheek in wide-eyed toddler surprise, then lowers his hand and looks across the empty opposite gray stone thinking carefully. Lighting: crisp ~5500K midday sunlight sparkling across crystal-clear 10 cm shallow pebble water, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.2s): \"Uh-oh... the creek is too wide to cross.\" (Fin speaks clearly from t=0.4s to t=4.2s then closes lips looking thoughtfully across the creek. Opposite bank stays completely empty.) Audio & Voice: gentle sparkling brook babble, comical surprised xylophone drop, clear slow A1-A2 delivery. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with clear slow A1-A2 pacing. Strictly zero duplicate characters, zero second boy, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Uh-oh... the creek is too wide to cross.",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "45-Degree Creekside Medium-Wide Shot: Strictly ONLY ONE Fin stands alone on the near-bank flat gray stone peering across the 90 cm pebble creek in wide-eyed surprise while the opposite stone stays completely empty."
+      }
+    ]
+  },
+  {
+    "scene_id": "030-031",
+    "kb_trace": "KB re-read: kb_34.md lines 0217-0229 | kb location: env_13_pine_forest_trail cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @031 @char_fin @creature_ranger_dog @env_13_pine_forest_trail @props_ep34_grid; keep exact character faces, proportions, outfits, and room geometry. STRICTLY ONLY ONE Golden Retriever Ranger Dog in frame at all times — NEVER duplicate or clone the dog, NEVER show two dogs! Camera: Shot 1 (0-4s): Reciprocal Medium Two-Shot looking back over creek. | Shot 2 (4-8s): Wide Approaching Y-Fork Shot. Straight hard cut only. Shot 1 (0s-4s) (matching @030): With the grooved cedar bridge neat across the sparkling creek behind them and prop #2 secure on Fin's back, Fin wraps both small arms gently around the single Ranger Dog's fluffy honey-golden neck above the sky-blue pine bandana while Ranger Dog nuzzles Fin's rosy cheek warmly. Shot 2 (4s-8s) (matching @031): Wearing prop #2 and holding the round sky-blue toy compass of prop #4, Fin waves goodbye to the SINGLE Ranger Dog as the one dog stays on all four paws and trots cheerfully away down the side patrol trail to the right, while Fin walks forward toward the sunny Y-fork ahead (strictly only ONE dog, natural 4-paw trot, never waving paw like a human). Lighting: crisp ~5500K midday neutral daylight across env_13_pine_forest_trail, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.2s): \"Good job, Ranger Dog. Thank you for the bridge.\" | Fin (4.3s–7.2s): \"Bye-bye, Ranger Dog. Onward to the tent.\" (Fin speaks clearly while Ranger Dog keeps muzzle naturally closed listening warmly. Clean silent tail margin before clip end.) Audio & Voice: Shot 1: affectionate soft doggy pant, warm heartfelt string chord. Shot 2: cheerful friendly farewell *woof!*, light marching footsteps on sandy path. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with clear slow A1-A2 pacing. Strictly zero on-screen text, subtitles, captions, or watermarks, zero duplicate dogs.",
+    "duration": "8s",
+    "dialogue": "Good job, Ranger Dog. Thank you for the bridge. Bye-bye, Ranger Dog. Onward to the tent.",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Reciprocal Medium Two-Shot looking back over creek: Fin hugs the single Ranger Dog's neck warmly with the cedar bridge behind them."
+      },
+      {
+        "duration": "4s",
+        "description": "Wide Approaching Y-Fork Shot: Fin holds the sky-blue compass and waves goodbye as the single Ranger Dog trots away naturally on all four paws down the right side path while Fin walks forward."
+      }
+    ]
+  }
+]

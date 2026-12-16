@@ -1,0 +1,704 @@
+[
+  {
+    "scene_id": "001",
+    "kb_trace": "KB re-read: kb_35.md lines 0006-0010 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 001: Dramatic Low-Angle Floor-Level Diagonal Shot (20 cm height, 24mm wide-angle lens) along the center floor tape, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 001. Shot 1 (0s-6s): Shot 1 (001): Dramatic Low-Angle Floor-Level Diagonal Shot (20 cm height, 24mm wide-angle lens) along the center floor tape, full 16:9 cinema frame.: [REAL] Dramatic low-angle floor-level diagonal shot (20 cm height) looking right along the crisp 150 cm pastel-blue fabric center tape line! Fin (85 cm, golden curls, frog romper, small unshod feet without shoes) balances playfully on one foot in the left pastel-green square while Mom Emma (167 cm, lavender top, cream cardigan, floral skirt, sneakers) mirrors him on the right pastel-pink square lifting her opposite foot with a big joyful smile! Lighting: bright ~5500K neutral indoor daylight from left window, crisp floor contact shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"We match!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 001: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 001 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "We match!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (001): Dramatic Low-Angle Floor-Level Diagonal Shot (20 cm height, 24mm wide-angle lens) along the center floor tape, full 16:9 cinema frame.: [REAL] Dramatic low-angle floor-level diagonal shot (20 cm height) looking right along the crisp 150 cm pastel-blue fabric center tape line! Fin (85 cm, golden curls, frog romper, small unshod feet without shoes) balances playfully on one foot in the left pastel-green square while Mom Emma (167 cm, lavender top, cream cardigan, floral skirt, sneakers) mirrors him on the right pastel-pink square lifting her opposite foot with a big joyful smile!"
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "kb_trace": "KB re-read: kb_35.md lines 0012-0016 | kb location: env_12_floor_line_play_zone cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 002: Dynamic High-Angle 45-Degree Action Shot (35mm lens) highlighting the mismatched foot directions, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 002. Shot 1 (0s-6s): Shot 1 (002): Dynamic High-Angle 45-Degree Action Shot (35mm lens) highlighting the mismatched foot directions, full 16:9 cinema frame.: [REAL] Dynamic 45-degree high-angle action shot looking down as Fin (85 cm, golden curls, frog romper, small unshod feet without shoes) hops diagonally in his left green square so both toes point the exact same room side as Mom Emma (167 cm, cream cardigan, floral skirt, sneakers) on her right pink square, looking down at his feet in comical surprised realization! Lighting: bright ~5500K neutral indoor daylight, crisp shadows showing foot direction clearly, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Oh, this side!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 002: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 002 settles cleanly inside env_12_floor_line_play_zone cell 7. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Oh, this side!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (002): Dynamic High-Angle 45-Degree Action Shot (35mm lens) highlighting the mismatched foot directions, full 16:9 cinema frame.: [REAL] Dynamic 45-degree high-angle action shot looking down as Fin (85 cm, golden curls, frog romper, small unshod feet without shoes) hops diagonally in his left green square so both toes point the exact same room side as Mom Emma (167 cm, cream cardigan, floral skirt, sneakers) on her right pink square, looking down at his feet in comical surprised realization!"
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "kb_trace": "KB re-read: kb_35.md lines 0018-0022 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 003: Crisp 90-Degree Overhead Top-Down Plan View (28mm lens) showing geometric floor symmetry, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 003. Shot 1 (0s-6s): Shot 1 (003): Crisp 90-Degree Overhead Top-Down Plan View (28mm lens) showing geometric floor symmetry, full 16:9 cinema frame.: [REAL] Crisp 90-degree overhead top-down plan view showcasing the geometric pastel-green and pastel-pink floor squares divided by the 150 cm pastel-blue center strip! Fin (85 cm, golden curls, frog romper) freezes mid-step on the left green square while Mom Emma (167 cm, cream cardigan, floral skirt) freezes opposite him on the right pink square with an amused smile! Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Freeze here.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 003: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 003 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Freeze here.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (003): Crisp 90-Degree Overhead Top-Down Plan View (28mm lens) showing geometric floor symmetry, full 16:9 cinema frame.: [REAL] Crisp 90-degree overhead top-down plan view showcasing the geometric pastel-green and pastel-pink floor squares divided by the 150 cm pastel-blue center strip! Fin (85 cm, golden curls, frog romper) freezes mid-step on the left green square while Mom Emma (167 cm, cream cardigan, floral skirt) freezes opposite him on the right pink square with an amused smile!"
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_35.md lines 0024-0028 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 004: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 004. Shot 1 (0s-6s): Shot 1 (004): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) leans slightly on the right pink square extending her hand to point straight at the flat 150 cm pastel-blue fabric strip between them, while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) looks down from the left green square attentively. Lighting: even ~5500K overhead daylight across matte floor, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Here is our line.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 004: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 004 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Here is our line.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (004): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) leans slightly on the right pink square extending her hand to point straight at the flat 150 cm pastel-blue fabric strip between them, while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) looks down from the left green square attentively."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "kb_trace": "KB re-read: kb_35.md lines 0030-0034 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 005: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 005. Shot 1 (0s-6s): Shot 1 (005): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) crouches gently inside his left pastel-green square placing two separate 18 cm soft lavender-purple felt footprint pads flat on the wood floor, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) watches warmly from her empty right pink square. Lighting: even ~5500K overhead daylight across matte floor, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"My space.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 005: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 005 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "My space.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (005): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) crouches gently inside his left pastel-green square placing two separate 18 cm soft lavender-purple felt footprint pads flat on the wood floor, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) watches warmly from her empty right pink square."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "kb_trace": "KB re-read: kb_35.md lines 0036-0040 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 006: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 006. Shot 1 (0s-6s): Shot 1 (006): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) stands squarely on his two 18 cm lavender-purple felt footprint pads on the left green square, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) steps onto her newly placed mirrored pair of two 18 cm yellow felt footprint pads on the right pink square facing him. Lighting: even ~5500K overhead daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"And my space.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 006: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 006 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "And my space.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (006): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) stands squarely on his two 18 cm lavender-purple felt footprint pads on the left green square, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) steps onto her newly placed mirrored pair of two 18 cm yellow felt footprint pads on the right pink square facing him."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "kb_trace": "KB re-read: kb_35.md lines 0042-0046 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 007: Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 007. Shot 1 (0s-6s): Shot 1 (007): Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Standing on his two lavender footprint pads on Screen-Left, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) raises his door-side right hand cheerfully toward the white door, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) stands attentively on her yellow footprint pads on Screen-Right. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"The door hand.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 007: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 007 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "The door hand.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (007): Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Standing on his two lavender footprint pads on Screen-Left, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) raises his door-side right hand cheerfully toward the white door, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) stands attentively on her yellow footprint pads on Screen-Right."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "kb_trace": "KB re-read: kb_35.md lines 0048-0052 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 008: Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 008. Shot 1 (0s-6s): Shot 1 (008): Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Keeping his door-side right hand raised on Screen-Left, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) smiles brightly as Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right raises her door-side left hand toward the same door end with a playful questioning tilt of her head. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"This hand?\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 008: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 008 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "This hand?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (008): Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Keeping his door-side right hand raised on Screen-Left, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) smiles brightly as Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right raises her door-side left hand toward the same door end with a playful questioning tilt of her head."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "kb_trace": "KB re-read: kb_35.md lines 0054-0058 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 009: Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 009. Shot 1 (0s-6s): Shot 1 (009): Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right both turn their raised door-side palms inward to face each other directly across the blue center strip with happy matching grins. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"They meet here.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 009: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 009 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "They meet here.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (009): Low Floor-Level Straight-On Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right both turn their raised door-side palms inward to face each other directly across the blue center strip with happy matching grins."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "kb_trace": "KB re-read: kb_35.md lines 0060-0064 | kb location: env_12_floor_line_play_zone cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 010: Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 010. Shot 1 (0s-6s): Shot 1 (010): Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.: [REAL] Seen from behind Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers)'s right shoulder on Screen-Right, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square points one small finger directly toward the fixed green felt leaf at the door end of the blue strip. Lighting: crisp ~5500K neutral daylight from left window, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"The leaf end.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 010: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 010 settles cleanly inside env_12_floor_line_play_zone cell 5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "The leaf end.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (010): Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.: [REAL] Seen from behind Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers)'s right shoulder on Screen-Right, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square points one small finger directly toward the fixed green felt leaf at the door end of the blue strip."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "kb_trace": "KB re-read: kb_35.md lines 0066-0070 | kb location: env_12_floor_line_play_zone cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 011: Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 011. Shot 1 (0s-6s): Shot 1 (011): Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.: [REAL] From her right pink square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) extends her fingertips cleanly toward the fixed 20 cm green felt leaf at the door end while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) across the blue strip follows her pointing hand closely. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Point to the leaf.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 011: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 011 settles cleanly inside env_12_floor_line_play_zone cell 5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Point to the leaf.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (011): Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.: [REAL] From her right pink square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) extends her fingertips cleanly toward the fixed 20 cm green felt leaf at the door end while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) across the blue strip follows her pointing hand closely."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "kb_trace": "KB re-read: kb_35.md lines 0072-0076 | kb location: env_12_floor_line_play_zone cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 012: Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 012. Shot 1 (0s-6s): Shot 1 (012): Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square lowers both arms calmly back to a relaxed neutral center posture on his lavender footprint pads while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) watches warmly from the right pink square. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Back to the middle.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 012: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 012 settles cleanly inside env_12_floor_line_play_zone cell 5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Back to the middle.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (012): Over-Emma's-Shoulder Diagonal Medium-Wide Shot from right zone, 35mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square lowers both arms calmly back to a relaxed neutral center posture on his lavender footprint pads while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) watches warmly from the right pink square."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "kb_trace": "KB re-read: kb_35.md lines 0078-0082 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 013: Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 013. Shot 1 (0s-6s): Shot 1 (013): Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square leans his shoulders and reaches both small hands cheerfully toward the door-end green leaf, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square stands upright watching him prepare. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Lean this way.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 013: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 013 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Lean this way.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (013): Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square leans his shoulders and reaches both small hands cheerfully toward the door-end green leaf, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square stands upright watching him prepare."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "kb_trace": "KB re-read: kb_35.md lines 0084-0088 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 014: Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 014. Shot 1 (0s-6s): Shot 1 (014): Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] While Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left leans his shoulders toward the door-end green leaf, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right mistakenly leans her shoulders toward the opposite foreground end away from the leaf with a comical oops expression. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Oops, wrong end.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 014: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 014 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Oops, wrong end.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (014): Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] While Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left leans his shoulders toward the door-end green leaf, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right mistakenly leans her shoulders toward the opposite foreground end away from the leaf with a comical oops expression."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "kb_trace": "KB re-read: kb_35.md lines 0090-0094 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 015: Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 015. Shot 1 (0s-6s): Shot 1 (015): Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Holding the mismatched lean on the exact same full-body master, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left reaches toward the door-end green leaf while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right leans toward the opposite end, creating a wide unmistakable empty gap between their hands. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Too far apart.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 015: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 015 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Too far apart.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (015): Locked Horizontal Full-Body Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Holding the mismatched lean on the exact same full-body master, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left reaches toward the door-end green leaf while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right leans toward the opposite end, creating a wide unmistakable empty gap between their hands."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "kb_trace": "KB re-read: kb_35.md lines 0096-0100 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 016: Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 016. Shot 1 (0s-6s): Shot 1 (016): Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right points once toward the 20 cm dark-green felt leaf at the door end then neatly folds her hand back, while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left watches closely across the blue center strip. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Find the leaf.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 016: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 016 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Find the leaf.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (016): Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right points once toward the 20 cm dark-green felt leaf at the door end then neatly folds her hand back, while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left watches closely across the blue center strip."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "kb_trace": "KB re-read: kb_35.md lines 0102-0106 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 017: Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 017. Shot 1 (0s-6s): Shot 1 (017): Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left slowly repeats his shoulder lean and gentle hand reach toward the fixed 20 cm green leaf at the door end with earnest focus, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right observes patiently. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Slowly now.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 017: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 017 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Slowly now.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (017): Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left slowly repeats his shoulder lean and gentle hand reach toward the fixed 20 cm green leaf at the door end with earnest focus, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right observes patiently."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "kb_trace": "KB re-read: kb_35.md lines 0108-0112 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 018: Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 018. Shot 1 (0s-6s): Shot 1 (018): Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right smoothly leans her shoulders toward the same 20 cm green leaf at the door end, matching Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes)'s exact angle and arm height on Screen-Left with a warm proud smile. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"There we are.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 018: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 018 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "There we are.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (018): Low Floor-Level Medium Shot emphasizing hands and door leaf, 50mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right smoothly leans her shoulders toward the same 20 cm green leaf at the door end, matching Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes)'s exact angle and arm height on Screen-Left with a warm proud smile."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "kb_trace": "KB re-read: kb_35.md lines 0114-0118 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 019: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 019. Shot 1 (0s-6s): Shot 1 (019): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] On the left green square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) carefully lifts his door-side unshod foot slightly up above its lavender footprint pad, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square watches from both yellow footprint pads. Lighting: even ~5500K overhead daylight across matte floor, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Lift one foot.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 019: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 019 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Lift one foot.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (019): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] On the left green square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) carefully lifts his door-side unshod foot slightly up above its lavender footprint pad, while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square watches from both yellow footprint pads."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "kb_trace": "KB re-read: kb_35.md lines 0120-0124 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 020: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 020. Shot 1 (0s-6s): Shot 1 (020): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] While Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) balances with his door-side foot raised on the left square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square lifts her matching door-side white sneaker cleanly above her yellow footprint pad. Lighting: even ~5500K overhead daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Lift mine too.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 020: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 020 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Lift mine too.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (020): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] While Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) balances with his door-side foot raised on the left square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square lifts her matching door-side white sneaker cleanly above her yellow footprint pad."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "kb_trace": "KB re-read: kb_35.md lines 0126-0130 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 021: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 021. Shot 1 (0s-6s): Shot 1 (021): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] In synced rhythm, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square lower their raised feet cleanly back onto their exact matching 18 cm footprint pads together. Lighting: even ~5500K overhead daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Down together.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 021: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 021 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Down together.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (021): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] In synced rhythm, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square lower their raised feet cleanly back onto their exact matching 18 cm footprint pads together."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "kb_trace": "KB re-read: kb_35.md lines 0132-0136 | kb location: env_12_floor_line_play_zone cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 022: Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 022. Shot 1 (0s-6s): Shot 1 (022): Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.: [REAL] Standing on his left lavender footprint pads, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) spreads both small arms wide open horizontally like opening double doors, grinning joyfully toward Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Open wide.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 022: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 022 settles cleanly inside env_12_floor_line_play_zone cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Open wide.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (022): Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.: [REAL] Standing on his left lavender footprint pads, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) spreads both small arms wide open horizontally like opening double doors, grinning joyfully toward Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "kb_trace": "KB re-read: kb_35.md lines 0138-0142 | kb location: env_12_floor_line_play_zone cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 023: Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 023. Shot 1 (0s-6s): Shot 1 (023): Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.: [REAL] While Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left still keeps both arms stretched wide open, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right accidentally folds both arms inward too early with a playful sheepish smile. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Too soon.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 023: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 023 settles cleanly inside env_12_floor_line_play_zone cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Too soon.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (023): Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.: [REAL] While Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left still keeps both arms stretched wide open, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right accidentally folds both arms inward too early with a playful sheepish smile."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "kb_trace": "KB re-read: kb_35.md lines 0144-0148 | kb location: env_12_floor_line_play_zone cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 024: Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 024. Shot 1 (0s-6s): Shot 1 (024): Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) patiently holds his wide open-arm stance on his left lavender footprint pads with a kind, encouraging smile while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) opens her arms smoothly outward to catch up with him. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I can wait.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 024: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 024 settles cleanly inside env_12_floor_line_play_zone cell 8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I can wait.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (024): Medium Two-Shot, Eye Level, 35mm cinema lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) patiently holds his wide open-arm stance on his left lavender footprint pads with a kind, encouraging smile while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) opens her arms smoothly outward to catch up with him."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "kb_trace": "KB re-read: kb_35.md lines 0150-0154 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 025: Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 025. Shot 1 (0s-6s): Shot 1 (025): Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square raises one palm gently signaling a leader-swap turn toward herself while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) stands attentively on his left green square across the blue strip. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Follow me.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 025: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 025 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Follow me.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (025): Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square raises one palm gently signaling a leader-swap turn toward herself while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) stands attentively on his left green square across the blue strip."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_35.md lines 0156-0160 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 026: Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 026. Shot 1 (0s-6s): Shot 1 (026): Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square gives an earnest nod and tucks both small hands resting calmly in front of his tummy, watching Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"You lead.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 026: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 026 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "You lead.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (026): Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square gives an earnest nod and tucks both small hands resting calmly in front of his tummy, watching Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "kb_trace": "KB re-read: kb_35.md lines 0162-0166 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 027: Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 027. Shot 1 (0s-6s): Shot 1 (027): Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) stays completely still on her right pink square smiling playfully as eager Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) accidentally starts tilting forward a beat too soon on his left green square. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"You did not move!\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 027: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 027 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "You did not move!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (027): Wide Master Shot along center boundary, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) stays completely still on her right pink square smiling playfully as eager Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) accidentally starts tilting forward a beat too soon on his left green square."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "kb_trace": "KB re-read: kb_35.md lines 0168-0172 | kb location: env_12_floor_line_play_zone cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 028: Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 028. Shot 1 (0s-6s): Shot 1 (028): Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.: [REAL] Seen over Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes)'s left shoulder on Screen-Left, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square reaches down calmly and sets the small 12 cm light-green cardstock leaf turn-token flat near the center fabric strip. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Watch my shoulders.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 028: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 028 settles cleanly inside env_12_floor_line_play_zone cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Watch my shoulders.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (028): Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.: [REAL] Seen over Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes)'s left shoulder on Screen-Left, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square reaches down calmly and sets the small 12 cm light-green cardstock leaf turn-token flat near the center fabric strip."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "kb_trace": "KB re-read: kb_35.md lines 0174-0178 | kb location: env_12_floor_line_play_zone cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 029: Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 029. Shot 1 (0s-6s): Shot 1 (029): Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.: [REAL] From the left green square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) relaxes both shoulders and lets his arms hang loosely at his sides looking calmly at Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) across the blue strip where the small 12 cm leaf token sits. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I am ready.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 029: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 029 settles cleanly inside env_12_floor_line_play_zone cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I am ready.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (029): Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.: [REAL] From the left green square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) relaxes both shoulders and lets his arms hang loosely at his sides looking calmly at Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) across the blue strip where the small 12 cm leaf token sits."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "kb_trace": "KB re-read: kb_35.md lines 0180-0184 | kb location: env_12_floor_line_play_zone cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 030: Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 030. Shot 1 (0s-6s): Shot 1 (030): Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.: [REAL] Standing calmly on their matching footprint pads across the blue center strip, both Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right gently close both eyes together with peaceful smiles to picture a dance. Lighting: crisp ~5500K neutral daylight with subtle warm calm mood, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Imagine a dance.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 030: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 030 settles cleanly inside env_12_floor_line_play_zone cell 4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Imagine a dance.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (030): Over-Fin's-Shoulder Diagonal Medium-Wide Shot from left zone, 35mm lens, full 16:9 cinema frame.: [REAL] Standing calmly on their matching footprint pads across the blue center strip, both Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right gently close both eyes together with peaceful smiles to picture a dance."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "kb_trace": "KB re-read: kb_35.md lines 0186-0190 | kb location: env_12_floor_line_play_zone cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @031:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 031: Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 031. Shot 1 (0s-6s): Shot 1 (031): Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.: [SCEN_A] Pure handmade paper-and-felt daydream insert with zero human characters: two folded paper coats (left warm yellow coat with orange buttons, right sky-blue coat with blue buttons) bow gently forward side by side atop a wavy lavender-purple felt collage backdrop with cream felt clouds and purple felt grass. Lighting: soft ~5500K studio craft lighting with gentle pastel daydream vignette glow, zero yellow cast. Dialogue & Lip-Sync: No spoken dialogue; expressive animated reaction only. (All characters keep lips closed in natural expressive smiles.) Audio & Voice: Clean diegetic room acoustics for 031: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 031 settles cleanly inside env_12_floor_line_play_zone cell 9. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No spoken dialogue; expressive animated reaction only.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (031): Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.: [SCEN_A] Pure handmade paper-and-felt daydream insert with zero human characters: two folded paper coats (left warm yellow coat with orange buttons, right sky-blue coat with blue buttons) bow gently forward side by side atop a wavy lavender-purple felt collage backdrop with cream felt clouds and purple felt grass."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "kb_trace": "KB re-read: kb_35.md lines 0192-0196 | kb location: env_12_floor_line_play_zone cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @032:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 032: Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 032. Shot 1 (0s-6s): Shot 1 (032): Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.: [SCEN_A] Pure handmade paper-and-felt daydream insert with zero human characters: the folded yellow paper coat on the left and sky-blue paper coat on the right lift and spread their crisp folded paper sleeves symmetrically outward like little wings on the wavy purple felt collage backdrop. Lighting: soft ~5500K studio craft lighting with gentle pastel daydream vignette glow, zero yellow cast. Dialogue & Lip-Sync: No spoken dialogue; expressive animated reaction only. (All characters keep lips closed in natural expressive smiles.) Audio & Voice: Clean diegetic room acoustics for 032: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 032 settles cleanly inside env_12_floor_line_play_zone cell 9. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No spoken dialogue; expressive animated reaction only.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (032): Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.: [SCEN_A] Pure handmade paper-and-felt daydream insert with zero human characters: the folded yellow paper coat on the left and sky-blue paper coat on the right lift and spread their crisp folded paper sleeves symmetrically outward like little wings on the wavy purple felt collage backdrop."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "kb_trace": "KB re-read: kb_35.md lines 0198-0202 | kb location: env_12_floor_line_play_zone cell 9",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @033:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 033: Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 033. Shot 1 (0s-6s): Shot 1 (033): Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.: [SCEN_A] Pure handmade paper-and-felt daydream insert with zero human characters: both folded yellow and sky-blue paper coats fold their sleeve-wings downward together in a synchronized polite bow across the wavy purple felt collage backdrop. Lighting: soft ~5500K studio craft lighting with gentle pastel daydream vignette glow, zero yellow cast. Dialogue & Lip-Sync: No spoken dialogue; expressive animated reaction only. (All characters keep lips closed in natural expressive smiles.) Audio & Voice: Clean diegetic room acoustics for 033: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 033 settles cleanly inside env_12_floor_line_play_zone cell 9. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No spoken dialogue; expressive animated reaction only.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (033): Full-Frame Flat Overhead Craft Collage Shot, 50mm lens, full 16:9 cinema frame.: [SCEN_A] Pure handmade paper-and-felt daydream insert with zero human characters: both folded yellow and sky-blue paper coats fold their sleeve-wings downward together in a synchronized polite bow across the wavy purple felt collage backdrop."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "kb_trace": "KB re-read: kb_35.md lines 0204-0208 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 034: Wide Master Shot matching pre-daydream floor layout, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 034. Shot 1 (0s-6s): Shot 1 (034): Wide Master Shot matching pre-daydream floor layout, 28mm lens, full 16:9 cinema frame.: [REAL] Returning cleanly from daydream to the real playroom floor with zero paper-collage elements: both Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square open their eyes brightly, standing on the exact same spots with relaxed arms. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Back on our spots.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 034: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 034 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Back on our spots.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (034): Wide Master Shot matching pre-daydream floor layout, 28mm lens, full 16:9 cinema frame.: [REAL] Returning cleanly from daydream to the real playroom floor with zero paper-collage elements: both Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square open their eyes brightly, standing on the exact same spots with relaxed arms."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "kb_trace": "KB re-read: kb_35.md lines 0210-0214 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 035: Wide Master Shot, Eye Level, 28mm cinema lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 035. Shot 1 (0s-6s): Shot 1 (035): Wide Master Shot, Eye Level, 28mm cinema lens, full 16:9 cinema frame.: [REAL] Standing on her right yellow footprint pads, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) smoothly shrugs both shoulders upward in a clear visual cue while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square watches her shoulders closely. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Up we go.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 035: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 035 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Up we go.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (035): Wide Master Shot, Eye Level, 28mm cinema lens, full 16:9 cinema frame.: [REAL] Standing on her right yellow footprint pads, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) smoothly shrugs both shoulders upward in a clear visual cue while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square watches her shoulders closely."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "kb_trace": "KB re-read: kb_35.md lines 0216-0220 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 036: Wide Master Shot, Eye Level, 28mm cinema lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 036. Shot 1 (0s-6s): Shot 1 (036): Wide Master Shot, Eye Level, 28mm cinema lens, full 16:9 cinema frame.: [REAL] Mirroring Emma's shoulder cue in rhythm, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on his left lavender footprint pads lifts both little shoulders upward cheerfully to match Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Now I see.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 036: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 036 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Now I see.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (036): Wide Master Shot, Eye Level, 28mm cinema lens, full 16:9 cinema frame.: [REAL] Mirroring Emma's shoulder cue in rhythm, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on his left lavender footprint pads lifts both little shoulders upward cheerfully to match Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "kb_trace": "KB re-read: kb_35.md lines 0222-0226 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 037: Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 037. Shot 1 (0s-6s): Shot 1 (037): Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right lowers her shoulders cleanly while keeping both bent elbows raised outward at shoulder height, while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left watches closely to copy her arm height. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Keep them up.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 037: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 037 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Keep them up.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (037): Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right lowers her shoulders cleanly while keeping both bent elbows raised outward at shoulder height, while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left watches closely to copy her arm height."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "kb_trace": "KB re-read: kb_35.md lines 0228-0232 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 038: Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 038. Shot 1 (0s-6s): Shot 1 (038): Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] While Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right holds both elbows cleanly high, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left accidentally drops both arms straight down, looking down at his hands in cute comical surprise. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"My arms!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 038: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 038 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "My arms!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (038): Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] While Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right holds both elbows cleanly high, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left accidentally drops both arms straight down, looking down at his hands in cute comical surprise."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "kb_trace": "KB re-read: kb_35.md lines 0234-0238 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 039: Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 039. Shot 1 (0s-6s): Shot 1 (039): Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left lifts both elbows up neatly to match Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers)'s exact raised elbow level on Screen-Right, beaming proudly across the pastel-blue center strip. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Like yours.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 039: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 039 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Like yours.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (039): Low Floor-Level Medium Shot along center strip, 35mm lens, full 16:9 cinema frame.: [REAL] Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left lifts both elbows up neatly to match Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers)'s exact raised elbow level on Screen-Right, beaming proudly across the pastel-blue center strip."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "kb_trace": "KB re-read: kb_35.md lines 0240-0244 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 040: Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 040. Shot 1 (0s-6s): Shot 1 (040): Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square performs a very gentle slight knee bend with relaxed balance while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square watches closely from upright stance. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Bend a little.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 040: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 040 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Bend a little.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (040): Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square performs a very gentle slight knee bend with relaxed balance while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square watches closely from upright stance."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "kb_trace": "KB re-read: kb_35.md lines 0246-0250 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 041: Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 041. Shot 1 (0s-6s): Shot 1 (041): Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.: [REAL] As Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) holds her gentle knee bend steadily on the right pink square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square begins bending his knees half a beat late with a cute focused grin. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"I am late.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 041: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 041 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I am late.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (041): Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.: [REAL] As Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) holds her gentle knee bend steadily on the right pink square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square begins bending his knees half a beat late with a cute focused grin."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "kb_trace": "KB re-read: kb_35.md lines 0252-0256 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 042: Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 042. Shot 1 (0s-6s): Shot 1 (042): Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) patiently holds her soft knee bend on the right pink square until Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square settles neatly to the exact same gentle bend rhythm across from her. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Take your time.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 042: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 042 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Take your time.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (042): Wide Master Shot showing full bodies and floor marks, 28mm lens, full 16:9 cinema frame.: [REAL] Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) patiently holds her soft knee bend on the right pink square until Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square settles neatly to the exact same gentle bend rhythm across from her."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "kb_trace": "KB re-read: kb_35.md lines 0258-0262 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 043: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 043. Shot 1 (0s-6s): Shot 1 (043): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Leaning slightly from his left lavender footprint pads, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) places the small 12 cm light-green cardstock leaf turn-token squarely flat right on the middle of the 150 cm pastel-blue center strip while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) smiles approvingly from her right yellow pads. Lighting: even ~5500K overhead daylight across matte floor, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"No leader now?\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 043: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 043 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "No leader now?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (043): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Leaning slightly from his left lavender footprint pads, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) places the small 12 cm light-green cardstock leaf turn-token squarely flat right on the middle of the 150 cm pastel-blue center strip while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) smiles approvingly from her right yellow pads."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "kb_trace": "KB re-read: kb_35.md lines 0264-0268 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 044: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 044. Shot 1 (0s-6s): Shot 1 (044): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] With both pairs of feet squarely on their four footprint pads and the 12 cm leaf token resting on the center strip between them, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right raises one finger softly to count the shared beat while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) watches ready. Lighting: even ~5500K overhead daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"One, two.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 044: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 044 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "One, two.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (044): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] With both pairs of feet squarely on their four footprint pads and the 12 cm leaf token resting on the center strip between them, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right raises one finger softly to count the shared beat while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) watches ready."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "kb_trace": "KB re-read: kb_35.md lines 0270-0274 | kb location: env_12_floor_line_play_zone cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 045: 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 045. Shot 1 (0s-6s): Shot 1 (045): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Starting on the exact same beat with neither pointing orders, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square begin bending gently downward in unison across the center strip. Lighting: even ~5500K overhead daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Down together.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 045: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 045 settles cleanly inside env_12_floor_line_play_zone cell 3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Down together.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (045): 90-Degree Overhead Top-Down Plan View, 28mm lens, full 16:9 cinema frame.: [REAL] Starting on the exact same beat with neither pointing orders, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on the left green square and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square begin bending gently downward in unison across the center strip."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "kb_trace": "KB re-read: kb_35.md lines 0276-0280 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 046: Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 046. Shot 1 (0s-6s): Shot 1 (046): Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Rising smoothly in one shared breath rhythm, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right straighten upward simultaneously from their footprint pads with bright synchronized smiles. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"And up.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 046: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 046 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "And up.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (046): Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Rising smoothly in one shared breath rhythm, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right straighten upward simultaneously from their footprint pads with bright synchronized smiles."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "kb_trace": "KB re-read: kb_35.md lines 0282-0286 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 047: Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 047. Shot 1 (0s-6s): Shot 1 (047): Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Keeping both feet firmly on his lavender footprint pads on Screen-Left, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) extends one open arm gracefully toward the 20 cm green leaf at the door end while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right opens her matching arm in sync. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"To the leaf.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 047: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 047 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "To the leaf.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (047): Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Keeping both feet firmly on his lavender footprint pads on Screen-Left, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) extends one open arm gracefully toward the 20 cm green leaf at the door end while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right opens her matching arm in sync."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "kb_trace": "KB re-read: kb_35.md lines 0288-0292 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 048: Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 048. Shot 1 (0s-6s): Shot 1 (048): Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Holding matching open-arm celebration poses angled together toward the 20 cm door-end green leaf, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right beam proudly with both pairs of feet planted squarely on their separate footprint pads. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"We did it!\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 048: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 048 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "We did it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (048): Low Floor-Level Full-Body Horizontal Master Shot, 28mm lens, full 16:9 cinema frame.: [REAL] Holding matching open-arm celebration poses angled together toward the 20 cm door-end green leaf, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right beam proudly with both pairs of feet planted squarely on their separate footprint pads."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "kb_trace": "KB re-read: kb_35.md lines 0294-0298 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 049: Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 049. Shot 1 (0s-6s): Shot 1 (049): Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.: [REAL] Still holding the matching open-arm pose on his left green square and her right pink square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) keeps a playful grin and winks one eye steadily at Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes), who stares intently to see the new move. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"One more move.\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 049: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 049 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "One more move.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (049): Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.: [REAL] Still holding the matching open-arm pose on his left green square and her right pink square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) keeps a playful grin and winks one eye steadily at Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes), who stares intently to see the new move."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "kb_trace": "KB re-read: kb_35.md lines 0300-0304 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 050: Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 050. Shot 1 (0s-6s): Shot 1 (050): Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.: [REAL] Watching Emma carefully from his left green square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) squints slowly and performs an adorable slow playful wink with one eye while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square watches delightedly. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"My turn.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 050: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 050 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "My turn.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (050): Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.: [REAL] Watching Emma carefully from his left green square, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) squints slowly and performs an adorable slow playful wink with one eye while Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on the right pink square watches delightedly."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "kb_trace": "KB re-read: kb_35.md lines 0306-0310 | kb location: env_12_floor_line_play_zone cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 051: Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 051. Shot 1 (0s-6s): Shot 1 (051): Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.: [REAL] Trying to wink back cleanly from her right pink square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) accidentally squeezes both eyes tightly shut behind her glasses with a comical scrunched grin while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) giggles on the left. Lighting: bright ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Two sleepy eyes!\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 051: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 051 settles cleanly inside env_12_floor_line_play_zone cell 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Two sleepy eyes!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (051): Wide Master Shot holding celebration pose, 28mm lens, full 16:9 cinema frame.: [REAL] Trying to wink back cleanly from her right pink square, Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) accidentally squeezes both eyes tightly shut behind her glasses with a comical scrunched grin while Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) giggles on the left."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "kb_trace": "KB re-read: kb_35.md lines 0312-0316 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 052: Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 052. Shot 1 (0s-6s): Shot 1 (052): Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.: [REAL] Framing Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right closer across the playroom, Fin also squeezes both eyes tightly shut with puffed rosy cheeks and a giggle matching Emma's sleepy-eyes face. Lighting: crisp ~5500K neutral daylight catching expressive closed-eye smiles, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"Me too.\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 052: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 052 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Me too.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (052): Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.: [REAL] Framing Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right closer across the playroom, Fin also squeezes both eyes tightly shut with puffed rosy cheeks and a giggle matching Emma's sleepy-eyes face."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "kb_trace": "KB re-read: kb_35.md lines 0318-0322 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 053: Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 053. Shot 1 (0s-6s): Shot 1 (053): Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.: [REAL] At the exact same playful beat, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right each crack just one eye open to peek sideways at each other across the strip to see who is leading. Lighting: crisp ~5500K neutral daylight, zero yellow cast. Dialogue & Lip-Sync: Emma (0.5s–4.5s): \"Are you looking?\" (Emma speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 053: soft footsteps, tactile prop handling, Emma: Warm gentle US mom mezzo-soprano: calm encouraging tone, clear slow-English articulation, soft joyful warmth. End Frame: At 6s, scene 053 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Are you looking?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (053): Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.: [REAL] At the exact same playful beat, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right each crack just one eye open to peek sideways at each other across the strip to see who is leading."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_35.md lines 0324-0328 | kb location: env_12_floor_line_play_zone cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @env_12_floor_line_play_zone @char_fin @char_emma @props_ep35_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Clip 054: Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.. Smooth purposeful animated camera move tracking clip 054. Shot 1 (0s-6s): Shot 1 (054): Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.: [REAL] Catching each other peeking at the exact same moment, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right pop both eyes wide open and burst into warm shared laughter together across the center strip. Lighting: crisp ~5500K bright cheerful daylight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.5s): \"We both are!\" (Fin speaks with crisp lip-sync from t=0.5s to t=4.5s (1.5s tail margin). Non-speaking intervals keep lips closed naturally.) Audio & Voice: Clean diegetic room acoustics for 054: soft footsteps, tactile prop handling, Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear A1-A2 pacing. End Frame: At 6s, scene 054 settles cleanly inside env_12_floor_line_play_zone cell 6. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "We both are!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Shot 1 (054): Medium-Close Two-Shot across center strip keeping both faces readable, 50mm lens, full 16:9 cinema frame.: [REAL] Catching each other peeking at the exact same moment, Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper, small unshod feet without shoes) on Screen-Left and Mom Emma (167 cm adult woman, wavy honey-blonde shoulder-length hair, round dark-rimmed glasses, lavender buttoned top under unbuttoned cream knit cardigan, pastel floral skirt, white-and-lavender sneakers) on Screen-Right pop both eyes wide open and burst into warm shared laughter together across the center strip."
+      }
+    ]
+  }
+]

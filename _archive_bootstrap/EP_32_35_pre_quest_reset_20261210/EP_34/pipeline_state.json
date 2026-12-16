@@ -1,0 +1,154 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_34",
+  "episode_dir": "E:\\Finn\\EP_34",
+  "scene_count": 54,
+  "cast_mode": "FIN_EMMA",
+  "raw_concept": "Chiếc răng xanh của ếch (Quét màu) — Một tấm thiệp trắng có nét bóng mờ. Emma muốn đọc lời chào bí mật; Fin muốn tự làm một tấm đáp lại. Hoài nghi → thích thú → dám giữ nét vẽ lỗi.",
+  "current_phase": "STEP_4_BATCH_54_IMAGES_RUNNING_NATIVE_FLOW",
+  "flow_authorization": {
+    "flow_authorized": true,
+    "credits_authorized": false,
+    "tool_required": "Flow Tool OHYEA!",
+    "native_composer_allowed": true,
+    "chatgpt_scene_image_allowed": false,
+    "batch_54_allowed": true,
+    "video_allowed": false,
+    "flow_project_name": "FWW_EP34",
+    "flow_tab": "agent-tab-7 (Google Flow - FWW_EP34)",
+    "flow_project_url": "https://flow.google.com/project/40f72e62-8f54-4482-9487-c690bcd4c567",
+    "ohyea_tool_url": "https://flow.google.com/project/40f72e62-8f54-4482-9487-c690bcd4c567/tool/b8f8365d-afbe-4d6f-8362-23cfcbff1f54?fromViewSource=tools",
+    "proof_order": [
+      "K1 012",
+      "K2 023",
+      "K3 045"
+    ]
+  },
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": false,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": true
+  },
+  "files": {
+    "tag_registry": "tag_registry_34.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_34.md",
+    "idea": "idea_34.md",
+    "ref_prompts": "ref_prompts_34.md",
+    "kb": "kb_34.md",
+    "image": "image_34.md",
+    "video": "video_34.md",
+    "thoai": "thoai_34.md",
+    "direct_video": "direct_video_34.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_34.md",
+    "storyboard_video": "storyboard_video_34.md",
+    "continuity_ledger": "continuity_ledger_34.md",
+    "decisions": "decisions_34.md",
+    "lessons": "lessons_34.md",
+    "qc_notes": "qc_notes_34.md",
+    "overview_report": "overview_34.html",
+    "video_seedance": "video_prompts_seedance_34.md",
+    "youtube_pack": "youtube_pack_34.md",
+    "proof_prompts": "proof_prompts_34.md",
+    "ohyea_proof_batch": "batches/flow_ohyea_proofs_34.txt",
+    "handoff_episode_json": "episode.json",
+    "handoff_board": "BOARD.md"
+  },
+  "batches": {
+    "kb_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Step 4 prompts & Flow batches verified (0 errors). Ready for Phase 4A 54-image run on FWW_EP34 (0 cr, Pilot 001-004 then waves of 5); video remains locked until image QC completes.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-08T11:24:34+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00"
+    ],
+    "reused": {
+      "char_fin": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "to": "E:\\Finn\\EP_34\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "to": "E:\\Finn\\EP_34\\refs\\char_emma.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_11_watercolor_craft_table",
+      "props_ep34_grid",
+      "props_scale_ep34"
+    ]
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:26+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:27+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:51:27+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-09T08:51:27+07:00"
+}

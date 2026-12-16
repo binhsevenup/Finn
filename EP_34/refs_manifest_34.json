@@ -1,0 +1,127 @@
+{
+  "episode": "EP_34",
+  "architecture": "TEACHER_REACTION_QUEST_100_REAL",
+  "refs": [
+    {
+      "file": "char_alex.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1890953,
+      "sha256": "C86A19E719067DFB67ED962225FD9BE9F84AB450BD72B94E96178D1D9F2B3EC5",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ben.png",
+      "size": [
+        1820,
+        1024
+      ],
+      "bytes": 1654553,
+      "sha256": "0CC5F5384DF417438B412C69A02FC10540E2A33CF18511BAA6F9DCB63A1A6200",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1783498,
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1759828,
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "creature_ranger_dog.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1904963,
+      "sha256": "18FD4BE9B85614B95FC851062F7D5B6BDF27B2A51BD62DE5FB38335C51D26F10",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_06_family_garage.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2149473,
+      "sha256": "FFBF8777B2FA47D3C0DA8C86EBD3A7F18916C729230CBCFF936058A0FC50D084",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_13_pine_forest_trail.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3977632,
+      "sha256": "27EF761A035AA37E1E4C5A56708BABF5CEC8C715D3907D856B2C29C52C8C34E9",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_14_lakeside_campground.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3454185,
+      "sha256": "C42AA9B4B233E5A6490435CBEF24EA3015FA6092B7C308E70F6B373843FB3A7F",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep34_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2066065,
+      "sha256": "84229D405B28F3710B764C77B843383BDC1D2DE61DB1AACAEF338BCD3720F2F1",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep34.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1648777,
+      "sha256": "44ABF97A327219CE0B5D05DDDA486FFB67910C8525549D0072A98AC5C9061801",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "veh_01_family_suv.png",
+      "size": [
+        1670,
+        941
+      ],
+      "bytes": 2426244,
+      "sha256": "93F778DECB00B271E97A420197CF552B2CE579FEDE9157C10B7DB06406381BD0",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    }
+  ]
+}

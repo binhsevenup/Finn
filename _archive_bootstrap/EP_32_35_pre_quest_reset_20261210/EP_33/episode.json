@@ -1,0 +1,676 @@
+{
+  "episode": 33,
+  "title": "Ai gõ sau rèm?",
+  "verb": "Đáp nhịp",
+  "hook_objective_emotion": "Một tiếng gọi được trả bằng đúng một tiếng gõ. Fin muốn tìm người chơi mà chưa nhìn sau rèm. Tò mò → nghi ngờ tiếng dội → vui vì biết chờ lượt.",
+  "escalations": [
+    "Nhịp đúng nhưng đáp muộn",
+    "Tiếng vỗ được đáp bằng tiếng gõ",
+    "Khi tay Fin đứng yên, ba nhịp mới lộ người chơi"
+  ],
+  "button": "Thẻ tai sột soạt trong túi; Emma đợi chính tấm thẻ đến lượt nói.",
+  "blocking_props_camera": "Góc chơi có rèm vải ngắn cố định, hai đệm gõ bằng bìa gân 22 × 18 cm, thẻ hình tai giấy 12 cm. Fin trước rèm bên trái, Emma sau rèm bên phải rồi ra ghế đối diện. Trục máy ngang bàn giữ hướng âm từ phải. Tiếng đáp do tay Emma thật, thu riêng tiếng vỗ và gõ nhẹ; phòng vải có âm phòng ngắn. Khoảng nghỉ do Emma chọn. Không minh họa tiếng dội biết chọn câu trả lời.",
+  "esl": {
+    "structures": [
+      "I can …",
+      "My turn to …"
+    ],
+    "words": [
+      "tap",
+      "clap",
+      "listen",
+      "slow",
+      "wait"
+    ]
+  },
+  "references": {
+    "env_3x3": [
+      "master rộng",
+      "đảo góc kiểm layout",
+      "mặt bằng",
+      "trục Fin",
+      "trục Emma",
+      "ngang đạo cụ",
+      "chi tiết mốc cố định",
+      "hướng sáng nền",
+      "master trống khóa"
+    ],
+    "env_subject": "góc nghe có ghế, bàn và rèm vải bên phải",
+    "prop_5x2": {
+      "subject": "hai đệm bìa và thẻ tai",
+      "rows": [
+        "chính diện",
+        "nghiêng 3/4"
+      ],
+      "columns": [
+        "hai đệm tách rời",
+        "tay Fin dừng",
+        "một tay sau rèm",
+        "Emma lộ diện",
+        "đổi thẻ"
+      ]
+    },
+    "scale_qc": "Bảng riêng có thước cm và bàn tay chuẩn; loại khỏi mọi danh sách input sinh hình."
+  },
+  "proof": [
+    {
+      "id": "K1 003",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Show Fin with one open hand above a cardboard tapping pad, an empty chair and a slightly tented opaque curtain on camera right; leave a clear gap between hand and pad.",
+      "pass": "Đọc được Fin đã dừng và có manh mối ở rèm.",
+      "fail": "Lộ mặt Emma hoặc tay Fin vẫn chạm đệm.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K2 020",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Show both Fin’s palms resting flat on his pad while one small fold shifts near the hidden player at screen right. Frame the curtain hem and Fin together; no floating notes.",
+      "pass": "Hai tay bất động, mép rèm có dấu hiệu có người; audio ghép riêng sau.",
+      "fail": "Tạo sóng hoạt hình từ tường hoặc cho Fin tự gõ.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K3 027",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Reveal Emma stepping out to screen right holding a second matching cardboard pad, one hand poised to tap; frame Fin and both separate pads.",
+      "pass": "Nhận ra người đáp và đếm hai đệm.",
+      "fail": "Một đệm đổi chủ bất khả thi hoặc Emma bước ra sai bên.",
+      "status": "chưa chạy"
+    }
+  ],
+  "creative_test": "Ở 020 giữ tay Fin bất động và cho mép rèm nhúc nhích trước khi lộ Emma. Xem câm để đoán có bạn sau rèm; nghe riêng bản thu để phân biệt vỗ với gõ.",
+  "fallback": "Nếu âm gõ và vỗ khó phân biệt qua loa nhỏ, giữ cả hai tay Fin trong khung khi Emma tự khởi nhịp. Bản thu thử cần đọc đúng nguồn âm; chỉ frame tĩnh chưa đủ.",
+  "scenes": [
+    {
+      "id": "001",
+      "plane": "REAL",
+      "visual": "Trung ngoài rèm",
+      "action": "Fin nghe hai tiếng gõ từ rèm",
+      "dialogue": "Two taps!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "START",
+      "speaker": "Fin"
+    },
+    {
+      "id": "002",
+      "plane": "REAL",
+      "visual": "Trung ngoài rèm",
+      "action": "Fin gõ lên đệm một tiếng",
+      "dialogue": "Hello?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "001",
+      "speaker": "Fin"
+    },
+    {
+      "id": "003",
+      "plane": "REAL",
+      "visual": "Trung ngoài rèm",
+      "action": "Một tiếng đáp, Fin quay hẳn sang rèm",
+      "dialogue": "It heard me.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "002",
+      "speaker": "Fin"
+    },
+    {
+      "id": "004",
+      "plane": "REAL",
+      "visual": "Toàn phòng vải",
+      "action": "Fin tìm quanh chiếc ghế trống",
+      "dialogue": "Who is there?",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "003",
+      "speaker": "Fin"
+    },
+    {
+      "id": "005",
+      "plane": "REAL",
+      "visual": "Toàn phòng vải",
+      "action": "Mép rèm phồng nhẹ rồi yên",
+      "dialogue": "Look there.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "004",
+      "speaker": "Fin"
+    },
+    {
+      "id": "006",
+      "plane": "REAL",
+      "visual": "Toàn phòng vải",
+      "action": "Fin đặt đệm giữa bàn",
+      "dialogue": "I can play.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "005",
+      "speaker": "Fin"
+    },
+    {
+      "id": "007",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Fin gõ hai nhịp đều",
+      "dialogue": "Tap, tap.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "006",
+      "speaker": "Fin"
+    },
+    {
+      "id": "008",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Tay Fin mở ra chờ",
+      "dialogue": "Your turn.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "007",
+      "speaker": "Fin"
+    },
+    {
+      "id": "009",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Sau rèm đáp đúng hai tiếng",
+      "dialogue": "Two again.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "008",
+      "speaker": "Fin"
+    },
+    {
+      "id": "010",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Fin gõ một nhịp ngắn",
+      "dialogue": "Just one.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "009",
+      "speaker": "Fin"
+    },
+    {
+      "id": "011",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Rèm đứng yên suốt một khoảng nghỉ",
+      "dialogue": "I can wait.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "010",
+      "speaker": "Fin"
+    },
+    {
+      "id": "012",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Một tiếng đáp muộn",
+      "dialogue": "There it is.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "011",
+      "speaker": "Fin"
+    },
+    {
+      "id": "013",
+      "plane": "REAL",
+      "visual": "Ngang bàn",
+      "action": "Fin nhìn tường phía sau mình",
+      "dialogue": "An echo?",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "012",
+      "speaker": "Fin"
+    },
+    {
+      "id": "014",
+      "plane": "REAL",
+      "visual": "Ngang bàn",
+      "action": "Fin quay về phía rèm",
+      "dialogue": "Or a friend?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "013",
+      "speaker": "Fin"
+    },
+    {
+      "id": "015",
+      "plane": "REAL",
+      "visual": "Ngang bàn",
+      "action": "Fin đặt thẻ tai lên bàn",
+      "dialogue": "Listen first.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "014",
+      "speaker": "Fin"
+    },
+    {
+      "id": "016",
+      "plane": "REAL",
+      "visual": "Cận mặt và tay",
+      "action": "Fin vỗ tay một lần",
+      "dialogue": "One clap.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "015",
+      "speaker": "Fin"
+    },
+    {
+      "id": "017",
+      "plane": "REAL",
+      "visual": "Cận mặt và tay",
+      "action": "Fin giữ hai bàn tay cách nhau",
+      "dialogue": "Wait for it.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "016",
+      "speaker": "Fin"
+    },
+    {
+      "id": "018",
+      "plane": "REAL",
+      "visual": "Cận mặt và tay",
+      "action": "Sau rèm vang tiếng gõ thay vì vỗ",
+      "dialogue": "That was a tap!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "017",
+      "speaker": "Fin"
+    },
+    {
+      "id": "019",
+      "plane": "REAL",
+      "visual": "Trung sườn",
+      "action": "Fin áp hai lòng bàn tay lên đệm",
+      "dialogue": "My hands are here.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "018",
+      "speaker": "Fin"
+    },
+    {
+      "id": "020",
+      "plane": "REAL",
+      "visual": "Trung sườn",
+      "action": "Ba tiếng chủ động vọng ra sau rèm",
+      "dialogue": "Three taps!",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "019",
+      "speaker": "Fin"
+    },
+    {
+      "id": "021",
+      "plane": "REAL",
+      "visual": "Trung sườn",
+      "action": "Fin bỏ giả thuyết tiếng dội",
+      "dialogue": "A friend is playing.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "020",
+      "speaker": "Fin"
+    },
+    {
+      "id": "022",
+      "plane": "REAL",
+      "visual": "Toàn trước rèm",
+      "action": "Fin kéo thẻ tai về mình",
+      "dialogue": "I will listen.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "021",
+      "speaker": "Fin"
+    },
+    {
+      "id": "023",
+      "plane": "REAL",
+      "visual": "Toàn trước rèm",
+      "action": "Hai tiếng gõ cách xa nhau vang lên",
+      "dialogue": "Slow taps.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "022",
+      "speaker": "Fin"
+    },
+    {
+      "id": "024",
+      "plane": "REAL",
+      "visual": "Toàn trước rèm",
+      "action": "Fin lặp lại khoảng cách đó",
+      "dialogue": "Like this.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "023",
+      "speaker": "Fin"
+    },
+    {
+      "id": "025",
+      "plane": "REAL",
+      "visual": "Cận khe rèm",
+      "action": "Mép rèm nhích sang bên",
+      "dialogue": "It is moving.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "024",
+      "speaker": "Fin"
+    },
+    {
+      "id": "026",
+      "plane": "REAL",
+      "visual": "Cận khe rèm",
+      "action": "Một bàn tay lộ ra với đệm thứ hai",
+      "dialogue": "A hand!",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "025",
+      "speaker": "Fin"
+    },
+    {
+      "id": "027",
+      "plane": "REAL",
+      "visual": "Cận khe rèm",
+      "action": "Emma bước ra với đệm, rèm đứng lại",
+      "dialogue": "It was me!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "026",
+      "speaker": "Emma"
+    },
+    {
+      "id": "028",
+      "plane": "REAL",
+      "visual": "Hai người ngang bàn",
+      "action": "Emma đặt đệm đối diện Fin",
+      "dialogue": "Your sound, my sound.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "027",
+      "speaker": "Emma"
+    },
+    {
+      "id": "029",
+      "plane": "REAL",
+      "visual": "Hai người ngang bàn",
+      "action": "Fin đặt thẻ tai giữa hai bạn",
+      "dialogue": "Whose turn?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "028",
+      "speaker": "Fin"
+    },
+    {
+      "id": "030",
+      "plane": "REAL",
+      "visual": "Hai người ngang bàn",
+      "action": "Emma nhắm mắt hình dung trò chơi",
+      "dialogue": "Imagine a band.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "029",
+      "speaker": "Emma"
+    },
+    {
+      "id": "031",
+      "plane": "SCEN_A",
+      "visual": "Tranh giấy đỏ",
+      "action": "Hai chiếc trống giấy đội mũ chào nhau",
+      "dialogue": "Hello, drums.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-IMAG",
+      "state_from": "030",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "032",
+      "plane": "SCEN_A",
+      "visual": "Tranh giấy đỏ",
+      "action": "Trống giấy đỏ cúi trước",
+      "dialogue": "My turn.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-IMAG",
+      "state_from": "031",
+      "speaker": "Fin (VO)"
+    },
+    {
+      "id": "033",
+      "plane": "SCEN_A",
+      "visual": "Tranh giấy đỏ",
+      "action": "Trống giấy xanh cúi đáp",
+      "dialogue": "Your turn.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-IMAG",
+      "state_from": "032",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "034",
+      "plane": "REAL",
+      "visual": "Toàn bàn",
+      "action": "Emma mở mắt, hai đệm nằm riêng",
+      "dialogue": "Back at our table.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "030",
+      "speaker": "Emma"
+    },
+    {
+      "id": "035",
+      "plane": "REAL",
+      "visual": "Toàn bàn",
+      "action": "Fin trao thẻ tai cho Emma",
+      "dialogue": "You listen.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "034",
+      "speaker": "Fin"
+    },
+    {
+      "id": "036",
+      "plane": "REAL",
+      "visual": "Toàn bàn",
+      "action": "Fin gõ một tiếng khởi đầu",
+      "dialogue": "I start.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "035",
+      "speaker": "Fin"
+    },
+    {
+      "id": "037",
+      "plane": "REAL",
+      "visual": "Ngang tay",
+      "action": "Emma đổi âm đáp bằng một cái vỗ",
+      "dialogue": "I can clap.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "036",
+      "speaker": "Emma"
+    },
+    {
+      "id": "038",
+      "plane": "REAL",
+      "visual": "Ngang tay",
+      "action": "Fin đổi thẻ tai sang tay mình",
+      "dialogue": "My turn to listen.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "037",
+      "speaker": "Fin"
+    },
+    {
+      "id": "039",
+      "plane": "REAL",
+      "visual": "Ngang tay",
+      "action": "Emma gõ hai nhịp ngắn",
+      "dialogue": "Two quick taps.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "038",
+      "speaker": "Emma"
+    },
+    {
+      "id": "040",
+      "plane": "REAL",
+      "visual": "Cận vai Fin",
+      "action": "Fin định đáp sớm, bàn tay dừng giữa đường",
+      "dialogue": "Too soon!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "039",
+      "speaker": "Fin"
+    },
+    {
+      "id": "041",
+      "plane": "REAL",
+      "visual": "Cận vai Fin",
+      "action": "Emma chỉ vào khoảng trống giữa hai đệm",
+      "dialogue": "Leave a space.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "040",
+      "speaker": "Emma"
+    },
+    {
+      "id": "042",
+      "plane": "REAL",
+      "visual": "Cận vai Fin",
+      "action": "Fin đợi Emma mở bàn tay rồi đáp",
+      "dialogue": "Now I play.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "041",
+      "speaker": "Fin"
+    },
+    {
+      "id": "043",
+      "plane": "REAL",
+      "visual": "Hai người chính diện",
+      "action": "Emma phát nhịp ngắn rồi dài",
+      "dialogue": "Quick, then slow.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "042",
+      "speaker": "Emma"
+    },
+    {
+      "id": "044",
+      "plane": "REAL",
+      "visual": "Hai người chính diện",
+      "action": "Fin lặp đúng khoảng nghỉ",
+      "dialogue": "I got it.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "043",
+      "speaker": "Fin"
+    },
+    {
+      "id": "045",
+      "plane": "REAL",
+      "visual": "Hai người chính diện",
+      "action": "Cả hai đẩy thẻ về giữa lần nữa",
+      "dialogue": "Switch again.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "044",
+      "speaker": "Fin"
+    },
+    {
+      "id": "046",
+      "plane": "REAL",
+      "visual": "Cận bàn",
+      "action": "Fin cầm thẻ tai nhưng lỡ giơ tay gõ",
+      "dialogue": "Oops, my hand!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "045",
+      "speaker": "Fin"
+    },
+    {
+      "id": "047",
+      "plane": "REAL",
+      "visual": "Cận bàn",
+      "action": "Fin giấu tay gõ dưới cằm",
+      "dialogue": "I will wait.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "046",
+      "speaker": "Fin"
+    },
+    {
+      "id": "048",
+      "plane": "REAL",
+      "visual": "Cận bàn",
+      "action": "Emma cười rồi gõ mở lượt",
+      "dialogue": "Ready now.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "047",
+      "speaker": "Emma"
+    },
+    {
+      "id": "049",
+      "plane": "REAL",
+      "visual": "Toàn ghế đôi",
+      "action": "Emma ngưng hẳn sau một nhịp",
+      "dialogue": "One last tap.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "048",
+      "speaker": "Emma"
+    },
+    {
+      "id": "050",
+      "plane": "REAL",
+      "visual": "Toàn ghế đôi",
+      "action": "Fin đáp bằng một cái vỗ tay",
+      "dialogue": "One last clap.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "049",
+      "speaker": "Fin"
+    },
+    {
+      "id": "051",
+      "plane": "REAL",
+      "visual": "Toàn ghế đôi",
+      "action": "Hai bạn úp đệm kết trò chơi",
+      "dialogue": "All done.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "050",
+      "speaker": "Emma"
+    },
+    {
+      "id": "052",
+      "plane": "REAL",
+      "visual": "Cận kết",
+      "action": "Fin nghe một tiếng sột soạt ở túi mình",
+      "dialogue": "Another friend?",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP33-REAL",
+      "state_from": "051",
+      "speaker": "Fin"
+    },
+    {
+      "id": "053",
+      "plane": "REAL",
+      "visual": "Cận kết",
+      "action": "Fin lấy thẻ tai giấy gập ra",
+      "dialogue": "It is my card.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP33-REAL",
+      "state_from": "052",
+      "speaker": "Fin"
+    },
+    {
+      "id": "054",
+      "plane": "REAL",
+      "visual": "Cận kết",
+      "action": "Emma ghé thẻ sát tai như đang nghe nó",
+      "dialogue": "Your turn, card!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP33-REAL",
+      "state_from": "053",
+      "speaker": "Emma"
+    }
+  ]
+}

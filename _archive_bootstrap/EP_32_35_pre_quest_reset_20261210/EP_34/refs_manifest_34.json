@@ -1,0 +1,125 @@
+{
+  "episode": "EP_34",
+  "verified_master_refs": [
+    {
+      "code": "char_fin",
+      "tag": "@char_fin",
+      "file": "refs/char_fin.png",
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "source": "EP_00_MASTER_REFS",
+      "status": "VERIFIED_LOCKED"
+    },
+    {
+      "code": "char_emma",
+      "tag": "@char_emma",
+      "file": "refs/char_emma.png",
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "source": "EP_00_MASTER_REFS",
+      "status": "VERIFIED_LOCKED"
+    }
+  ],
+  "planned_episode_refs_after_proof_gate": [
+    {
+      "code": "env_11_watercolor_craft_table",
+      "tag": "@env_11_watercolor_craft_table",
+      "grid": "3x3",
+      "status": "VERIFIED_CHATGPT_16X9",
+      "file": "refs/env_11_watercolor_craft_table.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2277017,
+      "sha256": "86C720BE7D4ADEA96D128A5EF4A555DE57E347DC060CB7CF7532F47A53C028D9",
+      "source": "ChatGPT_16x9_AUTO_14H00"
+    },
+    {
+      "code": "props_ep34_grid",
+      "tag": "@props_ep34_grid",
+      "grid": "5x2",
+      "status": "VERIFIED_CHATGPT_16X9",
+      "file": "refs/props_ep34_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2175331,
+      "sha256": "4FDD90B407BBA641F6F3EE1D7348C9C4F32ABAA77C7DD87D68346D7E4C904903",
+      "source": "ChatGPT_16x9_AUTO_14H00"
+    },
+    {
+      "code": "props_scale_ep34",
+      "tag": "@props_scale_ep34",
+      "grid": "single",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED_CHATGPT_16X9",
+      "file": "refs/props_scale_ep34.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1374001,
+      "sha256": "E54D6522C1831351632C040471E3285F7F09CE2A2836C963816D2DBE9F8D6CFC",
+      "source": "ChatGPT_16x9_AUTO_14H00"
+    }
+  ],
+  "refs": [
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1783498,
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1759828,
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_11_watercolor_craft_table.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2277017,
+      "sha256": "86C720BE7D4ADEA96D128A5EF4A555DE57E347DC060CB7CF7532F47A53C028D9",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep34_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2175331,
+      "sha256": "4FDD90B407BBA641F6F3EE1D7348C9C4F32ABAA77C7DD87D68346D7E4C904903",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep34.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1374001,
+      "sha256": "E54D6522C1831351632C040471E3285F7F09CE2A2836C963816D2DBE9F8D6CFC",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED"
+    }
+  ],
+  "flow_proof_gate": "STANDBY_OHYEA_ONLY",
+  "updated_by": "AUTO_14H00_HUB_WINDOW_FALLBACK"
+}

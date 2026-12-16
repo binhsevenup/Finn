@@ -1,0 +1,125 @@
+{
+  "episode": "EP_35",
+  "verified_master_refs": [
+    {
+      "code": "char_fin",
+      "tag": "@char_fin",
+      "file": "refs/char_fin.png",
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "source": "EP_00_MASTER_REFS",
+      "status": "VERIFIED_LOCKED"
+    },
+    {
+      "code": "char_emma",
+      "tag": "@char_emma",
+      "file": "refs/char_emma.png",
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "source": "EP_00_MASTER_REFS",
+      "status": "VERIFIED_LOCKED"
+    }
+  ],
+  "planned_episode_refs_after_proof_gate": [
+    {
+      "code": "env_12_floor_line_play_zone",
+      "tag": "@env_12_floor_line_play_zone",
+      "grid": "3x3",
+      "status": "VERIFIED_CHATGPT_16X9",
+      "file": "refs/env_12_floor_line_play_zone.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2148341,
+      "sha256": "7505D5BDC391E5C4B10031084D51CDA2322714208263816CF1B922138DC92846",
+      "source": "ChatGPT_16x9_AUTO_14H00"
+    },
+    {
+      "code": "props_ep35_grid",
+      "tag": "@props_ep35_grid",
+      "grid": "5x2",
+      "status": "VERIFIED_CHATGPT_16X9",
+      "file": "refs/props_ep35_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2087687,
+      "sha256": "5661EC9F1CCC1126E94AB8024BAD62799A0113CCC2FAA977EDDD0AA703E5BA9F",
+      "source": "ChatGPT_16x9_AUTO_14H00"
+    },
+    {
+      "code": "props_scale_ep35",
+      "tag": "@props_scale_ep35",
+      "grid": "single",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED_CHATGPT_16X9",
+      "file": "refs/props_scale_ep35.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1349118,
+      "sha256": "FD12A0A3B59CBFEC7674493B0A8D7C404B4218EDE7C14C34D9A764551ED52B48",
+      "source": "ChatGPT_16x9_AUTO_14H00"
+    }
+  ],
+  "refs": [
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1783498,
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1759828,
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_12_floor_line_play_zone.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2148341,
+      "sha256": "7505D5BDC391E5C4B10031084D51CDA2322714208263816CF1B922138DC92846",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep35_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2087687,
+      "sha256": "5661EC9F1CCC1126E94AB8024BAD62799A0113CCC2FAA977EDDD0AA703E5BA9F",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep35.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1349118,
+      "sha256": "FD12A0A3B59CBFEC7674493B0A8D7C404B4218EDE7C14C34D9A764551ED52B48",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED"
+    }
+  ],
+  "flow_proof_gate": "STANDBY_OHYEA_ONLY",
+  "updated_by": "AUTO_14H00_HUB_WINDOW_FALLBACK"
+}

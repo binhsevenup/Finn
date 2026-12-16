@@ -1,0 +1,10 @@
+{
+  "episode": "EP_06",
+  "source_script": "kb_06.md",
+  "note": "Source script IDs are kept unchanged; each clip lists the source scenes it covers. No default clip length: each clip is 10s or 15s depending on the action it carries.",
+  "clips": [
+    {"clip_id": "001", "source_scenes": ["001"], "act": "I", "duration_seconds": 10, "source_duration_seconds": 6, "delta_seconds": 4},
+    {"clip_id": "002", "source_scenes": ["002"], "act": "I", "duration_seconds": 10, "source_duration_seconds": 6, "delta_seconds": 4},
+    {"clip_id": "003", "source_scenes": ["003"], "act": "I", "duration_seconds": 10, "source_duration_seconds": 6, "delta_seconds": 4}
+  ]
+}

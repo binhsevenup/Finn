@@ -1,0 +1,127 @@
+{
+  "episode": "EP_32",
+  "architecture": "TEACHER_REACTION_QUEST_100_REAL",
+  "refs": [
+    {
+      "file": "char_alex.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1890953,
+      "sha256": "C86A19E719067DFB67ED962225FD9BE9F84AB450BD72B94E96178D1D9F2B3EC5",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ben.png",
+      "size": [
+        1820,
+        1024
+      ],
+      "bytes": 1654553,
+      "sha256": "0CC5F5384DF417438B412C69A02FC10540E2A33CF18511BAA6F9DCB63A1A6200",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1783498,
+      "sha256": "B211A68E525A1FD298E2C1563A3586AB777022F717C611E505CC76B1334BACF3",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1759828,
+      "sha256": "EF2F1002CCF02186B3FE54AEFE77F078028D941D6E3AE489B75EBCC39F62A337",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ruby.png",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 1945801,
+      "sha256": "999E1635A81253108A0BA860A5AB354B54D543B61632E726E9591152D039594B",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_01_family_kitchen.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1895430,
+      "sha256": "3971AD5A992BB6DB44A433D4D9406B2E70CDE8657EA2E370E68E6F89DA3BDDCF",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_03_garden_driveway.png",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 2658819,
+      "sha256": "B1B3F550D1B730F0E0504C80179C5F24FE399C1D7C7AF6A7BD7CA3F653BFD370",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_09_park_creek_bridge.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3810701,
+      "sha256": "B52582E3A6ECDCF51A07F0AB64A0DE48BBB389400590BCC1002B965E129A3307",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_10_hilltop_picnic_gazebo.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 3258996,
+      "sha256": "AD2A6C24522A555B3EE38AABEB8A5562B70900E433380BFE48826D2DBC3ED611",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep32_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1881613,
+      "sha256": "0EAA4813B67855EB57F1C5D4B147844A1779F6AA39BFCDFC3C0A44861113DCE9",
+      "use": "PRODUCTION_REF",
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep32.png",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1350867,
+      "sha256": "F4FC2F4510B31D652A1FB300EBF83AF73DCA72F7A9F60BEEFCC1C55E5FB5DF76",
+      "use": "QC_ONLY_NEVER_INPUT",
+      "status": "VERIFIED"
+    }
+  ]
+}

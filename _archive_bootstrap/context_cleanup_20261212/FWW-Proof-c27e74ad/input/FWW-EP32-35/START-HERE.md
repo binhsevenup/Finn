@@ -1,0 +1,2 @@
+# Fin’s Wonder World · EP32–35
+Đọc CONTINUITY.md để chọn thứ tự proof, sau đó dùng BOARD.md theo tập cho ê-kíp hoặc episode.json để nhập công cụ. DISPATCH.json điều phối bốn tập hiện tại; Showrunner-v2/ lưu nguyên bộ bàn giao có danh mục 20 đề tài và scorecard. AGENTS.md là bản đề xuất. Giải nén vào thư mục mới ngoài workspace thật và đối chiếu trước khi nhập. Không có quiz; câu hỏi trong board đều là thoại nhân vật. Đây là thiết kế phát triển. Các proof, contact sheet, âm thanh và thử khán giả chưa được xác minh. Chưa chạy Flow hoặc chi credit.

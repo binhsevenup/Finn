@@ -1,0 +1,676 @@
+{
+  "episode": 34,
+  "title": "Chiếc răng xanh của ếch",
+  "verb": "Quét màu",
+  "hook_objective_emotion": "Một tấm thiệp trắng có nét bóng mờ. Emma muốn đọc lời chào bí mật; Fin muốn tự làm một tấm đáp lại. Hoài nghi → thích thú → dám giữ nét vẽ lỗi.",
+  "escalations": [
+    "Mẫu thử hiện vạch trắng",
+    "Hai bàn chân có vẻ là thuyền tới khi lộ mắt ếch",
+    "Nét sáp hở biến thành chiếc răng xanh Fin quyết định giữ"
+  ],
+  "button": "Hai bạn dùng chính nụ cười để bắt chước hai tấm thiệp.",
+  "blocking_props_camera": "Bàn thủ công sáng tán xạ, máy đỉnh khóa, cạnh có chấm định hướng. Hai thiệp trắng A5 khác nhau, mẫu thử 10 × 8 cm, bút sáp trắng 8 cm, cọ rộng 2 cm, khay 35 × 25 cm, màu nước xanh rửa được dành cho trẻ. Thiệp 1 có hình ếch vẽ sáp từ trước, thiệp 2 trắng tới 037; giữ tay khô ở góc. Emma bên phải, Fin bên trái. Chuẩn bị bởi người lớn, tránh bắn màu, chờ ráo trước khi nâng. Sáp cản màu tại nét phủ kín, giấy thường vẫn hút màu.",
+  "esl": {
+    "structures": [
+      "I see …",
+      "This side is …"
+    ],
+    "words": [
+      "wax",
+      "brush",
+      "blue",
+      "paper",
+      "smile"
+    ]
+  },
+  "references": {
+    "env_3x3": [
+      "master rộng",
+      "đảo góc kiểm layout",
+      "mặt bằng",
+      "trục Fin",
+      "trục Emma",
+      "ngang đạo cụ",
+      "chi tiết mốc cố định",
+      "hướng sáng nền",
+      "master trống khóa"
+    ],
+    "env_subject": "bàn thủ công có khay, thiệp và cọ",
+    "prop_5x2": {
+      "subject": "hai thiệp và mẫu thử riêng",
+      "rows": [
+        "chính diện",
+        "nghiêng 3/4"
+      ],
+      "columns": [
+        "giấy trống",
+        "nét sáp khô",
+        "dải dưới ướt",
+        "mắt đã hiện",
+        "khe răng xanh"
+      ]
+    },
+    "scale_qc": "Bảng riêng có thước cm và bàn tay chuẩn; loại khỏi mọi danh sách input sinh hình."
+  },
+  "proof": [
+    {
+      "id": "K1 012",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Overhead macro of a single blue wash stripe across plain white paper and a thick white wax stroke, uncoated fibers stained blue, wax line still pale, one flat brush at the edge.",
+      "pass": "Thấy tương phản trên cùng một lượt quét.",
+      "fail": "Toàn tờ chống nước hoặc vệt phát sáng.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K2 023",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Locked overhead, first card mid-wash, two pale ovals connected by one shallow curve on a blue lower band, upper half still dry white, no visible frog eyes yet.",
+      "pass": "Có ít nhất một cách đoán hợp lý trước khi thấy mắt.",
+      "fail": "Lộ mắt hoặc tô xanh phần chưa quét.",
+      "status": "chưa chạy"
+    },
+    {
+      "id": "K3 045",
+      "prompt": "Single frame, 16:9 4K, consistent Fin and Emma character masters. Second card on the same tray, two wax eyes and a curved smile, one tiny interruption in the wax smile takes blue pigment like a single blue tooth, Fin’s white crayon rests outside the tray.",
+      "pass": "Chỉ một chỗ hở ăn màu thành răng, nền và chiều giấy nhất quán.",
+      "fail": "Mọc răng 3D hoặc thiệp một đột nhiên đổi hình.",
+      "status": "chưa chạy"
+    }
+  ],
+  "creative_test": "Che 024–027, mời người xem đoán từ hai bầu dục; ở 045 che thoại và xem người xem có chỉ được chỗ sáp hở trước khi Fin chọn giữ răng.",
+  "fallback": "Thử giấy và sáp trước; nếu loang, giảm nước và dùng nét sáp dày, giữ khe răng đủ rộng. Dự phòng dùng ba tờ vật mẫu cùng mẫu vẽ tại ba giai đoạn ướt, ghi rõ là mẫu thay thế.",
+  "scenes": [
+    {
+      "id": "001",
+      "plane": "REAL",
+      "visual": "Cận thiệp trắng",
+      "action": "Emma mở phong bì lấy thiệp trắng",
+      "dialogue": "An empty card?",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "START",
+      "speaker": "Emma"
+    },
+    {
+      "id": "002",
+      "plane": "REAL",
+      "visual": "Cận thiệp trắng",
+      "action": "Fin chỉ góc giấy có nét hơi bóng",
+      "dialogue": "Look here.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "001",
+      "speaker": "Fin"
+    },
+    {
+      "id": "003",
+      "plane": "REAL",
+      "visual": "Cận thiệp trắng",
+      "action": "Emma nghiêng thiệp, nét cong thoáng hiện",
+      "dialogue": "A little line!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "002",
+      "speaker": "Emma"
+    },
+    {
+      "id": "004",
+      "plane": "REAL",
+      "visual": "Toàn bàn thủ công",
+      "action": "Fin đặt khay dưới thiệp",
+      "dialogue": "On the tray.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "003",
+      "speaker": "Fin"
+    },
+    {
+      "id": "005",
+      "plane": "REAL",
+      "visual": "Toàn bàn thủ công",
+      "action": "Emma lấy mẩu giấy thử riêng",
+      "dialogue": "Try this first.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "004",
+      "speaker": "Emma"
+    },
+    {
+      "id": "006",
+      "plane": "REAL",
+      "visual": "Toàn bàn thủ công",
+      "action": "Fin đặt bút sáp trắng cạnh giấy",
+      "dialogue": "White on white.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "005",
+      "speaker": "Fin"
+    },
+    {
+      "id": "007",
+      "plane": "REAL",
+      "visual": "Đỉnh bàn",
+      "action": "Fin kẻ một vạch sáp lên nửa trái",
+      "dialogue": "One white line.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "006",
+      "speaker": "Fin"
+    },
+    {
+      "id": "008",
+      "plane": "REAL",
+      "visual": "Đỉnh bàn",
+      "action": "Emma giữ nửa phải nguyên giấy",
+      "dialogue": "This side is plain.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "007",
+      "speaker": "Emma"
+    },
+    {
+      "id": "009",
+      "plane": "REAL",
+      "visual": "Đỉnh bàn",
+      "action": "Fin đặt bút ra khỏi khay",
+      "dialogue": "Ready for blue.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "008",
+      "speaker": "Fin"
+    },
+    {
+      "id": "010",
+      "plane": "REAL",
+      "visual": "Cận ngang cọ",
+      "action": "Emma lấy ít màu nước xanh loãng",
+      "dialogue": "A little blue.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "009",
+      "speaker": "Emma"
+    },
+    {
+      "id": "011",
+      "plane": "REAL",
+      "visual": "Cận ngang cọ",
+      "action": "Cọ kéo qua giấy thường trước",
+      "dialogue": "The paper is blue.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "010",
+      "speaker": "Emma"
+    },
+    {
+      "id": "012",
+      "plane": "REAL",
+      "visual": "Cận ngang cọ",
+      "action": "Cọ chạm vạch sáp, nét sáng hiện ra",
+      "dialogue": "I see the line.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "011",
+      "speaker": "Emma"
+    },
+    {
+      "id": "013",
+      "plane": "REAL",
+      "visual": "Macro giấy",
+      "action": "Một giọt màu tụ cạnh nét sáp",
+      "dialogue": "A little drop.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "012",
+      "speaker": "Emma"
+    },
+    {
+      "id": "014",
+      "plane": "REAL",
+      "visual": "Macro giấy",
+      "action": "Emma chấm giọt bằng khăn",
+      "dialogue": "Touch it here.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "013",
+      "speaker": "Emma"
+    },
+    {
+      "id": "015",
+      "plane": "REAL",
+      "visual": "Macro giấy",
+      "action": "Nét trắng giữ nguyên sau khi thấm",
+      "dialogue": "Still white.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "014",
+      "speaker": "Emma"
+    },
+    {
+      "id": "016",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Fin đưa thiệp thật lên khay",
+      "dialogue": "Now the card.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "015",
+      "speaker": "Fin"
+    },
+    {
+      "id": "017",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Emma giữ cạnh khô bằng hai ngón",
+      "dialogue": "Hold this side.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "016",
+      "speaker": "Emma"
+    },
+    {
+      "id": "018",
+      "plane": "REAL",
+      "visual": "Qua vai Fin",
+      "action": "Fin quét dải dưới đầu tiên",
+      "dialogue": "Start down here.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "017",
+      "speaker": "Fin"
+    },
+    {
+      "id": "019",
+      "plane": "REAL",
+      "visual": "Đỉnh thiệp",
+      "action": "Hai hình bầu dục trắng hiện ra",
+      "dialogue": "Two feet?",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "018",
+      "speaker": "Emma"
+    },
+    {
+      "id": "020",
+      "plane": "REAL",
+      "visual": "Đỉnh thiệp",
+      "action": "Emma ướm tay như chim bước",
+      "dialogue": "Walk, walk.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "019",
+      "speaker": "Emma"
+    },
+    {
+      "id": "021",
+      "plane": "REAL",
+      "visual": "Đỉnh thiệp",
+      "action": "Fin dừng cọ trước phần giữa",
+      "dialogue": "Wait and see.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "020",
+      "speaker": "Fin"
+    },
+    {
+      "id": "022",
+      "plane": "REAL",
+      "visual": "Cận nét giữa",
+      "action": "Emma quét thêm dải màu",
+      "dialogue": "A little more.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "021",
+      "speaker": "Emma"
+    },
+    {
+      "id": "023",
+      "plane": "REAL",
+      "visual": "Cận nét giữa",
+      "action": "Một đường cong nối hai bầu dục",
+      "dialogue": "They join here.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "022",
+      "speaker": "Fin"
+    },
+    {
+      "id": "024",
+      "plane": "REAL",
+      "visual": "Cận nét giữa",
+      "action": "Fin đổi đoán thành chiếc thuyền",
+      "dialogue": "A little boat?",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "023",
+      "speaker": "Fin"
+    },
+    {
+      "id": "025",
+      "plane": "REAL",
+      "visual": "Đỉnh cố định",
+      "action": "Fin quét dải trên, hai mắt lộ ra",
+      "dialogue": "Two eyes!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "024",
+      "speaker": "Fin"
+    },
+    {
+      "id": "026",
+      "plane": "REAL",
+      "visual": "Đỉnh cố định",
+      "action": "Emma xoay thiệp cho mắt ở phía trên",
+      "dialogue": "This way up.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "025",
+      "speaker": "Emma"
+    },
+    {
+      "id": "027",
+      "plane": "REAL",
+      "visual": "Đỉnh cố định",
+      "action": "Đường ngang dưới mắt thành miệng cười",
+      "dialogue": "A frog!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "026",
+      "speaker": "Fin"
+    },
+    {
+      "id": "028",
+      "plane": "REAL",
+      "visual": "Trung bàn",
+      "action": "Emma đặt thiệp cạnh mẫu thử",
+      "dialogue": "One little frog.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "027",
+      "speaker": "Emma"
+    },
+    {
+      "id": "029",
+      "plane": "REAL",
+      "visual": "Trung bàn",
+      "action": "Fin chỉ vào miệng ếch",
+      "dialogue": "Can it talk?",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "028",
+      "speaker": "Fin"
+    },
+    {
+      "id": "030",
+      "plane": "REAL",
+      "visual": "Trung bàn",
+      "action": "Emma làm động tác mở sách tưởng tượng",
+      "dialogue": "Imagine a pond.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "029",
+      "speaker": "Emma"
+    },
+    {
+      "id": "031",
+      "plane": "SCEN_A",
+      "visual": "Tranh cắt xanh lá",
+      "action": "Ếch giấy đội lá trên đầu",
+      "dialogue": "A leaf hat!",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-IMAG",
+      "state_from": "030",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "032",
+      "plane": "SCEN_A",
+      "visual": "Tranh cắt xanh lá",
+      "action": "Ếch mở miệng thành chiếc ô",
+      "dialogue": "A big mouth.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-IMAG",
+      "state_from": "031",
+      "speaker": "Fin (VO)"
+    },
+    {
+      "id": "033",
+      "plane": "SCEN_A",
+      "visual": "Tranh cắt xanh lá",
+      "action": "Chiếc ô giấy cụp xuống thành nụ cười",
+      "dialogue": "Smile again.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-IMAG",
+      "state_from": "032",
+      "speaker": "Emma (VO)"
+    },
+    {
+      "id": "034",
+      "plane": "REAL",
+      "visual": "Toàn bàn",
+      "action": "Fin trở về bàn, thiệp vẫn phẳng",
+      "dialogue": "Here is our card.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "030",
+      "speaker": "Fin"
+    },
+    {
+      "id": "035",
+      "plane": "REAL",
+      "visual": "Toàn bàn",
+      "action": "Emma chỉ đúng miệng ếch cũ",
+      "dialogue": "The mouth is here.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "034",
+      "speaker": "Emma"
+    },
+    {
+      "id": "036",
+      "plane": "REAL",
+      "visual": "Toàn bàn",
+      "action": "Fin lấy tờ trắng thứ hai",
+      "dialogue": "One for you.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "035",
+      "speaker": "Fin"
+    },
+    {
+      "id": "037",
+      "plane": "REAL",
+      "visual": "Đỉnh giấy mới",
+      "action": "Fin vẽ kín một nét cong bằng sáp",
+      "dialogue": "A secret smile.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "036",
+      "speaker": "Fin"
+    },
+    {
+      "id": "038",
+      "plane": "REAL",
+      "visual": "Đỉnh giấy mới",
+      "action": "Emma quay lưng giữ bí mật",
+      "dialogue": "I will wait.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "037",
+      "speaker": "Emma"
+    },
+    {
+      "id": "039",
+      "plane": "REAL",
+      "visual": "Đỉnh giấy mới",
+      "action": "Fin thêm hai dấu tròn trên nét",
+      "dialogue": "Two little eyes.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "038",
+      "speaker": "Fin"
+    },
+    {
+      "id": "040",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Fin trượt tờ thứ hai sang khay sạch",
+      "dialogue": "Your turn now.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "039",
+      "speaker": "Fin"
+    },
+    {
+      "id": "041",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Emma nhúng đầu cọ rồi gạt nhẹ",
+      "dialogue": "Less water.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "040",
+      "speaker": "Emma"
+    },
+    {
+      "id": "042",
+      "plane": "REAL",
+      "visual": "Cận tay",
+      "action": "Emma quét màu qua mắt trái",
+      "dialogue": "I see one eye.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "041",
+      "speaker": "Emma"
+    },
+    {
+      "id": "043",
+      "plane": "REAL",
+      "visual": "Đỉnh sát",
+      "action": "Mắt phải lộ ở dải kế",
+      "dialogue": "And one more.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "042",
+      "speaker": "Emma"
+    },
+    {
+      "id": "044",
+      "plane": "REAL",
+      "visual": "Đỉnh sát",
+      "action": "Emma kéo cọ tới nét miệng",
+      "dialogue": "Here comes the smile.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "043",
+      "speaker": "Emma"
+    },
+    {
+      "id": "045",
+      "plane": "REAL",
+      "visual": "Đỉnh sát",
+      "action": "Một chỗ sáp hở nhận màu xanh",
+      "dialogue": "A blue tooth!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "044",
+      "speaker": "Fin"
+    },
+    {
+      "id": "046",
+      "plane": "REAL",
+      "visual": "Trung hai bạn",
+      "action": "Fin đưa tay tìm bút định sửa",
+      "dialogue": "I missed a spot.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "045",
+      "speaker": "Fin"
+    },
+    {
+      "id": "047",
+      "plane": "REAL",
+      "visual": "Trung hai bạn",
+      "action": "Emma đặt ngón mình trước răng như ếch",
+      "dialogue": "It looks funny.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "046",
+      "speaker": "Emma"
+    },
+    {
+      "id": "048",
+      "plane": "REAL",
+      "visual": "Trung hai bạn",
+      "action": "Fin hạ bút và giữ chiếc răng",
+      "dialogue": "I like it.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "047",
+      "speaker": "Fin"
+    },
+    {
+      "id": "049",
+      "plane": "REAL",
+      "visual": "Cận hai thiệp",
+      "action": "Emma xếp thiệp ráo cạnh nhau",
+      "dialogue": "Two frog friends.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "048",
+      "speaker": "Emma"
+    },
+    {
+      "id": "050",
+      "plane": "REAL",
+      "visual": "Cận hai thiệp",
+      "action": "Fin đặt tờ thử thành lối đi ở giữa",
+      "dialogue": "A path for them.",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "049",
+      "speaker": "Fin"
+    },
+    {
+      "id": "051",
+      "plane": "REAL",
+      "visual": "Cận hai thiệp",
+      "action": "Emma chỉ chiếc răng để chọn thiệp của mình",
+      "dialogue": "This one is mine.",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "050",
+      "speaker": "Emma"
+    },
+    {
+      "id": "052",
+      "plane": "REAL",
+      "visual": "Trung kết",
+      "action": "Fin cười mím môi giống con ếch đầu",
+      "dialogue": "Look at my smile.",
+      "hold": "Giữ khung để đọc điểm xuất phát",
+      "ref": "EP34-REAL",
+      "state_from": "051",
+      "speaker": "Fin"
+    },
+    {
+      "id": "053",
+      "plane": "REAL",
+      "visual": "Trung kết",
+      "action": "Emma dùng lưỡi che một răng như thiệp thứ hai",
+      "dialogue": "My funny tooth!",
+      "hold": "Ưu tiên chi tiết gây thay đổi trong cùng trục",
+      "ref": "EP34-REAL",
+      "state_from": "052",
+      "speaker": "Emma"
+    },
+    {
+      "id": "054",
+      "plane": "REAL",
+      "visual": "Trung kết",
+      "action": "Hai bạn nâng thiệp ngang cằm thành ảnh đôi",
+      "dialogue": "Hello, frogs!",
+      "hold": "Giữ hình cuối đủ lâu để đọc kết quả",
+      "ref": "EP34-REAL",
+      "state_from": "053",
+      "speaker": "Fin"
+    }
+  ]
+}

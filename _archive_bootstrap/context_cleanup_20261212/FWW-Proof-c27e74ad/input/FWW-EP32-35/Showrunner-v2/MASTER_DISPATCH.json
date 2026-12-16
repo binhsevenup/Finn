@@ -1,0 +1,71 @@
+{
+  "executive_verdict": {
+    "scope": "Bàn giao quyết định EP28–32",
+    "production_authorized": false,
+    "confirmed_frame_errors": [],
+    "evidence_status": "Chưa kiểm trực tiếp frame; các khóa là quyết định từ bàn giao."
+  },
+  "episode_directives": [
+    {
+      "episode": 28,
+      "decision": "QC có chọn lọc trên 005–014; ưu tiên chuyển trạng thái và cặp trước/sau khung nghi vấn. Chỉ mở rộng khi lỗi tái hiện ở cảnh kề.",
+      "perspective_question": null,
+      "test_status": "unrun"
+    },
+    {
+      "episode": 29,
+      "decision": "Khóa scale và topology theo master trước QC; chuẩn hóa góc và độ sâu.",
+      "perspective_question": "Chênh lệch pixel có biến mất khi khớp góc và độ sâu?",
+      "test_status": "unrun"
+    },
+    {
+      "episode": 30,
+      "decision": "Khóa master trần, điểm neo dây và bóng. Chồng mốc kiến trúc và lần tia sáng.",
+      "perspective_question": null,
+      "test_status": "unrun"
+    },
+    {
+      "episode": 31,
+      "decision": "Khóa chuỗi nhân quả. Xem không lời để kiểm tra tác nhân → biến đổi → hệ quả.",
+      "perspective_question": null,
+      "test_status": "unrun"
+    },
+    {
+      "episode": 32,
+      "decision": "Chỉ phát triển concept. Chờ kết quả ba keyframe và quyết định riêng trước batch.",
+      "perspective_question": null,
+      "test_status": "unrun"
+    }
+  ],
+  "ep32_breakthrough_pitch": {
+    "title": "Một con cá qua hai bức tường",
+    "hook": "Fin thấy mũi cá biến mất ở mép. Khi đuôi còn trên tường trái, mũi và vây xuất hiện trên tường phải.",
+    "challenge": "Nếu silhouette gập ở cổ, người xem dễ đọc thành hai cá hoặc cá bị cắt. Dùng một vây lưng, một đuôi chẻ và đường góc nền cố định.",
+    "tests": [
+      {
+        "frame": "K1 · trước góc",
+        "setup": "Cá trên tường trái, thấy vật đục và đèn trong sơ đồ đối chứng.",
+        "pass": "Đọc được đầu, đuôi và hướng bơi khi che thoại.",
+        "fail": "Trông như đốm sáng hoặc không định được hướng.",
+        "status": "unrun"
+      },
+      {
+        "frame": "K2 · qua góc",
+        "setup": "Dịch ngang cùng độ sâu, đầu và vây sang phải, đuôi còn trái.",
+        "pass": "Người xem không được gợi ý chỉ đúng đầu/đuôi của một con; contour nối đúng tại mép.",
+        "fail": "Đọc thành hai cá hoặc contour lệch cao ở mép.",
+        "status": "unrun"
+      },
+      {
+        "frame": "K3 · sau góc",
+        "setup": "Đặt cá hoàn toàn bên phải. Đánh dấu kích thước đối chứng tại cùng vị trí bóng; đưa vật gần nguồn theo cùng tia tâm.",
+        "pass": "Bóng lớn hơn dấu đối chứng; mốc nền và camera giữ nguyên; vẫn nhận ra cá.",
+        "fail": "Bóng to do zoom, đổi tường, đổi đèn hoặc biên mờ mất vây.",
+        "status": "unrun"
+      }
+    ],
+    "fallback": "Một đèn, cá giấy và một tường phẳng. Đánh dấu hai vị trí trên cùng tia tâm, cho Fin dự đoán bóng ở vị trí nào lớn hơn. Bỏ cú vượt góc nếu thử K2 thất bại; trình lại payoff và đối chiếu 20 đề tài.",
+    "approval": "concept_development_only",
+    "originality_review": "Đã đối chiếu 20 đề tài trong CREATIVE_BLACKLIST.md. Giữ một nguồn trắng, cá giấy nguyên cỡ và đường góc hiện rõ. Điểm nhận diện là một silhouette liên tục qua hai mặt tường. Nếu bỏ góc, đánh giá lại payoff so với EP26 và EP28."
+  }
+}

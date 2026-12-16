@@ -1,0 +1,1072 @@
+{
+  "episode_id": "EP_33",
+  "generated_at": "2026-12-09T08:48:06+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_10_curtain_listening_nook",
+        "tool_tag": "@env_10_curtain_listening_nook",
+        "plain_name": "the curtain listening nook",
+        "source": "[NEW: EP_33]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\env_10_curtain_listening_nook.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep33_grid",
+        "tool_tag": "@props_ep33_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_33]",
+        "local_ref_path": "E:\\Finn\\EP_33\\refs\\props_ep33_grid.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "027",
+        "028",
+        "030",
+        "037",
+        "040"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "043",
+        "046",
+        "049",
+        "052"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "007",
+        "010",
+        "013",
+        "016",
+        "019"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "022",
+        "025"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "props_ep33_grid"
+      ],
+      "scene_ids": [
+        "031"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "008",
+        "009",
+        "011"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "012",
+        "014",
+        "015",
+        "017",
+        "018"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "020",
+        "021",
+        "023",
+        "024",
+        "026"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "029",
+        "032",
+        "033",
+        "034",
+        "035"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "036",
+        "038",
+        "039",
+        "041",
+        "042"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "044",
+        "045",
+        "047",
+        "048",
+        "050"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "051",
+        "053",
+        "054"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1724,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Dramatic low-angle over-the-shoulder mystery shot (60 cm height) from behind Fin (85 cm golden-blonde curls, kelly-green frog romper) seated at the left oak chair: Fin tilts his head with one small finger poised near his ear, gazing toward the gently billowing opaque pastel-sage curtain on screen-right as quiet mystery taps come from behind it while the opposite right chair sits empty! **Environment:** @env_10_curtain_listening_nook cell 4: dramatic diagonal nook view past Fin's shoulder across the round oak table, empty right chair, left window over wicker shelves, acoustic wall panels, and pleated pastel-sage curtain on screen-right. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting flat on the oak table in front of Fin). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Dramatic Low-Angle Over-The-Shoulder Mystery Shot (60 cm height, 28mm lens) behind Fin toward the empty chair and sage curtain, full 16:9 frame. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin solo in view, zero second person visible, single cardboard pad. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 1696,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @001. **Subject:** [REAL] Dynamic table-height Dutch-tilt (8-degree) close-up: Fin (85 cm golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog romper) leans forward excitedly over the round oak table, tapping once gently with his right fingertips onto the ribbed kraft cardboard pad (#2) while glancing sideways toward the empty chair and closed sage curtain with a mischievous grin! **Environment:** @env_10_curtain_listening_nook cell 6: dynamic table-height close-up across the round oak play table toward the empty right chair and pleated pastel-sage curtain. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad under Fin's right fingertips). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Dynamic Dutch-Tilt (8-Degree) Table-Height Profile Close-Up (45mm lens) capturing Fin's fingertips on the pad and curious eyes, full 16:9 frame. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin solo in view, zero second person visible, single cardboard pad. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 1721,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @001. **Subject:** [REAL] Dynamic 45-degree reverse angle from beside the subtly tented pastel-sage curtain edge looking back across the empty right chair at Fin (85 cm golden-blonde curls, frog romper): Fin freezes mid-tap with his open right palm hovering clearly above the cardboard pad (#2) with a clear air gap, turning his wide-eyed gaze straight toward the moving curtain! **Environment:** @env_10_curtain_listening_nook cell 3: 45-degree reverse nook view from near the closed sage curtain looking past the empty right chair toward Fin, the round oak table, and sunlit left window. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting cleanly below Fin's hovering open hand). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Dynamic 45-Degree Reverse Angle (35mm lens) from beside the curtain edge looking past the empty chair to Fin, full 16:9 frame. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Clear gap between Fin's hand and pad, zero face or person revealed behind the curtain. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1793,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Fin stands beside the empty right wooden chair near the round oak table, leaning forward slightly to peek curiously around the chair back and under the table while glancing toward the closed pastel-sage curtain on screen-right; left chair sits slightly pushed back; zero other person in the room. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting undisturbed on the left side of the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full room view capturing the left chair, round oak table, empty right chair, Fin peeking, and closed right-side curtain. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin standing beside empty right chair, curtain completely closed, single cardboard pad. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 1810,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @004. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching wide nook framing from frame 004, Fin steps partway back toward the left chair and points gently with one small finger toward the pastel-sage curtain on screen-right as the lower curtain fabric puffs gently outward then settles, empty right chair cleanly visible between Fin and the curtain. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad on the left side of the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — wide nook framing linking Fin's pointing finger and the subtly bulging right curtain edge. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Curtain puff remains opaque with zero person visible, single cardboard pad. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 1783,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @004. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching wide nook framing from frame 004, Fin returns to the left wooden chair and uses both small hands to slide and center his single ribbed kraft cardboard tapping pad neatly toward the middle of the round oak table with a bright eager smile toward the right curtain. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad centered on the oak table under both of Fin's hands). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — clear full view of Fin seated on left sliding the single pad toward center. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single cardboard pad centered on table, empty right chair, closed curtain. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1693,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Seated at the left side of the oak table, Fin taps two brisk even beats with his right fingertips onto the ribbed surface of his cardboard tapping pad while watching the closed pastel-sage curtain in soft focus across the table on screen-right. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad flat on the wood table under Fin's right tapping fingers). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close-Up at Table Height — tight focus on Fin's hands and pad on left with distant right curtain hem visible. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single cardboard pad on wood table, zero second person visible. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1723,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @007. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching table-level framing from frame 007, Fin lifts both small open hands slightly apart above the edge of his cardboard tapping pad in an inviting waiting gesture, eyebrows lifted cheerfully toward the screen-right curtain. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting untouched below Fin's open waiting hands). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close-Up at Table Height — clear view of Fin's open waiting hands above the single pad. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands raised cleanly off the pad, curtain closed on screen-right. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1728,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @007. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching table-level framing from frame 007, Fin holds his open hand steady beside the cardboard pad and leans one ear politely toward screen-right with surprised delight as two matching reply taps sound from behind the curtain. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting still on the oak table beside Fin's open hand). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close-Up at Table Height — capturing Fin's attentive listening expression and still hands. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands still off pad, curtain closed, zero visual sound waves. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1654,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): From over Fin's left shoulder across the oak table toward the empty right chair and closed pastel-sage curtain on screen-right, Fin reaches his right hand forward to tap one short single beat onto his cardboard tapping pad. **Environment:** @env_10_curtain_listening_nook cell 4: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad on the table ahead of Fin). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Over-the-Shoulder Shot from Left Chair — looking past Fin's golden curls across the pad and empty chair toward the closed curtain. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single pad on table, empty right chair, closed opaque curtain. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 1723,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @010. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching over-the-shoulder angle from frame 010, Fin lowers his hands gently onto his lap out of reach of the cardboard pad and watches the completely motionless pastel-sage curtain patiently during a quiet pause. **Environment:** @env_10_curtain_listening_nook cell 4: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting untouched on the oak table in front of Fin). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Over-the-Shoulder Shot from Left Chair — looking across the untouched pad toward the still right-side curtain. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands tucked calmly off table, curtain completely motionless. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 1671,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @010. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching over-the-shoulder angle from frame 010, Fin perks up happily toward the closed sage curtain across the empty right chair as one delayed single tap echoes back, hands remaining politely off the pad. **Environment:** @env_10_curtain_listening_nook cell 4: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting untouched on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Over-the-Shoulder Shot from Left Chair — framing Fin's joyful reaction toward the curtain. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands off table, empty chair, closed opaque curtain. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1657,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): At table-level profile, Fin turns his head backward over his left shoulder toward the sunlit window and padded acoustic panels on the left wall behind him with a puzzled thoughtful frown, both small hands resting gently on the oak table edge beside his pad. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad resting cleanly on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Side-Profile Shot at Table Level — keeping Fin left, table center, and closed curtain right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin looking back left toward wall, single pad on table. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "013"
+      ],
+      "char_length": 1705,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @013. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching table-level profile from frame 013, Fin turns his face smoothly back across the oak table toward the closed pastel-sage curtain on screen-right with bright curious eyes and a gentle questioning smile, hands resting off the cardboard pad. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 single 22x18 cm ribbed kraft cardboard tapping pad sitting flat on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Side-Profile Shot at Table Level — preserving frame 013 table and curtain axis. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin looking right toward curtain, single pad untouched. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "013"
+      ],
+      "char_length": 1786,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @013. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching table-level profile from frame 013, Fin pulls the 12 cm folded pastel-yellow paper ear-icon turn card from his romper pocket and sets it upright on the oak table right beside his 22x18 cm cardboard pad with the ear icon facing toward camera. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 ribbed kraft cardboard tapping pad beside #4 folded 12 cm pastel-yellow paper ear-icon card set upright on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Side-Profile Shot at Table Level — showing Fin placing the folded ear-icon card clearly beside his pad. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** One cardboard pad plus one folded ear card on table, curtain closed. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1689,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Seated at the left of the oak table beside his cardboard pad and upright paper ear-icon card, Fin brings both small palms together cleanly in mid-air in one bright cheerful clap while looking toward the right curtain. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad and #4 folded 12 cm paper ear-icon card resting untouched on the oak table below Fin's clapping hands). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Framing Face and Hands — tight view of Fin clapping above the table with pad and ear card in foreground. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Both hands clapping in mid-air above table, zero contact with pad. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1704,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @016. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching face-and-hands framing from frame 016, Fin holds both small palms suspended clearly apart in mid-air above the oak table, leaning forward slightly in quiet suspense while watching screen-right. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad and #4 folded paper ear-icon card resting still on the wood table below Fin's open hands). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Framing Face and Hands — capturing Fin's waiting hands held apart above the props. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands suspended apart in mid-air, zero contact with pad. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1714,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @016. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching face-and-hands framing from frame 016, Fin keeps both palms frozen apart in mid-air with eyes widening in surprised realization toward the screen-right curtain as a crisp tapping sound—not a clap—answers from behind the fabric. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad and #4 folded paper ear-icon card resting untouched on the table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Framing Face and Hands — showing Fin's startled expression and still separated hands. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands frozen apart, zero sound waves, curtain closed. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1677,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Seated on the left chair at the oak table with the pastel-sage curtain visible on screen-right, Fin presses both palms completely flat and firmly down onto the top surface of his 22x18 cm cardboard tapping pad to keep both hands still. **Environment:** @env_10_curtain_listening_nook cell 8: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad pressed under both of Fin's flat palms beside #4 standing paper ear-icon card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium-Wide Side Shot — framing Fin on left with both hands flat on the pad and the full sage curtain on screen-right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Both Fin palms flat on pad, empty right chair, closed curtain. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "019"
+      ],
+      "char_length": 2027,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @019. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching medium-wide framing from frame 019 capturing Fin on camera-left and the full bottom hem of the opaque pastel-sage curtain above the oak floor on screen-right together in one frame; both of Fin's palms rest completely flat and motionless on top of his cardboard pad as he listens intently right, while one small localized cloth fold near the bottom curtain hem shifts slightly from the hidden player behind it. **Environment:** @env_10_curtain_listening_nook cell 8: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad pinned under both of Fin's flat motionless palms beside #4 standing paper ear-icon card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium-Wide Side Shot — framing Fin's flat hands on the pad on left and the shifting lower curtain hem on screen-right together. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin's palms completely flat and motionless, small fold shift at curtain hem, zero floating notes, zero sound waves, zero visible Emma. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "019"
+      ],
+      "char_length": 1684,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @019. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching medium-wide framing from frame 019, keeping both small palms flat on his cardboard tapping pad, Fin breaks into a warm joyful grin looking toward the right curtain as he realizes a real friend is behind it. **Environment:** @env_10_curtain_listening_nook cell 8: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad under Fin's flat palms beside #4 standing paper ear-icon card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium-Wide Side Shot — framing Fin smiling toward the curtain with hands still flat on pad. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands flat on pad, curtain still closed on screen-right. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1662,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): In wide view of the play nook, Fin uses his left fingertips to slide the upright 12 cm paper ear-icon card slightly closer to himself beside his cardboard pad while smiling warmly toward the closed sage curtain on screen-right. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 standing paper ear-icon card pulled close to Fin on left beside #2 cardboard tapping pad on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full room framing Fin left, empty chair right, and closed curtain far right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single pad and ear card on table, empty right chair, curtain closed. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "022"
+      ],
+      "char_length": 1733,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @022. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching wide nook framing from frame 022, Fin sits quietly with hands lowered comfortably near his lap, tilting his head slightly as two slow widely spaced taps echo softly from behind the closed pastel-sage curtain on screen-right. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad and #4 standing paper ear-icon card resting side by side in front of Fin on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — preserving frame 022 layout across table, empty chair, and right curtain. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Hands still off pad, empty right chair, curtain closed. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "022"
+      ],
+      "char_length": 1637,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @022. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching wide nook framing from frame 022, Fin leans slightly forward and taps his cardboard pad calmly in matching slow deliberate spacing with his right hand while watching the right curtain happily. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad tapped gently by Fin beside #4 standing paper ear-icon card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — preserving frame 022 full room framing. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single pad on table, empty right chair, curtain closed. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1684,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Table-level view angled past Fin on the left toward the right-side pastel-sage curtain; Fin watches excitedly beside his cardboard pad and ear card as the vertical leading edge of the closed sage curtain shifts slightly sideways toward the edge of the room. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#2 cardboard tapping pad and #4 standing paper ear-icon card on Fin's side of the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Shot Angled Right — framing Fin's excited face left and the shifting edge of the sage curtain on screen-right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Curtain edge shifts sideways slightly, nobody revealed yet. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "025"
+      ],
+      "char_length": 1996,
+      "prompt": "**Identity Anchor:** use attached reference for @char_fin (keep exact face, golden curls, proportions, and frog romper; Emma is completely hidden and absent from frame). Continuity anchor: match room layout, lighting, and prop states from @025. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper): Matching right-angled framing from frame 025, one adult woman's hand with a cream knit sleeve cuff peeks slightly out from the parting pastel-sage curtain edge on screen-right holding a second matching 22x18 cm ribbed kraft cardboard tapping pad while her face and body stay hidden behind the fabric; Fin gasps happily pointing from the left chair beside his own first pad. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#3 second matching 22x18 cm cardboard pad held by the peeking hand beside the curtain, plus #2 Fin's first cardboard pad and #4 ear card on the table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Shot Angled Right — showing Fin on left with pad #1 and the peeking hand holding pad #2 at the curtain gap on screen-right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Only one peeking hand with cream knit cuff visible at curtain seam, face hidden, two distinct cardboard pads. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2103,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Reveal moment: Emma steps completely out from behind the settled pastel-sage curtain on screen-right toward the empty right wooden chair with a warm joyful smile, holding a second separate matching 22x18 cm ribbed kraft cardboard tapping pad in her left hand with her right hand poised gently above it ready to tap; Fin sits delighted on the left chair at the oak table with his own first cardboard pad and standing ear-icon card. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#1 two separate identical 22x18 cm ribbed kraft cardboard tapping pads—pad #1 on the oak table before Fin and pad #2 held by Emma—plus #4 standing paper ear card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium-Wide Two-Shot at Table Level — framing Fin and pad #1 on left with Emma stepping out holding pad #2 on screen-right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Emma clearly emerges on screen-right, curtain hangs still behind her, both separate cardboard pads clearly countable. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1886,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Two-shot across the round oak table: Emma sits comfortably on the right wooden chair opposite Fin and lowers her second 22x18 cm ribbed kraft cardboard tapping pad cleanly onto her right side of the oak table facing Fin's first pad on the left, both smiling brightly. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#1 two separate identical 22x18 cm cardboard tapping pads resting opposite each other on the oak table, with #4 standing paper ear card near Fin). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Table Level — balanced profile framing Fin left and Emma right across the two opposite pads. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Two separate cardboard pads flat on oak table opposite each other, curtain calm behind Emma. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "028"
+      ],
+      "char_length": 1899,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @028. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching table-level two-shot from frame 028, Fin reaches gently forward with his right hand to place the 12 cm folded pastel-yellow paper ear-icon card squarely in the center of the oak table directly between Fin's left pad and Emma's right pad while Emma watches warmly. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two opposite 22x18 cm cardboard tapping pads with the 12 cm folded paper ear-icon card centered neatly between them). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Table Level — framing Fin left, Emma right, and centered ear card between both pads. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card centered between pad #1 (left) and pad #2 (right). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1904,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: At the oak table matching the exact centered layout (Fin seated left with his cardboard pad, folded paper ear-icon card centered on the table, Emma seated right with her cardboard pad), Emma rests her hands lightly near the table edge and closes her eyes with a joyful imaginative smile while Fin watches her curiously. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two opposite 22x18 cm cardboard tapping pads with the 12 cm folded paper ear-icon card centered between them). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Table Level — capturing Emma's smiling closed-eyes daydream moment across the table from Fin. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Emma eyes gently closed, Fin watching attentively, both pads and centered ear card locked. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1522,
+      "prompt": "**Identity Anchor:** use attached design reference for the paper craft drums and ear card; zero human characters on screen. **Subject:** [SCEN_A] Imaginative paper-craft daydream insert framed wholly on a bright crimson-red matte craft paper stage with soft daydream vignette glow: two cute tactile red-and-blue paper toy drums wearing tiny pointed cone party hats with yellow pom-poms (red-hat drum left, blue-hat drum right) face each other cheerfully beside the standing pastel-yellow ear card; zero human characters. **Environment:** imaginative craft stage matched to env_10_curtain_listening_nook cell 9 ambient palette. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#5 & #10 cute red-and-blue toy paper drums wearing red and blue cone hats beside the folded yellow paper ear-icon card on red paper backdrop). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Close Craft Table Shot — centered full-frame composition on the matte crimson-red paper stage. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Soft daydream vignette glow, tactile paper fibers, zero human characters visible. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "031"
+      ],
+      "char_length": 1404,
+      "prompt": "**Identity Anchor:** use attached design reference for the paper craft drums and ear card; zero human characters on screen. Continuity anchor: match room layout, lighting, and prop states from @031. **Subject:** [SCEN_A] Matching crimson-red paper craft stage from frame 031: the left red-hat paper toy drum tilts forward in a polite cheerful bow toward the yellow ear card while the right blue-hat drum remains upright, soft daydream vignette glow, zero human characters. **Environment:** imaginative craft stage matched to env_10_curtain_listening_nook cell 9 ambient palette. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#5 & #10 left red-hat toy paper drum bowing politely beside the folded yellow ear card and upright right blue-hat drum). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Close Craft Table Shot — preserving exact frame 031 red paper stage. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Soft daydream vignette glow, zero human characters visible. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "031"
+      ],
+      "char_length": 1419,
+      "prompt": "**Identity Anchor:** use attached design reference for the paper craft drums and ear card; zero human characters on screen. Continuity anchor: match room layout, lighting, and prop states from @031. **Subject:** [SCEN_A] Matching crimson-red paper craft stage from frame 031: the left red-hat paper toy drum sits upright again while the right blue-hat paper toy drum tilts forward in a cheerful bowing reply beside the yellow ear card, soft daydream vignette glow, zero human characters. **Environment:** imaginative craft stage matched to env_10_curtain_listening_nook cell 9 ambient palette. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#5 & #10 right blue-hat toy paper drum bowing politely beside the upright left red-hat drum and folded yellow ear card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Close Craft Table Shot — preserving exact frame 031 red paper stage. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Soft daydream vignette glow, zero human characters visible. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 1945,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @030. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Returning cleanly from the daydream to the exact play-table layout of frame 030, wide view of the play nook shows Emma opening her eyes brightly with a warm smile opposite Fin across the oak table, both separate cardboard pads sitting cleanly on their respective sides and the ear card centered between them. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two separate 22x18 cm cardboard tapping pads opposite each other with the 12 cm folded paper ear-icon card centered between them). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full nook view linking frame 030 layout with Emma's opened eyes. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Exact frame 030 prop layout restored, zero daydream paper drums present. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "034"
+      ],
+      "char_length": 1858,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @034. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching wide nook framing from frame 034, Fin reaches happily across the oak table with his right hand to slide the 12 cm folded paper ear-icon card over to Emma's right side beside her cardboard pad, nodding warmly for Emma to be the listener. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two separate cardboard tapping pads on table with the folded paper ear-icon card slid neatly beside Emma's right pad). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — clear full view of Fin handing the ear card across to Emma. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card now positioned beside Emma on right, both pads separate. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "034"
+      ],
+      "char_length": 1798,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @034. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching wide nook framing from frame 034, with the paper ear-icon card resting beside attentive Emma on the right, Fin raises his right fingertips and taps one crisp starting beat onto his left cardboard pad with a bright smile. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Fin's left cardboard pad tapped once by Fin while Emma's right pad and the folded ear-icon card rest beside Emma). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — preserving full room symmetry. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card remains on Emma's side, Fin taps pad #1 once. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1799,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Table-level two-shot framing Fin's hands on the left and Emma's hands on the right; leaving her cardboard pad untouched beside the ear-icon card, smiling Emma brings both hands together cleanly in one cheerful mid-air clap to answer Fin with a new sound. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Fin's left cardboard pad on table, Emma's right cardboard pad untouched beside the standing paper ear-icon card). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Table Level — highlighting Emma's clapping hands above her untouched pad. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Emma claps in mid-air above untouched pad #2, ear card beside Emma. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "037"
+      ],
+      "char_length": 1833,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @037. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching table-level framing from frame 037, Fin smiles brightly and pulls the folded 12 cm paper ear-icon card gently back over to his left side beside his cardboard pad using his left hand, taking his turn to listen. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two separate cardboard tapping pads opposite each other with the folded paper ear-icon card pulled beside Fin's left pad). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Table Level — clear hand path as Fin moves the ear card to his left side. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card now beside Fin on left, both pads untouched. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "037"
+      ],
+      "char_length": 1858,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @037. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching table-level framing from frame 037, Fin rests both small hands peacefully beside his ear-icon card on the left while smiling Emma lifts her right hand and taps two quick light beats on her right cardboard pad. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Emma's right cardboard pad tapped by Emma's right fingertips while Fin's left pad and folded ear-icon card stay untouched on the left). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Table Level — framing Emma tapping twice on right while Fin listens calmly on left. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin hands calm off pad #1, ear card on Fin's left side. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1842,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Over-left/shoulder framing past eager Fin toward warm smiling Emma across the oak table: Fin impulsively starts lifting his right hand partway toward his cardboard pad too early, catching himself mid-air with an amused wide-eyed grin while his left hand stays near his ear card. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Fin's left cardboard pad beneath Fin's hovering right hand, standing ear-icon card on left, Emma's right pad across the table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Over-Fin-Shoulder Two-Shot at Table Level — foreground Fin pausing his early hand mid-air facing Emma. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Clear air gap below Fin's paused hand, ear card on Fin's side. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "040"
+      ],
+      "char_length": 1945,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @040. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching over-Fin-shoulder framing from frame 040, patient smiling Emma extends one gentle index finger downward toward the clean empty oak wood space between the two cardboard pads to show the waiting beat, while Fin holds his raised right hand paused politely in mid-air. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two separate cardboard tapping pads with clear empty wooden space between them indicated by Emma's pointing finger, plus ear card beside Fin). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Over-Fin-Shoulder Two-Shot at Table Level — clear pointing gesture over the empty space between pads. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin holds hand hovering off pad #1, Emma points to empty wood space between pads. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "040"
+      ],
+      "char_length": 1800,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @040. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching over-Fin-shoulder framing from frame 040, Emma opens her right palm upward in an encouraging turn-taking cue, and delighted Fin lowers his right hand onto his left cardboard pad to play his turn. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Fin tapping his left cardboard pad beside the ear card while Emma opens her hand beside her right pad). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Over-Fin-Shoulder Two-Shot at Table Level — capturing Emma's open cue hand and Fin's tap. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Emma open-palm cue on right, Fin tapping pad #1 on left. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1779,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Front-balanced two-shot across the round oak table: Emma on the right taps a crisp quick-then-slow beat on her cardboard pad while Fin listens closely on the left beside his ear-icon card with both hands resting calmly near his chin/lap. **Environment:** @env_10_curtain_listening_nook cell 8: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Emma's right cardboard pad under Emma's tapping fingers, Fin's left pad and standing ear-icon card untouched on left). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Front Two-Shot, Eye Level — keeping both characters and both separate pads cleanly readable. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin listening calmly on left, Emma tapping pad #2 on right. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "043"
+      ],
+      "char_length": 1779,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @043. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching front-balanced two-shot from frame 043, Fin beams proudly as he mirrors the exact slow rhythm pause on his left cardboard pad with his right hand while Emma nods warmly from the right chair beside her pad. **Environment:** @env_10_curtain_listening_nook cell 8: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Fin tapping his left cardboard pad beside the ear card while Emma watches beside her right pad). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Front Two-Shot, Eye Level — preserving exact frame 043 framing. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Fin tapping pad #1 on left, Emma watching warmly on right. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "043"
+      ],
+      "char_length": 1833,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @043. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching front-balanced two-shot from frame 043, Fin and Emma each reach smoothly with one hand to nudge the folded paper ear-icon card back to the center of the oak table between their two cardboard pads, smiling together. **Environment:** @env_10_curtain_listening_nook cell 8: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two separate cardboard tapping pads opposite each other with the folded paper ear-icon card pushed back to center by both players). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Front Two-Shot, Eye Level — balanced teamwork gesture centering the ear card. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card returned to center between pad #1 and pad #2. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1875,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Close table-level shot framing Fin on the left holding the folded 12 cm paper ear-icon card in his left hand yet playfully raising his right hand above his cardboard pad by mistake with a sheepish giggle, while Emma watches from the right with a gentle amused smile. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 folded paper ear-icon card held in Fin's left hand while #2 Fin's left cardboard pad sits below his raised right hand and Emma's pad rests on right). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close Table Two-Shot — tight focus on Fin holding the ear card while playfully catching his raised right hand. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card clearly in Fin's left hand, right hand hovering above pad #1. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "046"
+      ],
+      "char_length": 1881,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @046. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching close table-level framing from frame 046, Fin tucks his cheeky right hand playfully underneath his own chin to hold it completely still while holding the folded paper ear-icon card neatly in his left hand, smiling brightly at Emma. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 folded paper ear-icon card held in Fin's left hand while both separate cardboard pads rest untouched on the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close Table Two-Shot — adorable close framing of Fin tucking his right hand beneath his chin. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Right hand tucked under Fin's chin, ear card in left hand, pads untouched. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "046"
+      ],
+      "char_length": 1862,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @046. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching close table-level framing from frame 046, cheerful Emma laughs softly and taps once lightly on her right cardboard pad to begin the final round while Fin watches happily with his right hand tucked under his chin and the ear card in his left hand. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 Emma tapping her right cardboard pad while Fin holds the folded paper ear-icon card in his left hand beside his untouched left pad). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close Table Two-Shot — preserving exact frame 046 framing. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Emma tapping pad #2, Fin listening with right hand under chin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1786,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Wide shot framing both wooden chairs at the round oak table: Emma lifts her right hand smoothly off her right cardboard pad and pauses completely still after one final tap, while Fin sits attentive on the left holding the folded ear-icon card. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#4 two separate cardboard tapping pads on the oak table, Emma pausing above her right pad, Fin holding the folded paper ear card on left). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full two-chair nook composition before the final clap. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Emma hand paused off pad #2, Fin holding ear card on left. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "049"
+      ],
+      "char_length": 1904,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @049. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching wide two-chair framing from frame 049, after slipping the folded paper ear card neatly into the front pocket of his green frog romper, Fin answers Emma with one joyful two-handed clap above his side of the oak table while Emma smiles warmly. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#1 two separate identical 22x18 cm ribbed kraft cardboard tapping pads resting face-up on the oak table while the folded ear card is stowed inside Fin's romper pocket). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — clean wide shot of Fin's celebratory final clap. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Ear card stowed inside Fin's pocket (not on table), both pads face-up. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "049"
+      ],
+      "char_length": 1871,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @049. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching wide two-chair framing from frame 049, Fin on the left and Emma on the right each use both hands to flip their own 22x18 cm ribbed cardboard tapping pads smoothly face-down onto the round oak table to close the game with happy smiles. **Environment:** @env_10_curtain_listening_nook cell 1: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#1 two separate 22x18 cm ribbed kraft cardboard tapping pads turned neatly face-down on opposite sides of the oak table). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — synchronized closing gesture flipping both pads face-down. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Both pads flipped face-down on table, ear card stowed inside Fin's romper pocket. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1849,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Warm close table-level ending shot: Fin glances playfully downward touching the outside of his green frog romper pocket with his right fingertips as a tiny paper rustle catches his ear, while smiling Emma watches warmly across the two flipped cardboard pads. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#1 two face-down 22x18 cm cardboard tapping pads resting on the oak table while the folded ear card remains hidden inside Fin's romper pocket). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close Ending Shot at Table Level — focusing warmly on Fin touching his pocket with Emma smiling on right. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Both pads flipped face-down, Fin touching romper pocket curiously. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "052"
+      ],
+      "char_length": 1886,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @052. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching close ending framing from frame 052, Fin grins brightly as he pulls the slightly folded 12 cm pastel-yellow paper ear-icon card out from his green frog romper pocket and holds it up cheerfully with his right hand. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#5 slightly folded 12 cm pastel-yellow paper ear-icon card held up in Fin's right hand above the table beside the two face-down cardboard pads). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close Ending Shot at Table Level — clear view of Fin revealing the folded ear card from his pocket. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single folded ear card pulled from pocket, two flipped pads on table. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    },
+    {
+      "scene_id": "054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_10_curtain_listening_nook",
+        "props_ep33_grid"
+      ],
+      "prior_scene_refs": [
+        "052"
+      ],
+      "char_length": 1945,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. Continuity anchor: match room layout, lighting, and prop states from @052. **Subject:** [REAL] Fin (85 cm golden-blonde curls, rosy cheeks, wide dark-brown eyes, kelly-green frog romper) on screen-left and Emma (167 cm wavy honey-blonde hair, thin round glasses, lavender top, cream knit cardigan, floral skirt, white sneakers) on screen-right: Matching close ending framing from frame 052, Emma leans warmly across the oak table holding the folded 12 cm paper ear-icon card gently right beside her ear with a playful listening smile as Fin laughs delightedly beside the two face-down cardboard pads. **Environment:** @env_10_curtain_listening_nook cell 6: sunlit nook with oak floor, round cream rug, round oak table, left and right wooden child chairs, left window over wicker shelves, beige-sage acoustic wall panels, and pastel-sage pleated curtain on wood rod at screen-right with floor gap. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep33_grid (#5 slightly folded 12 cm pastel-yellow paper ear-icon card held gently beside Emma's ear above the two face-down cardboard pads). **Lighting:** crisp ~5500K natural window daylight from left, neutral shadows, zero yellow cast. **Camera:** Medium Close Ending Shot at Table Level — heartwarming closing gag callback framing Emma listening to the ear card and laughing Fin. **Style Quality:** high-end 3D stylized animated look, tactile wood, knit, and cardboard textures, expressive faces, single 16:9 frame. **Consistency Lock:** Single folded ear card beside Emma's ear, two flipped pads resting quietly on table. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, floating notes, sound waves, ruler lines, cm marks, extra fingers, duplicated props, text overlays, captions, watermark."
+    }
+  ]
+}

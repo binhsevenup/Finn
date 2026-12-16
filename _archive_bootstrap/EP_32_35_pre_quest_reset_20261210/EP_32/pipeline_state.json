@@ -1,0 +1,179 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_32",
+  "episode_dir": "E:\\Finn\\EP_32",
+  "scene_count": 54,
+  "cast_mode": "FIN_EMMA",
+  "raw_concept": "Cá voi bơi qua góc tường (Dịch ngang) — Mũi biến mất ở mép; Fin muốn đưa nguyên một con cá sang bên kia. Ngơ ngác → sợ cá bị gãy → tự tin dẫn cá về.",
+  "current_phase": "STEP_4_BATCH_54_IMAGES_RUNNING_NATIVE_FLOW",
+  "flow_authorization": {
+    "flow_authorized": true,
+    "credits_authorized": false,
+    "tool_required": "Flow Tool OHYEA!",
+    "native_composer_allowed": true,
+    "chatgpt_scene_image_allowed": false,
+    "batch_54_allowed": true,
+    "video_allowed": false,
+    "flow_project_name": "FWW_EP32",
+    "flow_tab": "agent-tab-1 (Google Flow - FWW_EP32)",
+    "flow_project_url": "https://flow.google.com/project/e59d3bd4-b6cc-4015-84f8-d0316bfdb99d",
+    "ohyea_tool_url": "https://flow.google.com/project/e59d3bd4-b6cc-4015-84f8-d0316bfdb99d/tool/b8f8365d-afbe-4d6f-8362-23cfcbff1f54?fromViewSource=tools",
+    "proof_order": [
+      "K2 017",
+      "K1 009",
+      "K3 038"
+    ]
+  },
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": false,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "files": {
+    "tag_registry": "tag_registry_32.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_32.md",
+    "idea": "idea_32.md",
+    "ref_prompts": "ref_prompts_32.md",
+    "kb": "kb_32.md",
+    "image": "image_32.md",
+    "video": "video_32.md",
+    "thoai": "thoai_32.md",
+    "direct_video": "direct_video_32.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_32.md",
+    "storyboard_video": "storyboard_video_32.md",
+    "continuity_ledger": "continuity_ledger_32.md",
+    "decisions": "decisions_32.md",
+    "lessons": "lessons_32.md",
+    "qc_notes": "qc_notes_32.md",
+    "overview_report": "overview_32.html",
+    "video_seedance": "video_prompts_seedance_32.md",
+    "youtube_pack": "youtube_pack_32.md",
+    "proof_prompts": "proof_prompts_32.md",
+    "ohyea_proof_batch": "batches/flow_ohyea_proofs_32.txt",
+    "handoff_episode_json": "episode.json",
+    "handoff_board": "BOARD.md"
+  },
+  "batches": {
+    "kb_batches_done": [
+      "001-020",
+      "021-039",
+      "040-054"
+    ],
+    "mode_4a_image_batches_done": [
+      "004-011",
+      "016-018"
+    ],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "11/54 clean images verified on disk (004-011, 016-018). Old 001/003 archived after Opening Hook Upgrade; 43 images remaining (001-003, 012-015, 019-054) at 0 credits — blocked in this session by HUB_WINDOW_REQUIRED (open in Hub window or dispatch from Hub-windowed runner using batches/flow_studio_director_images_32.txt / flow_browser_manifest_32.json).",
+    "reviewed_ids": [
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "016",
+      "017",
+      "018"
+    ],
+    "pending_re_render_or_missing_ids": [
+      "001",
+      "002",
+      "003",
+      "012",
+      "013",
+      "014",
+      "015",
+      "019-054"
+    ]
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-08T11:24:34+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00"
+    ],
+    "reused": {
+      "char_fin": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "to": "E:\\Finn\\EP_32\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "to": "E:\\Finn\\EP_32\\refs\\char_emma.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_09_shadow_corner_room",
+      "props_ep32_grid",
+      "props_scale_ep32"
+    ]
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:36+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:36+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:36+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:36+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:36+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:37+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:37+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:37+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-09T08:50:37+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-09T08:50:37+07:00"
+}

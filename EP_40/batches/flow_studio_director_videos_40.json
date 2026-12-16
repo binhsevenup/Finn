@@ -1,0 +1,524 @@
+[
+  {
+    "scene_id": "001-002",
+    "kb_trace": "KB re-read: kb_40.md lines 0010–0022 | kb location: env_25_snowy_front_porch sub_1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @001:start @002 @char_ben_winter @char_fin_winter @env_25_snowy_front_porch @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Outdoor Walkway Two-Shot cutting cleanly at t=5.0s to Reverse Threshold Porch Two-Shot. Smooth tracking glide ahead of Ben and Fin up the snowy path in Shot 1; steady interior threshold hold in Shot 2 Shot 1 (0s-5s) (matching @001): Wide Outdoor Two-Shot, Eye Level, 32mm: Ben briskly climbs the snowy stone walkway toward the wooden porch steps cradling prop #1 red gold-star paper roll and prop #2 green polka-dot paper roll under his right arm while Fin jogs excitedly beside him. Shot 2 (5s-10s) (matching @002): Reverse Threshold Two-Shot, Eye Level, 28mm: Ben swings open the cream front door with his left hand on the brass handle as Fin darts briskly across the holly doormat hugging the tall red star paper roll prop #1 with both small uncovered hands and a bright grin. Lighting: Crisp ~5500K–6000K bright winter daylight across pure white snow and warm wooden porch steps, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"Hurry, Fin! Mom's surprise starts in ten minutes!\" | Fin (5.4s–8.3s): \"Quick, Daddy! I have a giant surprise idea!\" (Ben speaks clearly from t=0.4s to t=3.6s while Fin keeps lips closed smiling eagerly; Fin speaks from t=5.4s to t=8.3s then closes his mouth in an excited grin (>=1.7s silent tail margin).) Audio & Voice: Brisk crunch of winter boots on light snow, playful urgent musical pulse, wooden door swing and crisp paper rustle; Ben's US dad baritone (energetic, warm, briskly playful cadence with clear A1-A2 pacing); Fin's US toddler voice (bright, bouncy, breathless excitement with tiny happy gasp). End Frame: At 10s, Fin stands inside across the holly doormat clutching the tall red star paper roll higher than his striped beanie while Ben steps through the open cream doorway behind him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hurry, Fin! Mom's surprise starts in ten minutes! Quick, Daddy! I have a giant surprise idea!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Outdoor Two-Shot, Eye Level, 32mm: Ben briskly climbs the snowy stone walkway toward the wooden porch steps cradling prop #1 red gold-star paper roll and prop #2 green polka-dot paper roll under his right arm while Fin jogs excitedly beside him."
+      },
+      {
+        "duration": "5s",
+        "description": "Reverse Threshold Two-Shot, Eye Level, 28mm: Ben swings open the cream front door with his left hand on the brass handle as Fin darts briskly across the holly doormat hugging the tall red star paper roll prop #1 with both small uncovered hands and a bright grin."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "kb_trace": "KB re-read: kb_40.md lines 0024–0029 | kb location: env_26_christmas_living_room cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @003:start @char_ben @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Establishing Living Room Two-Shot, Eye Level. Slow gentle push-in from the open living-room entry toward napping Ben on the sofa and inspired Fin by the tree Shot 1 (0s-6s): Wide Establishing Two-Shot, Eye Level, 28mm: Fin looks down at the empty spot beside the Christmas tree, pivots his curly head toward napping Ben on the cream sofa, and beams as a bright lightbulb idea lights up his face. Lighting: Crisp ~5500K–6000K bright winter daylight streaming through right windows with soft warm battery LED fairy-light glow in left mantle, zero flames, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–4.1s): \"Wait... Dad is the biggest Christmas present!\" (Fin speaks clearly from t=0.5s to t=4.1s then holds a sparkling excited smile with lips closed (>=1.9s silent tail margin); sleeping Ben keeps lips relaxed and closed.) Audio & Voice: Soft peaceful dad breathing on sofa, bright playful lightbulb bell chime, quiet sunlit living room ambience; Fin's US toddler voice (curious, surprised, rising delighted realization with clear slow A1-A2 pacing). End Frame: At 6s, Fin points happily toward napping Ben on the cream sofa while wrapping supplies sit neatly stacked on the oak coffee table and Ben sleeps peacefully uncovered above the shoulders. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Wait... Dad is the biggest Christmas present!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Establishing Two-Shot, Eye Level, 28mm: Fin looks down at the empty spot beside the Christmas tree, pivots his curly head toward napping Ben on the cream sofa, and beams as a bright lightbulb idea lights up his face."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_40.md lines 0031–0036 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @004:start @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Two-Shot, Eye Level. Steady locked medium shot with subtle tension tighten after Fin places the giant red bow Shot 1 (0s-6s): Medium Straight-On Sofa Shot, Eye Level, 35mm: Fin sets prop #3 giant red bow gently onto Ben's plaid blanket below his shoulders; Ben stirs slightly with a cartoon snore, making Fin stop abruptly like a tiny statue as Ruby calls from off-screen. Lighting: Crisp ~5500K–6000K bright winter daylight across sofa cushions and glossy red satin bow, neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (off-screen) (1.8s–4.3s): \"Fin! Is Mom's surprise ready yet?\" (Off-screen hallway voice from Ruby (from t=1.8s to t=4.3s) — visible characters Fin and Ben keep lips completely closed throughout (>=1.7s silent tail margin).) Audio & Voice: Soft satin bow plop on fleece blanket, comical dad snore HRRRM, sudden suspense pizzicato pluck; Ruby's US young sister voice from off-screen hallway (bright, curious, warm calling cadence with clear echoes). End Frame: At 6s, Fin remains frozen wide-eyed beside the sofa with both small hands hovering near the giant red bow resting safely below napping Ben's uncovered shoulders. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Fin! Is Mom's surprise ready yet?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Straight-On Sofa Shot, Eye Level, 35mm: Fin sets prop #3 giant red bow gently onto Ben's plaid blanket below his shoulders; Ben stirs slightly with a cartoon snore, making Fin stop abruptly like a tiny statue as Ruby calls from off-screen."
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "kb_trace": "KB re-read: kb_40.md lines 0038–0050 | kb location: env_26_christmas_living_room cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @005:start @006 @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Medium Close-Up cutting cleanly at t=5.0s to Close-Up Tabletop Shot. Steady low toddler-height hold in Shot 1; slight downward tilt onto the oak tabletop in Shot 2 Shot 1 (0s-5s) (matching @005): Low Toddler-Eye Medium Close-Up, 50mm: Fin glances nervously toward the hallway doorway, then lowers his finger from his lips and whispers his stealth mission with sparkling determined eyes. Shot 2 (5s-10s) (matching @006): Close-Up Tabletop Shot, 40mm: Fin leans briskly over the sunlit oak coffee table and lifts a smooth pre-cut rectangular sheet of prop #1 bright red gold-star wrapping paper with both small hands. Lighting: Crisp ~5500K–6000K bright diagonal winter daylight across the woven rug and warm oak wood grain, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Shh! This gift is for Mom! Don't wake Dad!\" | Fin (5.3s–8.3s): \"Okay! Wrap super fast and super quiet!\" (Fin whispers clearly from t=0.4s to t=3.6s then closes lips cleanly before the cut; Fin speaks excitedly from t=5.3s to t=8.3s then smiles determinedly (>=1.7s silent tail margin).) Audio & Voice: Soft tiptoe pizzicato strings, crisp smooth paper rustle on oak tabletop, zero scissors; Fin's US toddler voice (hushed, urgent, playful conspiratorial whisper shifting to eager fast focus). End Frame: At 10s, Fin holds the smooth red gold-star wrapping sheet prop #1 cleanly in both small hands above the sunlit oak coffee table ready to wrap. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Shh! This gift is for Mom! Don't wake Dad! Okay! Wrap super fast and super quiet!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Medium Close-Up, 50mm: Fin glances nervously toward the hallway doorway, then lowers his finger from his lips and whispers his stealth mission with sparkling determined eyes."
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Up Tabletop Shot, 40mm: Fin leans briskly over the sunlit oak coffee table and lifts a smooth pre-cut rectangular sheet of prop #1 bright red gold-star wrapping paper with both small hands."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "kb_trace": "KB re-read: kb_40.md lines 0052–0057 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @007:start @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Two-Shot, Eye Level. Gentle smooth horizontal pan tracking Fin's careful draping motion above the sofa blanket Shot 1 (0s-6s): Medium Straight-On Sofa Shot, Eye Level, 35mm: Fin floats the loose red gold-star wrapping sheet prop #1 softly down over prop #10 plaid blanket across Ben's waist and legs strictly below Ben's uncovered shoulders. Lighting: Crisp ~5500K–6000K bright winter daylight evenly illuminating Ben's uncovered face and the red star paper, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Soft and loose... right below your shoulders!\" (Fin speaks gently from t=0.4s to t=4.0s then closes his mouth in a satisfied whisper smile (>=2.0s silent tail margin); sleeping Ben keeps lips still.) Audio & Voice: Soft airy whoosh of wrapping paper settling smoothly over fleece blanket, gentle breathing; Fin's US toddler voice (gentle, tiptoe-soft, careful rhythmic encouragement with clear slow A1-A2 pacing). End Frame: At 6s, the red gold-star paper rests loosely below Ben's sage-olive shoulders while Ben's head Screen-Right and white sneakers Screen-Left remain completely visible. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Soft and loose... right below your shoulders!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Straight-On Sofa Shot, Eye Level, 35mm: Fin floats the loose red gold-star wrapping sheet prop #1 softly down over prop #10 plaid blanket across Ben's waist and legs strictly below Ben's uncovered shoulders."
+      }
+    ]
+  },
+  {
+    "scene_id": "008-009",
+    "kb_trace": "KB re-read: kb_40.md lines 0059–0071 | kb location: env_26_christmas_living_room cell 9",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @008:start @009 @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Up Tabletop Shot cutting cleanly at t=5.0s to Low Toddler-Eye Sofa Shot. Locked crisp tabletop framing in Shot 1; slight comedic punch-in on Fin's sleeve tug in Shot 2 Shot 1 (0s-5s) (matching @008): Close-Up Tabletop Shot, 50mm: Fin steadies the safe rounded sky-blue plastic tape dispenser prop #5 (zero sharp scissors) and pulls a clear glossy strip of tape with intense toddler concentration. Shot 2 (5s-10s) (matching @009): Low Toddler-Eye Sofa Shot, 35mm: Beside napping Ben, the curly clear tape flips onto Fin's green romper shoulder strap and arm; Fin tugs urgently until it springs loose with a loud comedic ZZZIP. Lighting: Crisp ~5500K–6000K bright winter daylight catching glossy clear tape highlights, neutral shadows, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.2s): \"Just one quiet piece of tape...\" | Fin (5.5s–8.3s): \"Uh-oh! Sticky sleeve! Let go!\" (Fin speaks hushedly from t=0.4s to t=3.2s then closes lips cleanly at the cut; Fin yelps playfully from t=5.5s to t=8.3s then clamps his mouth wide-eyed (>=1.7s silent tail margin).) Audio & Voice: Tiny squeaky tape pull, sudden comedic sticky tape snap ZZZIP, startled toddler gasp; Fin's US toddler voice (focused whisper tension escalating into funny surprised urgency and relieved squeak). End Frame: At 10s, Fin holds the detached tape strip away from his green romper strap looking nervously toward napping Ben on the cream sofa. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Just one quiet piece of tape... Uh-oh! Sticky sleeve! Let go!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Close-Up Tabletop Shot, 50mm: Fin steadies the safe rounded sky-blue plastic tape dispenser prop #5 (zero sharp scissors) and pulls a clear glossy strip of tape with intense toddler concentration."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Sofa Shot, 35mm: Beside napping Ben, the curly clear tape flips onto Fin's green romper shoulder strap and arm; Fin tugs urgently until it springs loose with a loud comedic ZZZIP."
+      }
+    ]
+  },
+  {
+    "scene_id": "010-011",
+    "kb_trace": "KB re-read: kb_40.md lines 0073–0085 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @010:start @011 @char_ben @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Shot cutting cleanly at t=5.0s to Low Toddler-Eye Tabletop Peek Shot. Steady medium hold on sofa in Shot 1; gentle upward peek tilt across oak tabletop in Shot 2 Shot 1 (0s-5s) (matching @010): Medium Straight-On Sofa Shot, 35mm: Ben crinkles his nose behind his round glasses, shifts his left crisp white sneaker slightly under the loose red paper edge on Screen-Left, and mumbles sleepily without waking. Shot 2 (5s-10s) (matching @011): Low Toddler-Eye Tabletop Close-Up, 50mm: Fin ducks smoothly behind the oak coffee table clutching prop #5 tape dispenser, peeking only his golden curls and wide eyes above the tabletop before breathing huge relief. Lighting: Crisp ~5500K–6000K bright winter daylight across sofa and oak tabletop, clean neutral shadows, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.5s–3.6s): \"Mmm... cozy... five more minutes...\" | Fin (5.4s–8.2s): \"Phew! Still asleep! Close call!\" (Ben mumbles sleepily from t=0.5s to t=3.6s then closes lips calmly; Fin whispers from t=5.4s to t=8.2s then closes his mouth in a relieved smile (>=1.8s silent tail margin).) Audio & Voice: Soft sofa cushion shift, gentle cartoon duck-whoosh, relieved toddler sigh; Ben's US dad baritone (drowsy, warm, muffled sleepy murmur); Fin's US toddler voice (hushed, breathless relief with happy whispered chuckle). End Frame: At 10s, Fin peeks happily over the oak coffee table edge with golden curls and big dark eyes grinning in relief that Ben stayed asleep. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Mmm... cozy... five more minutes... Phew! Still asleep! Close call!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Ben crinkles his nose behind his round glasses, shifts his left crisp white sneaker slightly under the loose red paper edge on Screen-Left, and mumbles sleepily without waking."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Tabletop Close-Up, 50mm: Fin ducks smoothly behind the oak coffee table clutching prop #5 tape dispenser, peeking only his golden curls and wide eyes above the tabletop before breathing huge relief."
+      }
+    ]
+  },
+  {
+    "scene_id": "012-013",
+    "kb_trace": "KB re-read: kb_40.md lines 0087–0099 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @012:start @013 @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Two-Shot holding cleanly across both wrapping layers. Subtle steady medium shot in Shot 1; slight push-in framing the giant red bow placement in Shot 2 Shot 1 (0s-5s) (matching @012): Medium Straight-On Sofa Shot, 35mm: Fin taps the clear tape neatly onto the red paper edge near Ben's knee and unfurls prop #2 green polka-dot wrapping sheet cleanly with a relieved grin. Shot 2 (5s-10s) (matching @013): Medium Straight-On Sofa Shot, 35mm: Fin lays prop #2 green polka-dot paper loosely over Ben's midsection strictly below his uncovered shoulders and re-centers prop #3 giant 30 cm red satin bow on top. Lighting: Crisp ~5500K–6000K bright winter daylight highlighting glossy red satin bow and festive paper patterns, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.5s–3.6s): \"Whew! Now the green polka-dot paper!\" | Fin (5.4s–8.3s): \"Red stars, green dots, giant red bow!\" (Fin speaks happily from t=0.5s to t=3.6s then closes lips cleanly at the cut; Fin chants proudly from t=5.4s to t=8.3s then beams silently (>=1.7s silent tail margin).) Audio & Voice: Soft tape press, crisp festive paper flutter, cheerful triumphant bell chime; Fin's US toddler voice (relieved excitement shifting to proud singsong satisfaction with clear A1-A2 pacing). End Frame: At 10s, red star paper, green polka-dot paper, and giant red bow rest neatly below Ben's uncovered shoulders while Fin admires his colorful work. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whew! Now the green polka-dot paper! Red stars, green dots, giant red bow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Fin taps the clear tape neatly onto the red paper edge near Ben's knee and unfurls prop #2 green polka-dot wrapping sheet cleanly with a relieved grin."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Fin lays prop #2 green polka-dot paper loosely over Ben's midsection strictly below his uncovered shoulders and re-centers prop #3 giant 30 cm red satin bow on top."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "kb_trace": "KB re-read: kb_40.md lines 0101–0106 | kb location: env_26_christmas_living_room cell 8",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @014:start @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Overview Two-Shot across living room. Steady elevated room-corner angle tilting subtly as Fin spins toward the doorway Shot 1 (0s-6s): High 3/4 Overview Two-Shot, 24mm: Fin steps back admiring his colorful creation with hands on hips, then snaps his curly head sharply toward the off-screen hallway doorway at sudden footsteps and darts toward the coffee table. Lighting: Crisp ~5500K–6000K bright winter daylight across the whole living room, warm battery LED lights in upper-left mantle, zero flames, zero yellow cast. Dialogue & Lip-Sync: Fin (1.2s–4.3s): \"Uh-oh! Footsteps! Hide behind the table!\" (Fin gasps and speaks urgently from t=1.2s to t=4.3s then closes his mouth tightly darting toward the table (>=1.7s silent tail margin); sleeping Ben keeps lips closed.) Audio & Voice: Brisk approaching sneaker footsteps echoing from hallway wood floor, playful suspense sting, soft toddler scamper; Fin's US toddler voice (startled surprise, quick hush urgency, crisp warning tone). End Frame: At 6s, Fin scoots rapidly behind the low oak coffee table while Ben sleeps peacefully under the red-green wrapping and giant bow on the cream sofa. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Uh-oh! Footsteps! Hide behind the table!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Overview Two-Shot, 24mm: Fin steps back admiring his colorful creation with hands on hips, then snaps his curly head sharply toward the off-screen hallway doorway at sudden footsteps and darts toward the coffee table."
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "kb_trace": "KB re-read: kb_40.md lines 0108–0120 | kb location: env_26_christmas_living_room cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @015:start @016 @char_ruby @char_fin @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Hallway Doorway Two-Shot cutting cleanly at t=5.0s to Medium Reciprocal Two-Shot. Gentle push toward Ruby peeking around the white door in Shot 1; steady reciprocal framing contrasting height in Shot 2 Shot 1 (0s-5s) (matching @015): Medium Two-Shot facing doorway, 35mm: Ruby peeks past the white doorframe narrowing her eyes toward the off-screen giant red bow while Fin pops up awkwardly with wide guilty eyes. Shot 2 (5s-10s) (matching @016): Medium Reciprocal Two-Shot, 35mm: Fin stretches both small 85 cm arms wide trying to block Ruby's view with a huge innocent grin as tall 115 cm Ruby leans right over his head to peek past him. Lighting: Crisp ~5500K–6000K bright winter daylight across doorway and hallway, zero flames in distant mantle, zero yellow cast across the cut. Dialogue & Lip-Sync: Ruby (0.5s–3.7s): \"Fin, why is a giant red bow moving?\" | Fin (5.3s–8.3s): \"Nothing! Just a big Christmas surprise!\" (Ruby asks curiously from t=0.5s to t=3.7s while Fin keeps lips closed nervously; Fin answers brightly from t=5.3s to t=8.3s then holds a tight nervous smile (>=1.7s silent tail margin).) Audio & Voice: Curious woodwind slide, light comedic pizzicato bounce; Ruby's US big-sister voice (curious, playful, gently puzzled inflection); Fin's US toddler voice (high, fast, overly innocent cheerful bluff). End Frame: At 10s, Fin still stands with tiny arms spread wide on Screen-Left while taller Ruby leans sideways on Screen-Right spotting something beyond him off-screen. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Fin, why is a giant red bow moving? Nothing! Just a big Christmas surprise!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot facing doorway, 35mm: Ruby peeks past the white doorframe narrowing her eyes toward the off-screen giant red bow while Fin pops up awkwardly with wide guilty eyes."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Reciprocal Two-Shot, 35mm: Fin stretches both small 85 cm arms wide trying to block Ruby's view with a huge innocent grin as tall 115 cm Ruby leans right over his head to peek past him."
+      }
+    ]
+  },
+  {
+    "scene_id": "017-018",
+    "kb_trace": "KB re-read: kb_40.md lines 0122–0134 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @017:start @018 @char_ben @char_ruby @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Shot cutting cleanly at t=5.0s to Medium Two-Shot beside Christmas Tree. Subtle push toward Ben's white sneakers on Screen-Left in Shot 1; steady reaction two-shot in Shot 2 Shot 1 (0s-5s) (matching @017): Medium Straight-On Sofa Shot, 35mm: In his sleep, Ben shifts his left ankle gently so both unmistakable crisp white sneakers poke clearly out beneath prop #2 green polka-dot paper on Screen-Left. Shot 2 (5s-10s) (matching @018): Medium Two-Shot beside Christmas Tree, 35mm: Ruby points toward the off-screen sofa gasping in realization, then breaks into an ecstatic mischievous grin beside astonished Fin. Lighting: Crisp ~5500K–6000K bright winter daylight across Ben's white sneakers and beside the sunlit Christmas tree, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.6s–3.2s): \"Zzz... mmm...\" | Ruby (5.3s–8.4s): \"Wait... those are Dad's white shoes! Genius!\" (Sleeping Ben mutters softly from t=0.6s to t=3.2s then relaxes; Ruby speaks thrilledly from t=5.3s to t=8.4s while Fin smiles open-eyed with closed lips (>=1.6s silent tail margin).) Audio & Voice: Soft comedic snore, subtle shoe leather rustle, bright aha bell chime, joyful sister giggle; Ben's US dad baritone (soft peaceful sleepy murmur); Ruby's US big-sister voice (sudden delighted realization, sparkling mischief, warm praise). End Frame: At 10s, Ruby beams enthusiastically pointing off-screen toward the sofa while Fin lights up realizing his big sister actually loves his idea. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Zzz... mmm... Wait... those are Dad's white shoes! Genius!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: In his sleep, Ben shifts his left ankle gently so both unmistakable crisp white sneakers poke clearly out beneath prop #2 green polka-dot paper on Screen-Left."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot beside Christmas Tree, 35mm: Ruby points toward the off-screen sofa gasping in realization, then breaks into an ecstatic mischievous grin beside astonished Fin."
+      }
+    ]
+  },
+  {
+    "scene_id": "019-020",
+    "kb_trace": "KB re-read: kb_40.md lines 0136–0148 | kb location: env_26_christmas_living_room cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @019:start @020 @char_ruby @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Two-Shot beside oak coffee table holding cleanly through alliance high-five. Steady low toddler-height two-shot in Shot 1; tiny joyful upward float on the high-five in Shot 2 Shot 1 (0s-5s) (matching @019): Low Toddler-Eye Two-Shot, 40mm: Ruby crouches beside the oak coffee table holding up prop #4 colorful mini star bows with a thrilled wink toward Fin. Shot 2 (5s-10s) (matching @020): Low Toddler-Eye Two-Shot, 40mm: Fin bounces happily and meets Ruby's right palm in a super-quiet stealth high-five while Ruby holds prop #4 in her left hand. Lighting: Crisp ~5500K–6000K bright winter daylight glinting off the shiny blue, yellow, red, and green mini bows, zero yellow cast across the cut. Dialogue & Lip-Sync: Ruby (0.5s–3.7s): \"I am in! Let's decorate Dad's sneakers!\" | Fin (5.3s–8.3s): \"Teamwork! This gift is for Mom!\" (Ruby speaks enthusiastically from t=0.5s to t=3.7s while Fin grins with closed lips; Fin celebrates softly from t=5.3s to t=8.3s then closes lips in a beaming smile (>=1.7s silent tail margin).) Audio & Voice: Playful caper bassline, bright crinkle of mini bow pack, soft muffled high-five pat; Ruby's US big-sister voice (mischievous, warm, conspiratorial excitement); Fin's US toddler voice (proud, joyful, whispered teamwork enthusiasm). End Frame: At 10s, Fin and Ruby beam side by side after their silent high-five with the colorful mini-bow pack ready in Ruby's left hand. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "I am in! Let's decorate Dad's sneakers! Teamwork! This gift is for Mom!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Two-Shot, 40mm: Ruby crouches beside the oak coffee table holding up prop #4 colorful mini star bows with a thrilled wink toward Fin."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Two-Shot, 40mm: Fin bounces happily and meets Ruby's right palm in a super-quiet stealth high-five while Ruby holds prop #4 in her left hand."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "kb_trace": "KB re-read: kb_40.md lines 0150–0155 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @021:start @char_ruby @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Two-Shot, Eye Level. Steady medium framing keeping Screen-Left shoe decoration and Screen-Right sleeping Ben in balance Shot 1 (0s-6s): Medium Straight-On Sofa Two-Shot, 35mm: Ruby delicately sticks shiny blue, yellow, red, and green mini bows prop #4 onto the toes of Ben's crisp white sneakers while Ben sleeps peacefully with uncovered face. Lighting: Crisp ~5500K–6000K bright winter daylight catching the shiny mini bows on Ben's white sneakers, neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–4.1s): \"Shh! Four sparkly bows on Dad's shoes!\" (Ruby whispers gigglingly from t=0.4s to t=4.1s then closes her lips in a sneaky smile (>=1.9s silent tail margin); sleeping Ben stays still.) Audio & Voice: Four tiny playful pop-stick sounds as mini bows land on white sneakers, quiet amused sister giggle; Ruby's US big-sister voice (hushed, giggling, playful conspiratorial whisper with clear A1-A2 diction). End Frame: At 6s, all four colorful mini bows sparkle on Ben's crisp white sneakers Screen-Left while Ruby admires her handiwork beside sleeping Ben. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Shh! Four sparkly bows on Dad's shoes!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Straight-On Sofa Two-Shot, 35mm: Ruby delicately sticks shiny blue, yellow, red, and green mini bows prop #4 onto the toes of Ben's crisp white sneakers while Ben sleeps peacefully with uncovered face."
+      }
+    ]
+  },
+  {
+    "scene_id": "022-023",
+    "kb_trace": "KB re-read: kb_40.md lines 0157–0169 | kb location: env_26_christmas_living_room cell 9",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @022:start @023 @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Up Tabletop Shot cutting cleanly at t=5.0s to Medium Straight-On Sofa Two-Shot. Steady close framing across oak tabletop in Shot 1; smooth gentle follow from center sofa toward pillow in Shot 2 Shot 1 (0s-5s) (matching @022): Close-Up Tabletop Shot, 50mm: Fin raises prop #6 oversized 100% BLANK cream cardstock gift tag with red braided string (zero text) and prop #9 plush red Santa hat excitedly above the oak coffee table. Shot 2 (5s-10s) (matching @023): Medium Straight-On Sofa Shot, 35mm: Fin tucks the red string of blank cream gift tag prop #6 neatly beneath giant red bow prop #3 and sets plush Santa hat prop #9 beside Ben's Screen-Right pillow without touching Ben's face. Lighting: Crisp ~5500K–6000K bright winter daylight across blank cream cardstock and soft plush Santa hat velvet, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.4s): \"Don't forget the big gift tag!\" | Fin (5.3s–8.3s): \"Tag under the bow... Santa hat here!\" (Fin speaks cheerfully from t=0.4s to t=3.4s then closes lips cleanly at cut; Fin speaks proudly from t=5.3s to t=8.3s then holds a bright grin (>=1.7s silent tail margin).) Audio & Voice: Crisp cardstock tap, soft plush velvet rustle on sofa cushion; Fin's US toddler voice (eager reminder transitioning into careful quiet pride with clear slow A1-A2 diction). End Frame: At 10s, the completely blank cream gift tag sits tucked cleanly under the giant red bow and the plush Santa hat rests beside Ben's Screen-Right pillow. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Don't forget the big gift tag! Tag under the bow... Santa hat here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Close-Up Tabletop Shot, 50mm: Fin raises prop #6 oversized 100% BLANK cream cardstock gift tag with red braided string (zero text) and prop #9 plush red Santa hat excitedly above the oak coffee table."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Fin tucks the red string of blank cream gift tag prop #6 neatly beneath giant red bow prop #3 and sets plush Santa hat prop #9 beside Ben's Screen-Right pillow without touching Ben's face."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "kb_trace": "KB re-read: kb_40.md lines 0171–0176 | kb location: env_26_christmas_living_room cell 4",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @024:start @char_ruby @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Reciprocal Two-Shot from beside Christmas tree across sofa. Smooth lateral glide following Ruby sweeping the wide gold ribbon across the sofa Shot 1 (0s-6s): Medium Reciprocal Two-Shot across sofa, 35mm: Ruby glides along the sofa front unrolling wide shiny gold satin ribbon prop #7 loosely across the cushions and draped blanket strictly below Ben's uncovered shoulders. Lighting: Crisp ~5500K–6000K bright winter daylight catching warm golden satin ribbon reflections, zero flames in mantle, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–4.2s): \"Add shiny gold ribbon... nice and loose!\" (Ruby speaks smoothly from t=0.4s to t=4.2s then closes her mouth in a proud artistic smile (>=1.8s silent tail margin); Ben keeps lips peacefully closed.) Audio & Voice: Silky ribbon unrolling rustle, magical sparkle chime; Ruby's US big-sister voice (light, gentle, cheerful finishing touch with calm careful emphasis on nice and loose). End Frame: At 6s, wide gold satin ribbon lies gracefully and loosely draped across the sofa cushions and blanket strictly below Ben's uncovered shoulders. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Add shiny gold ribbon... nice and loose!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Reciprocal Two-Shot across sofa, 35mm: Ruby glides along the sofa front unrolling wide shiny gold satin ribbon prop #7 loosely across the cushions and draped blanket strictly below Ben's uncovered shoulders."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "kb_trace": "KB re-read: kb_40.md lines 0178–0183 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @025:start @char_fin @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Hero Sofa Two-Shot, Eye Level. Slow celebratory push-out revealing the full sparkling Dad-present masterpiece cleanly Shot 1 (0s-8s): Medium Straight-On Hero Sofa Shot, 35mm: Fin spreads both arms wide in triumph, bounces proudly beside the wrapped sofa masterpiece (red star paper, green dots, giant red bow, blank cream tag, loose gold ribbon, Santa hat by pillow, mini bows on sneakers), and beams straight out. Lighting: Crisp ~5500K–6000K bright winter daylight creating vibrant highlights on all bows and gold satin ribbon, zero yellow cast. Dialogue & Lip-Sync: Fin (0.6s–5.2s): \"Ta-da! The biggest Christmas present ever!\" (Fin proclaims proudly from t=0.6s to t=5.2s then beams silently with arms still wide in cheerful victory (>=2.8s silent tail margin); sleeping Ben stays calm.) Audio & Voice: Grand festive fanfare chime, sparkling holiday bells, gentle peaceful sleeping breath; Fin's US toddler voice (triumphant, joyful, hushed celebration booming with proud toddler delight). End Frame: At 8s, Fin beams proudly beside the sparkling fully decorated sofa-Dad present with Ben's face Screen-Right 100% uncovered and blank tag intact. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Ta-da! The biggest Christmas present ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Straight-On Hero Sofa Shot, 35mm: Fin spreads both arms wide in triumph, bounces proudly beside the wrapped sofa masterpiece (red star paper, green dots, giant red bow, blank cream tag, loose gold ribbon, Santa hat by pillow, mini bows on sneakers), and beams straight out."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_40.md lines 0185–0190 | kb location: env_26_christmas_living_room cell 3",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @026:start @char_fin @char_ruby @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot beside Christmas Tree. Steady medium shot tracking the siblings' fist-bump and quick tiptoe exit toward the hallway Shot 1 (0s-6s): Medium Two-Shot beside Christmas Tree, 35mm: Fin and Ruby bump fists in happy stealth victory beside the sparkling Christmas tree, then spin eagerly and tiptoe toward the hallway to fetch Alex and Mom. Lighting: Crisp ~5500K–6000K bright winter window sunlight beside the twinkling Christmas tree, soft neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–3.8s): \"Quick! Let's get Alex and Mom now!\" (Ruby whispers urgently from t=0.4s to t=3.8s while Fin nods eagerly with closed smiling lips (>=2.2s silent tail margin).) Audio & Voice: Crisp playful fist-bump tap, quick scampering tiptoe steps across floor; Ruby's US big-sister voice (excited, brisk, conspiratorial hurry leading toward the reveal). End Frame: At 6s, Ruby and Fin dart playfully out toward the off-screen hallway leaving the sunlit Christmas tree twinkling brightly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Quick! Let's get Alex and Mom now!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot beside Christmas Tree, 35mm: Fin and Ruby bump fists in happy stealth victory beside the sparkling Christmas tree, then spin eagerly and tiptoe toward the hallway to fetch Alex and Mom."
+      }
+    ]
+  },
+  {
+    "scene_id": "027-028",
+    "kb_trace": "KB re-read: kb_40.md lines 0192–0208 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @027:start @028 @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Straight-On Sofa Shot cutting cleanly at t=5.0s to Medium Straight-On Sofa Shot. Subtle push-in toward Ben's winking eye in Shot 1; slight widen showing Screen-Right pillow reach in Shot 2 Shot 1 (0s-5s) (matching @027): Medium Close-Up Straight-On Sofa Shot, 50mm: Once alone, Ben pops one eye open behind his round black glasses, flashes a huge mischievous grin, and winks straight toward the camera revealing he is wide awake. Shot 2 (5s-10s) (matching @028): Medium Straight-On Sofa Shot, 35mm: Ben slides his right hand quietly behind his Screen-Right pillow, pats prop #8 hidden sage-green gift box with red ribbon for Mom, grins playfully, and shuts his eyes playing along. Lighting: Crisp ~5500K–6000K bright winter daylight catching bright sparkles on Ben's round glasses and prop #8 red ribbon, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.6s–3.9s): \"Hehe... my turn for a funny surprise!\" | Ben (5.3s–8.3s): \"Shh... Mom's real gift is right here!\" (Ben chuckles and speaks slyly from t=0.6s to t=3.9s then closes lips cleanly at cut; Ben whispers warmly from t=5.3s to t=8.3s then shuts eyes and closes lips (>=1.7s silent tail margin).) Audio & Voice: Cheeky xylophone pop as Ben's eye opens, soft gift-box cardstock tap behind pillow, sneaky tiptoe strings; Ben's US dad baritone (warm, mischievous, playful secret chuckle with clear slow A1-A2 whisper). End Frame: At 10s, Ben rests peacefully with both eyes closed pretending to snore again while Mom's real sage-green gift box sits tucked behind his Screen-Right pillow. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hehe... my turn for a funny surprise! Shh... Mom's real gift is right here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Close-Up Straight-On Sofa Shot, 50mm: Once alone, Ben pops one eye open behind his round black glasses, flashes a huge mischievous grin, and winks straight toward the camera revealing he is wide awake."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Ben slides his right hand quietly behind his Screen-Right pillow, pats prop #8 hidden sage-green gift box with red ribbon for Mom, grins playfully, and shuts his eyes playing along."
+      }
+    ]
+  },
+  {
+    "scene_id": "029-030",
+    "kb_trace": "KB re-read: kb_40.md lines 0210–0222 | kb location: env_26_christmas_living_room cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @029:start @030 @char_fin @char_alex @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Doorway Two-Shot cutting cleanly at t=5.0s to Low Toddler-Eye Two-Shot beside coffee table. Welcoming backward step tracking Alex entering in Shot 1; steady low toddler-eye angle in Shot 2 Shot 1 (0s-5s) (matching @029): Medium Two-Shot facing hallway doors, 35mm: Fin bounces happily beckoning older brother Alex through the sunlit white double doorway into the living room. Shot 2 (5s-10s) (matching @030): Low Toddler-Eye Two-Shot beside coffee table, 40mm: Alex crouches down beside the oak coffee table squinting off-screen toward the wrapped mound with an amused big-brother grin as Fin beams proudly. Lighting: Crisp ~5500K–6000K bright winter daylight across the entry doorway and woven living-room rug, neutral shadows, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Alex, come fast! This gift is for Mom!\" | Alex (5.3s–8.4s): \"Whoa! What is inside this giant present?\" (Fin speaks eagerly from t=0.4s to t=3.6s then closes lips cleanly at cut; Alex asks playfully from t=5.3s to t=8.4s while Fin beams silently (>=1.6s silent tail margin).) Audio & Voice: Brisk sneaker steps entering living room, bright festive pizzicato strings, curious musical chime; Fin's US toddler voice (eager, breathless, proud brotherly rush); Alex's US older-brother voice (lively, playful curiosity, warm amused inflection). End Frame: At 10s, Alex kneels beside beaming Fin near the oak coffee table grinning knowingly toward the off-screen sofa. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Alex, come fast! This gift is for Mom! Whoa! What is inside this giant present?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot facing hallway doors, 35mm: Fin bounces happily beckoning older brother Alex through the sunlit white double doorway into the living room."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Two-Shot beside coffee table, 40mm: Alex crouches down beside the oak coffee table squinting off-screen toward the wrapped mound with an amused big-brother grin as Fin beams proudly."
+      }
+    ]
+  },
+  {
+    "scene_id": "031-032",
+    "kb_trace": "KB re-read: kb_40.md lines 0224–0236 | kb location: env_26_christmas_living_room cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @031:start @032 @char_ruby @char_alex @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot beside Christmas Tree cutting cleanly at t=5.0s to Medium Straight-On Sofa Shot. Subtle conspiratorial lean-in in Shot 1; locked straight-on sofa framing catching wiggling shoes in Shot 2 Shot 1 (0s-5s) (matching @031): Medium Two-Shot beside Christmas Tree, 35mm: Ruby leans toward Alex beside the decorated Christmas tree and points slyly off-screen toward Dad's bow-covered white sneakers. Shot 2 (5s-10s) (matching @032): Medium Straight-On Sofa Shot, 35mm: Secretly-awake Ben peeks one eye open behind his round glasses with a cheeky grin and deliberately wiggles both bow-covered white sneakers back and forth on Screen-Left. Lighting: Crisp ~5500K–6000K bright winter daylight catching the shimmering colorful mini bows on Ben's wiggling white sneakers, zero yellow cast across the cut. Dialogue & Lip-Sync: Ruby (0.4s–3.8s): \"Look closely at the white shoes, Alex!\" | Ben (5.5s–8.2s): \"Wiggle, wiggle... hehe!\" (Ruby whispers clearly from t=0.4s to t=3.8s while Alex grins silently; Ben chuckles playfully from t=5.5s to t=8.2s then closes his mouth in a sneaky grin (>=1.8s silent tail margin).) Audio & Voice: Mischievous woodwind trill, goofy rubbery shoe wiggle-squeak SFX, quiet dad chuckle; Ruby's US big-sister voice (whispered, teasing, joyful secret sharing); Ben's US dad baritone (playful, tickled, bouncy comic tease). End Frame: At 10s, Ben's bow-covered white sneakers tilt playfully on Screen-Left as Ben grins with one mischievous peeking eye behind his glasses. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Look closely at the white shoes, Alex! Wiggle, wiggle... hehe!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot beside Christmas Tree, 35mm: Ruby leans toward Alex beside the decorated Christmas tree and points slyly off-screen toward Dad's bow-covered white sneakers."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Secretly-awake Ben peeks one eye open behind his round glasses with a cheeky grin and deliberately wiggles both bow-covered white sneakers back and forth on Screen-Left."
+      }
+    ]
+  },
+  {
+    "scene_id": "033-034",
+    "kb_trace": "KB re-read: kb_40.md lines 0238–0250 | kb location: env_26_christmas_living_room cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @033:start @034 @char_fin @char_alex @char_ruby @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Two-Shot beside coffee table cutting cleanly at t=5.0s to Medium Two-Shot beside Christmas Tree. Quick cheerful punch-in on Fin's amazed gasp in Shot 1; warm lively sibling frame by tree in Shot 2 Shot 1 (0s-5s) (matching @033): Low Toddler-Eye Two-Shot, 40mm: Fin's dark-brown eyes grow gigantic in genuine magic wonder while Alex holds his belly laughing happily beside the oak coffee table. Shot 2 (5s-10s) (matching @034): Medium Two-Shot beside Christmas Tree, 35mm: Alex points enthusiastically toward the open hallway laughing with Ruby, who nods eagerly to bring Mom Emma in for the grand joke. Lighting: Crisp ~5500K–6000K bright winter daylight across the woven rug and Christmas tree ornaments, neutral shadows, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.7s): \"Whoa! The present moved! It is magic!\" | Alex (5.3s–8.4s): \"Haha! Let's call Mom for the magic present!\" (Fin gasps amazedly from t=0.4s to t=3.7s while Alex laughs with closed lips after the cut; Alex speaks cheerfully from t=5.3s to t=8.4s while Ruby beams with lips closed (>=1.6s silent tail margin).) Audio & Voice: Magical harp shimmer, joyful brother laugh, upbeat holiday strings; Fin's US toddler voice (breathless, wide-eyed wonder, sparkling innocence); Alex's US older-brother voice (hearty, playful, energetic holiday mischief). End Frame: At 10s, Alex and Ruby turn happily toward the hallway doorway beside the twinkling tree ready to welcome Mom inside. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Whoa! The present moved! It is magic! Haha! Let's call Mom for the magic present!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Two-Shot, 40mm: Fin's dark-brown eyes grow gigantic in genuine magic wonder while Alex holds his belly laughing happily beside the oak coffee table."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot beside Christmas Tree, 35mm: Alex points enthusiastically toward the open hallway laughing with Ruby, who nods eagerly to bring Mom Emma in for the grand joke."
+      }
+    ]
+  },
+  {
+    "scene_id": "035-036",
+    "kb_trace": "KB re-read: kb_40.md lines 0252–0264 | kb location: env_26_christmas_living_room cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @035:start @036 @char_emma @char_fin @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Hallway Doorway Two-Shot cutting cleanly at t=5.0s to Medium Shot beside Flame-Free Mantle. Smooth backward glide as Fin leads Emma in Shot 1; steady warm medium hold beside LED mantle in Shot 2 Shot 1 (0s-5s) (matching @035): Medium Two-Shot facing hallway doors, 35mm: Fin guides Emma excitedly through the sunlit white double doorway into the living room with unstoppable toddler pride. Shot 2 (5s-10s) (matching @036): Medium Shot beside Flame-Free Mantle, 40mm: Beside the bright flame-free mantle lit only by battery LED fairy lights, Emma clasps both hands warmly with an amused smile gazing off-screen toward the wrapped sofa. Lighting: Crisp ~5500K–6000K bright winter daylight balanced with subtle warm battery LED fairy lights inside the clean firebox, zero flames, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Mommy, hurry! This gift is for you!\" | Emma (5.3s–8.4s): \"Oh my! What is inside this big present?\" (Fin speaks eagerly from t=0.4s to t=3.6s while Emma smiles with closed lips; Emma speaks playfully from t=5.3s to t=8.4s then closes lips into an amused smile (>=1.6s silent tail margin).) Audio & Voice: Gentle footsteps entering room, warm delighted mom gasp, gentle holiday chimes; Fin's US toddler voice (excited, affectionate, proud impatience); Emma's US mom voice (warm, melodic, amused curiosity with slow A1-A2 clarity). End Frame: At 10s, Emma beams warmly with clasped hands beside the flame-free LED fireplace mantle playing along wholeheartedly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Mommy, hurry! This gift is for you! Oh my! What is inside this big present?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot facing hallway doors, 35mm: Fin guides Emma excitedly through the sunlit white double doorway into the living room with unstoppable toddler pride."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Shot beside Flame-Free Mantle, 40mm: Beside the bright flame-free mantle lit only by battery LED fairy lights, Emma clasps both hands warmly with an amused smile gazing off-screen toward the wrapped sofa."
+      }
+    ]
+  },
+  {
+    "scene_id": "037-038",
+    "kb_trace": "KB re-read: kb_40.md lines 0266–0278 | kb location: env_26_christmas_living_room cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @037:start @038 @char_emma @char_fin @char_ruby @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Two-Shot on rug cutting cleanly at t=5.0s to Medium Reciprocal Two-Shot by tree. Tender low-angle hold at Fin's eye level in Shot 1; gentle reciprocal wink framing in Shot 2 Shot 1 (0s-5s) (matching @037): Low Toddler-Eye Two-Shot on woven rug, 40mm: Emma crouches lovingly down to Fin's 85 cm height as Fin waves both small hands excitedly proclaiming his magic Christmas surprise. Shot 2 (5s-10s) (matching @038): Medium Reciprocal Two-Shot by tree, 35mm: Beside the Christmas tree, Ruby gives Emma a big playful wink and points slyly toward the off-screen sofa while Emma chuckles warmly along. Lighting: Crisp ~5500K–6000K bright winter daylight across the woven rug and sunlit tree ornaments, zero flames in distant mantle, zero yellow cast across the cut. Dialogue & Lip-Sync: Fin (0.4s–3.7s): \"It is a magic Christmas surprise, Mommy!\" | Ruby (5.3s–8.4s): \"Careful, Mom! This present likes to wiggle!\" (Fin speaks proudly from t=0.4s to t=3.7s while Emma keeps lips closed smiling; Ruby speaks teasingly from t=5.3s to t=8.4s while Emma chuckles with lips closed (>=1.6s silent tail margin).) Audio & Voice: Joyful toddler bounce, warm loving mom chuckle, playful winking harp pluck; Fin's US toddler voice (hushed, magical awe, bubbling toddler pride); Ruby's US big-sister voice (cheeky, warm, playful conspiratorial warning). End Frame: At 10s, Ruby holds her cheeky wink pointing toward the off-screen sofa while Emma smiles affectionately ready for the big reveal. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "It is a magic Christmas surprise, Mommy! Careful, Mom! This present likes to wiggle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Two-Shot on woven rug, 40mm: Emma crouches lovingly down to Fin's 85 cm height as Fin waves both small hands excitedly proclaiming his magic Christmas surprise."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Reciprocal Two-Shot by tree, 35mm: Beside the Christmas tree, Ruby gives Emma a big playful wink and points slyly toward the off-screen sofa while Emma chuckles warmly along."
+      }
+    ]
+  },
+  {
+    "scene_id": "039-040",
+    "kb_trace": "KB re-read: kb_40.md lines 0280–0292 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @039:start @040 @char_ben @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Shot cutting cleanly at t=5.0s to Low Toddler-Eye Solo Close-Up. Steady medium sofa hold as the giant bow bobs in Shot 1; rapid suspense zoom-in on Fin's amazed face in Shot 2 Shot 1 (0s-5s) (matching @039): Medium Straight-On Sofa Shot, 35mm: Ben keeps his face 100% uncovered, winks straight at the viewer, and hums a deep jolly Santa chuckle making giant red bow prop #3 bob comically on his belly. Shot 2 (5s-10s) (matching @040): Low Toddler-Eye Solo Close-Up, 50mm: Fin claps both small hands onto his rosy cheeks with huge saucer-wide dark-brown eyes in peak cartoon astonishment that his gift can talk. Lighting: Crisp ~5500K–6000K bright winter daylight across Ben's uncovered face and Fin's rosy amazed cheeks, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"Ho, ho, ho! Merry Christmas!\" | Fin (5.4s–8.4s): \"Whoa! My Christmas present can talk!\" (Ben delivers his deep jolly Santa laugh from t=0.5s to t=3.5s then closes his mouth in a twinkling wink; Fin gasps amazedly from t=5.4s to t=8.4s then closes lips wide-eyed (>=1.6s silent tail margin).) Audio & Voice: Jolly deep Santa belly chuckle, comical red bow bobbing rustle, whimsical drumroll crescendo; Ben's US dad baritone (booming, merry, theatrical Santa warmth); Fin's US toddler voice (pure astonished awe, bright breathless wonder). End Frame: At 10s, Fin holds both hands pressed against his rosy cheeks with saucer-wide dark eyes poised right before the pop-out climax. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Ho, ho, ho! Merry Christmas! Whoa! My Christmas present can talk!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Ben keeps his face 100% uncovered, winks straight at the viewer, and hums a deep jolly Santa chuckle making giant red bow prop #3 bob comically on his belly."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Solo Close-Up, 50mm: Fin claps both small hands onto his rosy cheeks with huge saucer-wide dark-brown eyes in peak cartoon astonishment that his gift can talk."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "kb_trace": "KB re-read: kb_40.md lines 0294–0299 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @041:start @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Shot, Eye Level. Dynamic upward burst-out follow widening gently as colorful wrapping sheets flutter upward Shot 1 (0s-8s): Medium Straight-On Sofa Shot, 32mm: Ben springs upright with both arms flung wide in joyous holiday laughter, tossing the loose red-star paper, green polka-dot paper, and wide gold ribbon upward like cheerful paper snowflakes as the giant red bow tumbles onto his lap. Lighting: Crisp ~5500K–6000K bright winter daylight sparkling across fluttering gold satin ribbon and colorful papers, zero yellow cast. Dialogue & Lip-Sync: Ben (0.8s–4.8s): \"Surprise! Merry Christmas, everyone!\" (Ben shouts joyfully from t=0.8s to t=4.8s then closes lips into a wide beaming smile as the papers settle softly (>=3.2s silent tail margin).) Audio & Voice: Triumphant festive cymbal sparkle, fluttering paper whoosh, booming cheerful dad laugh; Ben's US dad baritone (joyous, booming, warm celebratory surprise with bright clear resonance). End Frame: At 8s, Ben sits grinning broadly on the cream sofa with the loose wrapping papers and gold ribbon settled gently around his knees and lap. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Surprise! Merry Christmas, everyone!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Straight-On Sofa Shot, 32mm: Ben springs upright with both arms flung wide in joyous holiday laughter, tossing the loose red-star paper, green polka-dot paper, and wide gold ribbon upward like cheerful paper snowflakes as the giant red bow tumbles onto his lap."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "kb_trace": "KB re-read: kb_40.md lines 0301–0306 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @042:start @char_ben @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Shot, Eye Level. Smooth slight push-in spotlighting the real sage-green gift box pulled from behind the pillow Shot 1 (0s-6s): Medium Straight-On Sofa Shot, 35mm: Chuckling warmly, Ben reaches behind his Screen-Right pillow and lifts out prop #8 real square wrapped sage-green gift box with red ribbon, presenting it proudly forward for Mom. Lighting: Crisp ~5500K–6000K bright winter daylight illuminating the sage-green gift box and crisp red satin bow, zero yellow cast. Dialogue & Lip-Sync: Ben (0.5s–4.2s): \"I was awake! Here is Mom's real gift!\" (Ben speaks merrily from t=0.5s to t=4.2s then closes his mouth beaming proudly while holding out the real gift box (>=1.8s silent tail margin).) Audio & Voice: Bright magical reveal chime, warm cheerful laughter, soft satin box rustle; Ben's US dad baritone (warm, amused triumph, affectionate holiday reveal with crisp A1-A2 clarity). End Frame: At 6s, Ben holds out Mom's real sage-green Christmas gift box proudly in both hands surrounded by settled wrapping paper. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "I was awake! Here is Mom's real gift!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Straight-On Sofa Shot, 35mm: Chuckling warmly, Ben reaches behind his Screen-Right pillow and lifts out prop #8 real square wrapped sage-green gift box with red ribbon, presenting it proudly forward for Mom."
+      }
+    ]
+  },
+  {
+    "scene_id": "043-044",
+    "kb_trace": "KB re-read: kb_40.md lines 0308–0320 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @043:start @044 @char_ben @char_emma @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Two-Shot cutting cleanly at t=5.0s to Low Toddler-Eye Solo Shot. Warm affectionate embrace frame in Shot 1; lively bouncing follow at toddler height in Shot 2 Shot 1 (0s-5s) (matching @043): Medium Straight-On Sofa Two-Shot, 35mm: Emma bursts into bright laughter, accepts prop #8 real sage-green gift box from Ben, and wraps her arm warmly around his shoulder in a happy holiday hug. Shot 2 (5s-10s) (matching @044): Low Toddler-Eye Solo Shot, 40mm: Fin hops merrily up and down on the woven rug clapping both small hands in pure delighted laughter realizing Dad was awake the whole time. Lighting: Crisp ~5500K–6000K bright winter daylight wrapping the family laughter in crisp natural warmth, zero yellow cast across the cut. Dialogue & Lip-Sync: Emma (0.4s–3.7s): \"Hahaha! You tricked us all, Ben!\" | Fin (5.3s–8.4s): \"Hehe! Daddy was awake the whole time!\" (Emma laughs and speaks joyfully from t=0.4s to t=3.7s while Ben beams with closed lips; Fin giggles happily from t=5.3s to t=8.4s then closes lips grinning while clapping (>=1.6s silent tail margin).) Audio & Voice: Warm orchestral swell, happy couple laughter, bouncy playful xylophone notes, bright toddler giggles; Emma's US mom voice (delighted, melodic laughter, affectionate surprise); Fin's US toddler voice (sunny, bubbly giggle realization). End Frame: At 10s, Fin lands happily on the woven rug with clapping small hands and beaming rosy cheeks beside the oak coffee table. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Hahaha! You tricked us all, Ben! Hehe! Daddy was awake the whole time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Straight-On Sofa Two-Shot, 35mm: Emma bursts into bright laughter, accepts prop #8 real sage-green gift box from Ben, and wraps her arm warmly around his shoulder in a happy holiday hug."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Solo Shot, 40mm: Fin hops merrily up and down on the woven rug clapping both small hands in pure delighted laughter realizing Dad was awake the whole time."
+      }
+    ]
+  },
+  {
+    "scene_id": "045-046",
+    "kb_trace": "KB re-read: kb_40.md lines 0322–0334 | kb location: env_26_christmas_living_room cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @045:start @046 @char_ben @char_fin @char_emma @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Two-Shot on rug cutting cleanly at t=5.0s to Medium Two-Shot beside Christmas Tree. Intimate warm push-in on father-son hug in Shot 1; gentle comforting tree-side hug frame in Shot 2 Shot 1 (0s-5s) (matching @045): Low Toddler-Eye Two-Shot on woven rug, 40mm: Ben kneels warmly at Fin's 85 cm height on the woven rug hugging his gentle little helper tightly with a proud loving smile. Shot 2 (5s-10s) (matching @046): Medium Two-Shot beside Christmas Tree, 35mm: Beside the twinkling Christmas tree, kneeling Emma cradles prop #8 sage-green gift box in her left arm and plants a loving kiss on Fin's rosy cheek. Lighting: Crisp ~5500K–6000K bright winter daylight wrapping both family hugs in soft natural clarity, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.4s–3.7s): \"You wrapped me so gently, little helper!\" | Emma (5.3s–8.3s): \"Best Christmas surprise ever, Fin!\" (Ben speaks affectionately from t=0.4s to t=3.7s while Fin hugs with closed lips; Emma praises warmly from t=5.3s to t=8.3s then closes lips kissing Fin's cheek softly (>=1.7s silent tail margin).) Audio & Voice: Warm acoustic guitar chord, gentle happy hug, loving kiss pop, sparkling holiday chimes; Ben's US dad baritone (tender, proud, affectionate appreciation); Emma's US mom voice (sweet, loving, grateful holiday warmth). End Frame: At 10s, Fin smiles bashfully with happy closed-crescent eyes nestled warmly beside Mom Emma and her real sage-green gift box. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "You wrapped me so gently, little helper! Best Christmas surprise ever, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Two-Shot on woven rug, 40mm: Ben kneels warmly at Fin's 85 cm height on the woven rug hugging his gentle little helper tightly with a proud loving smile."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot beside Christmas Tree, 35mm: Beside the twinkling Christmas tree, kneeling Emma cradles prop #8 sage-green gift box in her left arm and plants a loving kiss on Fin's rosy cheek."
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "kb_trace": "KB re-read: kb_40.md lines 0336–0348 | kb location: env_26_christmas_living_room cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @047:start @048 @char_ruby @char_fin @char_alex @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Overview Two-Shot cutting cleanly at t=5.0s to Close-Up Tabletop Two-Shot. Steady elevated room view showing neat paper folding in Shot 1; crisp tabletop close framing on gold ribbon winding in Shot 2 Shot 1 (0s-5s) (matching @047): High 3/4 Overview Two-Shot, 24mm: Ruby and Fin fold prop #1 red gold-star paper and prop #2 green polka-dot paper side by side into a neat flat reusable stack atop the oak coffee table. Shot 2 (5s-10s) (matching @048): Close-Up Tabletop Two-Shot, 50mm: Alex steadies the wooden spool with his left hand while Fin winds prop #7 wide shiny gold satin ribbon neatly back around it leaving the tabletop spotless. Lighting: Crisp ~5500K–6000K bright winter daylight across the tidy living room and shimmering gold ribbon, zero flames in mantle, zero yellow cast across the cut. Dialogue & Lip-Sync: Ruby (0.4s–3.6s): \"Teamwork! Let's fold the paper neatly!\" | Alex (5.3s–8.4s): \"Great job rolling the gold ribbon, Fin!\" (Ruby speaks cheerfully from t=0.4s to t=3.6s while Fin folds eagerly with closed lips; Alex praises warmly from t=5.3s to t=8.4s while Fin smiles winding cleanly (>=1.6s silent tail margin).) Audio & Voice: Crisp tidy paper folding rustles, smooth silky ribbon winding sound, cheerful rhythmic teamwork music; Ruby's US big-sister voice (upbeat, helpful, encouraging teamwork); Alex's US older-brother voice (warm, proud, friendly brotherly praise). End Frame: At 10s, the wide gold ribbon sits neatly coiled around its wooden spool beside the folded wrapping sheets on the spotless oak coffee table. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "Teamwork! Let's fold the paper neatly! Great job rolling the gold ribbon, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "High 3/4 Overview Two-Shot, 24mm: Ruby and Fin fold prop #1 red gold-star paper and prop #2 green polka-dot paper side by side into a neat flat reusable stack atop the oak coffee table."
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Up Tabletop Two-Shot, 50mm: Alex steadies the wooden spool with his left hand while Fin winds prop #7 wide shiny gold satin ribbon neatly back around it leaving the tabletop spotless."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "kb_trace": "KB re-read: kb_40.md lines 0350–0355 | kb location: env_26_christmas_living_room cell 3",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @049:start @char_ben @char_emma @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot beside Christmas Tree, Eye Level. Gentle loving push-in across Ben and Emma sharing a quiet grateful holiday smile Shot 1 (0s-6s): Medium Two-Shot beside Christmas Tree, 40mm: Emma tilts her wrapped sage-green Christmas gift box admiringly beside the sunlit Christmas tree and smiles lovingly up at Ben. Lighting: Crisp ~5500K–6000K bright winter window sunlight beside the decorated Christmas tree, soft natural highlights, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"Thank you for my real present, Ben!\" (Emma speaks tenderly from t=0.4s to t=4.0s then shares a radiant loving smile with Ben (>=2.0s silent tail margin); Ben smiles warmly with closed lips.) Audio & Voice: Gentle warm holiday strings, quiet peaceful sunlit room tone; Emma's US mom voice (affectionate, soft gratitude, bright tender warmth with clear slow A1-A2 pacing). End Frame: At 6s, Emma cradles her sage-green gift box warmly beside Ben in front of the sunlit twinkling Christmas tree. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Thank you for my real present, Ben!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot beside Christmas Tree, 40mm: Emma tilts her wrapped sage-green Christmas gift box admiringly beside the sunlit Christmas tree and smiles lovingly up at Ben."
+      }
+    ]
+  },
+  {
+    "scene_id": "050-051",
+    "kb_trace": "KB re-read: kb_40.md lines 0357–0369 | kb location: env_26_christmas_living_room cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @050:start @051 @char_ben @char_fin @env_26_christmas_living_room; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot beside Flame-Free Mantle cutting cleanly at t=5.0s to Low Toddler-Eye Close-Up. Gentle push-in beside LED mantle in Shot 1; tender toddler-height close hold in Shot 2 Shot 1 (0s-5s) (matching @050): Medium Two-Shot beside Flame-Free Mantle, 35mm: Ben kneels gently beside the flame-free LED mantle sharing the heartfelt Christmas lesson while Fin listens intently with glowing dark eyes. Shot 2 (5s-10s) (matching @051): Low Toddler-Eye Close-Up, 50mm: Fin wraps both small arms warmly around his green frog romper chest, nodding earnestly with rosy cheeks and a radiant smile. Lighting: Crisp ~5500K–6000K bright winter daylight with soft battery LED sparkle inside the flame-free mantle, zero flames, zero yellow cast across the cut. Dialogue & Lip-Sync: Ben (0.4s–3.7s): \"The best gift is family. Right, Fin?\" | Fin (5.4s–8.4s): \"Yes! The best gift is family!\" (Ben speaks tenderly from t=0.4s to t=3.7s while Fin listens with closed lips; Fin repeats clearly from t=5.4s to t=8.4s then closes lips into a radiant chest-hug smile (>=1.6s silent tail margin).) Audio & Voice: Warm heartfelt piano melody, tender shimmering bell chord; Ben's US dad baritone (gentle, sincere, warm reassuring wisdom); Fin's US toddler voice (earnest, bright, heartfelt toddler clarity). End Frame: At 10s, Fin holds his chest warmly with glowing dark-brown eyes and a sweet joyful smile on the woven rug. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "dialogue": "The best gift is family. Right, Fin? Yes! The best gift is family!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot beside Flame-Free Mantle, 35mm: Ben kneels gently beside the flame-free LED mantle sharing the heartfelt Christmas lesson while Fin listens intently with glowing dark eyes."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler-Eye Close-Up, 50mm: Fin wraps both small arms warmly around his green frog romper chest, nodding earnestly with rosy cheeks and a radiant smile."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "kb_trace": "KB re-read: kb_40.md lines 0371–0376 | kb location: env_26_christmas_living_room cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @052:start @char_ben @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Straight-On Sofa Two-Shot, Eye Level. Steady medium framing spotlighting the playful nose-bow surprise beside the tidy cream sofa Shot 1 (0s-6s): Medium Straight-On Sofa Two-Shot, 35mm: Wearing plush red Santa hat prop #9, Ben winks mischievously and gently presses the last shiny sky-blue mini bow prop #4 right onto the tip of Fin's tiny nose. Lighting: Crisp ~5500K–6000K bright winter daylight catching the glossy sky-blue mini bow on Fin's nose and fluffy Santa hat trim, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.2s): \"My turn! Now YOU are our favorite present!\" (Ben speaks playfully from t=0.4s to t=4.2s then closes lips chuckling while Fin scrunches his nose with closed giggling lips (>=1.8s silent tail margin).) Audio & Voice: Cute comedic boop-pop sound as mini bow touches Fin's nose, warm dad laughter; Ben's US dad baritone (playful, affectionate, teasing button-gag delight with clear A1-A2 pacing). End Frame: At 6s, Ben beams in his plush red Santa hat while Fin stands giggling with the shiny sky-blue mini bow perched cleanly on his nose. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "My turn! Now YOU are our favorite present!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Straight-On Sofa Two-Shot, 35mm: Wearing plush red Santa hat prop #9, Ben winks mischievously and gently presses the last shiny sky-blue mini bow prop #4 right onto the tip of Fin's tiny nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "kb_trace": "KB re-read: kb_40.md lines 0378–0383 | kb location: env_26_christmas_living_room cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @053:start @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Solo Close-Up on woven rug. Subtle gentle push-in focusing sweetly on the shiny blue mini bow perched on Fin's nose Shot 1 (0s-6s): Low Toddler-Eye Solo Close-Up, 50mm: Fin crosses his big dark-brown eyes slightly toward the shiny sky-blue mini bow prop #4 on his own nose, scrunches his rosy cheeks, and bursts into the cutest holiday giggle. Lighting: Crisp ~5500K–6000K bright winter daylight with bright glossy highlights on the sky-blue nose bow, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s–3.8s): \"Hehe! Best gift is family!\" (Fin giggles and speaks clearly from t=0.5s to t=3.8s then keeps his rosy cheeks dimpled in a joyful closed-mouth grin (>=2.2s silent tail margin).) Audio & Voice: Adorable toddler giggle, joyful holiday bell flourish; Fin's US toddler voice (sweet, tickled, bouncy button-gag cheer with clear slow A1-A2 diction). End Frame: At 6s, Fin beams straight ahead with sparkling eyes and the shiny sky-blue mini bow still perched neatly on the tip of his nose. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "dialogue": "Hehe! Best gift is family!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Solo Close-Up, 50mm: Fin crosses his big dark-brown eyes slightly toward the shiny sky-blue mini bow prop #4 on his own nose, scrunches his rosy cheeks, and bursts into the cutest holiday giggle."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_40.md lines 0385–0390 | kb location: env_26_christmas_living_room cell 3",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @054:start @char_ben @char_fin @env_26_christmas_living_room @props_ep40_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot beside Christmas Tree, Eye Level. Smooth gentle pull-back framing Ben holding Fin cheerfully beside the sparkling Christmas tree Shot 1 (0s-8s): Medium Two-Shot beside Christmas Tree, 35mm: Beside the sunlit decorated Christmas tree, Ben (in plush Santa hat prop #9) lifts giggling Fin (with blue mini bow prop #4 on his nose) comfortably as both wave warmly straight to the camera in a joyful Christmas farewell. Lighting: Crisp ~5500K–6000K bright winter window sunlight combined with joyful Christmas tree sparkle, clean neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.5s–5.2s): \"Merry Christmas, everyone! See you next time!\" (Ben delivers the cheerful closing line from t=0.5s to t=5.2s then waves warmly smiling with closed lips while Fin waves excitedly with silent giggling grin throughout (>=2.8s silent tail margin).) Audio & Voice: Warm uplifting Christmas music finale fading smoothly into a gentle festive bell chime; Ben's US dad baritone (warm, celebratory, inviting holiday sign-off with crisp A1-A2 pacing). End Frame: At 8s, Ben in his Santa hat and Fin with his cute blue nose bow wave steadily beside the brightly lit Christmas tree in a clean warm holiday farewell. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Merry Christmas, everyone! See you next time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Two-Shot beside Christmas Tree, 35mm: Beside the sunlit decorated Christmas tree, Ben (in plush Santa hat prop #9) lifts giggling Fin (with blue mini bow prop #4 on his nose) comfortably as both wave warmly straight to the camera in a joyful Christmas farewell."
+      }
+    ]
+  }
+]

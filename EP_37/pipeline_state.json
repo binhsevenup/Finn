@@ -1,0 +1,173 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_37",
+  "episode_dir": "E:\\Finn\\EP_37",
+  "scene_count": 54,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin Thinks the Dinosaur is ALIVE! (It's Just a Skeleton!)",
+  "current_phase": "PHASE_3_FINAL_PROMPTS_COMPLETED",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true
+  },
+  "files": {
+    "tag_registry": "tag_registry_37.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_37.md",
+    "idea": "idea_37.md",
+    "ref_prompts": "ref_prompts_37.md",
+    "kb": "kb_37.md",
+    "image": "image_37.md",
+    "video": "video_37.md",
+    "thoai": "thoai_37.md",
+    "direct_video": "direct_video_37.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_37.md",
+    "storyboard_video": "storyboard_video_37.md",
+    "continuity_ledger": "continuity_ledger_37.md",
+    "decisions": "decisions_37.md",
+    "lessons": "lessons_37.md",
+    "qc_notes": "qc_notes_37.md",
+    "overview_report": "overview_37.html",
+    "video_seedance": "video_prompts_seedance_37.md",
+    "youtube_pack": "youtube_pack_37.md"
+  },
+  "batches": {
+    "kb_batches_done": [],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Gate 0 errors = text structure only. Only a human check of every rendered frame/video changes this.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-14T09:52:03+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31",
+      "EP_32",
+      "EP_33",
+      "EP_34",
+      "EP_35",
+      "EP_36"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_37\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_37\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_37\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_37\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_37\\refs\\char_ruby.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_19_dino_museum_atrium",
+      "env_20_fossil_discovery_hall",
+      "props_ep37_grid",
+      "props_scale_ep37"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:20:00+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:20:00+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:20:00+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:12+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:12+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:24:12+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:32:59+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:32:59+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-15T10:32:59+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-15T10:32:59+07:00"
+}

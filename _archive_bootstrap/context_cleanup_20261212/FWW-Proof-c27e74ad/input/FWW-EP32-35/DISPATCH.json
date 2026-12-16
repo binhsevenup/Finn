@@ -1,0 +1,51 @@
+{
+  "scope": "EP32–35 development",
+  "flow_authorized": false,
+  "credits_authorized": false,
+  "episode_directives": [
+    {
+      "episode": 32,
+      "decision": "development_only",
+      "next_proofs": [
+        "K1 009",
+        "K2 017",
+        "K3 038"
+      ],
+      "approval_needed": "Chủ dự án duyệt proof trước sản xuất",
+      "risk": "Nếu K2 khó đọc, nới góc máy để thấy cả hai mặt, giữ nguyên vị trí đèn và thử lại. Dự phòng một tường, chấm hai mốc cỡ; phải duyệt lại payoff vì gần EP28."
+    },
+    {
+      "episode": 33,
+      "decision": "development_only",
+      "next_proofs": [
+        "K1 003",
+        "K2 020",
+        "K3 027"
+      ],
+      "approval_needed": "Chủ dự án duyệt proof trước sản xuất",
+      "risk": "Nếu âm gõ và vỗ khó phân biệt qua loa nhỏ, giữ cả hai tay Fin trong khung khi Emma tự khởi nhịp. Bản thu thử cần đọc đúng nguồn âm; chỉ frame tĩnh chưa đủ."
+    },
+    {
+      "episode": 34,
+      "decision": "development_only",
+      "next_proofs": [
+        "K1 012",
+        "K2 023",
+        "K3 045"
+      ],
+      "approval_needed": "Chủ dự án duyệt proof trước sản xuất",
+      "risk": "Thử giấy và sáp trước; nếu loang, giảm nước và dùng nét sáp dày, giữ khe răng đủ rộng. Dự phòng dùng ba tờ vật mẫu cùng mẫu vẽ tại ba giai đoạn ướt, ghi rõ là mẫu thay thế."
+    },
+    {
+      "episode": 35,
+      "decision": "development_only",
+      "next_proofs": [
+        "K1 006",
+        "K2 015",
+        "K3 048"
+      ],
+      "approval_needed": "Chủ dự án duyệt proof trước sản xuất",
+      "risk": "Nếu tay bị đảo trong cận, quay lại toàn thân có lá và bốn dấu chân. Nếu phối hợp tay chân khó giữ, khóa chân và chỉ diễn vai–khuỷu; vẫn giữ lần chớp mắt ở cuối."
+    }
+  ]
+}

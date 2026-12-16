@@ -1,0 +1,24 @@
+---
+name: fww-ref-image-prompts
+description: Step 2.5 Reference Sheet Image Prompt Generator for FIN'S WONDER WORLD (v7.8-FWW). Generates 16:9 4-view Character Turnaround Sheets, Family Scale Sheets (group_scale_epXX), 3x3 TRUE RECIPROCAL Interior Room Grids, 2x2 Vehicle/Outdoor Grids, Single 16:9 Quiz/Vocab UI Templates, and 5x2 Episode Props Grids.
+---
+# REF IMAGE PROMPTS SKILL (STEP 2.5 — `FIN'S WONDER WORLD` `v7.8-FWW`)
+
+## 1. Quy Tắc Bắt Buộc Khi Thiết Kế Ref Cho `FWW`
+1. **100% Khung ngang `16:9` (`5504×3072` / 4K):** Tuyệt đối cấm xuất ảnh dọc `9:16` hoặc vuông `1:1` (`SQUARE SHEET RISK`).
+2. **Đa góc nhìn cho Nhân vật (`4-View 16:9 Turnaround`):** Mọi nhân vật gia đình và nhân vật phụ có mặt nhiều cảnh phải có đủ `(1) Full-Body Front View`, `(2) Full-Body Left Side Profile`, `(3) Full-Body Back View`, `(4) Chest-Up Expressive Portrait` trên nền trắng tinh `#FFFFFF` (khóa rõ bên bất đối xứng như kẹp nơ hồng bên trái của Ruby).
+3. **Bối cảnh Nội thất Đa Góc dùng Lưới `3×3 TRUE RECIPROCAL`:** Nhà bếp (`env_01_family_kitchen`), phòng tắm (`env_02_family_bathroom`), phòng khách (`env_04_living_room`) dùng lưới `3×3` (9 ô bằng nhau `16:9`, không người, không đạo cụ rời biến động của tập) với ít nhất 2 cặp góc đối diện `180°` để khi cắt cảnh giữa Fin và người lớn không bao giờ bị bịa tường sau lưng!
+4. **Đạo cụ Tập dùng Lưới `5×2` (`props_epXX_grid`) + Ref Khóa Tỷ Lệ Độc Lập (`props_scale_epXX`):** 10 ô đánh số `#1..#10` trên nền trắng `#FFFFFF`, bao gồm cả các trạng thái biến đổi chính của vật thể trung tâm. **Quy tắc mới từ `EP_26`:** Nếu tập có **đạo cụ khổng lồ/biến đổi kích thước lớn xuất hiện `>= 8` cảnh** (như quả cầu bỏng ngô `100 cm`, núi bọt, lều tự bung), bắt buộc tạo thêm 1 ảnh Ref tỷ lệ độc lập `props_scale_epXX.png` (`16:9`, nền trắng `#FFFFFF`, đặt Fin `85 cm` đứng cạnh đạo cụ đúng tỷ lệ `cm`, vẽ mới độ phân giải gốc — cấm cắt phóng to từ ô nhỏ lưới 5×2!).
+5. **Kế thừa Đa Tập (`inherit-refs`):** `EP_00_MASTER_REFS` giữ bộ gốc toàn gia đình; từ `EP_26+`, `ref_prompts_XX.md` **chỉ viết các mã `[NEW: EP_XX]`** (như `props_ep26_grid`, trang phục mới `char_fin_overalls_ep26`, hoặc phòng mới).
+
+---
+
+## 2. Mẫu Chuẩn Định Dạng (`Line 1 = code |`, `Line 2 = 1 đoạn văn liền mạch`)
+
+```text
+char_fin |
+A 3D stylized animated character turnaround reference sheet of one cute young toddler boy (85 cm tall), four views arranged cleanly left-to-right across a horizontal 16:9 pure white studio background (#FFFFFF, zero tint, zero text labels, zero watermarks): (1) FULL-BODY FRONT VIEW in a cheerful relaxed standing pose; (2) FULL-BODY LEFT PROFILE VIEW showing head-to-body toddler proportions and curly hair volume; (3) FULL-BODY BACK VIEW showing the back of his curls and romper; (4) CHEST-UP EXPRESSIVE PORTRAIT smiling warmly at the viewer. Character Identity & Wardrobe: warm fair rosy skin with soft subsurface scattering, soft round toddler cheeks, tiny button nose, huge expressive dark-brown eyes with crisp catchlights, short fluffy golden-blonde curls, big-head-to-small-body toddler proportions (approx 3.5 heads tall, rounded tummy, soft toddler arms and legs, unshod indoor feet); wearing a strap-shoulder kelly-green one-piece cotton romper featuring a cute smiling light-green cartoon frog face patch centered on the chest pocket and neat ribbed leg cuffs. All four views depict the exact same toddler with 100% identical face, curls, proportions, and frog romper. Style: high-end 3D stylized animated feature look, soft tactile cartoon shading, sculpted hair curls, woven cotton fabric micro-texture, even ~5500K studio illumination, sharp focus, 16:9. Color calibration: pure white studio background (#FFFFFF), neutral ~5500K white balance, zero yellow cast, vibrant kelly-green romper, golden-blonde curls, and warm rosy skin kept crisp and true-to-source.
+
+props_ep26_grid |
+A 5x2 reference grid of 10 distinct kid-safe household episode props arranged in 5 columns and 2 rows on a clean pure white studio background (#FFFFFF) with thin neutral grey dividing lines, numbered #1 to #10 from top-left to bottom-right, horizontal 16:9, zero characters, zero hands. Top Row (#1 to #5): (#1) [Prop 1 clean state]; (#2) [Prop 1 transformed/finished state]; (#3) [Tool 1]; (#4) [Tool 2]; (#5) [Tool 3]. Bottom Row (#6 to #10): (#6) [Tool 4]; (#7) [Spill/mess material container]; (#8) [Scenario A funny prop]; (#9) [Cleanup tool 1]; (#10) [Cleanup tool 2]. Every prop is isolated cleanly inside its cell with consistent stylized 3D proportions and vibrant distinct colors that contrast against Fin's outfit. Style: high-end 3D stylized animated feature prop design, tactile glossy ceramic, wood, fabric, and plastic surfaces, soft ~5500K studio lighting, sharp focus, 16:9. Color calibration: pure neutral white background (#FFFFFF), ~5500K white balance, zero yellow cast, crisp separated prop colors.
+```

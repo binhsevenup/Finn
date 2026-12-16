@@ -1,0 +1,6 @@
+# Đề xuất cho Coordinator xem xét khi nhập
+Phạm vi áp dụng đề xuất là hồ sơ phát triển Fin’s Wonder World. Đọc quy tắc workspace thật và giải quyết xung đột với chủ dự án trước khi hợp nhất.
+- Showrunner chịu trách nhiệm đưa ra quyết định có phạm vi rõ theo từng tập. Creative Adversary phải nêu một cách cảnh có thể bị hiểu sai và phép thử rẻ nhất để phân xử.
+- Giữ nguyên khóa sản xuất từ MASTER_DISPATCH.json. Thay đổi master cần ghi phiên bản, cảnh phụ thuộc và bằng chứng.
+- Mọi lệnh sản xuất hoặc chi credit cần phê duyệt riêng. Gói này chỉ phục vụ bàn giao.
+- Cuối vòng review, cập nhật FAILURE_MEMORY.md cho lỗi tái hiện được và EVOLUTION_LOG.md cho thay đổi quyết định có chủ sở hữu.

@@ -1,0 +1,1184 @@
+{
+  "episode_id": "EP_30",
+  "generated_at": "2026-12-09T14:26:31+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_ui_quiz_board",
+        "tool_tag": "@env_ui_quiz_board",
+        "plain_name": "the quiz board",
+        "source": "[REUSED: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\env_ui_quiz_board.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_07_kids_playroom",
+        "tool_tag": "@env_07_kids_playroom",
+        "plain_name": "the kids playroom",
+        "source": "[NEW: EP_30]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\env_07_kids_playroom.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep30_grid",
+        "tool_tag": "@props_ep30_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_30]",
+        "local_ref_path": "E:\\Finn\\EP_30\\refs\\props_ep30_grid.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "015",
+        "017",
+        "018",
+        "019",
+        "020"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "021",
+        "022",
+        "023",
+        "024",
+        "025"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "026",
+        "027",
+        "029",
+        "031",
+        "032"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "035",
+        "049",
+        "050"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "016",
+        "033",
+        "043",
+        "046"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_emma",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "047",
+        "053",
+        "054"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "038",
+        "045"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "env_ui_quiz_board"
+      ],
+      "scene_ids": [
+        "030",
+        "034"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_emma",
+        "char_ruby",
+        "env_07_kids_playroom"
+      ],
+      "scene_ids": [
+        "036"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_emma",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "051"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_emma",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "044"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "037"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "040"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_alex",
+        "char_emma",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "042"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "048"
+      ]
+    },
+    {
+      "wave_index": 18,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "039"
+      ]
+    },
+    {
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom"
+      ],
+      "scene_ids": [
+        "041"
+      ]
+    },
+    {
+      "wave_index": 20,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "scene_ids": [
+        "052"
+      ]
+    },
+    {
+      "wave_index": 21,
+      "shared_ingredients": [
+        "char_fin",
+        "env_07_kids_playroom"
+      ],
+      "scene_ids": [
+        "028"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1760,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Dramatic low-angle worm's-eye shot (35 cm height) looking upward past the pastel-pink Princess Play Castle spires (prop #2, 65 cm) in the foreground toward a glowing white smiling cloud balloon bobbing high above! Fin (85 cm, golden curls, frog romper) reaches both hands up in wide-eyed wonder on the plush cloud rug beside Ruby (115 cm, pastel pink bow on anatomical left, pink daisy pinafore) holding prop #1 (mint balloon inflator) next to prop #3 (teddy-and-bunny wicker basket). **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low 35 cm angle: sky-blue cloud rug, 65 cm pink castle spires in foreground, sunlit arched window & craft table, tall playroom ceiling). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1, prop #2, prop #3). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Dramatic Low-Angle Worm's-Eye Shot (35 cm height, 24mm wide-angle lens) looking up past the pink castle toward the floating cloud balloon and Fin, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1745,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Dynamic 45-degree high-angle two-shot across the 50 cm craft table: Ruby (115 cm, positioned on Screen-Right angled three-quarter front toward Screen-Left so her pastel pink hair bow is unmistakably on her anatomical LEFT temple / viewer-RIGHT side, white puff blouse, pink daisy pinafore) ties the white smiling cloud balloon's pink ribbon onto the castle turret (prop #2) and points kindly at the chunky yellow PARTY button on prop #1 (mint balloon inflator), while Fin (85 cm, frog romper) stands on Screen-Left leaning eagerly over the round oak table with sparkling eyes! **Environment:** @env_07_kids_playroom cell 8 (row 3 col 2 Close-Medium across the 50 cm round light-oak craft table beside the sunlit arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1, prop #2). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Dynamic 45-Degree High-Angle Two-Shot across the craft table and balloon inflator, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm; table 50 cm, castle 65 cm) and Ruby's pink bow strictly on her anatomical LEFT side (viewer-RIGHT). **Negative Prompt:** bow on Ruby's right temple, mirrored bow, photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1554,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Dynamic low-angle 180-degree reciprocal shot from beside the castle base: Fin (85 cm, frog romper) waves cheerfully in lower-left foreground while glancing at the floating cloud balloon and prop #1 (mint balloon inflator), as Emma (167 cm mom) and Ruby (115 cm, pink bow on anatomical left) step out through the sunlit white playroom door! **Environment:** @env_07_kids_playroom cell 3 (row 1 col 3 Low-angle 180-deg reciprocal across cloud rug toward white playroom door, cream toy closet, and yellow sun clock). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low-Angle 180-Degree Reciprocal Wide (55 cm height) looking past Fin and the balloon inflator toward the doorway, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1447,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin looks up at the single white cloud balloon bobbing above prop #2, then spots the clear pouch of colorful deflated rainbow balloons beside prop #1 (mint balloon inflator); his eyes sparkle with a playful toddler idea. **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1, prop #2). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Medium Close-Up (65 cm) — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1472,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin empties the clear pouch of colorful deflated balloons from prop #1 over the wide white top nozzle and eagerly presses his right palm onto the chunky yellow round PARTY button. Keep the chunky yellow round PARTY button clearly visible on the pastel-mint balloon inflator (prop #1). **Environment:** @env_07_kids_playroom cell 8 (row 3 col 2 Close-Medium: smooth 50 cm round light-oak craft table beside sunlit arched window sill). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Close-Medium over craft table — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1557,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Poof-poof-whoosh! Glossy pastel and rainbow balloons (gold stars, smiling white clouds, pink hearts, pearl rounds from prop #4) pop rapidly out of prop #1 and rise upward in a sparkling rainbow fountain toward the tall white ceiling. Keep the chunky yellow round PARTY button clearly visible on the pastel-mint balloon inflator (prop #1). **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1, prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide straight-on toward arched window — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1489,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: A dazzling canopy of one hundred glossy rainbow balloons (prop #4) bobs tightly across the entire tall white ceiling around the sun light, with colorful satin ribbons dangling softly around Fin as he spins in joyful amazement. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide tilting gently upward — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1449,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Worried the balloons might drift out the sunny arched window, Fin gathers two big bunches of satin ribbons from prop #4 and ties them snugly onto prop #5 (the yellow wooden toy truck and sky-blue smiling cloud pouf) to hold them down. **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #5). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Medium Shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1476,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Instead of staying anchored, the upward pull of the rainbow balloons lifts prop #5 (the yellow wooden toy truck and sky-blue cloud pouf) smoothly off the cloud rug into mid-air right beside the rainbow-cubby bookshelf and reading teepee! **Environment:** @env_07_kids_playroom cell 4 (row 2 col 1 45-deg diagonal: toward left rainbow-cubby bookshelf, framed rainbow-cloud art, and cream-mint reading teepee). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #5). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 45-degree diagonal Medium-Wide toward bookshelf and teepee — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1459,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: High 60-degree overhead view: beneath the bright canopy of rainbow balloons (prop #4), the yellow wooden truck and sky-blue cloud pouf (prop #5) drift gently around the upper playroom while tiny Fin hops below chasing their dangling ribbons. **Environment:** @env_07_kids_playroom cell 7 (row 3 col 1 High 60-deg overhead: looking down on cloud rug, craft table, teepee, bookshelf, door, closet, and upper room). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #5). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** High 60-degree overhead shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1652,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin points his right index finger cheerfully up at the hovering yellow toy truck and rainbow balloons (prop #4, prop #5) floating overhead as crisp English teaching text appears in the lower third: \"It is floating up to the ceiling!\" Direct friendly teaching camera address: Clean bold pastel English teaching banner in the lower third reading exact text \"It is floating up to the ceiling!\" (English text only, exact spelling, zero Vietnamese text). **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #5). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Close-Up direct teaching address — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, misspelled text, Vietnamese text, blurry letters, watermark."
+    },
+    {
+      "scene_id": "012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1687,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin smiles warmly beside a clean pastel English grammar overlay card displaying \"It is floating + [up / higher / away]!\" with example \"The toy truck is floating up!\" while colorful balloons (prop #4) drift gently behind him. Direct friendly teaching camera address: Clean pastel English grammar formula card on Screen-Right reading exact text \"It is floating + [up / higher / away]!\" and example \"The toy truck is floating up!\" (English text only, exact spelling, zero Vietnamese text). **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Shot with clean lower-right graphic card space — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, misspelled text, Vietnamese text, blurry letters, watermark."
+    },
+    {
+      "scene_id": "013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1710,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Determined to hold the giant rainbow cluster down, Fin gathers a thick bundle of forty satin ribbons from prop #4 and ties them in a big cheerful bow around the pink turret of Ruby's 65 cm Princess Play Castle (prop #2) on the table. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #2, prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide across playroom — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1605,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Whoa! The forty rainbow balloons smoothly lift prop #6 (Ruby's 65 cm Pink Princess Castle with the teddy bear and bunny peeking happily from its courtyard!) straight off the craft table to mid-room height! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #6). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Straight-on Medium-Wide — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1677,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin trots beneath the hovering Pink Castle (prop #6), grabs the trailing castle ribbon with both hands, and ties it quickly onto the side handle of prop #3 (the 55 cm woven honey-wicker plushie basket) to anchor it back to the rug. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 5 (row 2 col 2 180-deg reciprocal: from teepee back toward cream toy closet, yellow sun clock, and pastel wall art). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #3, prop #6). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 180-degree reciprocal Medium-Wide toward sun clock wall — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1892,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: The white playroom door opens halfway — Ruby (pastel pink bow strictly on her anatomical left side) peeks cheerfully inside holding a cookie napkin while floating balloons (prop #4) stay tucked high out of her direct line of sight. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 3 (row 1 col 3 180-deg reciprocal: from window across cloud rug toward white playroom door, closed cream toy closet, and yellow sun clock). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide from window looking toward white door — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1662,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin stands on tiptoe right behind the rainbow-cubby bookshelf gripping the satin ribbons tightly as the Pink Castle (prop #6) bobs gently just above the top shelf out of doorway view; Fin gives a tiny sheepish grin as Ruby's footsteps fade. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 4 (row 2 col 1 45-deg diagonal: toward left rainbow-cubby bookshelf, framed rainbow-cloud art, and cream-mint reading teepee). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #6). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 45-degree diagonal Medium Shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1759,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin lets out a tiny relieved sigh and loosens his grip — immediately the remaining ribbons from the ceiling canopy (prop #4) catch on the handles of the woven wicker basket (prop #3), lifting the basket right off the sky-blue cloud rug beside the hovering castle (prop #6)! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #3, prop #4, prop #6). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide across playroom — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1653,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Thinking his own weight will pull everything back down, Fin quickly climbs into the cozy cloud-lined woven honey-wicker basket (prop #3) right beside the floating Pink Castle (prop #6) and sits snug on the fluffy white cushion! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #3, prop #6). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Medium Shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1681,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Whoosh-wobble! All one hundred rainbow balloons (prop #4) combine their lift and float the entire hero assembly (prop #7 — Fin sitting safely inside the fluffy wicker basket tethered right beside Ruby's Pink Princess Castle!) smoothly upward into mid-air! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Straight-on Wide tilting smoothly upward — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1690,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: 180-degree reciprocal view looking toward the cheerful wooden sun wall clock: Fin floats smoothly past the sun clock inside the cloud-lined wicker basket (prop #7), giggling as he gently boops the smiling plush bunny bobbing beside the Pink Castle! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 5 (row 2 col 2 180-deg reciprocal: from teepee back toward cream toy closet, yellow sun clock, and pastel wall art). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide elevated angle matching Fin's floating eye level — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1747,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: High 60-degree overhead panorama: the entire sunlit playroom has transformed into a colorful Cloud Kingdom — the yellow wooden truck, smiling cloud pouf (prop #5), Pink Princess Castle, and Fin in the wicker basket (prop #7) float serenely beneath the glowing dome of 100 rainbow balloons (prop #4)! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 7 (row 3 col 1 High 60-deg overhead: looking down on cloud rug, craft table, teepee, bookshelf, door, closet, and upper room). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #5, prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** High 60-degree overhead panoramic shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1973,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: HERO CLIMAX / THUMBNAIL FRAME: Inside the sunlit ~5500K playroom, Fin sits snugly inside the fluffy cloud-lined honey-wicker basket floating high in mid-air right beside Ruby's floating Pink Princess Castle with teddy and bunny (prop #7), suspended under a magnificent rainbow dome of 100 glossy star, cloud, and heart balloons (prop #4) while the yellow toy truck and cloud pouf (prop #5) hover gently nearby — Fin grins with adorable wide-eyed wonder! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #5, prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Cinematic Master Wide Hero Shot, gentle floating camera drift — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1768,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Far below on the craft table, the mint balloon inflator (prop #1) gives one final cute beep-click and switches off automatically; up in the air, a shiny gold star balloon from prop #7 drifts gently down to boop the top of Fin's golden curls! Keep the chunky yellow round PARTY button clearly visible on the pastel-mint balloon inflator (prop #1). Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1, prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Shot floating at basket level — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1661,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin peeks gently over the padded rim of the floating wicker basket (prop #7) toward the plush sky-blue cloud rug below, then glances up at the huge dome of 100 balloons (prop #4) and taps his rosy cheek thoughtfully. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Shot angled slightly downward from basket rim — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1875,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin holds up a handful of colorful satin balloon ribbons from inside the hovering wicker basket (prop #4, prop #7) and speaks clearly to the camera as clean English text appears in the lower third: \"More balloons make it float higher!\" Direct friendly teaching camera address: Clean bold pastel English teaching banner in the lower third reading exact text \"More balloons make it float higher!\" (English text only, exact spelling, zero Vietnamese text). Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 4 (row 2 col 1 45-deg diagonal: toward left rainbow-cubby bookshelf, framed rainbow-cloud art, and cream-mint reading teepee). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Close-Up direct teaching address — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, misspelled text, Vietnamese text, blurry letters, watermark."
+    },
+    {
+      "scene_id": "027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1914,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin smiles cheerfully beside a clean pastel English grammar overlay card displaying \"More + [plural noun] + make it + [verb] + [comparative]!\" with example \"More balloons make it float higher!\" as the rainbow canopy (prop #4) gleams above. Direct friendly teaching camera address: Clean pastel English grammar formula card on Screen-Right reading exact text \"More + [noun] + make it + [verb]!\" and example \"More balloons make it float higher!\" (English text only, exact spelling, zero Vietnamese text). Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Shot with clean lower-right graphic card space — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, misspelled text, Vietnamese text, blurry letters, watermark."
+    },
+    {
+      "scene_id": "028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1672,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Looking across the sunlit room toward the closed white playroom door: cheerful footsteps approach down the hallway as Ruby's happy off-screen voice calls out while Fin keeps his lips closed listening intently. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 3 (row 1 col 3 180-deg reciprocal: from window across cloud rug toward white playroom door, closed cream toy closet, and yellow sun clock). Single full frame from this cell, no 3x3 grid. **Props:** clean playroom props matching scene continuity. **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide toward white playroom door — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1656,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin glances from Ruby's floating Pink Princess Castle (prop #7) down to the closed white door, then looks warmly at the audience with hands raised in a cute puzzled question. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide framing Fin, castle, and door — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "env_ui_quiz_board"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 869,
+      "prompt": "**UI Graphic Anchor:** Crisp 16:9 interactive pastel-blue quiz board graphic anchored on @env_ui_quiz_board (single): top banner reads exact English text \"What should Fin do?\"; Option A card highlighted with sunny-yellow glow reads \"A: Hide all the balloons in the closet\"; Option B card reads \"B: Tell Ruby the truth and bring them down together\"; bottom orange progress bar at 80% fill. Zero human characters on screen. English text only, exact spelling, zero Vietnamese text. **Lighting:** even ~5500K crisp studio UI illumination, zero yellow cast. **Style Quality:** ultra-clean 3D stylized animated educational UI board, soft rounded glossy cards, single uninterrupted 16:9 frame. **Negative Prompt:** human characters, hands, photorealistic live-action, 2D messy sketch, panel borders, split screen, storyboard grid, misspelled words, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1558,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [SCEN_A] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Soft pastel daydream vignette glow: in Option A's imaginary scenario, Fin hurriedly pulls armfuls of glossy rainbow balloons (prop #4) down and stuffs them tightly inside the open pastel-cream two-door toy closet (prop #8). Add a gentle soft pastel daydream vignette glow around the outer corners to signal an imaginary daydream sequence. **Environment:** @env_07_kids_playroom cell 9 (row 3 col 3 Corner view: white paneled door, closed cream two-door toy closet, and yellow sun wall clock). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #8). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Corner Medium Shot with dreamy soft edge glow — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1565,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [SCEN_A] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Soft pastel daydream vignette glow: Fin presses his back firmly against the bulging doors of the pastel-cream toy closet (prop #8) as colorful rainbow ribbons peek comically out the edges, whistling innocently with eyes glancing sideways. Add a gentle soft pastel daydream vignette glow around the outer corners to signal an imaginary daydream sequence. **Environment:** @env_07_kids_playroom cell 9 (row 3 col 3 Corner view: white paneled door, closed cream two-door toy closet, and yellow sun wall clock). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #8). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Corner Medium Shot with soft daydream vignette — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1912,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [SCEN_A] Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Soft pastel daydream vignette glow: Ruby (pink bow on her anatomical left side) cheerfully opens the pastel-cream closet (prop #8) to grab a tea tray — WHOOSH! A comical waterfall of 100 bouncy rainbow balloons (prop #4) pops out over Ruby's head filling the doorway as Fin sits on the rug scratching his curls with a sheepish giggle! Add a gentle soft pastel daydream vignette glow around the outer corners to signal an imaginary daydream sequence. **Environment:** @env_07_kids_playroom cell 3 (row 1 col 3 180-deg reciprocal: from window across cloud rug toward white playroom door, closed cream toy closet, and yellow sun clock). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #8). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide 180-degree shot with soft daydream glow — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "env_ui_quiz_board"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 906,
+      "prompt": "**UI Graphic Anchor:** Crisp 16:9 interactive pastel-blue quiz board graphic anchored on @env_ui_quiz_board (single): top banner reads exact English text \"What should Fin do?\"; Option A card (\"A: Hide all the balloons in the closet\") marked with a friendly soft red X; Option B card (\"B: Tell Ruby the truth and bring them down together\") glowing bright cheerful green with a golden checkmark badge; bottom progress bar full. Zero human characters on screen. English text only, exact spelling, zero Vietnamese text. **Lighting:** even ~5500K crisp studio UI illumination, zero yellow cast. **Style Quality:** ultra-clean 3D stylized animated educational UI board, soft rounded glossy cards, single uninterrupted 16:9 frame. **Negative Prompt:** human characters, hands, photorealistic live-action, 2D messy sketch, panel borders, split screen, storyboard grid, misspelled words, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1930,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Back in bright ~5500K reality (strict continuity lock: the pastel-cream toy closet beside the door is 100% closed and spotless, zero SCEN_A prop #8; Fin in the wicker basket and Ruby's Pink Castle from prop #7 float cleanly beneath 100 balloons exactly as in scene 029). Fin takes a brave deep breath and nods decisively. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. Strict Reality Restore: pastel-cream two-door closet beside white door is 100% closed and spotless with zero SCEN_A balloons. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7, prop #8). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide crisp ~5500K daylight — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_emma",
+        "char_ben",
+        "char_alex",
+        "env_07_kids_playroom"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2201,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_emma, @char_ben, @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Action & Staging: The white playroom door swings wide open — Ruby (pink bow on anatomical left), Mom Emma carrying a cookie plate, Dad Ben, and Alex step inside and freeze together looking straight up toward the tall white ceiling with huge delighted comedic amazement! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 3 (row 1 col 3 180-deg reciprocal: from window across cloud rug toward white playroom door, closed cream toy closet, and yellow sun clock). Single full frame from this cell, no 3x3 grid. **Props:** clean playroom props matching scene continuity. **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 180-degree Wide toward white doorway — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "char_ben",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2021,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @char_ben, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] CRITICAL VERTICAL STAGING: Fin (85 cm, golden curls, frog romper) is HIGH UP IN MID-AIR sitting snugly inside the floating honey-wicker basket (prop #7, beside teddy+bunny and Ruby's floating Pink Castle under 100 rainbow balloons) waving shyly downward — ZERO toddler on the floor! Below on the sky-blue cloud rug, ONLY three people stand looking straight up: Alex (130 cm, denim jacket over green dino tee) pointing excitedly up at Fin in the floating basket, Ruby (115 cm, pink bow strictly on anatomical left, pink daisy pinafore) giggling with hand over mouth, and Dad Ben (180 cm, beard, black glasses, sage polo) smiling warmly adjusting his glasses. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling; visible satin ribbons connect castle & basket. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm craft table, bookshelf left, door & closed cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide Low-to-High framing capturing both the 3 family members on the rug and Fin floating high in the basket above, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin sits ONLY inside the high floating wicker basket (never on the rug); Ruby's pink bow strictly on anatomical left. **Negative Prompt:** Fin standing on the floor, Fin on the rug, toddler on floor, duplicate Fin, photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "char_emma",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1927,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Action & Staging: Looking down kindly from the floating wicker basket (prop #7) toward Ruby and Mom Emma below, Fin speaks slowly and honestly with a gentle apologetic smile. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide connecting upper basket and floor — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2030,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ben, @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] CRITICAL VERTICAL STAGING: Fin (85 cm, golden curls, frog romper) is STILL HIGH UP IN MID-AIR sitting inside the floating honey-wicker basket (prop #7, beside teddy+bunny and Ruby's floating Pink Castle under 100 rainbow balloons) smiling relievedly down — ZERO toddler on the floor! Below on the sky-blue cloud rug, ONLY three people stand looking upward: Mom Emma (167 cm, glasses, lavender top, cream cardigan) clapping warmly at Fin above, Ruby (115 cm, pink bow strictly on anatomical left, pink daisy pinafore) beaming up, and Dad Ben (180 cm, beard, black glasses, sage polo) raising two long pastel-wood foam-loop balloon-catcher poles (prop #9) ready for the Sky Rescue Game! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling; visible satin ribbons connect castle & basket. **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm craft table, bookshelf left, door & closed cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7, prop #9). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide framing the 3 floor family members looking up at Fin floating in the basket above, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin sits ONLY inside the high floating wicker basket (never on the rug); Ruby's pink bow strictly on anatomical left. **Negative Prompt:** Fin standing on the floor, Fin on the rug, toddler on floor, duplicate Fin, photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1910,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] CRITICAL STAGING: Fin (85 cm, golden curls, frog romper) is SEATED INSIDE the descending honey-wicker basket (prop #7, hovering 40 cm above the sky-blue cloud rug with teddy+bunny beside him and rainbow balloon ribbons stretching up) giggling happily as he lands — ZERO toddler standing on the floor! Standing on the cloud rug beside the basket: Dad Ben (180 cm, Screen-Right, beard, black glasses, sage polo) uses the soft lavender foam-loop pole (prop #9) to hook and gently pull a thick ribbon downward, while Alex (130 cm, Screen-Left, denim jacket over green dino tee) reaches both hands up to steady the wicker basket rim for a soft landing! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling; visible satin ribbons connect castle & basket. **Environment:** @env_07_kids_playroom cell 4 (row 2 col 1 45-deg diagonal: toward left rainbow-cubby bookshelf, framed rainbow-cloud art, and cream-mint reading teepee). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #7, prop #9). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 45-degree diagonal Medium-Wide — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin sits ONLY inside the lowering wicker basket (never standing on the rug); keep 180 cm / 130 cm / 85 cm heights. **Negative Prompt:** Fin standing on the floor, Fin on the rug, toddler standing, duplicate Fin, photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1942,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers). Action & Staging: Dad Ben lifts Fin gently out of the wicker basket onto the soft sky-blue cloud rug; Ruby runs over and gives Fin a warm affectionate big-sister hug laughing brightly. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** clean playroom props matching scene continuity. **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Medium Shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "char_alex",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1995,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ruby, @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Action & Staging: Teamwork in motion: Mom Emma uses the mint foam-loop pole (prop #9) to guide Ruby's floating Pink Castle (prop #6) down into Ruby's gentle hands, while Alex hops playfully to catch the yellow toy truck and cloud pouf (prop #5)! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #5, prop #6, prop #9). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Straight-on Wide — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1875,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers). Action & Staging: Fin and Ruby work happily side by side at the round light-oak craft table, untying the extra satin ribbons from prop #4 and coiling them neatly into the woven daisy ribbon basket (prop #9), leaving just four cheerful rainbow balloons tied to the Pink Castle! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 8 (row 3 col 2 Close-Medium: smooth 50 cm round light-oak craft table beside sunlit arched window sill). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #9). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Close-Medium across craft table — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_alex",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2008,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Action & Staging: Dad Ben neatly puts the mint balloon inflator (prop #1) away on the top shelf; Mom Emma and Alex tie the remaining rainbow balloons (prop #4) into a gorgeous festive arch framing the sunlit arched window! Keep the chunky yellow round PARTY button clearly visible on the pastel-mint balloon inflator (prop #1). Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 5 (row 2 col 2 180-deg reciprocal: from teepee back toward cream toy closet, yellow sun clock, and pastel wall art). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #1, prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 180-degree reciprocal Wide — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "char_emma",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2065,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin, @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Action & Staging: Magic reveal! On the round wooden craft table sits the finished Floating Cloud Tea Party (prop #10): Ruby's Pink Princess Castle hovers gently just 10 cm above the wooden tray anchored by exactly four neat rainbow balloons, with teddy, bunny, pink teapot, cookies, and the painted wooden sign reading \"CLOUD PARTY\"! Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Straight-on Medium-Wide — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1781,
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Ruby points kindly to the four balanced rainbow balloons lifting the Pink Castle just 10 cm above the tea tray (prop #10) while Fin nods proudly and gives a cheerful thumbs-up. Ceiling & Ribbon Lock: balloons/flag stay below white ceiling (zero clipping); visible satin ribbons connect castle & wicker basket (teddy+bunny inside, not a hot-air balloon); sky-blue cloud rug visible below. **Environment:** @env_07_kids_playroom cell 8 (row 3 col 2 Close-Medium: smooth 50 cm round light-oak craft table beside sunlit arched window sill). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Close-Medium at craft table — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_alex",
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2084,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_alex, @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: The whole family gathers joyfully around the Floating Cloud Tea Party (prop #10) under the sunny rainbow balloon window arch, sharing crunchy cookies and pastel toy teacups alongside teddy and bunny! **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide warm family celebration — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1700,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Alex, Fin, and Ruby happily clink their tiny pastel toy teacups together beside the Floating Cloud Tea Party (prop #10) with bright sibling grins. **Environment:** @env_07_kids_playroom cell 4 (row 2 col 1 45-deg diagonal: toward left rainbow-cubby bookshelf, framed rainbow-cloud art, and cream-mint reading teepee). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** 45-degree Medium Three-Shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1387,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin hugs the fluffy brown teddy bear warmly against his chest on the sky-blue cloud rug in front of the Floating Cloud Tea Party (prop #10) and smiles directly at the audience. **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Medium Close-Up — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1330,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Fin stands proudly beside the gently hovering Floating Cloud Tea Party (prop #10) and speaks slowly and clearly to the audience. **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Shot direct friendly address — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_ruby",
+        "char_alex",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1893,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_ruby, @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Action & Staging: Dad Ben, Mom Emma, Ruby (pink bow on anatomical left), and Alex wave cheerfully from the Floating Cloud Tea Party table (prop #10), inviting Fin back for cookies! **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1579,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper); Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Action & Staging: Adorable Button Gag: one mischievous stray gold star balloon from prop #4 hooks its tiny satin ribbon around a play toy cookie from prop #10 and floats it gently right past Fin's button nose, making Fin's eyes go wide with giggles! **Environment:** @env_07_kids_playroom cell 6 (row 2 col 3 Low toddler eye-level (65 cm): close to sky-blue cloud rug toward 50 cm craft table and arched window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4, prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level Medium Shot — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm). **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_ruby",
+        "char_alex",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2082,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_ruby, @char_alex, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Dad Ben laughs heartily and lifts Fin high up on his strong hands so Fin easily catches the satin ribbon of the mischievous gold star balloon (prop #4) amid bright laughter from Emma, Ruby, and Alex! **Environment:** @env_07_kids_playroom cell 1 (row 1 col 1 Master Wide: sky-blue cloud rug center, arched sunlit window & 50 cm round craft table ahead, rainbow bookshelf & teepee left, white door & cream closet right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #4). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Master Wide joyful family laughter — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_alex",
+        "char_ruby",
+        "char_fin",
+        "env_07_kids_playroom",
+        "props_ep30_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2066,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_alex, @char_ruby, @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Alex (130 cm 9yo brother, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo sister, wavy chestnut hair with pastel pink bow on anatomical left, white puff blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon toddler boy, fluffy golden curls, rosy cheeks, big dark-brown eyes, kelly-green frog romper). Action & Staging: Warm sunlit finale frame: all five family members gather behind the Floating Cloud Tea Party (prop #10) under the glowing rainbow balloon arch framing the sunny window, waving happily together at the audience as Fin holds the gold star balloon! **Environment:** @env_07_kids_playroom cell 2 (row 1 col 2 Straight-On: across sky-blue cloud rug toward 50 cm round craft table and arched sunlit window). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep30_grid (prop #10). **Lighting:** crisp ~5500K natural window daylight, soft clean shadows, zero yellow cast. **Camera:** Medium-Wide warm ~5500K finale frame — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep strict heights (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm; table 50 cm, castle 65 cm, basket 32x55 cm) and Ruby's pink bow strictly on anatomical left. **Negative Prompt:** photorealistic live-action, 2D anime, panel borders, split screen, storyboard grid, lineup, yellow tint, extra fingers, text overlays, subtitles, captions, speech bubbles, Vietnamese text, watermark."
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+  "episode_id": "EP_29",
+  "generated_at": "2026-12-09T08:48:01+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_ui_quiz_board",
+        "tool_tag": "@env_ui_quiz_board",
+        "plain_name": "the quiz board",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\env_ui_quiz_board.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_28]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_06_family_garage",
+        "tool_tag": "@env_06_family_garage",
+        "plain_name": "the family garage",
+        "source": "[NEW: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\env_06_family_garage.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep29_grid",
+        "tool_tag": "@props_ep29_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_29]",
+        "local_ref_path": "E:\\Finn\\EP_29\\refs\\props_ep29_grid.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "013",
+        "014"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "015",
+        "018",
+        "019",
+        "020",
+        "031"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "040",
+        "041"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "env_ui_quiz_board"
+      ],
+      "scene_ids": [
+        "030",
+        "034"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_emma",
+        "char_fin",
+        "char_ruby",
+        "env_06_family_garage"
+      ],
+      "scene_ids": [
+        "036"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "char_ruby",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "044"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "043"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "char_fin",
+        "env_06_family_garage"
+      ],
+      "scene_ids": [
+        "039"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "048"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "char_ruby",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "scene_ids": [
+        "042"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_fin",
+        "env_06_family_garage"
+      ],
+      "scene_ids": [
+        "028"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "008",
+        "009",
+        "010",
+        "011",
+        "012"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "016",
+        "017",
+        "021",
+        "022",
+        "023"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "024",
+        "025",
+        "026",
+        "027",
+        "029"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "032",
+        "033",
+        "035",
+        "037",
+        "038"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "049",
+        "050"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "051",
+        "052",
+        "053",
+        "054"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1925,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Dramatic low workbench-edge macro angle looking right past the bright crimson-red and brushed-silver tips of Dad Ben's 56 cm Super Pickup Magnet (prop #1 on the lower shelf) and the colorful metal toy race cars in prop #2; Ben (180 cm dad, sage polo, beard, round black glasses) sets the blue metal-car bin onto the 85 cm oak workbench while Fin (85 cm toddler, golden curls, frog romper) stands on his 25 cm wooden step stool peering wide-eyed between the magnet poles! **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm view from workbench-shelf edge looking up across the oak workbench, pastel sky-blue pegboard, and bright sunlit garage). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #2) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, crisp metallic highlights on silver magnet tips, zero yellow cast. **Camera:** Dramatic Low Workbench-Edge Macro Wide (28mm lens, 65 cm height) framing Fin and Ben behind the foreground magnet and toy cars, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 1880,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Dynamic 45-degree high-angle close-up looking down past Ben's right hand holding prop #1 (small 18 cm sky-blue U-magnet) as the sunny-yellow bicycle bell snaps *mid-air* cleanly onto the magnet tips while Fin (85 cm, golden curls, frog romper) leans over the oak workbench gasping in wide-eyed delight! **Environment:** @env_06_family_garage cell 8 (row 3, col 2, dynamic 45-degree close view over warm 85 cm oak workbench top, wooden two-step stool at left end, and clean pastel sky-blue pegboard). @001 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1 LEFT small 18 cm sky-blue U-magnet ONLY, never big crimson magnet) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Dynamic 45-Degree High-Angle Action Close-Up (50mm lens) focused on the flying yellow bell snapping onto the blue magnet and Fin's amazed reaction, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 1955,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Dynamic low-angle 180-degree over-the-shoulder reverse from Fin's stool height (65 cm): Fin (85 cm, golden curls, frog romper) waves cheerfully in left foreground while sneaking an excited glance toward prop #1 (56 cm crimson Super Pickup Magnet with wooden safety block on the lower shelf), as Emma (167 cm mom) opens the white house side-door with a fruit-juice tray and Ben (180 cm dad) points kindly toward the big red magnet before stepping inside! **Environment:** @env_06_family_garage cell 5 (row 2, col 2, low-angle 180-degree reverse view facing right wall: open white house side-door at center, colorful bike helmets on left hooks, sunlit frosted window). @001 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Dynamic Low-Angle 180-Degree Reverse Wide (65 cm height) looking past Fin toward Ben and Emma at the doorway, full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 2032,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin steps safely down onto the pastel-blue and cream checkered foam mat, gazes at all the shiny metal toy cars and spoons in prop #2 and prop #3, then grins brightly at the 56 cm crimson Super Pickup Magnet (prop #1 RIGHT 56 cm crimson-red & silver Super Pickup Magnet ONLY, silver poles facing metal, never small blue magnet) sitting on the low bench shelf. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). @001 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #2, prop #3, prop #1 RIGHT 56 cm crimson-red & silver Super Pickup Magnet ONLY, silver poles facing metal, never small blue magnet) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1832,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin unfastens the two black straps and slides the chunky light-oak wooden safety block off the brushed-silver poles of prop #1 (56 cm crimson Super Pickup Magnet); bright subtle cyan cartoon magnetic shimmer rings pulse gently around the uncovered silver tips. **Environment:** @env_06_family_garage cell 8 (row 3, col 2, close-medium view of warm 85 cm oak workbench top, wooden two-step stool at left end, and clean pastel sky-blue pegboard above). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1 RIGHT 56 cm crimson-red & silver Super Pickup Magnet ONLY, silver poles facing metal, never small blue magnet) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium Close-Up, Workbench Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1751,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). As Fin lifts prop #1 close to the blue metal sorting bin (prop #2), all six glossy colorful metal toy race cars (red, yellow, mint, orange, blue, purple) and four silver spoons leap cleanly out of the blue bin in mid-air arcs and snap onto the silver magnet poles with bright clinks! **Environment:** @env_06_family_garage cell 2 (row 1, col 2, front view across checkered mat toward 85 cm oak workbench, wooden step stool, pastel sky-blue pegboard, and two upper cream shelves). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #2) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1736,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin steps back giggling as the round red-and-white polka-dot cookie tin, two stainless mixing bowls, and yellow bicycle bells from prop #3 zip across the garage air and snap onto the magnet, forming the clattering metallic hedgehog cluster (prop #4)! **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #3, prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1892,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin turns around trying to set the cluster down when the pastel-blue metal garden watering can from prop #3 glides smoothly across the light-grey concrete floor and taps lightly onto the side of prop #4, making Fin blink in comical surprise. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @007 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #3, prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1776,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Looking 180 degrees toward the wide open garage door and sunlit driveway, Fin wobbles in a cheerful circle carrying prop #4 while shiny silver spoons and colorful toy cars jingle merrily around the giant red magnet. **Environment:** @env_06_family_garage cell 3 (row 1, col 3, 180-degree reverse view from workbench out open white garage door to sunlit driveway, green lawn, and white picket fence (side-door left, white steel cabinet right)). @007 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1800,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). From high overhead, the pastel-green bin of colorful wooden blocks from prop #2 sits completely untouched on the workbench, while every shiny metal car, spoon, bell, and tin in the garage clusters tightly around Fin holding prop #4. **Environment:** @env_06_family_garage cell 7 (row 3, col 1, high 60-degree overhead view looking down onto spotless light-grey garage floor, checkered mat, workbench edge, left white steel cabinet, and right side-door). @007 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #2, prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** High 60-Degree Overhead Wide Shot — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1874,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin sets prop #4 gently beside his knee on the checkered foam mat, points his right index finger at the shiny metal toy cars clinging to the crimson magnet, and smiles at the lens as clean bold English text displays \"Whoa! It pulls the toy cars right to me!\" in the lower-third zone. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). @007 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. English text only with exact spelling, zero Vietnamese text; keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, unrequested text, misspelled text."
+    },
+    {
+      "scene_id": "012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "007"
+      ],
+      "char_length": 1767,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin holds up one shiny silver spoon near prop #4 and taps it playfully as a clean bright English grammar card appears in the lower-third zone reading \"It pulls + [noun] + right to + [me / it]!\". **Environment:** @env_06_family_garage cell 2 (row 1, col 2, front view across checkered mat toward 85 cm oak workbench, wooden step stool, pastel sky-blue pegboard, and two upper cream shelves). @007 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. English text only with exact spelling, zero Vietnamese text; keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, unrequested text, misspelled text."
+    },
+    {
+      "scene_id": "013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1678,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin kneels on the smooth floor next to prop #5 (Alex's 30 cm cherry-red metal toy wagon with tufted cream foam seat cushion) and tugs the red polka-dot cookie tin from prop #4 with both hands. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #5, prop #4) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1919,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). The cookie tin pops free gently so Fin tumbles backward landing snugly seated on the soft tufted cream foam cushion inside prop #5, while the 56 cm crimson Super Pickup Magnet snaps upright onto the steel front nose of the red wagon (forming prop #6)! **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #6 ONLY (1 cherry-red 4-wheel wagon, white handle, cream cushion, crimson magnet upright on nose)) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1777,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Pulled forward by magnetic attraction toward the metal shelving and bowls, prop #6 glides smoothly across the spotless garage floor carrying Fin giggling inside while colorful metal toy cars, two stainless bowls, and silver spoons roll and trail behind in a lively magnetic conga line! **Environment:** @env_06_family_garage cell 3 (row 1, col 3, 180-degree reverse view from workbench out open white garage door to sunlit driveway, green lawn, and white picket fence (side-door left, white steel cabinet right)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #6) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "015"
+      ],
+      "char_length": 1788,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). From high 60-degree overhead view, prop #6 glides in a joyful S-curve across the smooth light-grey concrete floor around the checkered foam mat as shiny silver spoons and colorful toy cars spin playfully behind the rubber wheels. **Environment:** @env_06_family_garage cell 7 (row 3, col 1, high 60-degree overhead view looking down onto spotless light-grey garage floor, checkered mat, workbench edge, left white steel cabinet, and right side-door). @015 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #6) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** High 60-Degree Overhead Wide Shot — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "015"
+      ],
+      "char_length": 1992,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper); Alex (130 cm boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Alex walks past the bright side window on the right wall carrying a cardboard box and waves cheerfully through the glass without noticing the floor below; Fin ducks down giggling inside prop #6 as the magnetic wagon steers sharply left toward the white steel cabinet! **Environment:** @env_06_family_garage cell 5 (row 2, col 2, 180-degree reverse view facing right wall: closed white house side-door at center, green-pink-blue bike helmets on left hooks, sunlit frosted side window on right). @015 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #6) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1709,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Bright cartoon magnetic shimmer arcs stretch between the crimson Super Pickup Magnet on prop #6 and the smooth glossy doors of the 168 cm tall white painted steel storage cabinet on the left wall; Fin widens his big brown eyes excitedly. **Environment:** @env_06_family_garage cell 4 (row 2, col 1, 45-degree diagonal view toward left wall showing 168 cm glossy white steel double-door cabinet and blue shelving rack with woven baskets). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #6) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Diagonal Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1766,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). With a resonant cartoon thwack and gentle spring wobble, the 56 cm crimson Super Pickup Magnet clamps sideways onto the smooth white painted steel cabinet door at a safe 75 cm height above soft pastel foam blocks, holding the tilted cherry-red wagon with Fin laughing safely inside (from prop #7)! **Environment:** @env_06_family_garage cell 9 (row 3, col 3, clean corner view of tall 168 cm glossy white steel double-door cabinet beside bright natural daylight pouring through open garage door). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Corner Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1774,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). One by one, five glossy colorful metal toy race cars (red, yellow, mint, orange, blue), four silver spoons, two yellow bicycle bells, and the red polka-dot cookie tin glide upward and snap cleanly onto the white steel cabinet door in a playful circular halo around Fin and the red wagon (from prop #7)! **Environment:** @env_06_family_garage cell 4 (row 2, col 1, 45-degree diagonal view toward left wall showing 168 cm glossy white steel double-door cabinet and blue shelving rack with woven baskets). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Diagonal Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1743,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin leans gently forward from the cushioned tilted red wagon in prop #7 and tugs a shiny silver spoon stuck beside the magnet with his right hand, but the spoon stays locked firm to the steel door. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1754,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). The second sunny-yellow bicycle bell rolls gently along the bottom shelf and hops up with a crisp cartoon ding onto the lower corner of the white steel cabinet beside the red polka-dot cookie tin, completing prop #7! **Environment:** @env_06_family_garage cell 9 (row 3, col 3, clean corner view of tall 168 cm glossy white steel double-door cabinet beside bright natural daylight pouring through open garage door). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Corner Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1952,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). HERO CLIMAX FRAME: Inside the sunlit ~5500K family garage, the 56 cm crimson Super Pickup Magnet clamps sideways onto the 168 cm smooth white steel double-door cabinet, suspending Fin inside Alex's tilted cherry-red wagon padded with pastel foam blocks amid the glowing circular halo of five colorful metal toy cars, four silver spoons, two yellow bicycle bells, and the red polka-dot cookie tin (from prop #7)! **Environment:** @env_06_family_garage cell 4 (row 2, col 1, 45-degree diagonal view toward left wall showing 168 cm glossy white steel double-door cabinet and blue shelving rack with woven baskets). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Diagonal Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1761,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin climbs carefully down from the low tilted cherry-red wagon edge onto the pastel-blue and cream checkered foam mat below prop #7, puts both tiny hands on his hips, and tilts his head up at the floating red wagon. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1755,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin grips the glossy red metal toy car on prop #7 with both hands and pulls straight backward with funny puffed cheeks; his small fingers slip off harmlessly and he plops softly sitting down on the cushioned foam mat. **Environment:** @env_06_family_garage cell 9 (row 3, col 3, clean corner view of tall 168 cm glossy white steel double-door cabinet beside bright natural daylight pouring through open garage door). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Corner Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1848,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin stands up on the checkered mat, gestures with both small palms toward prop #7 stuck firmly on the white steel cabinet door behind him, and speaks clearly as clean bold English text displays \"Oh no! It is too strong to pull off!\" in the lower-third zone. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. English text only with exact spelling, zero Vietnamese text; keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, unrequested text, misspelled text."
+    },
+    {
+      "scene_id": "027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1665,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [TEACH] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin holds up his right finger cheerfully explaining the sentence structure as a clean English grammar card appears in the lower-third zone reading \"It is too + [strong / heavy / fast] + to + [verb]!\". **Environment:** @env_06_family_garage cell 4 (row 2, col 1, 45-degree diagonal view toward left wall showing 168 cm glossy white steel double-door cabinet and blue shelving rack with woven baskets). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Diagonal Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. English text only with exact spelling, zero Vietnamese text; keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, unrequested text, misspelled text."
+    },
+    {
+      "scene_id": "028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1573,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Cheerful footsteps and Ben's warm off-screen voice echo from behind the closed white house side-door next to the three colorful bicycle helmets; Fin perks his ears and freezes with wide comic eyes. **Environment:** @env_06_family_garage cell 5 (row 2, col 2, 180-degree reverse view facing right wall: closed white house side-door at center, green-pink-blue bike helmets on left hooks, sunlit frosted side window on right). Single full frame from this cell, no 3x3 grid. **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1868,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin looks from the closed white house side-door on Screen-Right back to the suspended cherry-red wagon and swirling metal toys stuck on the tall white steel cabinet (from prop #7) on Screen-Left, tapping his chin thoughtfully. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "env_ui_quiz_board"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1383,
+      "prompt": "**Identity Anchor:** graphic quiz layout only, zero human characters, faces, or hands in frame. **Subject:** [QUIZ_BOARD] Clean 3D-illustrated 16:9 interactive English choice screen on pastel mint-and-cream background: top white rounded banner displays bold dark-navy text \"What should Fin do?\"; left white card with yellow \"A\" badge shows a 3D brown cardboard box hiding colorful toy car wheels above bold dark-navy text \"Hide the giant magnet under a cardboard box\" highlighted with a glowing amber border; right white card with sky-blue \"B\" badge shows a 3D light-oak wooden paddle sliding a red toy car cleanly beside text \"Tell Dad the truth & slide them off safely\"; sleek orange timer bar fills along the bottom. **Environment:** @env_ui_quiz_board single: flat pastel studio UI graphic board with soft card shadows and zero room geometry. **Lighting:** even ~5500K studio graphic illumination, zero glare. **Camera:** Straight-on 16:9 graphic UI framing keeping all English typography and 3D icons razor-sharp. **Style Quality:** high-end 3D stylized educational UI aesthetic, crisp typography, vibrant pastel palette, single 16:9 frame. **Consistency Lock:** English text only; preserve exact wording of question and choices A and B. **Negative Prompt:** human characters, faces, hands, photorealistic photography, panel borders, misspelled text, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1812,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [SCEN_A] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). In a soft pastel daydream vignette, Fin drops prop #8 (upside-down brown corrugated cardboard box with toy car wheels, silver spoon handles, and a red magnet tip peeking comically out beneath the bottom edge) onto the garage floor and dusts both small palms proudly. Subtle soft pastel daydream vignette glow around the outer border. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #8) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "031"
+      ],
+      "char_length": 2058,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [SCEN_A] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). In the daydream glow, Ben steps through the white side-door holding the pastel-blue metal watering can (from prop #3); immediately the upside-down cardboard box (prop #8) wobbles and scoots briskly across the garage floor chasing straight after Ben's metal watering can! Subtle soft pastel daydream vignette glow around the outer border. **Environment:** @env_06_family_garage cell 5 (row 2, col 2, 180-degree reverse view facing right wall: closed white house side-door at center, green-pink-blue bike helmets on left hooks, sunlit frosted side window on right). @031 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #3, prop #8) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "031"
+      ],
+      "char_length": 2114,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [SCEN_A] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Fin (85 cm toddler, golden curls, green frog romper). In the daydream glow, prop #8 glides right up and clanks gently onto the pastel-blue watering can (prop #3) in Ben's hand, lifting its cardboard edge to reveal colorful toy car wheels, silver spoons, and the giant red magnet as Ben and Alex burst out laughing while Fin rubs his curls sheepishly. Subtle soft pastel daydream vignette glow around the outer border. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @031 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #8, prop #3) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "env_ui_quiz_board"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1266,
+      "prompt": "**Identity Anchor:** graphic quiz layout only, zero human characters, faces, or hands in frame. **Subject:** [QUIZ_BOARD] Clean 3D-illustrated 16:9 interactive English answer screen on pastel mint-and-cream background: top white rounded banner displays bold dark-navy text \"What should Fin do?\"; left card A (\"Hide the giant magnet under a cardboard box\") is dimmed with a friendly bold red \"X\" stamp; right card B (\"Tell Dad the truth & slide them off safely\") glows bright emerald-green with a cheerful golden checkmark and subtle star sparkles; bottom orange progress bar completed. **Environment:** @env_ui_quiz_board single: flat pastel studio UI graphic board with soft card shadows and zero room geometry. **Lighting:** even ~5500K studio graphic illumination, zero glare. **Camera:** Straight-on 16:9 graphic UI framing keeping all English typography and 3D icons razor-sharp. **Style Quality:** high-end 3D stylized educational UI aesthetic, crisp typography, vibrant pastel palette, single 16:9 frame. **Consistency Lock:** English text only; preserve exact wording with red X on A and glowing green checkmark on B. **Negative Prompt:** human characters, faces, hands, photorealistic photography, panel borders, misspelled text, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1963,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Back in crisp ~5500K reality (clean light-grey floor with ZERO cardboard box #8; prop #7 still clamped cleanly on the left white steel cabinet exactly as in scene 029), Fin takes a steady deep breath, nods with bright honest eyes, and picks up the light-oak wooden safety block (prop #1) from the floor. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #8, prop #7, prop #1) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_alex",
+        "char_ruby",
+        "char_fin",
+        "env_06_family_garage"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2005,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_alex, @char_ruby, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore); Fin (85 cm toddler, golden curls, green frog romper). The white house side-door swings open as Ben, Emma, Alex, and Ruby step into the sunlit garage; all four pause in warm comic astonishment looking straight across toward the floating red wagon and shiny metal halo on the white steel cabinet! **Environment:** @env_06_family_garage cell 5 (row 2, col 2, 180-degree reverse view facing right wall: closed white house side-door at center, green-pink-blue bike helmets on left hooks, sunlit frosted side window on right). Single full frame from this cell, no 3x3 grid. **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "char_ben",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 1976,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @char_ben; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore); Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos). Alex widens his eyes pointing happily at his suspended red wagon in prop #7, Ruby clasps her hands delighting at the colorful circling toy cars, and Ben adjusts his round black glasses with a gentle amused chuckle. **Environment:** @env_06_family_garage cell 4 (row 2, col 1, 45-degree diagonal view toward left wall showing 168 cm glossy white steel double-door cabinet and blue shelving rack with woven baskets). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Diagonal Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "char_emma",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "020"
+      ],
+      "char_length": 2077,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @char_emma; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler, golden curls, green frog romper); Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt). Fin walks calmly up to Ben holding out the light-oak wooden safety block (from prop #1 RIGHT 56 cm crimson-red & silver Super Pickup Magnet ONLY, silver poles facing metal, never small blue magnet) with both small hands and speaks honestly with sincere big brown eyes while prop #7 gleams on the left cabinet behind him. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @020 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_fin",
+        "env_06_family_garage"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1657,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt); Fin (85 cm toddler, golden curls, green frog romper). Ben kneels smoothly onto one knee on the checkered foam mat, accepts the wooden safety block with his left hand, and pats Fin's shoulder warmly while Emma smiles gently and praises Fin's honesty. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). Single full frame from this cell, no 3x3 grid. **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "char_alex",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1832,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @char_alex; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Fin (85 cm toddler, golden curls, green frog romper); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts). Ben holds the smooth wide light-oak wooden spacer paddle from prop #9 and demonstrates real magnet physics on the glossy red toy car stuck to prop #7: pushing it gently sideways makes the car slide effortlessly off the steel door into Alex's waiting hands! **Environment:** @env_06_family_garage cell 9 (row 3, col 3, clean corner view of tall 168 cm glossy white steel double-door cabinet beside bright natural daylight pouring through open garage door). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #9, prop #7) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Corner Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1858,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Fin (85 cm toddler, golden curls, green frog romper). Ben slides the 56 cm crimson Super Pickup Magnet smoothly sideways off the white steel cabinet door as Alex lowers his cherry-red metal wagon (from prop #5) safely onto the floor; Fin helps Ben snap the light-oak wooden safety block (prop #9) back across the silver magnet poles! **Environment:** @env_06_family_garage cell 4 (row 2, col 1, 45-degree diagonal view toward left wall showing 168 cm glossy white steel double-door cabinet and blue shelving rack with woven baskets). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #5, prop #9) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Diagonal Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "char_emma",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1929,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @char_emma; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler, golden curls, green frog romper); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt). Fin, Ruby, and Emma laugh together playing a fast sorting game on the checkered foam mat—dropping colorful wooden blocks into the green \"WOOD\" bin and shiny toy cars, silver spoons, and yellow bells into the blue \"METAL\" bin (from prop #9)! **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #9) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1969,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Alex (130 cm boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Ben places the safely locked 56 cm crimson Super Pickup Magnet (from prop #1 RIGHT 56 cm crimson-red & silver Super Pickup Magnet ONLY, silver poles facing metal, never small blue magnet) neatly onto the top cream storage shelf well above toddler reach, while Alex parks his spotless cherry-red wagon (prop #5) neatly beside the workbench. **Environment:** @env_06_family_garage cell 8 (row 3, col 2, close-medium view of warm 85 cm oak workbench top, wooden two-step stool at left end, and clean pastel sky-blue pegboard above). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #5) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium Close-Up, Workbench Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "char_ruby",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1975,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex, @char_ruby; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore). Ben, Alex, and Ruby prop prop #10 (the cheerful hand-painted cardboard oval racetrack reading \"MAGNET RACE\" resting on four colorful wooden corner blocks) right onto the center of the clean 85 cm light-oak workbench, setting three glossy metal toy cars (red, yellow, blue) at the starting line! **Environment:** @env_06_family_garage cell 2 (row 1, col 2, front view across checkered mat toward 85 cm oak workbench, wooden step stool, pastel sky-blue pegboard, and two upper cream shelves). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 2015,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Ben hands Fin the small 18 cm sky-blue kid horseshoe magnet (from prop #1 LEFT small 18 cm sky-blue U-magnet ONLY, never big crimson magnet) and guides Fin's hand underneath the raised \"MAGNET RACE\" cardboard track (prop #10); instantly the glossy red metal toy car on top zips forward following Fin's moving hand like pure magic! **Environment:** @env_06_family_garage cell 8 (row 3, col 2, close-medium view of warm 85 cm oak workbench top, wooden two-step stool at left end, and clean pastel sky-blue pegboard above). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium Close-Up, Workbench Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "char_ruby",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 1965,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex, @char_ruby; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler, golden curls, green frog romper); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore). Fin, Alex, and Ruby laugh joyfully as each child slides a small blue horseshoe magnet underneath the raised \"MAGNET RACE\" track (from prop #10), racing the red, yellow, and blue metal toy cars smoothly around the painted oval bends! **Environment:** @env_06_family_garage cell 2 (row 1, col 2, front view across checkered mat toward 85 cm oak workbench, wooden step stool, pastel sky-blue pegboard, and two upper cream shelves). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 1933,
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt); Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Fin (85 cm toddler, golden curls, green frog romper). Fin's glossy red metal toy car crosses the checkered finish flag on prop #10 first; Emma claps warmly and Ben raises a proud thumbs-up while Fin cheers with both tiny fists in the air! **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1941,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Ben gestures kindly up toward the locked giant magnet on the high shelf and then taps the small sky-blue kid magnet (from prop #1 LEFT small 18 cm sky-blue U-magnet ONLY, never big crimson magnet) in Fin's palm; Fin nods earnestly with a proud thumbs-up. **Environment:** @env_06_family_garage cell 6 (row 2, col 3, low 65 cm toddler-eye-level view close to checkered foam mat showing wooden step stool, oak workbench legs, and white steel cabinet base). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1 LEFT small 18 cm sky-blue U-magnet ONLY, never big crimson magnet) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Low Toddler-Eye-Level Medium Shot (65 cm) — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_alex",
+        "char_ruby",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 2169,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_alex, @char_ruby, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore); Fin (85 cm toddler, golden curls, green frog romper). From behind the workbench looking 180 degrees out through the open white sectional garage door to the sunny driveway and green trees, all five family members laugh happily around prop #10 in the spotless bright garage. **Environment:** @env_06_family_garage cell 3 (row 1, col 3, 180-degree reverse view from workbench out open white garage door to sunlit driveway, green lawn, and white picket fence (side-door left, white steel cabinet right)). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Reverse Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 1802,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin holds up the small 18 cm sky-blue horseshoe magnet (from prop #1 LEFT small 18 cm sky-blue U-magnet ONLY, never big crimson magnet) with the shiny red metal toy car perched neatly on its silver tip, grinning warmly beside the \"MAGNET RACE\" board (prop #10). **Environment:** @env_06_family_garage cell 8 (row 3, col 2, close-medium view of warm 85 cm oak workbench top, wooden two-step stool at left end, and clean pastel sky-blue pegboard above). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium Close-Up, Workbench Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 1705,
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon toddler boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog romper). Fin rests the small blue magnet gently beside prop #10, places both small hands warmly on the oak workbench, and delivers the episode's clear closing lesson at slow A1-A2 pace. **Environment:** @env_06_family_garage cell 2 (row 1, col 2, front view across checkered mat toward 85 cm oak workbench, wooden step stool, pastel sky-blue pegboard, and two upper cream shelves). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium-Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "char_ben",
+        "char_emma",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 2208,
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @char_ben, @char_emma, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore); Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt); Fin (85 cm toddler, golden curls, green frog romper). Alex and Ruby crouch playfully beside the \"MAGNET RACE\" board (from prop #10) waving Fin in for round two while Ben and Emma smile warmly beside the clean pastel-blue pegboard. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "char_alex",
+        "char_ruby",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 2154,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @char_alex, @char_ruby; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Fin (85 cm toddler, golden curls, green frog romper); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore). As Fin waves his small blue magnet (from prop #1 LEFT small 18 cm sky-blue U-magnet ONLY, never big crimson magnet) eagerly, the glossy red metal toy car zooms cleanly off the finish line of prop #10 and clicks right onto the magnet tip in Fin's giggling hand with a cute cartoon ding—making Dad, Alex, and Ruby laugh joyfully! **Environment:** @env_06_family_garage cell 8 (row 3, col 2, close-medium view of warm 85 cm oak workbench top, wooden two-step stool at left end, and clean pastel sky-blue pegboard above). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #1, prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Medium Close-Up, Workbench Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    },
+    {
+      "scene_id": "054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "char_alex",
+        "char_ruby",
+        "char_fin",
+        "env_06_family_garage",
+        "props_ep29_grid"
+      ],
+      "prior_scene_refs": [
+        "044"
+      ],
+      "char_length": 2262,
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma, @char_alex, @char_ruby, @char_fin; keep exact faces, hair, height proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, beard, round black glasses, sage polo, beige chinos); Emma (167 cm mom, honey-blonde hair, glasses, lavender top, cream cardigan, floral skirt); Alex (130 cm boy, brown hair, denim jacket over green dinosaur tee, khaki shorts); Ruby (115 cm girl, chestnut hair with pastel pink bow on her anatomical left side, pink daisy pinafore); Fin (85 cm toddler, golden curls, green frog romper). Ben lifts Fin happily onto his left arm beside smiling Emma, Alex, and Ruby gathered around the spotless workbench and \"MAGNET RACE\" board (from prop #10) in the bright ~5500K sunlit garage as all five wave warmly to the audience. **Environment:** @env_06_family_garage cell 1 (row 1, col 1, master wide view: spotless light-grey garage floor, checkered blue-cream mat, 85 cm oak workbench + wooden stool + blue pegboard on back wall, 168 cm glossy white steel cabinet on left wall, closed white side-door + 3 colorful bike helmets on right wall). @044 continuity-only reference keeping exact prop cluster placement. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep29_grid (prop #10) matching true scale (18 cm blue magnet, 56 cm crimson magnet, 30x68 cm red wagon). **Lighting:** crisp ~5500K bright neutral sunlit garage daylight, soft bounce shadows, zero yellow cast. **Camera:** Wide Shot, Eye Level — full 16:9 cinema frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant palette, single 16:9 frame. **Consistency Lock:** Metal-only magnet pull (wood/plastic stationary); silver poles touch metal; 1 red wagon & 1 fixed white steel cabinet. keep Ruby's pastel pink hair bow strictly on her anatomical left side, keep exact 85 cm Fin vs 115-180 cm family height ladder, 56 cm crimson magnet scale, 168 cm white steel cabinet scale, zero yellow tint. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, Vietnamese text, watermark, text overlays, subtitles, captions, speech bubbles."
+    }
+  ]
+}

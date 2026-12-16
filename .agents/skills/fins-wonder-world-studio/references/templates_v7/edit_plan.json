@@ -1,0 +1,10 @@
+{
+  "episode": "EP_26",
+  "source_script": "kb_26.md",
+  "clips": [
+    {"clip_id": "001", "source_scenes": ["001"], "act": "I", "duration_seconds": 6, "source_duration_seconds": 6, "delta_seconds": 0},
+    {"clip_id": "002-003", "source_scenes": ["002", "003"], "act": "I", "duration_seconds": 10, "source_duration_seconds": 12, "delta_seconds": -2},
+    {"clip_id": "004", "source_scenes": ["004"], "act": "II", "duration_seconds": 8, "source_duration_seconds": 8, "delta_seconds": 0},
+    {"clip_id": "005", "source_scenes": ["005"], "act": "III", "duration_seconds": 10, "source_duration_seconds": 10, "delta_seconds": 0}
+  ]
+}

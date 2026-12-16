@@ -1,0 +1,19 @@
+[
+  {
+    "scene_id": "030-031",
+    "kb_trace": "KB re-read: kb_34.md lines 0217-0229 | kb location: env_13_pine_forest_trail cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @031 @char_fin @creature_ranger_dog @env_13_pine_forest_trail @props_ep34_grid; keep exact character faces, proportions, outfits, and room geometry. STRICTLY ONLY ONE Golden Retriever Ranger Dog in frame at all times — NEVER duplicate or clone the dog, NEVER show two dogs! Camera: Shot 1 (0-4s): Reciprocal Medium Two-Shot looking back over creek. | Shot 2 (4-8s): Wide Approaching Y-Fork Shot. Straight hard cut only. Shot 1 (0s-4s) (matching @030): With the grooved cedar bridge neat across the sparkling creek behind them and prop #2 secure on Fin's back, Fin wraps both small arms gently around the single Ranger Dog's fluffy honey-golden neck above the sky-blue pine bandana while Ranger Dog nuzzles Fin's rosy cheek warmly. Shot 2 (4s-8s) (matching @031): Wearing prop #2 and holding the round sky-blue toy compass of prop #4, Fin waves goodbye to the SINGLE Ranger Dog as the one dog stays on all four paws and trots cheerfully away down the side patrol trail to the right, while Fin walks forward toward the sunny Y-fork ahead (strictly only ONE dog, natural 4-paw trot, never waving paw like a human). Lighting: crisp ~5500K midday neutral daylight across env_13_pine_forest_trail, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.2s): \"Good job, Ranger Dog. Thank you for the bridge.\" | Fin (4.3s–7.2s): \"Bye-bye, Ranger Dog. Onward to the tent.\" (Fin speaks clearly while Ranger Dog keeps muzzle naturally closed listening warmly. Clean silent tail margin before clip end.) Audio & Voice: Shot 1: affectionate soft doggy pant, warm heartfelt string chord. Shot 2: cheerful friendly farewell *woof!*, light marching footsteps on sandy path. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with clear slow A1-A2 pacing. Strictly zero on-screen text, subtitles, captions, or watermarks, zero duplicate dogs.",
+    "duration": "8s",
+    "dialogue": "Good job, Ranger Dog. Thank you for the bridge. Bye-bye, Ranger Dog. Onward to the tent.",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Reciprocal Medium Two-Shot looking back over creek: Fin hugs the single Ranger Dog's neck warmly with the cedar bridge behind them."
+      },
+      {
+        "duration": "4s",
+        "description": "Wide Approaching Y-Fork Shot: Fin holds the sky-blue compass and waves goodbye as the single Ranger Dog trots away naturally on all four paws down the right side path while Fin walks forward."
+      }
+    ]
+  }
+]

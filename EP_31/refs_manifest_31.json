@@ -1,0 +1,98 @@
+{
+  "episode": "EP_31",
+  "refs": [
+    {
+      "file": "char_alex.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ben.png",
+      "size": [
+        1820,
+        1024
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_emma.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_fin.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "char_ruby.png",
+      "size": [
+        1671,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_08_sunny_craft_sunroom.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "env_ui_quiz_board.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_ep31_grid.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "file": "props_scale_ep31.png",
+      "size": [
+        1672,
+        941
+      ],
+      "status": "VERIFIED"
+    }
+  ],
+  "refs_single": [
+    "env_08_sunny_craft_sunroom_cell_1.jpg",
+    "env_08_sunny_craft_sunroom_cell_2.jpg",
+    "env_08_sunny_craft_sunroom_cell_3.jpg",
+    "env_08_sunny_craft_sunroom_cell_4.jpg",
+    "env_08_sunny_craft_sunroom_cell_5.jpg",
+    "env_08_sunny_craft_sunroom_cell_6.jpg",
+    "env_08_sunny_craft_sunroom_cell_7.jpg",
+    "env_08_sunny_craft_sunroom_cell_8.jpg",
+    "env_08_sunny_craft_sunroom_cell_9.jpg",
+    "props_ep31_cell_01.jpg",
+    "props_ep31_cell_02.jpg",
+    "props_ep31_cell_03.jpg",
+    "props_ep31_cell_04.jpg",
+    "props_ep31_cell_05.jpg",
+    "props_ep31_cell_06.jpg",
+    "props_ep31_cell_07.jpg",
+    "props_ep31_cell_08.jpg",
+    "props_ep31_cell_09.jpg",
+    "props_ep31_cell_10.jpg"
+  ]
+}

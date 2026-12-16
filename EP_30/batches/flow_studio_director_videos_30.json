@@ -1,0 +1,542 @@
+[
+  {
+    "scene_id": "001",
+    "kb_trace": "KB re-read: kb_30.md lines 0007-0012 | kb location: env_07_kids_playroom cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @001:start @env_07_kids_playroom @char_ruby @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Dramatic Low-Angle Worm's-Eye Shot (35 cm, 24mm) (Pink Princess Castle Ready). Smooth gentle drift following the main playful motion across clip 001 Shot 1 (0s-6s): Dramatic Low-Angle Worm's-Eye Shot (35 cm, 24mm) (Pink Princess Castle Ready): Ruby places prop #2 (65 cm pastel-pink Princess Play Castle with daisy flag) neatly beside the round light-oak craft table next to prop #3 (woven wicker basket with teddy and bunny) and prop #1 (mint party balloon inflator); Fin bounces happily on the plush cloud rug gazing up at the castle. Lighting: Crisp ~5500K natural playroom daylight for clip 001, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Ruby: \"Look, Fin! My pink princess castle is ready for tea!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: soft cardboard placement tap, bright playroom daylight ambience. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 001 concludes cleanly on Pink Princess Castle Ready (Ruby sets Pink Princess Castle beside craft table on clean playroom floor). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Look, Fin! My pink princess castle is ready for tea!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Dramatic Low-Angle Worm's-Eye Shot (35 cm, 24mm) (Pink Princess Castle Ready): Ruby places prop #2 (65 cm pastel-pink Princess Play Castle with daisy flag) neatly beside the round light-oak craft table next to prop #3 (woven wicker basket with teddy and bunny) and prop #1 (mint party balloon inflator); Fin bounces happily on the plush cloud rug gazing up at the castle."
+      }
+    ]
+  },
+  {
+    "scene_id": "002-003",
+    "kb_trace": "KB re-read: kb_30.md lines 0014-0026 | kb location: env_07_kids_playroom cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @002:start @003 @env_07_kids_playroom @char_ruby @char_fin @char_emma @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Dynamic 45-Degree High-Angle Two-Shot across craft table with Fin Screen-Left and Ruby Screen-Right (One Little Cloud Balloon). Steady eye-level framing with subtle breathing push-in across clip 002-003 Shot 1 (0s-5s) (matching @002): Dynamic 45-Degree High-Angle Two-Shot across craft table with Fin Screen-Left and Ruby Screen-Right (One Little Cloud Balloon): Ruby uses prop #1 (pastel-mint balloon inflator) to fill one cute white smiling cloud balloon, ties its pink ribbon gently onto the castle flag turret (prop #2), and raises one finger kindly toward Fin. Shot 2 (5s-10s) (matching @003): Low-Angle 180-Degree Reciprocal Wide (55 cm) toward white door (Mom Calls From Hallway): Emma waves warmly from the hallway outside the white paneled door; Ruby steps toward the open door pointing back kindly at prop #1 warning Fin not to press the yellow PARTY button, while Fin waves his right hand cheerfully. Lighting: Crisp ~5500K natural playroom daylight for clip 002-003, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ruby: \"Just one little balloon! Wait here while I get cookies.\" | (5.4s-8.6s) Fin: \"Okay, Ruby! I will wait right here!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: soft puff of air, ribbon rustle. Cut. | light footsteps, gentle door creak. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing; Emma: warm calm US mom voice with gentle reassuring clarity. End Frame: At 10s, clip 002-003 concludes cleanly on Mom Calls From Hallway (Ruby exits with Mom Emma to get cookies; Fin left solo in playroom). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Just one little balloon! Wait here while I get cookies. Okay, Ruby! I will wait right here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Dynamic 45-Degree High-Angle Two-Shot across craft table with Fin Screen-Left and Ruby Screen-Right (One Little Cloud Balloon): Ruby uses prop #1 (pastel-mint balloon inflator) to fill one cute white smiling cloud balloon, ties its pink ribbon gently onto the castle flag turret (prop #2), and raises one finger kindly toward Fin."
+      },
+      {
+        "duration": "5s",
+        "description": "Low-Angle 180-Degree Reciprocal Wide (55 cm) toward white door (Mom Calls From Hallway): Emma waves warmly from the hallway outside the white paneled door; Ruby steps toward the open door pointing back kindly at prop #1 warning Fin not to press the yellow PARTY button, while Fin waves his right hand cheerfully."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "kb_trace": "KB re-read: kb_30.md lines 0028-0035 | kb location: env_07_kids_playroom cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @004:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler Eye-Level Medium Close-Up (65 cm) (Big Idea for a Balloon Sky). Light airy float-pan tracking the rising pastel balloons across clip 004 Shot 1 (0s-6s): Low Toddler Eye-Level Medium Close-Up (65 cm) (Big Idea for a Balloon Sky): Fin looks up at the single white cloud balloon bobbing above prop #2, then spots the clear pouch of colorful deflated rainbow balloons beside prop #1 (mint balloon inflator); his eyes sparkle with a playful toddler idea. Lighting: Crisp ~5500K natural playroom daylight for clip 004, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Fin: \"Hmm... one balloon is tiny! Ruby loves LOTS of balloons!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: gentle balloon bobbing squeak, playful pluck music. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 004 concludes cleanly on Big Idea for a Balloon Sky (Fin decides to make a whole sky of rainbow balloons as a surprise for Ruby). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Hmm... one balloon is tiny! Ruby loves LOTS of balloons!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler Eye-Level Medium Close-Up (65 cm) (Big Idea for a Balloon Sky): Fin looks up at the single white cloud balloon bobbing above prop #2, then spots the clear pouch of colorful deflated rainbow balloons beside prop #1 (mint balloon inflator); his eyes sparkle with a playful toddler idea."
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "kb_trace": "KB re-read: kb_30.md lines 0037-0049 | kb location: env_07_kids_playroom cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @005:start @006 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Medium over craft table (Pressing the Yellow PARTY Button). Gentle buoyant arc holding characters clearly in frame across clip 005-006 Shot 1 (0s-5s) (matching @005): Close-Medium over craft table (Pressing the Yellow PARTY Button): Fin empties the clear pouch of colorful deflated balloons from prop #1 over the wide white top nozzle and eagerly presses his right palm onto the chunky yellow round PARTY button. Shot 2 (5s-10s) (matching @006): Medium-Wide straight-on toward arched window (Rainbow Balloon Fountain): Poof-poof-whoosh! Glossy pastel and rainbow balloons (gold stars, smiling white clouds, pink hearts, pearl rounds from prop #4) pop rapidly out of prop #1 and rise upward in a sparkling rainbow fountain toward the tall white ceiling. Lighting: Crisp ~5500K natural playroom daylight for clip 005-006, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Push the yellow party button... ready, set, go!\" | (5.4s-8.6s) Fin: \"Whoa! Look at all the stars and clouds!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: crisp plastic click, cheerful electronic chime and motor whir. Cut. | rapid bouncy balloon inflation pops and satin ribbon flutters. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 005-006 concludes cleanly on Rainbow Balloon Fountain (Balloon inflator releases rapid fountain of star, cloud, and heart balloons). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Push the yellow party button... ready, set, go! Whoa! Look at all the stars and clouds!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Close-Medium over craft table (Pressing the Yellow PARTY Button): Fin empties the clear pouch of colorful deflated balloons from prop #1 over the wide white top nozzle and eagerly presses his right palm onto the chunky yellow round PARTY button."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium-Wide straight-on toward arched window (Rainbow Balloon Fountain): Poof-poof-whoosh! Glossy pastel and rainbow balloons (gold stars, smiling white clouds, pink hearts, pearl rounds from prop #4) pop rapidly out of prop #1 and rise upward in a sparkling rainbow fountain toward the tall white ceiling."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "kb_trace": "KB re-read: kb_30.md lines 0051-0056 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @007:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Master Wide tilting gently upward (One Hundred Balloons Fill the Ceiling). Clean balanced two-shot framing with subtle forward glide across clip 007 Shot 1 (0s-6s): Master Wide tilting gently upward (One Hundred Balloons Fill the Ceiling): A dazzling canopy of one hundred glossy rainbow balloons (prop #4) bobs tightly across the entire tall white ceiling around the sun light, with colorful satin ribbons dangling softly around Fin as he spins in joyful amazement. Lighting: Crisp ~5500K natural playroom daylight for clip 007, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Fin: \"Uh-oh! One hundred balloons! The whole ceiling is full!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: soft chorus of rubber squeaks and shimmering satin ribbon swishes. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 007 concludes cleanly on One Hundred Balloons Fill the Ceiling (One hundred rainbow balloons completely cover the playroom ceiling). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Uh-oh! One hundred balloons! The whole ceiling is full!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Master Wide tilting gently upward (One Hundred Balloons Fill the Ceiling): A dazzling canopy of one hundred glossy rainbow balloons (prop #4) bobs tightly across the entire tall white ceiling around the sun light, with colorful satin ribbons dangling softly around Fin as he spins in joyful amazement."
+      }
+    ]
+  },
+  {
+    "scene_id": "008-009",
+    "kb_trace": "KB re-read: kb_30.md lines 0058-0070 | kb location: env_07_kids_playroom cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @008:start @009 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler Eye-Level Medium Shot (Tying Ribbons to Toy Truck and Pouf). Crisp stationary frame allowing lively character acting to shine across clip 008-009 Shot 1 (0s-5s) (matching @008): Low Toddler Eye-Level Medium Shot (Tying Ribbons to Toy Truck and Pouf): Worried the balloons might drift out the sunny arched window, Fin gathers two big bunches of satin ribbons from prop #4 and ties them snugly onto prop #5 (the yellow wooden toy truck and sky-blue smiling cloud pouf) to hold them down. Shot 2 (5s-10s) (matching @009): 45-degree diagonal Medium-Wide toward bookshelf and teepee (Toys Lift Off the Floor): Instead of staying anchored, the upward pull of the rainbow balloons lifts prop #5 (the yellow wooden toy truck and sky-blue cloud pouf) smoothly off the cloud rug into mid-air right beside the rainbow-cubby bookshelf and reading teepee! Lighting: Crisp ~5500K natural playroom daylight for clip 008-009, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Stay down, balloons! I will tie you to my heavy toys!\" | (5.4s-8.6s) Fin: \"Wait! My yellow truck is going up! Come back!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: brisk satin ribbon tying sounds, light wooden truck tap. Cut. | whimsical rising slide-whistle and gentle balloon lift. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 008-009 concludes cleanly on Toys Lift Off the Floor (Buoyant balloons lift the wooden toy truck and cloud pouf off the floor). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Stay down, balloons! I will tie you to my heavy toys! Wait! My yellow truck is going up! Come back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Medium Shot (Tying Ribbons to Toy Truck and Pouf): Worried the balloons might drift out the sunny arched window, Fin gathers two big bunches of satin ribbons from prop #4 and ties them snugly onto prop #5 (the yellow wooden toy truck and sky-blue smiling cloud pouf) to hold them down."
+      },
+      {
+        "duration": "5s",
+        "description": "45-degree diagonal Medium-Wide toward bookshelf and teepee (Toys Lift Off the Floor): Instead of staying anchored, the upward pull of the rainbow balloons lifts prop #5 (the yellow wooden toy truck and sky-blue cloud pouf) smoothly off the cloud rug into mid-air right beside the rainbow-cubby bookshelf and reading teepee!"
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "kb_trace": "KB re-read: kb_30.md lines 0072-0077 | kb location: env_07_kids_playroom cell 7",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @010:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 60-degree overhead shot (Floating Toys Overhead View). Smooth gentle drift following the main playful motion across clip 010 Shot 1 (0s-6s): High 60-degree overhead shot (Floating Toys Overhead View): High 60-degree overhead view: beneath the bright canopy of rainbow balloons (prop #4), the yellow wooden truck and sky-blue cloud pouf (prop #5) drift gently around the upper playroom while tiny Fin hops below chasing their dangling ribbons. Lighting: Crisp ~5500K natural playroom daylight for clip 010, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Fin: \"Hop, hop! Everything is floating in the air!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: playful hopping footsteps on plush rug, breezy balloon rustle. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 010 concludes cleanly on Floating Toys Overhead View (Toys drift around upper playroom as Fin chases dangling ribbons below). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Hop, hop! Everything is floating in the air!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 60-degree overhead shot (Floating Toys Overhead View): High 60-degree overhead view: beneath the bright canopy of rainbow balloons (prop #4), the yellow wooden truck and sky-blue cloud pouf (prop #5) drift gently around the upper playroom while tiny Fin hops below chasing their dangling ribbons."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "kb_trace": "KB re-read: kb_30.md lines 0079-0084 | kb location: env_07_kids_playroom cell 6",
+    "prompt": "[8s] 3D stylized animated scene [TEACH] anchored from @011:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up direct teaching address (Grammar Break 1 — It Is Floating Up!). Steady eye-level framing with subtle breathing push-in across clip 011 Shot 1 (0s-8s): Medium Close-Up direct teaching address (Grammar Break 1 — It Is Floating Up!): Fin points his right index finger cheerfully up at the hovering yellow toy truck and rainbow balloons (prop #4, prop #5) floating overhead as crisp English teaching text appears in the lower third: \"It is floating up to the ceiling!\" Lighting: Crisp ~5500K natural playroom daylight for clip 011, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) Fin: \"Whoa! Look! It is floating up to the ceiling!\" (Active speaker articulates cleanly from t=0.4s to t=6.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 8s).) Audio & Voice: cheerful sparkle chime on English banner reveal. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 8s, clip 011 concludes cleanly on Grammar Break 1 — It Is Floating Up! (Inline ESL teaching moment introducing GR-01 sentence example). Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "[8s]",
+    "dialogue": "Whoa! Look! It is floating up to the ceiling!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Close-Up direct teaching address (Grammar Break 1 — It Is Floating Up!): Fin points his right index finger cheerfully up at the hovering yellow toy truck and rainbow balloons (prop #4, prop #5) floating overhead as crisp English teaching text appears in the lower third: \"It is floating up to the ceiling!\""
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "kb_trace": "KB re-read: kb_30.md lines 0086-0091 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [TEACH] anchored from @012:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot with clean lower-right graphic card space (Grammar Pattern 1 — It is floating + [direction]). Light airy float-pan tracking the rising pastel balloons across clip 012 Shot 1 (0s-10s): Medium Shot with clean lower-right graphic card space (Grammar Pattern 1 — It is floating + [direction]): Fin smiles warmly beside a clean pastel English grammar overlay card displaying \"It is floating + [up / higher / away]!\" with example \"The toy truck is floating up!\" while colorful balloons (prop #4) drift gently behind him. Lighting: Crisp ~5500K natural playroom daylight for clip 012, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-8.6s) Fin: \"Say: It is floating up! Use floating when something stays up in the air!\" (Active speaker articulates cleanly from t=0.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: warm chime and gentle marimba underscore. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 012 concludes cleanly on Grammar Pattern 1 — It is floating + [direction] (Fin explains GR-01 pattern clearly with English on-screen formula). Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "[10s]",
+    "dialogue": "Say: It is floating up! Use floating when something stays up in the air!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Medium Shot with clean lower-right graphic card space (Grammar Pattern 1 — It is floating + [direction]): Fin smiles warmly beside a clean pastel English grammar overlay card displaying \"It is floating + [up / higher / away]!\" with example \"The toy truck is floating up!\" while colorful balloons (prop #4) drift gently behind him."
+      }
+    ]
+  },
+  {
+    "scene_id": "013-014",
+    "kb_trace": "KB re-read: kb_30.md lines 0093-0105 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @013:start @014 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide across playroom (Tying Forty Balloons to Ruby's Castle). Gentle buoyant arc holding characters clearly in frame across clip 013-014 Shot 1 (0s-5s) (matching @013): Medium-Wide across playroom (Tying Forty Balloons to Ruby's Castle): Determined to hold the giant rainbow cluster down, Fin gathers a thick bundle of forty satin ribbons from prop #4 and ties them in a big cheerful bow around the pink turret of Ruby's 65 cm Princess Play Castle (prop #2) on the table. Shot 2 (5s-10s) (matching @014): Straight-on Medium-Wide (Ruby's Pink Castle Lifts Off!): Whoa! The forty rainbow balloons smoothly lift prop #6 (Ruby's 65 cm Pink Princess Castle with the teddy bear and bunny peeking happily from its courtyard!) straight off the craft table to mid-room height! Lighting: Crisp ~5500K natural playroom daylight for clip 013-014, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Ruby's big pink castle is super heavy! This will hold them!\" | (5.4s-8.6s) Fin: \"Oh no! Even Ruby's princess castle is floating higher!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: energetic ribbon rustling and neat bow pull. Cut. | magical harp glissando, gentle balloon lift whoosh. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 013-014 concludes cleanly on Ruby's Pink Castle Lifts Off! (Forty rainbow balloons lift Ruby's Pink Princess Castle into mid-air). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Ruby's big pink castle is super heavy! This will hold them! Oh no! Even Ruby's princess castle is floating higher!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide across playroom (Tying Forty Balloons to Ruby's Castle): Determined to hold the giant rainbow cluster down, Fin gathers a thick bundle of forty satin ribbons from prop #4 and ties them in a big cheerful bow around the pink turret of Ruby's 65 cm Princess Play Castle (prop #2) on the table."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-on Medium-Wide (Ruby's Pink Castle Lifts Off!): Whoa! The forty rainbow balloons smoothly lift prop #6 (Ruby's 65 cm Pink Princess Castle with the teddy bear and bunny peeking happily from its courtyard!) straight off the craft table to mid-room height!"
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "kb_trace": "KB re-read: kb_30.md lines 0107-0112 | kb location: env_07_kids_playroom cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @015:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-degree reciprocal Medium-Wide toward sun clock wall (Tying the Wicker Basket Anchor). Clean balanced two-shot framing with subtle forward glide across clip 015 Shot 1 (0s-6s): 180-degree reciprocal Medium-Wide toward sun clock wall (Tying the Wicker Basket Anchor): Fin trots beneath the hovering Pink Castle (prop #6), grabs the trailing castle ribbon with both hands, and ties it quickly onto the side handle of prop #3 (the 55 cm woven honey-wicker plushie basket) to anchor it back to the rug. Lighting: Crisp ~5500K natural playroom daylight for clip 015, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Fin: \"Hold on, castle! The big wicker basket will pull you down!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: quick toddler footsteps, wicker basket creak. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 015 concludes cleanly on Tying the Wicker Basket Anchor (Fin tethers the floating Pink Castle to the woven wicker basket). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Hold on, castle! The big wicker basket will pull you down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-degree reciprocal Medium-Wide toward sun clock wall (Tying the Wicker Basket Anchor): Fin trots beneath the hovering Pink Castle (prop #6), grabs the trailing castle ribbon with both hands, and ties it quickly onto the side handle of prop #3 (the 55 cm woven honey-wicker plushie basket) to anchor it back to the rug."
+      }
+    ]
+  },
+  {
+    "scene_id": "016-017",
+    "kb_trace": "KB re-read: kb_30.md lines 0114-0126 | kb location: env_07_kids_playroom cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @016:start @017 @env_07_kids_playroom @char_ruby @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide from window looking toward white door (Near-Miss Cameo — Ruby Peeks In!). Crisp stationary frame allowing lively character acting to shine across clip 016-017 Shot 1 (0s-5s) (matching @016): Medium-Wide from window looking toward white door (Near-Miss Cameo — Ruby Peeks In!): The white playroom door opens halfway — Ruby (pastel pink bow strictly on her anatomical left side) peeks cheerfully inside holding a cookie napkin while floating balloons (prop #4) stay tucked high out of her direct line of sight. Shot 2 (5s-10s) (matching @017): 45-degree diagonal Medium Shot (Fin Hides the Floating Castle Behind the Shelf): Fin stands on tiptoe right behind the rainbow-cubby bookshelf gripping the satin ribbons tightly as the Pink Castle (prop #6) bobs gently just above the top shelf out of doorway view; Fin gives a tiny sheepish grin as Ruby's footsteps fade. Lighting: Crisp ~5500K natural playroom daylight for clip 016-017, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ruby: \"Hey Fin! Is the pink castle ready for our tea cookies?\" | (5.4s-8.6s) Fin: \"Uh... almost ready, Ruby! Just one more minute!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: cheerful door click, Ruby's bright sister voice. Cut. | gentle balloon squeak above shelf, soft door click off-screen. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 016-017 concludes cleanly on Fin Hides the Floating Castle Behind the Shelf (Fin stalls politely while Ruby steps back to kitchen for milk). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Hey Fin! Is the pink castle ready for our tea cookies? Uh... almost ready, Ruby! Just one more minute!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide from window looking toward white door (Near-Miss Cameo — Ruby Peeks In!): The white playroom door opens halfway — Ruby (pastel pink bow strictly on her anatomical left side) peeks cheerfully inside holding a cookie napkin while floating balloons (prop #4) stay tucked high out of her direct line of sight."
+      },
+      {
+        "duration": "5s",
+        "description": "45-degree diagonal Medium Shot (Fin Hides the Floating Castle Behind the Shelf): Fin stands on tiptoe right behind the rainbow-cubby bookshelf gripping the satin ribbons tightly as the Pink Castle (prop #6) bobs gently just above the top shelf out of doorway view; Fin gives a tiny sheepish grin as Ruby's footsteps fade."
+      }
+    ]
+  },
+  {
+    "scene_id": "018-019",
+    "kb_trace": "KB re-read: kb_30.md lines 0128-0140 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @018:start @019 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Master Wide across playroom (Remaining Balloons Hook the Wicker Basket). Smooth gentle drift following the main playful motion across clip 018-019 Shot 1 (0s-5s) (matching @018): Master Wide across playroom (Remaining Balloons Hook the Wicker Basket): Fin lets out a tiny relieved sigh and loosens his grip — immediately the remaining ribbons from the ceiling canopy (prop #4) catch on the handles of the woven wicker basket (prop #3), lifting the basket right off the sky-blue cloud rug beside the hovering castle (prop #6)! Shot 2 (5s-10s) (matching @019): Low Toddler Eye-Level Medium Shot (Fin Hops Into the Wicker Basket): Thinking his own weight will pull everything back down, Fin quickly climbs into the cozy cloud-lined woven honey-wicker basket (prop #3) right beside the floating Pink Castle (prop #6) and sits snug on the fluffy white cushion! Lighting: Crisp ~5500K natural playroom daylight for clip 018-019, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Wait! Now the wicker basket is floating too!\" | (5.4s-8.6s) Fin: \"I will sit inside! I am heavy enough to bring it down!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: breezy ribbon snag and light wicker lift creak. Cut. | soft plush cushion squish, playful wicker wobble. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 018-019 concludes cleanly on Fin Hops Into the Wicker Basket (Fin climbs into wicker basket trying to weigh down the balloon cluster). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Wait! Now the wicker basket is floating too! I will sit inside! I am heavy enough to bring it down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Master Wide across playroom (Remaining Balloons Hook the Wicker Basket): Fin lets out a tiny relieved sigh and loosens his grip — immediately the remaining ribbons from the ceiling canopy (prop #4) catch on the handles of the woven wicker basket (prop #3), lifting the basket right off the sky-blue cloud rug beside the hovering castle (prop #6)!"
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Medium Shot (Fin Hops Into the Wicker Basket): Thinking his own weight will pull everything back down, Fin quickly climbs into the cozy cloud-lined woven honey-wicker basket (prop #3) right beside the floating Pink Castle (prop #6) and sits snug on the fluffy white cushion!"
+      }
+    ]
+  },
+  {
+    "scene_id": "020-021",
+    "kb_trace": "KB re-read: kb_30.md lines 0142-0154 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @020:start @021 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-on Wide tilting smoothly upward (Lift-Off Into the Playroom Sky!). Steady eye-level framing with subtle breathing push-in across clip 020-021 Shot 1 (0s-5s) (matching @020): Straight-on Wide tilting smoothly upward (Lift-Off Into the Playroom Sky!): Whoosh-wobble! All one hundred rainbow balloons (prop #4) combine their lift and float the entire hero assembly (prop #7 — Fin sitting safely inside the fluffy wicker basket tethered right beside Ruby's Pink Princess Castle!) smoothly upward into mid-air! Shot 2 (5s-10s) (matching @021): Medium-Wide elevated angle matching Fin's floating eye level (Drifting Past the Sun Wall Clock): 180-degree reciprocal view looking toward the cheerful wooden sun wall clock: Fin floats smoothly past the sun clock inside the cloud-lined wicker basket (prop #7), giggling as he gently boops the smiling plush bunny bobbing beside the Pink Castle! Lighting: Crisp ~5500K natural playroom daylight for clip 020-021, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Whoa! Up, up, up! I am flying in a basket!\" | (5.4s-8.6s) Fin: \"Hi, little bunny! We are way up by the sun clock!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: magical rising orchestra swell, joyful balloon sway. Cut. | soft ticking clock, delighted toddler giggle. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 020-021 concludes cleanly on Drifting Past the Sun Wall Clock (Fin drifts peacefully past the sun clock in his floating wicker basket). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Whoa! Up, up, up! I am flying in a basket! Hi, little bunny! We are way up by the sun clock!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-on Wide tilting smoothly upward (Lift-Off Into the Playroom Sky!): Whoosh-wobble! All one hundred rainbow balloons (prop #4) combine their lift and float the entire hero assembly (prop #7 — Fin sitting safely inside the fluffy wicker basket tethered right beside Ruby's Pink Princess Castle!) smoothly upward into mid-air!"
+      },
+      {
+        "duration": "5s",
+        "description": "Medium-Wide elevated angle matching Fin's floating eye level (Drifting Past the Sun Wall Clock): 180-degree reciprocal view looking toward the cheerful wooden sun wall clock: Fin floats smoothly past the sun clock inside the cloud-lined wicker basket (prop #7), giggling as he gently boops the smiling plush bunny bobbing beside the Pink Castle!"
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "kb_trace": "KB re-read: kb_30.md lines 0156-0163 | kb location: env_07_kids_playroom cell 7",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @022:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 60-degree overhead panoramic shot (Cloud Kingdom Overhead). Light airy float-pan tracking the rising pastel balloons across clip 022 Shot 1 (0s-6s): High 60-degree overhead panoramic shot (Cloud Kingdom Overhead): High 60-degree overhead panorama: the entire sunlit playroom has transformed into a colorful Cloud Kingdom — the yellow wooden truck, smiling cloud pouf (prop #5), Pink Princess Castle, and Fin in the wicker basket (prop #7) float serenely beneath the glowing dome of 100 rainbow balloons (prop #4)! Lighting: Crisp ~5500K natural playroom daylight for clip 022, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Fin: \"Wow! The playroom looks like a magic sky kingdom!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: dreamy twinkling chimes, gentle airy whoosh. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 022 concludes cleanly on Cloud Kingdom Overhead (Full room transformed into a floating rainbow balloon wonderland). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Wow! The playroom looks like a magic sky kingdom!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 60-degree overhead panoramic shot (Cloud Kingdom Overhead): High 60-degree overhead panorama: the entire sunlit playroom has transformed into a colorful Cloud Kingdom — the yellow wooden truck, smiling cloud pouf (prop #5), Pink Princess Castle, and Fin in the wicker basket (prop #7) float serenely beneath the glowing dome of 100 rainbow balloons (prop #4)!"
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "kb_trace": "KB re-read: kb_30.md lines 0165-0170 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @023:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Cinematic Master Wide Hero Shot, gentle floating camera drift (HERO CLIMAX — Floating Beneath 100 Magic Balloons). Gentle buoyant arc holding characters clearly in frame across clip 023 Shot 1 (0s-8s): Cinematic Master Wide Hero Shot, gentle floating camera drift (HERO CLIMAX — Floating Beneath 100 Magic Balloons): HERO CLIMAX / THUMBNAIL FRAME: Inside the sunlit ~5500K playroom, Fin sits snugly inside the fluffy cloud-lined honey-wicker basket floating high in mid-air right beside Ruby's floating Pink Princess Castle with teddy and bunny (prop #7), suspended under a magnificent rainbow dome of 100 glossy star, cloud, and heart balloons (prop #4) while the yellow toy truck and cloud pouf (prop #5) hover gently nearby — Fin grins with adorable wide-eyed wonder! Lighting: Crisp ~5500K natural playroom daylight for clip 023, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) Fin: \"Uh-oh! Everything floated to the ceiling! Even me!\" (Active speaker articulates cleanly from t=0.4s to t=6.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 8s).) Audio & Voice: bright magical sparkle chord, playful balloon creaks. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 8s, clip 023 concludes cleanly on HERO CLIMAX — Floating Beneath 100 Magic Balloons (Climax peak: Fin, Pink Castle, and toys float beneath 100 rainbow balloons). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[8s]",
+    "dialogue": "Uh-oh! Everything floated to the ceiling! Even me!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Cinematic Master Wide Hero Shot, gentle floating camera drift (HERO CLIMAX — Floating Beneath 100 Magic Balloons): HERO CLIMAX / THUMBNAIL FRAME: Inside the sunlit ~5500K playroom, Fin sits snugly inside the fluffy cloud-lined honey-wicker basket floating high in mid-air right beside Ruby's floating Pink Princess Castle with teddy and bunny (prop #7), suspended under a magnificent rainbow dome of 100 glossy star, cloud, and heart balloons (prop #4) while the yellow toy truck and cloud pouf (prop #5) hover gently nearby — Fin grins with adorable wide-eyed wonder!"
+      }
+    ]
+  },
+  {
+    "scene_id": "024-025",
+    "kb_trace": "KB re-read: kb_30.md lines 0172-0184 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @024:start @025 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot at playroom floor level beside round craft table (Gold Star Balloon Boops Fin's Curls). Clean balanced two-shot framing with subtle forward glide across clip 024-025 Shot 1 (0s-5s) (matching @024): Medium Shot at playroom floor level beside round craft table (Gold Star Balloon Boops Fin's Curls): Far below on the craft table, the mint balloon inflator (prop #1) gives one final cute beep-click and switches off automatically; a shiny gold star balloon drifts gently down beside the craft table to boop the top of Fin's golden curls as Fin stands on the blue cloud rug giggling! Shot 2 (5s-10s) (matching @025): Medium Shot angled slightly downward from basket rim (Looking Down at the Cloud Rug): Fin peeks gently over the padded rim of the floating wicker basket (prop #7) toward the plush sky-blue cloud rug below, then glances up at the huge dome of 100 balloons (prop #4) and taps his rosy cheek thoughtfully. Lighting: Crisp ~5500K natural playroom daylight for clip 024-025, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Boop! Tickly little star balloon!\" | (5.4s-8.6s) Fin: \"Hmm... one balloon was light, but one hundred is super strong!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: cute electronic off-beep below, soft foil balloon boop. Cut. | gentle swaying wicker creak, quiet thoughtful xylophone. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 024-025 concludes cleanly on Looking Down at the Cloud Rug (Fin realizes why combining 100 light balloons lifted everything up). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Boop! Tickly little star balloon! Hmm... one balloon was light, but one hundred is super strong!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Shot at playroom floor level beside round craft table (Gold Star Balloon Boops Fin's Curls): Far below on the craft table, the mint balloon inflator (prop #1) gives one final cute beep-click and switches off automatically; a shiny gold star balloon drifts gently down beside the craft table to boop the top of Fin's golden curls as Fin stands on the blue cloud rug giggling!"
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Shot angled slightly downward from basket rim (Looking Down at the Cloud Rug): Fin peeks gently over the padded rim of the floating wicker basket (prop #7) toward the plush sky-blue cloud rug below, then glances up at the huge dome of 100 balloons (prop #4) and taps his rosy cheek thoughtfully."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "kb_trace": "KB re-read: kb_30.md lines 0186-0191 | kb location: env_07_kids_playroom cell 4",
+    "prompt": "[8s] 3D stylized animated scene [TEACH] anchored from @026:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up direct teaching address (Grammar Break 2 — More Balloons Make It Float Higher!). Crisp stationary frame allowing lively character acting to shine across clip 026 Shot 1 (0s-8s): Medium Close-Up direct teaching address (Grammar Break 2 — More Balloons Make It Float Higher!): Fin holds up a handful of colorful satin balloon ribbons from inside the hovering wicker basket (prop #4, prop #7) and speaks clearly to the camera as clean English text appears in the lower third: \"More balloons make it float higher!\" Lighting: Crisp ~5500K natural playroom daylight for clip 026, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) Fin: \"More balloons make it float higher!\" (Active speaker articulates cleanly from t=0.4s to t=6.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 8s).) Audio & Voice: crisp magical chime on English banner reveal. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 8s, clip 026 concludes cleanly on Grammar Break 2 — More Balloons Make It Float Higher! (Inline ESL teaching moment introducing GR-02 sentence example). Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "[8s]",
+    "dialogue": "More balloons make it float higher!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Close-Up direct teaching address (Grammar Break 2 — More Balloons Make It Float Higher!): Fin holds up a handful of colorful satin balloon ribbons from inside the hovering wicker basket (prop #4, prop #7) and speaks clearly to the camera as clean English text appears in the lower third: \"More balloons make it float higher!\""
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "kb_trace": "KB re-read: kb_30.md lines 0193-0198 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [TEACH] anchored from @027:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot with clean lower-right graphic card space (Grammar Pattern 2 — More + [noun] + make it + [verb]!). Smooth gentle drift following the main playful motion across clip 027 Shot 1 (0s-10s): Medium Shot with clean lower-right graphic card space (Grammar Pattern 2 — More + [noun] + make it + [verb]!): Standing on the sky-blue cloud rug beside the plushie wicker basket, Fin smiles cheerfully beside a clean pastel English grammar overlay card displaying \"More + [plural noun] + make it + [verb] + [comparative]!\" with example \"More balloons make it float higher!\" as the rainbow canopy (prop #4) gleams above. Lighting: Crisp ~5500K natural playroom daylight for clip 027, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-8.6s) Fin: \"Say: More balloons make it float higher! Adding more makes a bigger change!\" (Active speaker articulates cleanly from t=0.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: warm chime and gentle marimba underscore. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 027 concludes cleanly on Grammar Pattern 2 — More + [noun] + make it + [verb]! (Fin explains GR-02 cause-and-effect pattern clearly on screen). Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "[10s]",
+    "dialogue": "Say: More balloons make it float higher! Adding more makes a bigger change!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Medium Shot with clean lower-right graphic card space (Grammar Pattern 2 — More + [noun] + make it + [verb]!): Standing on the sky-blue cloud rug beside the plushie wicker basket, Fin smiles cheerfully beside a clean pastel English grammar overlay card displaying \"More + [plural noun] + make it + [verb] + [comparative]!\" with example \"More balloons make it float higher!\" as the rainbow canopy (prop #4) gleams above."
+      }
+    ]
+  },
+  {
+    "scene_id": "028-029",
+    "kb_trace": "KB re-read: kb_30.md lines 0200-0212 | kb location: env_07_kids_playroom cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @028:start @029 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide toward white playroom door (Off-Screen Cue — Ruby & Mom Are Coming!). Steady eye-level framing with subtle breathing push-in across clip 028-029 Shot 1 (0s-5s) (matching @028): Medium-Wide toward white playroom door (Off-Screen Cue — Ruby & Mom Are Coming!): Looking across the sunlit room toward the closed white playroom door: cheerful footsteps approach down the hallway as Ruby's happy off-screen voice calls out while Fin keeps his lips closed listening intently. Shot 2 (5s-10s) (matching @029): Master Wide framing Fin, castle, and door (What Should Fin Do Now?): Standing on the sky-blue cloud rug with the floating Pink Castle and wicker basket hovering behind him, Fin glances toward the closed white door then looks warmly at the audience with palms raised in a cute puzzled question. Lighting: Crisp ~5500K natural playroom daylight for clip 028-029, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ruby (Off-screen): \"Here come the cookies and milk, Fin! We are coming in!\" | (5.4s-8.6s) Fin: \"Oh no! Ruby and Mom are coming! What should I do now?\" (Off-screen/VO audio from t=0.4s to t=4.5s; any visible characters keep lips closed naturally. Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: cheerful approaching footsteps, clinking cookie plate off-screen. Cut. | gentle cartoon question harp pluck. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 028-029 concludes cleanly on What Should Fin Do Now? (Fin pauses to ask the audience the interactive A/B choice question). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Here come the cookies and milk, Fin! We are coming in! Oh no! Ruby and Mom are coming! What should I do now?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide toward white playroom door (Off-Screen Cue — Ruby & Mom Are Coming!): Looking across the sunlit room toward the closed white playroom door: cheerful footsteps approach down the hallway as Ruby's happy off-screen voice calls out while Fin keeps his lips closed listening intently."
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide framing Fin, castle, and door (What Should Fin Do Now?): Standing on the sky-blue cloud rug with the floating Pink Castle and wicker basket hovering behind him, Fin glances toward the closed white door then looks warmly at the audience with palms raised in a cute puzzled question."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "kb_trace": "KB re-read: kb_30.md lines 0214-0219 | kb location: env_ui_quiz_board single",
+    "prompt": "[10s] 3D stylized animated scene [QUIZ_BOARD] anchored from @030:start @env_ui_quiz_board; keep exact character faces, proportions, outfits, and room geometry. Camera: Static Graphic UI with smooth progress bar animation (Interactive Quiz Board — Choice A vs B). Light airy float-pan tracking the rising pastel balloons across clip 030 Shot 1 (0s-10s): Static Graphic UI with smooth progress bar animation (Interactive Quiz Board — Choice A vs B): Clean 16:9 pastel-blue interactive quiz board displaying crisp English text: header \"What should Fin do?\", Option A card \"Hide all the balloons in the closet\", Option B card \"Tell Ruby the truth and bring them down together\". The bottom progress bar fills smoothly and highlights Option A. Lighting: Crisp ~5500K natural playroom daylight for clip 030, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-8.6s) VO: \"What should Fin do? A: Hide all the balloons in the closet. Or B: Tell Ruby the truth and bring them down together? Let's try A!\" (Off-screen/VO audio from t=0.4s to t=8.6s; any visible characters keep lips closed naturally.) Audio & Voice: playful ticking marimba, bright highlight ding on Option A. Cut.. Voice direction (3-Force): Warm cheerful US ESL narrator voice with clear slow A1-A2 enunciation. End Frame: At 10s, clip 030 concludes cleanly on Interactive Quiz Board — Choice A vs B (Interactive A/B Quiz Board selects Option A for daydream test). Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "[10s]",
+    "dialogue": "What should Fin do? A: Hide all the balloons in the closet. Or B: Tell Ruby the truth and bring them down together? Let's try A!",
+    "multi_shot_sequence": [
+      {
+        "duration": "10s",
+        "description": "Static Graphic UI with smooth progress bar animation (Interactive Quiz Board — Choice A vs B): Clean 16:9 pastel-blue interactive quiz board displaying crisp English text: header \"What should Fin do?\", Option A card \"Hide all the balloons in the closet\", Option B card \"Tell Ruby the truth and bring them down together\". The bottom progress bar fills smoothly and highlights Option A."
+      }
+    ]
+  },
+  {
+    "scene_id": "031-032",
+    "kb_trace": "KB re-read: kb_30.md lines 0221-0233 | kb location: env_07_kids_playroom cell 9",
+    "prompt": "[10s] 3D stylized animated scene [SCEN_A] anchored from @031:start @032 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Corner Medium Shot with dreamy soft edge glow (Daydream A — Stuffing Balloons Into Closet). Gentle buoyant arc holding characters clearly in frame across clip 031-032 Shot 1 (0s-5s) (matching @031): Corner Medium Shot with dreamy soft edge glow (Daydream A — Stuffing Balloons Into Closet): Soft pastel daydream vignette glow: in Option A's imaginary scenario, Fin hurriedly pulls armfuls of glossy rainbow balloons (prop #4) down and stuffs them tightly inside the open pastel-cream two-door toy closet (prop #8). Shot 2 (5s-10s) (matching @032): Corner Medium Shot with soft daydream vignette (Daydream A — Leaning Against Bulging Doors): Soft pastel daydream vignette glow: Fin presses his back firmly against the bulging doors of the pastel-cream toy closet (prop #8) as colorful rainbow ribbons peek comically out the edges, whistling innocently with eyes glancing sideways. Lighting: Crisp ~5500K natural playroom daylight for clip 031-032, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Quick! Hide all the rainbow balloons inside the closet!\" | (5.4s-8.6s) Fin: \"Phew! Safe and hidden! Nobody will ever know!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: rapid rubber balloon squeaks, hurried toddler giggles. Cut. | stretched wood creak, innocent cartoon whistle. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 031-032 concludes cleanly on Daydream A — Leaning Against Bulging Doors (SCEN_A daydream: closet doors bulge tightly as Fin pretends nothing happened). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Quick! Hide all the rainbow balloons inside the closet! Phew! Safe and hidden! Nobody will ever know!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Corner Medium Shot with dreamy soft edge glow (Daydream A — Stuffing Balloons Into Closet): Soft pastel daydream vignette glow: in Option A's imaginary scenario, Fin hurriedly pulls armfuls of glossy rainbow balloons (prop #4) down and stuffs them tightly inside the open pastel-cream two-door toy closet (prop #8)."
+      },
+      {
+        "duration": "5s",
+        "description": "Corner Medium Shot with soft daydream vignette (Daydream A — Leaning Against Bulging Doors): Soft pastel daydream vignette glow: Fin presses his back firmly against the bulging doors of the pastel-cream toy closet (prop #8) as colorful rainbow ribbons peek comically out the edges, whistling innocently with eyes glancing sideways."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "kb_trace": "KB re-read: kb_30.md lines 0235-0240 | kb location: env_07_kids_playroom cell 3",
+    "prompt": "[8s] 3D stylized animated scene [SCEN_A] anchored from @033:start @env_07_kids_playroom @char_ruby @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide 180-degree shot with soft daydream glow (Daydream A — Rainbow Balloon Cascade!). Clean balanced two-shot framing with subtle forward glide across clip 033 Shot 1 (0s-8s): Medium-Wide 180-degree shot with soft daydream glow (Daydream A — Rainbow Balloon Cascade!): Soft pastel daydream vignette glow: Ruby (pink bow on her anatomical left side) cheerfully opens the pastel-cream closet (prop #8) to grab a tea tray — WHOOSH! A comical waterfall of 100 bouncy rainbow balloons (prop #4) pops out over Ruby's head filling the doorway as Fin sits on the rug scratching his curls with a sheepish giggle! Lighting: Crisp ~5500K natural playroom daylight for clip 033, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) Ruby: \"Whoa! Why is the closet full of balloons?!\" | Fin: \"Oopsie! Hiding them did not work!\" (Active speaker articulates cleanly from t=0.4s to t=6.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 8s).) Audio & Voice: comedic whoosh of bouncing balloons, lighthearted xylophone tumble. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 8s, clip 033 concludes cleanly on Daydream A — Rainbow Balloon Cascade! (SCEN_A daydream proves hiding balloons causes a funnier surprise). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[8s]",
+    "dialogue": "Whoa! Why is the closet full of balloons?! Oopsie! Hiding them did not work!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium-Wide 180-degree shot with soft daydream glow (Daydream A — Rainbow Balloon Cascade!): Soft pastel daydream vignette glow: Ruby (pink bow on her anatomical left side) cheerfully opens the pastel-cream closet (prop #8) to grab a tea tray — WHOOSH! A comical waterfall of 100 bouncy rainbow balloons (prop #4) pops out over Ruby's head filling the doorway as Fin sits on the rug scratching his curls with a sheepish giggle!"
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "kb_trace": "KB re-read: kb_30.md lines 0242-0247 | kb location: env_ui_quiz_board single",
+    "prompt": "[8s] 3D stylized animated scene [QUIZ_BOARD] anchored from @034:start @env_ui_quiz_board; keep exact character faces, proportions, outfits, and room geometry. Camera: Static Graphic UI (Quiz Board Confirms Option B). Crisp stationary frame allowing lively character acting to shine across clip 034 Shot 1 (0s-8s): Static Graphic UI (Quiz Board Confirms Option B): Clean 16:9 pastel-blue quiz board places a friendly red X on Option A (\"Hide all the balloons in the closet\") and lights up Option B (\"Tell Ruby the truth and bring them down together\") in bright cheerful green with a golden checkmark! Lighting: Crisp ~5500K natural playroom daylight for clip 034, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) VO: \"Option A makes a silly surprise! Option B is the best choice: tell the truth and work together!\" (Off-screen/VO audio from t=0.4s to t=6.6s; any visible characters keep lips closed naturally.) Audio & Voice: gentle comical boop on red X, bright celebratory bell chord on green Option B checkmark. Cut.. Voice direction (3-Force): Warm cheerful US ESL narrator voice with clear slow A1-A2 enunciation. End Frame: At 8s, clip 034 concludes cleanly on Quiz Board Confirms Option B (Quiz board confirms Option B as the honest teamwork choice). Keep exact English educational text spelling from the start frame; zero Vietnamese text.",
+    "duration": "[8s]",
+    "dialogue": "Option A makes a silly surprise! Option B is the best choice: tell the truth and work together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Static Graphic UI (Quiz Board Confirms Option B): Clean 16:9 pastel-blue quiz board places a friendly red X on Option A (\"Hide all the balloons in the closet\") and lights up Option B (\"Tell Ruby the truth and bring them down together\") in bright cheerful green with a golden checkmark!"
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "kb_trace": "KB re-read: kb_30.md lines 0249-0254 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @035:start @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Master Wide crisp ~5500K daylight (Back to Reality — Brave Deep Breath). Smooth gentle drift following the main playful motion across clip 035 Shot 1 (0s-6s): Master Wide crisp ~5500K daylight (Back to Reality — Brave Deep Breath): Back in bright ~5500K reality (strict continuity lock: the pastel-cream toy closet beside the door is 100% closed and spotless, zero SCEN_A prop #8; Ruby's Pink Castle and the wicker basket from prop #7 float cleanly beneath 100 balloons behind Fin as he stands on the blue cloud rug). Fin takes a brave deep breath and nods decisively. Lighting: Crisp ~5500K natural playroom daylight for clip 035, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Fin: \"Okay! I will be brave and tell Ruby the truth!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: calm warm piano chord, gentle confident inhale. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 6s, clip 035 concludes cleanly on Back to Reality — Brave Deep Breath (Return to exact pre-quiz reality; Fin chooses honesty). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Okay! I will be brave and tell Ruby the truth!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Master Wide crisp ~5500K daylight (Back to Reality — Brave Deep Breath): Back in bright ~5500K reality (strict continuity lock: the pastel-cream toy closet beside the door is 100% closed and spotless, zero SCEN_A prop #8; Ruby's Pink Castle and the wicker basket from prop #7 float cleanly beneath 100 balloons behind Fin as he stands on the blue cloud rug). Fin takes a brave deep breath and nods decisively."
+      }
+    ]
+  },
+  {
+    "scene_id": "036-037",
+    "kb_trace": "KB re-read: kb_30.md lines 0256-0268 | kb location: env_07_kids_playroom cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @036:start @env_07_kids_playroom @char_ruby @char_emma @char_ben @char_alex @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-degree Wide toward white doorway (Whole Family Enters and Looks Up!). Steady eye-level framing with subtle breathing push-in across clip 036-037 Shot 1 (0s-5s): 180-degree Wide toward white doorway (Whole Family Enters and Looks Up!): The white playroom door swings wide open — Ruby (pink bow on anatomical left), Mom Emma carrying a cookie plate, Dad Ben, and Alex step inside and freeze together looking straight up toward the tall white ceiling with huge delighted comedic amazement! Shot 2 (5s-10s): Master Wide Low-to-High framing (Alex & Dad Laugh in Amazement): Alex points excitedly up at prop #7 (Fin waving shyly beside Ruby's floating Pink Castle under 100 rainbow balloons), Ruby covers her mouth giggling in delight, and Dad Ben smiles warmly pushing up his round black glasses. Lighting: Crisp ~5500K natural playroom daylight for clip 036-037, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ruby: \"Whoa! Look up! My castle is in the sky!\" | (5.4s-8.6s) Alex: \"Awesome! It is a real flying castle!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: door opening, synchronized amazed family gasps. Cut. | warm family chuckles, bright gentle woodwind comedy motif. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Emma: warm calm US mom voice with gentle reassuring clarity; Ben: warm resonant US dad baritone with good-humored steady guidance; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 036-037 concludes cleanly on Alex & Dad Laugh in Amazement (Family reacts with warm wonder and humor instead of anger). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Whoa! Look up! My castle is in the sky! Awesome! It is a real flying castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "180-degree Wide toward white doorway (Whole Family Enters and Looks Up!): The white playroom door swings wide open — Ruby (pink bow on anatomical left), Mom Emma carrying a cookie plate, Dad Ben, and Alex step inside and freeze together looking straight up toward the tall white ceiling with huge delighted comedic amazement!"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide Low-to-High framing (Alex & Dad Laugh in Amazement): Alex points excitedly up at prop #7 (Fin waving shyly beside Ruby's floating Pink Castle under 100 rainbow balloons), Ruby covers her mouth giggling in delight, and Dad Ben smiles warmly pushing up his round black glasses."
+      }
+    ]
+  },
+  {
+    "scene_id": "038-039",
+    "kb_trace": "KB re-read: kb_30.md lines 0270-0282 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @038:start @039 @env_07_kids_playroom @char_fin @char_ruby @char_emma @char_ben; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide connecting upper basket and floor (Fin Tells the Truth Bravely). Light airy float-pan tracking the rising pastel balloons across clip 038-039 Shot 1 (0s-5s) (matching @038): Medium-Wide connecting upper basket and floor (Fin Tells the Truth Bravely): Looking down kindly from the floating wicker basket (prop #7) toward Ruby and Mom Emma below, Fin speaks slowly and honestly with a gentle apologetic smile. Shot 2 (5s-10s) (matching @039): Master Wide (Warm Forgiveness & Sky Rescue Game): Mom Emma smiles warmly applauding Fin's honesty; Dad Ben raises the two soft foam-tipped balloon-catcher poles (prop #9) with a cheerful grin to launch a fun family rescue game! Lighting: Crisp ~5500K natural playroom daylight for clip 038-039, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"I am sorry, Ruby. I pressed the party button and tied too many balloons!\" | (5.4s-8.6s) Emma: \"Thank you for telling the truth, Fin!\" | Ben: \"Time for the Sky Rescue Game, team!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: quiet sincere pause, warm gentle acoustic guitar. Cut. | warm applause, playful upbeat family teamwork xylophone. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Emma: warm calm US mom voice with gentle reassuring clarity; Ben: warm resonant US dad baritone with good-humored steady guidance. End Frame: At 10s, clip 038-039 concludes cleanly on Warm Forgiveness & Sky Rescue Game (Parents praise Fin's honesty and start the Sky Rescue Game). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "I am sorry, Ruby. I pressed the party button and tied too many balloons! Thank you for telling the truth, Fin! Time for the Sky Rescue Game, team!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide connecting upper basket and floor (Fin Tells the Truth Bravely): Looking down kindly from the floating wicker basket (prop #7) toward Ruby and Mom Emma below, Fin speaks slowly and honestly with a gentle apologetic smile."
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide (Warm Forgiveness & Sky Rescue Game): Mom Emma smiles warmly applauding Fin's honesty; Dad Ben raises the two soft foam-tipped balloon-catcher poles (prop #9) with a cheerful grin to launch a fun family rescue game!"
+      }
+    ]
+  },
+  {
+    "scene_id": "040-041",
+    "kb_trace": "KB re-read: kb_30.md lines 0284-0296 | kb location: env_07_kids_playroom cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @040:start @041 @env_07_kids_playroom @char_ben @char_alex @char_fin @char_ruby; keep exact character faces, proportions, outfits, and room geometry. Camera: 45-degree diagonal Medium-Wide (Gentle Sky Rescue Landing). Gentle buoyant arc holding characters clearly in frame across clip 040-041 Shot 1 (0s-5s) (matching @040): 45-degree diagonal Medium-Wide (Gentle Sky Rescue Landing): Dad Ben uses the soft lavender foam-loop pole (prop #9) to hook and gently pull a thick ribbon downward while Alex reaches up to steady the honey-wicker basket (prop #7), guiding Fin smoothly down onto the plush sky-blue cloud rug! Shot 2 (5s-10s) (matching @041): Low Toddler Eye-Level Medium Shot (Captain Fin Lands Safely!): Dad Ben lifts Fin gently out of the wicker basket onto the soft sky-blue cloud rug; Ruby runs over and gives Fin a warm affectionate big-sister hug laughing brightly. Lighting: Crisp ~5500K natural playroom daylight for clip 040-041, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ben: \"Easy does it... gentle landing on the cloud rug!\" | (5.4s-8.6s) Ruby: \"Glad you landed safely, Captain Fin!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: smooth descending swoosh, soft plush landing thump. Cut. | warm family hug, happy sibling laughter. Cut.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing; Ruby: clear warm US big-sister voice with affectionate encouraging melody. End Frame: At 10s, clip 040-041 concludes cleanly on Captain Fin Lands Safely! (Fin stands safely on the floor and receives a warm hug from Ruby). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Easy does it... gentle landing on the cloud rug! Glad you landed safely, Captain Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "45-degree diagonal Medium-Wide (Gentle Sky Rescue Landing): Dad Ben uses the soft lavender foam-loop pole (prop #9) to hook and gently pull a thick ribbon downward while Alex reaches up to steady the honey-wicker basket (prop #7), guiding Fin smoothly down onto the plush sky-blue cloud rug!"
+      },
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Medium Shot (Captain Fin Lands Safely!): Dad Ben lifts Fin gently out of the wicker basket onto the soft sky-blue cloud rug; Ruby runs over and gives Fin a warm affectionate big-sister hug laughing brightly."
+      }
+    ]
+  },
+  {
+    "scene_id": "042-043",
+    "kb_trace": "KB re-read: kb_30.md lines 0298-0310 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @042:start @043 @env_07_kids_playroom @char_emma @char_ruby @char_alex @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-on Wide (Teamwork Balloon Catch). Clean balanced two-shot framing with subtle forward glide across clip 042-043 Shot 1 (0s-5s) (matching @042): Straight-on Wide (Teamwork Balloon Catch): Teamwork in motion: Mom Emma uses the mint foam-loop pole (prop #9) to guide Ruby's floating Pink Castle (prop #6) down into Ruby's gentle hands, while Alex hops playfully to catch the yellow toy truck and cloud pouf (prop #5)! Shot 2 (5s-10s) (matching @043): Close-Medium across craft table (Untying Extra Ribbons Together): Fin and Ruby work happily side by side at the round light-oak craft table, untying the extra satin ribbons from prop #4 and coiling them neatly into the woven daisy ribbon basket (prop #9), leaving just four cheerful rainbow balloons tied to the Pink Castle! Lighting: Crisp ~5500K natural playroom daylight for clip 042-043, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Alex: \"Got the yellow truck! Nice catch, Ruby!\" | (5.4s-8.6s) Fin: \"Untie, untie... just four pretty balloons left!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: cheerful teamwork rhythm, playful hopping and soft ribbon rustles. Cut. | neat ribbon coiling sounds, soft cooperative chatter. Cut.. Voice direction (3-Force): Emma: warm calm US mom voice with gentle reassuring clarity; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 042-043 concludes cleanly on Untying Extra Ribbons Together (Fin and Ruby tidy extra ribbons and keep exactly four balloons on castle). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Got the yellow truck! Nice catch, Ruby! Untie, untie... just four pretty balloons left!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-on Wide (Teamwork Balloon Catch): Teamwork in motion: Mom Emma uses the mint foam-loop pole (prop #9) to guide Ruby's floating Pink Castle (prop #6) down into Ruby's gentle hands, while Alex hops playfully to catch the yellow toy truck and cloud pouf (prop #5)!"
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Medium across craft table (Untying Extra Ribbons Together): Fin and Ruby work happily side by side at the round light-oak craft table, untying the extra satin ribbons from prop #4 and coiling them neatly into the woven daisy ribbon basket (prop #9), leaving just four cheerful rainbow balloons tied to the Pink Castle!"
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "kb_trace": "KB re-read: kb_30.md lines 0312-0319 | kb location: env_07_kids_playroom cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @044:start @env_07_kids_playroom @char_ben @char_emma @char_alex @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-degree reciprocal Wide (Rainbow Balloon Arch Over the Window). Crisp stationary frame allowing lively character acting to shine across clip 044 Shot 1 (0s-6s): 180-degree reciprocal Wide (Rainbow Balloon Arch Over the Window): Dad Ben neatly puts the mint balloon inflator (prop #1) away on the top shelf; Mom Emma and Alex tie the remaining rainbow balloons (prop #4) into a gorgeous festive arch framing the sunlit arched window! Lighting: Crisp ~5500K natural playroom daylight for clip 044, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Emma: \"What a bright rainbow arch! Our playroom looks magical!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: gentle shelf click, cheerful ribbon tie rustle. Cut.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Alex: lively energetic US older-brother voice with playful enthusiastic cadence. End Frame: At 6s, clip 044 concludes cleanly on Rainbow Balloon Arch Over the Window (Playroom tidied with extra balloons turned into a sunny window arch). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "What a bright rainbow arch! Our playroom looks magical!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-degree reciprocal Wide (Rainbow Balloon Arch Over the Window): Dad Ben neatly puts the mint balloon inflator (prop #1) away on the top shelf; Mom Emma and Alex tie the remaining rainbow balloons (prop #4) into a gorgeous festive arch framing the sunlit arched window!"
+      }
+    ]
+  },
+  {
+    "scene_id": "045-046",
+    "kb_trace": "KB re-read: kb_30.md lines 0321-0333 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @045:start @046 @env_07_kids_playroom @char_ruby @char_fin @char_emma @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-on Medium-Wide (Floating Cloud Tea Party Reveal!). Smooth gentle drift following the main playful motion across clip 045-046 Shot 1 (0s-5s) (matching @045): Straight-on Medium-Wide (Floating Cloud Tea Party Reveal!): Magic reveal! On the round wooden craft table sits the finished Floating Cloud Tea Party (prop #10): Ruby's Pink Princess Castle hovers gently just 10 cm above the wooden tray anchored by exactly four neat rainbow balloons, with teddy, bunny, pink teapot, cookies, and the painted wooden sign reading \"CLOUD PARTY\"! Shot 2 (5s-10s) (matching @046): Close-Medium at craft table (Just Four Balloons Float Just Right): Ruby points kindly to the four balanced rainbow balloons lifting the Pink Castle just 10 cm above the tea tray (prop #10) while Fin nods proudly and gives a cheerful thumbs-up. Lighting: Crisp ~5500K natural playroom daylight for clip 045-046, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ruby: \"Look! A real Floating Cloud Tea Party!\" | (5.4s-8.6s) Ruby: \"See, Fin? Just a few balloons make it float just right!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: sparkling fairytale chime, delighted family oohs. Cut. | gentle warm marimba melody, cheerful nod. Cut.. Voice direction (3-Force): Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing; Emma: warm calm US mom voice with gentle reassuring clarity. End Frame: At 10s, clip 045-046 concludes cleanly on Just Four Balloons Float Just Right (Ruby reinforces the balanced lesson gently with Fin). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Look! A real Floating Cloud Tea Party! See, Fin? Just a few balloons make it float just right!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-on Medium-Wide (Floating Cloud Tea Party Reveal!): Magic reveal! On the round wooden craft table sits the finished Floating Cloud Tea Party (prop #10): Ruby's Pink Princess Castle hovers gently just 10 cm above the wooden tray anchored by exactly four neat rainbow balloons, with teddy, bunny, pink teapot, cookies, and the painted wooden sign reading \"CLOUD PARTY\"!"
+      },
+      {
+        "duration": "5s",
+        "description": "Close-Medium at craft table (Just Four Balloons Float Just Right): Ruby points kindly to the four balanced rainbow balloons lifting the Pink Castle just 10 cm above the tea tray (prop #10) while Fin nods proudly and gives a cheerful thumbs-up."
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "kb_trace": "KB re-read: kb_30.md lines 0335-0347 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @047:start @env_07_kids_playroom @char_ben @char_emma @char_alex @char_ruby @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: Master Wide warm family celebration (Family Cloud Tea Party Together). Steady eye-level framing with subtle breathing push-in across clip 047-048 Shot 1 (0s-5s): Master Wide warm family celebration (Family Cloud Tea Party Together): The whole family gathers joyfully around the Floating Cloud Tea Party (prop #10) under the sunny rainbow balloon window arch, sharing crunchy cookies and pastel toy teacups alongside teddy and bunny! Shot 2 (5s-10s): 45-degree Medium Three-Shot (Siblings Clink Toy Teacups): Alex, Fin, and Ruby happily clink their tiny pastel toy teacups together beside the Floating Cloud Tea Party (prop #10) with bright sibling grins. Lighting: Crisp ~5500K natural playroom daylight for clip 047-048, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Ben: \"Cheers to our sunny Cloud Party, everyone!\" | (5.4s-8.6s) Ruby: \"Best floating castle party ever, Fin!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: gentle teacup clinks, joyful laughter. Cut. | cute plastic teacup clink, happy sibling giggles. Cut.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 047-048 concludes cleanly on Siblings Clink Toy Teacups (Siblings celebrate together praising Fin's creative honesty). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Cheers to our sunny Cloud Party, everyone! Best floating castle party ever, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Master Wide warm family celebration (Family Cloud Tea Party Together): The whole family gathers joyfully around the Floating Cloud Tea Party (prop #10) under the sunny rainbow balloon window arch, sharing crunchy cookies and pastel toy teacups alongside teddy and bunny!"
+      },
+      {
+        "duration": "5s",
+        "description": "45-degree Medium Three-Shot (Siblings Clink Toy Teacups): Alex, Fin, and Ruby happily clink their tiny pastel toy teacups together beside the Floating Cloud Tea Party (prop #10) with bright sibling grins."
+      }
+    ]
+  },
+  {
+    "scene_id": "049-050",
+    "kb_trace": "KB re-read: kb_30.md lines 0349-0361 | kb location: env_07_kids_playroom cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @049:start @050 @env_07_kids_playroom @char_fin @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler Eye-Level Medium Close-Up (Fin Hugs Teddy Facing Audience). Light airy float-pan tracking the rising pastel balloons across clip 049-050 Shot 1 (0s-5s) (matching @049): Low Toddler Eye-Level Medium Close-Up (Fin Hugs Teddy Facing Audience): Fin hugs the fluffy brown teddy bear warmly against his chest on the sky-blue cloud rug in front of the Floating Cloud Tea Party (prop #10) and smiles directly at the audience. Shot 2 (5s-10s) (matching @050): Medium Shot direct friendly address (Fin's Moral Lesson): Fin stands proudly beside the gently hovering Floating Cloud Tea Party (prop #10) and speaks slowly and clearly to the audience. Lighting: Crisp ~5500K natural playroom daylight for clip 049-050, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"What a fun sky adventure! I learned something important today!\" | (5.4s-8.6s) Fin: \"Always ask before you tie too many balloons, and always tell the truth!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: warm uplifting acoustic melody. Cut. | warm sincere piano & glockenspiel underscore. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 10s, clip 049-050 concludes cleanly on Fin's Moral Lesson (Fin delivers the episode's clear A1-A2 moral recap). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "What a fun sky adventure! I learned something important today! Always ask before you tie too many balloons, and always tell the truth!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Medium Close-Up (Fin Hugs Teddy Facing Audience): Fin hugs the fluffy brown teddy bear warmly against his chest on the sky-blue cloud rug in front of the Floating Cloud Tea Party (prop #10) and smiles directly at the audience."
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Shot direct friendly address (Fin's Moral Lesson): Fin stands proudly beside the gently hovering Floating Cloud Tea Party (prop #10) and speaks slowly and clearly to the audience."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "kb_trace": "KB re-read: kb_30.md lines 0363-0368 | kb location: env_07_kids_playroom cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @051:start @env_07_kids_playroom @char_ben @char_emma @char_ruby @char_alex @props_ep30_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Master Wide (Family Calls Captain Fin Back). Gentle buoyant arc holding characters clearly in frame across clip 051 Shot 1 (0s-6s): Master Wide (Family Calls Captain Fin Back): Dad Ben, Mom Emma, Ruby (pink bow on anatomical left), and Alex wave cheerfully from the Floating Cloud Tea Party table (prop #10), inviting Fin back for cookies! Lighting: Crisp ~5500K natural playroom daylight for clip 051, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.6s) Emma: \"Come on, Captain Fin! Cookie time!\" (Active speaker articulates cleanly from t=0.4s to t=4.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 6s).) Audio & Voice: warm cheerful family call and bright playroom ambience. Cut.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Alex: lively energetic US older-brother voice with playful enthusiastic cadence. End Frame: At 6s, clip 051 concludes cleanly on Family Calls Captain Fin Back (Family invites Fin back to the Cloud Tea Party table). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[6s]",
+    "dialogue": "Come on, Captain Fin! Cookie time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Master Wide (Family Calls Captain Fin Back): Dad Ben, Mom Emma, Ruby (pink bow on anatomical left), and Alex wave cheerfully from the Floating Cloud Tea Party table (prop #10), inviting Fin back for cookies!"
+      }
+    ]
+  },
+  {
+    "scene_id": "052-053",
+    "kb_trace": "KB re-read: kb_30.md lines 0370-0382 | kb location: env_07_kids_playroom cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @052:start @env_07_kids_playroom @char_fin @char_ben @char_emma @char_ruby @char_alex; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler Eye-Level Medium Shot (Button Gag — Sneaky Star Balloon Lifts a Cookie!). Clean balanced two-shot framing with subtle forward glide across clip 052-053 Shot 1 (0s-5s): Low Toddler Eye-Level Medium Shot (Button Gag — Sneaky Star Balloon Lifts a Cookie!): Adorable Button Gag: one mischievous stray gold star balloon from prop #4 hooks its tiny satin ribbon around a play toy cookie from prop #10 and floats it gently right past Fin's button nose, making Fin's eyes go wide with giggles! Shot 2 (5s-10s): Master Wide joyful family laughter (Dad Lifts Fin to Catch the Star Balloon): Dad Ben laughs heartily and lifts Fin high up on his strong hands so Fin easily catches the satin ribbon of the mischievous gold star balloon (prop #4) amid bright laughter from Emma, Ruby, and Alex! Lighting: Crisp ~5500K natural playroom daylight for clip 052-053, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-4.5s) Fin: \"Hehe! Hey! That star balloon took my cookie!\" | (5.4s-8.6s) Ben: \"Got it, Captain Fin! Best balloon pilot in the house!\" (Active speaker articulates cleanly from t=0.4s to t=4.5s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s). Active speaker articulates cleanly from t=5.4s to t=8.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 10s).) Audio & Voice: playful tiny boing-float chime, infectious toddler giggle. Cut. | playful uplifting finale brass-woodwind flourish. Cut.. Voice direction (3-Force): Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing; Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Alex: lively energetic US older-brother voice with playful enthusiastic cadence. End Frame: At 10s, clip 052-053 concludes cleanly on Dad Lifts Fin to Catch the Star Balloon (Dad lifts Fin to catch the stray star balloon in a joyful family moment). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[10s]",
+    "dialogue": "Hehe! Hey! That star balloon took my cookie! Got it, Captain Fin! Best balloon pilot in the house!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Medium Shot (Button Gag — Sneaky Star Balloon Lifts a Cookie!): Adorable Button Gag: one mischievous stray gold star balloon from prop #4 hooks its tiny satin ribbon around a play toy cookie from prop #10 and floats it gently right past Fin's button nose, making Fin's eyes go wide with giggles!"
+      },
+      {
+        "duration": "5s",
+        "description": "Master Wide joyful family laughter (Dad Lifts Fin to Catch the Star Balloon): Dad Ben laughs heartily and lifts Fin high up on his strong hands so Fin easily catches the satin ribbon of the mischievous gold star balloon (prop #4) amid bright laughter from Emma, Ruby, and Alex!"
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "kb_trace": "KB re-read: kb_30.md lines 0384-0389 | kb location: env_07_kids_playroom cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @054:start @env_07_kids_playroom @char_ben @char_emma @char_alex @char_ruby @char_fin; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide warm ~5500K finale frame (Warm Family Wave Outro). Crisp stationary frame allowing lively character acting to shine across clip 054 Shot 1 (0s-8s): Medium-Wide warm ~5500K finale frame (Warm Family Wave Outro): Warm sunlit finale frame: all five family members gather behind the Floating Cloud Tea Party (prop #10) under the glowing rainbow balloon arch framing the sunny window, waving happily together at the audience as Fin holds the gold star balloon! Lighting: Crisp ~5500K natural playroom daylight for clip 054, soft clean bounce shadows, zero yellow cast, consistent exposure across every frame. Dialogue & Lip-Sync: (0.4s-6.6s) Family: \"See you next time! Let's learn English together!\" (Active speaker articulates cleanly from t=0.4s to t=6.6s while listeners keep lips closed in expressive smiles (>=1.3s silent tail margin before 8s).) Audio & Voice: bright cheerful outro jingle, warm synchronized family wave. End of episode.. Voice direction (3-Force): Ben: warm resonant US dad baritone with good-humored steady guidance; Emma: warm calm US mom voice with gentle reassuring clarity; Alex: lively energetic US older-brother voice with playful enthusiastic cadence; Ruby: clear warm US big-sister voice with affectionate encouraging melody; Fin: bright high-register US toddler voice with curious bouncy wonder and clear A1-A2 pacing. End Frame: At 8s, clip 054 concludes cleanly on Warm Family Wave Outro (Warm sunlit 5-member family wave outro closing Milestone EP_30). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "[8s]",
+    "dialogue": "See you next time! Let's learn English together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium-Wide warm ~5500K finale frame (Warm Family Wave Outro): Warm sunlit finale frame: all five family members gather behind the Floating Cloud Tea Party (prop #10) under the glowing rainbow balloon arch framing the sunny window, waving happily together at the audience as Fin holds the gold star balloon!"
+      }
+    ]
+  }
+]

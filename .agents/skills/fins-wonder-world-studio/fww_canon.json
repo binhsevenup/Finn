@@ -1,0 +1,751 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "project_code": "FWW",
+  "channel_reference": "https://www.youtube.com/@FinsWonderWorld8888",
+  "skill_version": "7.8",
+  "frozen_episodes": [],
+  "v7_from_episode": "01",
+  "v7_note": "All new episodes (starting EP_26+, with EP_00_MASTER_REFS as the master family reference vault) run the v7.8-FWW Production-Still + Video pipeline: script-audited 16:9 turnaround/environment/prop references, Reverse Visual Truth Sync, Pre-Prompt Continuity & Bridge Gate, Step 3 Trio Lock (kb + continuity_ledger + edit_plan), and Default Step 4 Single-Frame 16:9 Production Images (image_XX.md -> EP_XX/image/001..NNN) + Synchronized 1080p Production Videos (video_XX.md + video_prompts_seedance_XX.md -> EP_XX/video/001..NNN or merged 002-003). Optional Mode 4C Storyboard Sheets remain supported on demand.",
+  "strict_code_tag_lock": true,
+  "default_step4_mode": "PRODUCTION_IMAGE_AND_VIDEO",
+  "series_structure": {
+    "delivery_profiles": {
+      "HYBRID_54": {
+        "default_scene_count": 54,
+        "recommended_range": [48, 56],
+        "supports_continuous_real_mode": true,
+        "description": "Default @FinsWonderWorld8888 hybrid format: Scenes 001..054 (~5.2-5.8 min) rendered as 3D AI Story (either with 2 Inline [TEACH] + [QUIZ_BOARD] + [SCEN_A] breaks, OR 100% [REAL] Continuous Narrative with A1-A2 grammar/vocab embedded naturally in dialogue per EP_32+ decisions); followed in NLE post by ~2 min Live Human ESL Teacher + Slide Breakdown."
+      },
+      "REAL_CONTINUOUS_54": {
+        "default_scene_count": 54,
+        "recommended_range": [48, 56],
+        "description": "Continuous 100% [REAL] variant of HYBRID_54 (locked across EP_32..EP_40): zero [TEACH]/[QUIZ_BOARD]/[SCEN_A] cutaways; 2 grammar structures and 5 vocab items woven organically into character dialogue for Human Teacher reaction."
+      },
+      "FULL_AI_60": {
+        "default_scene_count": 60,
+        "recommended_range": [58, 65],
+        "description": "Full AI self-contained format: Scenes 001..054 story/grammar/quiz/resolution + Scenes 055..059 (5x 10s 3D [VOCAB_CARD] flashcards) + Scene 060 ([CTA] family wave outro)."
+      }
+    },
+    "allowed_scene_counts": [
+      48, 50, 52, 54, 55, 56, 58, 60, 62, 64, 65
+    ],
+    "default_scene_count": 54,
+    "acts": {
+      "54": {
+        "I": ["001", "004"],
+        "II": ["005", "022"],
+        "III": ["023", "044"],
+        "IV": ["045", "054"]
+      },
+      "60": {
+        "I": ["001", "004"],
+        "II": ["005", "022"],
+        "III": ["023", "044"],
+        "IV": ["045", "054"],
+        "V": ["055", "060"]
+      }
+    },
+    "kb_batches": {
+      "54": [
+        ["001", "020"],
+        ["021", "039"],
+        ["040", "054"]
+      ],
+      "60": [
+        ["001", "020"],
+        ["021", "044"],
+        ["045", "060"]
+      ]
+    },
+    "default_cast_mode": "FIN_RUBY",
+    "cast_modes": [
+      "FIN_RUBY",
+      "FIN_BEN",
+      "FIN_EMMA",
+      "FIN_ALEX",
+      "FULL_FAMILY"
+    ],
+    "scene_types": [
+      "REAL",
+      "TEACH",
+      "QUIZ_BOARD",
+      "SCEN_A",
+      "VOCAB_CARD",
+      "CTA"
+    ]
+  },
+  "character_heights_cm": {
+    "char_fin": 85,
+    "char_ruby": 115,
+    "char_alex": 130,
+    "char_emma": 167,
+    "char_ben": 180
+  },
+  "tag_prefixes": [
+    "char",
+    "env",
+    "veh",
+    "props",
+    "unit",
+    "creature",
+    "group"
+  ],
+  "raccord_tag_prefix": "using",
+  "raccord_tag_prefix_v7": "none — v7.x references earlier production images directly: @001, @007 (@using_NNN is a gate error in v7 files)",
+  "banned_env_keywords": [
+    "suv",
+    "car_interior",
+    "van",
+    "truck",
+    "vehicle",
+    "pod_interior",
+    "spaceship",
+    "shuttle",
+    "aircraft",
+    "helicopter",
+    "mustang",
+    "coupe",
+    "sedan",
+    "jeep",
+    "rover",
+    "cockpit"
+  ],
+  "plain_name_acronyms": [
+    "suv",
+    "tv",
+    "cta",
+    "diy",
+    "rc"
+  ],
+  "default_registry": [
+    {
+      "desc": "Fin — Young Curly Blonde Toddler Boy (85 cm, Green Frog Romper Base, 4-View 16:9)",
+      "code": "char_fin",
+      "tool_tag": "@char_fin",
+      "plain": "Fin",
+      "reusable": true,
+      "grid": "—"
+    },
+    {
+      "desc": "Ben — Dad (180 cm, Brown Wavy Hair, Beard, Round Glasses, Sage Polo, 4-View 16:9)",
+      "code": "char_ben",
+      "tool_tag": "@char_ben",
+      "plain": "Ben",
+      "reusable": true,
+      "grid": "—"
+    },
+    {
+      "desc": "Emma — Mom (167 cm, Honey-Blonde Wavy Hair, Glasses, Pastel Top & Cream Cardigan, 4-View 16:9)",
+      "code": "char_emma",
+      "tool_tag": "@char_emma",
+      "plain": "Emma",
+      "reusable": true,
+      "grid": "—"
+    },
+    {
+      "desc": "Ruby — Older Sister (115 cm, Chestnut Wavy Hair w/ Left Pink Bow, Pink Daisy Pinafore, 4-View 16:9)",
+      "code": "char_ruby",
+      "tool_tag": "@char_ruby",
+      "plain": "Ruby",
+      "reusable": true,
+      "grid": "—"
+    },
+    {
+      "desc": "Alex — Older Brother (130 cm, Brown Tousled Hair, Denim Jacket over Green Dino Tee, 4-View 16:9)",
+      "code": "char_alex",
+      "tool_tag": "@char_alex",
+      "plain": "Alex",
+      "reusable": true,
+      "grid": "—"
+    },
+    {
+      "desc": "Dad's Pearl-White Family Crossover SUV — Vehicle Sub-Environment (165 cm roof, 2x2)",
+      "code": "veh_01_family_suv",
+      "tool_tag": "@veh_01_family_suv",
+      "plain": "the white SUV",
+      "reusable": true,
+      "grid": "2x2"
+    },
+    {
+      "desc": "Bright Family Kitchen & Marble Island — Recurring Set (3x3 Reciprocal 9-Angle)",
+      "code": "env_01_family_kitchen",
+      "tool_tag": "@env_01_family_kitchen",
+      "plain": "the family kitchen",
+      "reusable": true,
+      "grid": "3x3"
+    },
+    {
+      "desc": "Pastel-Blue Interactive A/B Quiz Board Layout — UI Graphic Anchor (Single 16:9)",
+      "code": "env_ui_quiz_board",
+      "tool_tag": "@env_ui_quiz_board",
+      "plain": "the quiz board",
+      "reusable": true,
+      "grid": "single"
+    }
+  ],
+  "plain_names": {
+    "char_fin": "Fin",
+    "char_ben": "Ben",
+    "char_emma": "Emma",
+    "char_ruby": "Ruby",
+    "char_alex": "Alex",
+    "veh_01_family_suv": "the white SUV",
+    "env_01_family_kitchen": "the family kitchen",
+    "env_02_family_bathroom": "the family bathroom",
+    "env_03_garden_driveway": "the garden driveway",
+    "env_04_living_room": "the living room",
+    "env_ui_quiz_board": "the quiz board",
+    "env_ui_vocab_card": "the vocabulary card"
+  },
+  "legacy_tag_aliases": {
+    "fin": "char_fin",
+    "ben": "char_ben",
+    "dad": "char_ben",
+    "emma": "char_emma",
+    "mom": "char_emma",
+    "ruby": "char_ruby",
+    "alex": "char_alex",
+    "location_01": "env_01_family_kitchen",
+    "props": "props_ep{ep}_grid"
+  },
+  "legacy_ref_filenames": {
+    "props_ep00_grid": [
+      "props"
+    ]
+  },
+  "excluded_inheritance_from_ep01": [
+    "props",
+    "props_ep00_grid",
+    "group_scale_ep00"
+  ],
+  "costume_swap_characters": [
+    "char_fin"
+  ],
+  "env_states": [],
+  "character_states": [],
+  "prior_episode_voice_replays": [],
+  "policy": {
+    "banned_policy_patterns": [
+      "\\bblood\\w*",
+      "\\bbleed\\w*",
+      "\\bwound\\w*",
+      "\\bweapon\\w*",
+      "\\bcorpse\\w*",
+      "\\bviolen\\w*",
+      "\\bbrutal\\w*",
+      "\\bgore\\b",
+      "\\bdead bod(y|ies)\\b",
+      "\\bmurder\\w*",
+      "\\bkill\\w*",
+      "\\bstrangl\\w*",
+      "\\bgun(s|fire|shot|man|men)?\\b",
+      "\\brifle\\w*",
+      "\\bbullet\\w*",
+      "\\bbomb(s|ed|ing)?\\b",
+      "\\bexplosion\\w*",
+      "\\bcleavage\\b",
+      "\\bexposed midriff\\b",
+      "\\bbleach\\b",
+      "\\bpoison\\w*",
+      "\\btoxic chemical\\w*",
+      "\\bsharp knife\\b",
+      "\\bbutcher knife\\b",
+      "\\brazer\\b",
+      "\\brazor blade\\w*"
+    ],
+    "banned_ip_patterns": [
+      "\\bpixar\\b",
+      "\\bdisney\\b",
+      "\\bcocomelon\\b",
+      "\\bpaw patrol\\b"
+    ],
+    "ip_hint": "use 'high-end 3D stylized animated feature look' instead of studio/brand trademarks",
+    "legacy_v53_policy_patterns": [],
+    "policy_allowlist": [
+      "gunmetal",
+      "shooting star"
+    ]
+  },
+  "video_craft": {
+    "camera_gear_terms": [
+      "tripod",
+      "camera rig",
+      "filming equipment",
+      "dolly track",
+      "dolly",
+      "crew",
+      "crane",
+      "jib",
+      "slider",
+      "gimbal",
+      "steadicam",
+      "boom mic"
+    ],
+    "fake_transition_terms": [
+      "crossfade",
+      "match-cut",
+      "match cut",
+      "blur match",
+      "motion-blur match",
+      "lens splash",
+      "lens-flare wipe",
+      "whip-pan",
+      "whip pan",
+      "whip-zoom",
+      "whip-in",
+      "transition effect",
+      "soft transition",
+      "cross-dissolve",
+      "dissolve transition",
+      "dissolve to",
+      "morph cut",
+      "morphing transition"
+    ],
+    "countdown_patterns": [],
+    "max_cuts_per_15s": 3,
+    "hard_max_cuts_per_15s": 4,
+    "storyboard_entity_threshold": 4,
+    "dialogue_preferred_max_words": 18,
+    "exempt_fields": [
+      "negative_prompt"
+    ],
+    "deprecated_v63_fields": [
+      "scene_id",
+      "editorial_cut_contrast",
+      "rig_preset",
+      "transition_to_next",
+      "primary_narrative_action",
+      "pacing",
+      "performance_arc",
+      "music",
+      "tone",
+      "cinematography_and_rig",
+      "optical_axis_and_opening_frame",
+      "subjects_full_visual_anchor",
+      "action_and_physics",
+      "character_performance",
+      "lighting_and_color_lock",
+      "dialogue_and_audio",
+      "decoupled_end_frame",
+      "style_continuity"
+    ],
+    "required_v63_fields": [
+      "duration",
+      "references",
+      "kb_trace",
+      "subjects",
+      "space_and_screen_direction",
+      "environment_lock",
+      "lighting_lock",
+      "multi_shot_sequence",
+      "dialogue",
+      "end_frame",
+      "negative_prompt"
+    ]
+  },
+  "entity_keywords": {
+    "char_fin": ["fin"],
+    "char_ben": ["ben", "dad", "daddy"],
+    "char_emma": ["emma", "mom", "mommy"],
+    "char_ruby": ["ruby"],
+    "char_alex": ["alex"],
+    "veh_01_family_suv": ["white suv", "family suv"]
+  },
+  "image_prompt_caps": {
+    "hard_cap": 2400,
+    "safe_cap": 2200,
+    "flow_limit": 4000
+  },
+  "storyboard": {
+    "max_refs_per_generation": 7,
+    "non_storyboard_max_root_refs": 6,
+    "ref_limit_policy": "Total attached reference images <= 7 per Omni Flash 1.2 clip (scene anchors + root tags, excluding review-only scale charts); Non-Storyboard Direct-from-Refs <= 6 root tags; Veo 3.1 Lite <= 3.",
+    "banned_frame_counts": [],
+    "default_min_frames": 1,
+    "single_frame_policy": "Default FWW mode: 1 full-screen 16:9 production image per scene (`001 |` -> `001.jpg`/`.png`)",
+    "target_avg_frames_per_clip": [1.0, 3.0],
+    "heavy_frames": [5, 7],
+    "heavy_max_ratio": 0.15,
+    "max_chain_depth": 2,
+    "image_cap": 2400,
+    "status": "v7.8-FWW: Default Step 4 Phase I outputs single-frame 16:9 production images (`001 |`..`NNN |` in image_XX.md -> EP_XX/image/001.jpg..NNN.jpg) re-anchored on root design refs with max_chain_depth <= 2."
+  },
+  "shot_rules": {
+    "max_readable_characters": 3,
+    "recommended_max_readable_characters": 2,
+    "image_anchor_format": "NNN.jpg",
+    "min_shot_seconds": 2.0,
+    "min_shots": 1,
+    "max_shots": 3,
+    "transition_between_shots": "Straight cut.",
+    "transition_last_shot": "end of clip",
+    "shot_required_keys": [
+      "start",
+      "end",
+      "framing",
+      "action",
+      "transition_out",
+      "readable_characters",
+      "background_only"
+    ],
+    "shot_reference_keys": [
+      "image_anchor",
+      "environment_reference",
+      "storyboard_panel"
+    ]
+  },
+  "timed_beats": {
+    "clip_seconds_allowed": [
+      6,
+      8,
+      10,
+      12,
+      15
+    ],
+    "clip_duration_policy": "Prefer 8s single-shot clips matching Omni Flash 1.2 actual ~8.04s 720p output (avoid multi-shot merges where clones spike unless strictly 1-2 chars); plan NLE out-point trims in edit_plan.json when shorter than 8s. 6s/10s/12s/15s remain supported when explicitly timed.",
+    "min_beats": 3,
+    "min_beat_seconds": 1.5,
+    "max_beat_seconds": 3.5,
+    "beat_filler_patterns": [
+      "\\bholds? (?:still|position|the pose|the frame)\\b",
+      "\\bstands? (?:still|motionless|idle|waiting)\\b",
+      "\\bremains? (?:still|motionless|frozen)\\b",
+      "\\bfreezes? in place\\b",
+      "\\bblank (?:stare|expression)\\b"
+    ]
+  },
+  "v7_video": {
+    "required_fields": [
+      "duration",
+      "references",
+      "kb_trace",
+      "camera",
+      "subjects_and_staging",
+      "shots",
+      "lighting_lock",
+      "dialogue",
+      "audio",
+      "end_frame",
+      "negative_prompt",
+      "timed_beats"
+    ],
+    "storyboard_required_fields": [
+      "reference_use",
+      "storyboard_panels"
+    ],
+    "optional_fields": [
+      "scene_type",
+      "offscreen_entities",
+      "late_entrants",
+      "render_lock",
+      "character_performance",
+      "style_continuity",
+      "opening_frame",
+      "storyboard_panels"
+    ],
+    "non_storyboard_max_root_refs": 6,
+    "boilerplate_min_clips": 6,
+    "boilerplate_min_chars": 55,
+    "boilerplate_exempt_fields": [
+      "negative_prompt",
+      "render_lock",
+      "style_continuity",
+      "reference_use",
+      "duration",
+      "transition_out",
+      "speech",
+      "lip_sync",
+      "kb_trace",
+      "references",
+      "lighting_lock",
+      "scene_type"
+    ],
+    "boilerplate_max_report": 15
+  },
+  "anti_lineup": {
+    "positive_factors": [
+      "viewpoint",
+      "task",
+      "target",
+      "unequal depth/height (85cm toddler vs 115-180cm family)",
+      "useful occlusion",
+      "motion path & comic state change"
+    ],
+    "lineup_risk_phrases": [
+      "in a row",
+      "in a line",
+      "lined up",
+      "line up",
+      "lineup",
+      "line-up",
+      "group portrait",
+      "ensemble portrait",
+      "posing for",
+      "pose for the camera",
+      "evenly spaced",
+      "showcase stance",
+      "model pose",
+      "turnaround pose"
+    ],
+    "direct_camera_allowed_markers": [
+      "[TEACH]",
+      "[QUIZ_BOARD]",
+      "[VOCAB_CARD]",
+      "[CTA]",
+      "teaching overlay",
+      "grammar overlay",
+      "vocabulary card",
+      "quiz board",
+      "cta icons"
+    ],
+    "default_negative_terms": [
+      "lineup",
+      "reference-sheet pose",
+      "photorealistic live-action human",
+      "2D flat anime",
+      "panel borders",
+      "storyboard grid",
+      "split screen",
+      "Vietnamese text"
+    ]
+  },
+  "grids": {
+    "types": {
+      "single": {
+        "token": "single",
+        "max": 1,
+        "note": "Uninterrupted 16:9 full-frame plate or UI graphic anchor (Quiz Board / Vocab Card)"
+      },
+      "2x2": {
+        "token": "sub_N",
+        "max": 4
+      },
+      "3x3": {
+        "token": "cell N",
+        "max": 9,
+        "order": "row-major, left to right, top to bottom"
+      }
+    },
+    "default_existing_assets": "2x2",
+    "cell_lock_phrase": "Single full frame from this cell, no 3x3 grid."
+  },
+  "edit_plan": {
+    "file": "edit_plan.json",
+    "clip_required_keys": [
+      "clip_id",
+      "source_scenes",
+      "act",
+      "duration_seconds",
+      "source_duration_seconds",
+      "delta_seconds"
+    ]
+  },
+  "production_status": {
+    "gate_pass_meaning": "text structure only",
+    "default_render_status": "render review pending",
+    "archive_on_rewrite": true
+  },
+  "continuity_ledger": {
+    "file": "continuity_ledger_{ep}.md",
+    "required_from_episode": "01",
+    "columns": [
+      {"key": "id", "header": "ID"},
+      {"key": "cast", "header": "Cast, position & direction"},
+      {"key": "props", "header": "Props + hand"},
+      {"key": "wardrobe", "header": "Wardrobe state"},
+      {"key": "body", "header": "Body marks + side"},
+      {"key": "count", "header": "Count real/visible"},
+      {"key": "change", "header": "Change + cause"}
+    ],
+    "empty_tokens": ["—", "-", "none", "n/a"],
+    "hand_pattern": "\\b(left|right|both|two-handed|stowed|not held|worn|on counter|on floor|on table)\\b",
+    "side_pattern": "\\b(left|right|centre|center|both|front|back|face|cheeks|hands|curls)\\b",
+    "occlusion_pattern": "\\b(hidden|occluded|off-frame|offscreen|off-screen|behind|under|covered|buried|out of frame)\\b"
+  },
+  "episode_records": {
+    "decisions": "decisions_{ep}.md",
+    "lessons": "lessons_{ep}.md",
+    "qc_notes": "qc_notes_{ep}.md",
+    "overview_report": "overview_{ep}.html",
+    "youtube_pack": "youtube_pack_{ep}.md",
+    "governance_doc_order": [
+      "audit_gate.py + fww_canon.json (machine-checked canon)",
+      "references/project_lock.md",
+      "AGENTS.md",
+      "SKILL.md",
+      "references/*_agent.md + references/output_formats.md",
+      "references/templates_v7/",
+      "cinema-critic-studio/ + ai_film_production_v7_8_kit/ (reference theory)"
+    ],
+    "source_of_truth_order": [
+      "1. latest explicit user decision in EP_XX/decisions_XX.md",
+      "2. series canon: audit_gate.py + fww_canon.json + references/project_lock.md",
+      "3. approved rendered refs in EP_XX/refs/ + EP_XX/00_visual_truth_XX.md + EP_XX/tag_registry_XX.md",
+      "4. EP_XX/idea_XX.md",
+      "5. EP_XX/kb_XX.md + EP_XX/continuity_ledger_XX.md + EP_XX/thoai_XX.md",
+      "6. EP_XX/edit_plan.json",
+      "7. prompt files (image_XX.md / video_XX.md / video_prompts_seedance_XX.md)"
+    ]
+  },
+  "scale_reference": {
+    "code_pattern": "group_scale_ep{ep}",
+    "required_when": "master family setup (EP_00) or when introducing a new recurring child/adult/pet character or large vehicle/prop scale relation",
+    "use": "review-only reference; never listed in video references",
+    "layout": "same floor plane, neutral studio height-grid backdrop (0–190 cm), 3/4 views: Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm"
+  },
+  "short_animation_profile": {
+    "applies_to_main_fww_series": true,
+    "active_reference": "cinema-critic-studio/05_short_and_animation_branch.md",
+    "age_and_learner_tier": "Kids/Family Physical Comedy + Beginner A1-A2 Slow English ESL",
+    "core_laws": [
+      "Static lovable character archetypes across 100+ episodes (Fin is curious, eager to help, toddler-logic impulsive, honest at the end)",
+      "Escalating kid-logic physical comedy (2-3 causal mess transformations: Dry -> Wet/Sticky -> Overflowing) using safe household props",
+      "Warm non-punitive family resolution (calm adult/older sibling guidance + step-by-step teamwork cleanup + creative twist)",
+      "Embedded ESL pedagogy: 2 inline [TEACH] sentence structures + 1 interactive A/B [QUIZ_BOARD] + 5 A1-A2 vocabulary items"
+    ]
+  },
+  "credit_efficiency_v74": {
+    "duration_monoculture_min_clips": 15,
+    "duration_monoculture_15s_ratio": 0.85,
+    "late_act_fatigue_min_units": 16,
+    "late_act_fatigue_q4_vs_q1_min_ratio": 0.65,
+    "thin_beat_min_chars": 24,
+    "thin_beat_min_words": 4,
+    "near_duplicate_beat_overlap": 0.72,
+    "near_duplicate_min_tokens": 5,
+    "merge_candidate_max_kb_action_words": 22,
+    "merge_candidate_min_streak": 3,
+    "fake_split_patterns": [
+      "\\bopening movement of panel\\s*\\d*",
+      "\\bfollow[- ]through transition completing panel\\s*\\d*",
+      "\\bcontinuing the exact same (?:movement|motion|action|pose)\\b"
+    ],
+    "meta_leak_patterns": [
+      "\\bshow the next physically distinct phase\\b",
+      "\\bno frozen duplicate pose\\b",
+      "\\bdo not introduce an additional (?:event|character)\\b",
+      "\\bno posed rest\\b",
+      "\\bdo not illustrate this metadata\\b"
+    ],
+    "negative_only_beat_pattern": "^(?:no|never|without)\\s+[a-z][a-z ,\\-]{4,}$"
+  },
+  "visual_control_v75": {
+    "template_leak_regex": "\\[([A-Z][A-Z0-9_]{3,})\\]",
+    "template_leak_allowlist": [
+      "CONFIRM", "NEW", "REUSED", "TODO", "LOCKED", "PASS", "FAIL", "VETO", "APPROVED", "PENDING",
+      "REAL", "TEACH", "QUIZ_BOARD", "SCEN_A", "VOCAB_CARD", "CTA"
+    ],
+    "legacy_token_patterns": [
+      "--ar\\s+\\d+:\\d+",
+      "--v\\s+\\d+(?:\\.\\d+)?",
+      "--style\\s+raw",
+      "\\b8k\\s+photorealistic\\b",
+      "\\bmasterpiece\\s*,\\s*best\\s+quality\\b",
+      "\\bbest\\s+quality\\s*,\\s*masterpiece\\b",
+      "\\bultra\\s+hd\\s+8k\\b"
+    ],
+    "square_aspect_patterns": [
+      "\\b1:1\\b",
+      "\\bsquare\\s+(?:aspect|format|sheet|canvas|frame|layout)\\b",
+      "\\b(?:1024|1536|2048)\\s*[x×]\\s*(?:1024|1536|2048)\\b",
+      "\\b9:16\\b"
+    ],
+    "wide_shot_patterns": [
+      "\\bextreme\\s+wide\\s+shot\\b",
+      "\\bestablishing\\s+wide\\b",
+      "\\bwide\\s+establishing\\s+shot\\b"
+    ],
+    "macro_face_patterns": [
+      "\\bfocus\\s+on\\s+(?:the\\s+)?eyes?\\b",
+      "\\bvisible\\s+skin\\s+pores\\b",
+      "\\bfine\\s+vellus\\s+peach\\s+fuzz\\b",
+      "\\bmacro\\s+eye\\s+detail\\b"
+    ],
+    "flat_voice_emotions": [
+      "angry", "sad", "scared", "happy", "mad", "afraid", "furious", "nervous", "upset"
+    ]
+  },
+  "video_render_qc_v76": {
+    "single_room_env_crops_required": true,
+    "mandatory_audio_plus_visual_qc": true,
+    "dialogue_tail_min_margin_sec": 1.2,
+    "dialogue_tail_recommended_margin_sec": 1.5,
+    "map_risk_patterns": [
+      "\\bworld\\s+map\\b",
+      "\\bglobal\\s+map\\b"
+    ],
+    "map_safe_qualifiers": [
+      "fictional", "abstract", "cartoon globe", "stylized"
+    ],
+    "glowing_eye_patterns": [
+      "\\bglowing\\s+(?:red|crimson|scarlet)\\s+(?:eyes?|irises|pupils)\\b"
+    ]
+  },
+  "google_flow_and_studio_director_v515": {
+    "guide_sources": [
+      "E:/Finn/STUDIO_DIRECTOR_AGENT_GUIDE.md",
+      ".agents/skills/fins-wonder-world-studio/references/flow_studio_director_agent.md"
+    ],
+    "image_generation": {
+      "default_model": "Nano Banana 2.1",
+      "fallback_chain": ["Nano Banana Pro", "Nano Banana 2 Lite"],
+      "credit_cost": 0,
+      "aspect_ratio": "16:9",
+      "outputs_per_prompt": 1,
+      "low_credit_banner_policy": "NEVER pause or abort image generation due to low video credits — Flow image generation costs 0 credits.",
+      "target_4k_resolution": "5504x3072"
+    },
+    "video_generation": {
+      "active_models": {
+        "Omni Flash 1.2": {
+          "role": "default_primary",
+          "actual_observed_output": "1280x720 @ ~8.04s fixed default (use ffprobe + NLE trim/upscale)",
+          "duration_seconds": [3, 15],
+          "double_cost_range_seconds": [11, 15],
+          "preferred_durations_seconds": [6, 8, 10],
+          "max_reference_images": 7,
+          "supports_frame_anchors": ["@NNN:start", "@NNN:end"],
+          "workflow": "Draft 360p (1 cr/s) for motion & lip-sync QC -> Approve & Render 720p (3 cr/s) -> Upscale 1080p/4K; use Refine (V2V Edit) or Extend (3-10s, <=3 refs) instead of full re-render for minor fixes."
+        },
+        "Veo 3.1 Lite": {
+          "role": "budget_b_roll",
+          "duration_seconds": [4, 6, 8],
+          "resolution_lock": "720p",
+          "max_reference_images": 3,
+          "ingredients_duration_lock_seconds": 8
+        }
+      },
+      "retired_banned_models": [
+        "Veo 3.1 Fast",
+        "Veo 3.1 Quality",
+        "Omni 1.1 Flash",
+        "Veo Extend"
+      ],
+      "english_dialogue_words_per_sec": 2.5
+    },
+    "execution_modes": {
+      "studio_director_v515": {
+        "concurrent_pools": {"images": 10, "videos": 5},
+        "auto_fixed_prefixes": ["char_", "env_", "props_", "group_", "unit_", "creature_", "item_", "loc_", "box_"],
+        "manual_fixed_check_prefixes": ["veh_"],
+        "excluded_scene_ingredients": ["group_scale_", "props_scale_"]
+      },
+      "direct_flow_browser": {
+        "pilot_scenes": ["001", "002", "003", "004"],
+        "concurrent_wave_size": 5,
+        "auto_filechooser_upload_allowed": false,
+        "clear_prompt_box_after_wave": true,
+        "non_blocking_4k_download": {
+          "sequential_single_flight": true,
+          "cooldown_seconds_between_4k": 4,
+          "on_upscaling_failed": "NEVER spam retry and NEVER halt remaining image waves; save 1K Original size fallback immediately, log scene in pending_4k, and continue generating through final scene."
+        }
+      }
+    },
+    "flow_child_filter_avoid_words": [
+      "barefoot", "bare toes", "bare feet", "sleeveless", "chubby", "3yo",
+      "shoot", "blast", "slam", "slap", "slapstick", "fireworks", "volcanic", "erupt"
+    ]
+  }
+}
