@@ -1940,6 +1940,27 @@ def audit_edit_plan(
                 f"KS BEAT-MAP SYNC: edit_plan.json total is {total:.1f}s != beat_map audio duration {bm_dur:.1f}s "
                 f"(delta {total - bm_dur:+.1f}s)."
             )
+        # v7.9 beat lock: every cut (clip boundary) should land on a downbeat (or at least a beat)
+        grid = [float(x) for x in (beat_map_data.get("downbeats") or beat_map_data.get("beats") or [])]
+        tol = float((CANON.get("music_first") or {}).get("beat_lock_tolerance_sec", 0.12))
+        if grid:
+            t_acc, off = 0.0, []
+            for c in clips[:-1]:
+                if not isinstance(c, dict):
+                    continue
+                t_acc += _num(c.get("duration_seconds")) or 0.0
+                near = min(grid, key=lambda g: abs(g - t_acc))
+                if abs(near - t_acc) > tol:
+                    off.append(f"{c.get('clip_id')}@{t_acc:.2f}s(Δ{t_acc - near:+.2f})")
+            if off:
+                warnings.append(f"KS BEAT LOCK: {len(off)} cut(s) miss the downbeat grid by > {tol}s: {', '.join(off[:8])} "
+                                f"— run `python -m audio_tools retime` (studio_core) to snap clips to bars.")
+    for c in clips:
+        if isinstance(c, dict) and c.get("render_seconds") is not None:
+            rs, ds_ = _num(c.get("render_seconds")), _num(c.get("duration_seconds"))
+            if rs is not None and ds_ is not None and rs + 1e-6 < ds_:
+                errors.append(f"EDIT PLAN RENDER: clip {c.get('clip_id')} render_seconds {rs}s < timeline duration {ds_}s "
+                              f"(a clip can be trimmed, never stretched).")
     if CANON.get("project_code") == "KS" and used:
         asl_rng = (CANON.get("cinematography_and_storytelling_v2") or {}).get("asl_pacing_seconds", {}).get("kids_song_16x9")
         if isinstance(asl_rng, list) and len(asl_rng) == 2 and len(used) > 0:
@@ -2243,7 +2264,8 @@ def check_video_vs_edit_plan(
     warnings: list[str] = []
     ep_clips = [c for c in edit_plan_data["clips"] if isinstance(c, dict) and c.get("clip_id")]
     ep_order = [str(c["clip_id"]) for c in ep_clips]
-    ep_map = {str(c["clip_id"]): _num(c.get("duration_seconds")) for c in ep_clips}
+    ep_map = {str(c["clip_id"]): _num(c.get("render_seconds") if c.get("render_seconds") is not None
+                                       else c.get("duration_seconds")) for c in ep_clips}
     vid_order = [cid for cid, _ in video_items]
     vid_map = {cid: d for cid, d in video_items}
 

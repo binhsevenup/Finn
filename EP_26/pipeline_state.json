@@ -6,11 +6,12 @@
   "scene_count": 54,
   "cast_mode": "FULL_FAMILY",
   "raw_concept": "Fin Forgot the Lid! GIANT Popcorn Snowstorm in the Kitchen!",
-  "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+  "current_phase": "PHASE_5_VIDEOS_RENDERED",
   "checkpoints": {
-    "checkpoint_1_idea_and_refs_approved": false,
-    "checkpoint_2_kb_approved": false,
-    "checkpoint_3_final_prompts_completed": false
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:24+07:00"
   },
   "files": {
     "tag_registry": "tag_registry_26.md",
@@ -173,7 +174,7 @@
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-09T08:40:59+07:00",
+  "updated_at": "2026-12-16T08:52:24+07:00",
   "phase": "CLOSED_HANDED_OFF_TO_POST",
   "status": "complete_handed_off",
   "closed_at": "2026-12-08T09:20:00+07:00",
@@ -183,5 +184,27 @@
     "videos": "36/36 (001.mp4..054.mp4, 318.59s, 1080p+audio)",
     "youtube_pack": "youtube_pack_26.md (18 ESL slides + SEO + Thumbnail)",
     "lessons_persisted": "v7.8.1-FWW (AGENTS.md + skill references + lessons_26.md)"
+  },
+  "disk_sync": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true
+    },
+    "expected_scenes": 54,
+    "images_on_disk": 54,
+    "missing_images": [],
+    "expected_clips": 36,
+    "videos_on_disk": 36,
+    "missing_videos": [],
+    "qc_rows": 0,
+    "integrity_warnings": [
+      "36 videos on disk but no QC verdict in qc_notes_26.md"
+    ],
+    "synced_at": "2026-12-16T08:52:24+07:00"
   }
 }

@@ -6,11 +6,12 @@
   "scene_count": 54,
   "cast_mode": "FULL_FAMILY",
   "raw_concept": "Fin's Giant Toy Sailboat Voyage: 4-space 5-obstacle quest from sunroom and SUV across beach boardwalk to shallow sandy cove (100% REAL Teacher-Reaction format, <=2 chars/scene)",
-  "current_phase": "PHASE_3_FINAL_PROMPTS_COMPLETED",
+  "current_phase": "PHASE_5_VIDEOS_RENDERED",
   "checkpoints": {
     "checkpoint_1_idea_and_refs_approved": true,
     "checkpoint_2_kb_approved": true,
-    "checkpoint_3_final_prompts_completed": true
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:25+07:00"
   },
   "files": {
     "tag_registry": "tag_registry_35.md",
@@ -194,5 +195,27 @@
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-15T10:26:43+07:00"
+  "updated_at": "2026-12-16T08:52:25+07:00",
+  "disk_sync": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true
+    },
+    "expected_scenes": 54,
+    "images_on_disk": 54,
+    "missing_images": [],
+    "expected_clips": 36,
+    "videos_on_disk": 36,
+    "missing_videos": [],
+    "qc_rows": 0,
+    "integrity_warnings": [
+      "36 videos on disk but no QC verdict in qc_notes_35.md"
+    ],
+    "synced_at": "2026-12-16T08:52:25+07:00"
+  }
 }

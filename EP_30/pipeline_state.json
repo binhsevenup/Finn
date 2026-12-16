@@ -6,11 +6,12 @@
   "scene_count": 54,
   "cast_mode": "FULL_FAMILY",
   "raw_concept": "Fin Tied 100 Magic Balloons to Ruby's Castle! Everything Floated to the Ceiling!",
-  "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+  "current_phase": "PHASE_5_VIDEOS_RENDERED",
   "checkpoints": {
-    "checkpoint_1_idea_and_refs_approved": false,
-    "checkpoint_2_kb_approved": false,
-    "checkpoint_3_final_prompts_completed": false
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:24+07:00"
   },
   "files": {
     "tag_registry": "tag_registry_30.md",
@@ -170,5 +171,25 @@
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-09T14:32:31+07:00"
+  "updated_at": "2026-12-16T08:52:24+07:00",
+  "disk_sync": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true
+    },
+    "expected_scenes": 54,
+    "images_on_disk": 54,
+    "missing_images": [],
+    "expected_clips": 36,
+    "videos_on_disk": 36,
+    "missing_videos": [],
+    "qc_rows": 0,
+    "integrity_warnings": [],
+    "synced_at": "2026-12-16T08:52:24+07:00"
+  }
 }

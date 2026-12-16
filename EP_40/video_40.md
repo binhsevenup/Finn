@@ -41,8 +41,8 @@
   ],
   "lighting_lock": "Crisp ~5500K–6000K bright winter daylight across pure white snow and warm wooden porch steps, zero yellow cast across the cut.",
   "dialogue": {
-    "speech": "Ben (0.4s–3.6s): \"Hurry, Fin! Mom's surprise starts in ten minutes!\" | Fin (5.4s–8.3s): \"Quick, Daddy! I have a giant surprise idea!\"",
-    "lip_sync": "Ben speaks clearly from t=0.4s to t=3.6s while Fin keeps lips closed smiling eagerly; Fin speaks from t=5.4s to t=8.3s then closes his mouth in an excited grin (>=1.7s silent tail margin)."
+    "speech": "Ben (0.4s–3.6s): \"Hurry, Fin! Mom's surprise starts in ten minutes!\" | Fin (5.2s–8.4s): \"Quick, Daddy! I have a giant surprise idea!\"",
+    "lip_sync": "Ben speaks clearly from t=0.4s to t=3.6s while Fin keeps lips closed smiling eagerly; Fin speaks from t=5.2s to t=8.4s then closes his mouth in an excited grin (>=1.6s silent tail margin)."
   },
   "audio": {
     "on_set_sound": "Brisk crunch of winter boots on light snow, playful urgent musical pulse, wooden door swing and crisp paper rustle; Ben's US dad baritone (energetic, warm, briskly playful cadence with clear A1-A2 pacing); Fin's US toddler voice (bright, bouncy, breathless excitement with tiny happy gasp)."
@@ -194,8 +194,8 @@
   ],
   "lighting_lock": "Crisp ~5500K–6000K bright diagonal winter daylight across the woven rug and warm oak wood grain, zero yellow cast across the cut.",
   "dialogue": {
-    "speech": "Fin (0.4s–3.6s): \"Shh! This gift is for Mom! Don't wake Dad!\" | Fin (5.3s–8.3s): \"Okay! Wrap super fast and super quiet!\"",
-    "lip_sync": "Fin whispers clearly from t=0.4s to t=3.6s then closes lips cleanly before the cut; Fin speaks excitedly from t=5.3s to t=8.3s then smiles determinedly (>=1.7s silent tail margin)."
+    "speech": "Fin (0.4s–4.0s): \"Shh! This gift is for Mom! Don't wake Dad!\" | Fin (5.3s–8.3s): \"Okay! Wrap super fast and super quiet!\"",
+    "lip_sync": "Fin whispers clearly from t=0.4s to t=4.0s then closes lips cleanly before the cut; Fin speaks excitedly from t=5.3s to t=8.3s then smiles determinedly (>=1.7s silent tail margin)."
   },
   "audio": {
     "on_set_sound": "Soft tiptoe pizzicato strings, crisp smooth paper rustle on oak tabletop, zero scissors; Fin's US toddler voice (hushed, urgent, playful conspiratorial whisper shifting to eager fast focus)."
@@ -1117,8 +1117,8 @@
   ],
   "lighting_lock": "Crisp ~5500K–6000K bright winter daylight across the woven rug and Christmas tree ornaments, neutral shadows, zero yellow cast across the cut.",
   "dialogue": {
-    "speech": "Fin (0.4s–3.7s): \"Whoa! The present moved! It is magic!\" | Alex (5.3s–8.4s): \"Haha! Let's call Mom for the magic present!\"",
-    "lip_sync": "Fin gasps amazedly from t=0.4s to t=3.7s while Alex laughs with closed lips after the cut; Alex speaks cheerfully from t=5.3s to t=8.4s while Ruby beams with lips closed (>=1.6s silent tail margin)."
+    "speech": "Fin (0.4s–3.7s): \"Whoa! The present moved! It is magic!\" | Alex (5.2s–8.4s): \"Haha! Let's call Mom for the magic present!\"",
+    "lip_sync": "Fin gasps amazedly from t=0.4s to t=3.7s while Alex laughs with closed lips after the cut; Alex speaks cheerfully from t=5.2s to t=8.4s while Ruby beams with lips closed (>=1.6s silent tail margin)."
   },
   "audio": {
     "on_set_sound": "Magical harp shimmer, joyful brother laugh, upbeat holiday strings; Fin's US toddler voice (breathless, wide-eyed wonder, sparkling innocence); Alex's US older-brother voice (hearty, playful, energetic holiday mischief)."
@@ -1176,8 +1176,8 @@
   ],
   "lighting_lock": "Crisp ~5500K–6000K bright winter daylight balanced with subtle warm battery LED fairy lights inside the clean firebox, zero flames, zero yellow cast across the cut.",
   "dialogue": {
-    "speech": "Fin (0.4s–3.6s): \"Mommy, hurry! This gift is for you!\" | Emma (5.3s–8.4s): \"Oh my! What is inside this big present?\"",
-    "lip_sync": "Fin speaks eagerly from t=0.4s to t=3.6s while Emma smiles with closed lips; Emma speaks playfully from t=5.3s to t=8.4s then closes lips into an amused smile (>=1.6s silent tail margin)."
+    "speech": "Fin (0.4s–3.6s): \"Mommy, hurry! This gift is for you!\" | Emma (5.2s–8.4s): \"Oh my! What is inside this big present?\"",
+    "lip_sync": "Fin speaks eagerly from t=0.4s to t=3.6s while Emma smiles with closed lips; Emma speaks playfully from t=5.2s to t=8.4s then closes lips into an amused smile (>=1.6s silent tail margin)."
   },
   "audio": {
     "on_set_sound": "Gentle footsteps entering room, warm delighted mom gasp, gentle holiday chimes; Fin's US toddler voice (excited, affectionate, proud impatience); Emma's US mom voice (warm, melodic, amused curiosity with slow A1-A2 clarity)."

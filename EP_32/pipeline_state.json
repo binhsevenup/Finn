@@ -10,7 +10,8 @@
   "checkpoints": {
     "checkpoint_1_idea_and_refs_approved": true,
     "checkpoint_2_kb_approved": true,
-    "checkpoint_3_final_prompts_completed": true
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:24+07:00"
   },
   "files": {
     "tag_registry": "tag_registry_32.md",
@@ -54,11 +55,39 @@
     "status": "approved",
     "note": "Human-approved 54/54 images (USABLE_CLEAN), 33/33 videos (USABLE_CLEAN), and 33/33 AI SR 1080p masters in video_1080p_ai/. Project closed by user on 2026-12-12.",
     "reviewed_ids": [
-      "001", "002-003", "004", "005", "006", "007-008", "009", "010-011",
-      "012-013", "014", "015-016", "017-018", "019-020", "021-022", "023-024",
-      "025-026", "027-028", "029-030", "031", "032-033", "034", "035-036",
-      "037-038", "039", "040", "041-042", "043-044", "045-046", "047",
-      "048-049", "050-051", "052-053", "054"
+      "001",
+      "002-003",
+      "004",
+      "005",
+      "006",
+      "007-008",
+      "009",
+      "010-011",
+      "012-013",
+      "014",
+      "015-016",
+      "017-018",
+      "019-020",
+      "021-022",
+      "023-024",
+      "025-026",
+      "027-028",
+      "029-030",
+      "031",
+      "032-033",
+      "034",
+      "035-036",
+      "037-038",
+      "039",
+      "040",
+      "041-042",
+      "043-044",
+      "045-046",
+      "047",
+      "048-049",
+      "050-051",
+      "052-053",
+      "054"
     ]
   },
   "reference_inheritance": {
@@ -196,5 +225,48 @@
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-12T14:20:01+07:00"
+  "updated_at": "2026-12-16T08:52:24+07:00",
+  "disk_sync": {
+    "phase_from_disk": "PHASE_4_IMAGES_RENDERED",
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true
+    },
+    "expected_scenes": 54,
+    "images_on_disk": 54,
+    "missing_images": [],
+    "expected_clips": 33,
+    "videos_on_disk": 33,
+    "missing_videos": [
+      "001",
+      "002-003",
+      "004",
+      "005",
+      "006",
+      "007-008",
+      "009",
+      "012-013",
+      "014",
+      "015-016",
+      "017-018",
+      "019-020",
+      "021-022",
+      "023-024",
+      "025-026",
+      "029-030",
+      "031",
+      "032-033",
+      "034",
+      "035-036"
+    ],
+    "qc_rows": 11,
+    "integrity_warnings": [
+      "31 video file(s) do not match video_32.md clip ids (e.g. ['001_20261212-1331_v1', '002-003_20261212-1059_v1', '004_20261212-1100_v1', '005_20261212-1100_v1']) — plan changed after render?"
+    ],
+    "synced_at": "2026-12-16T08:52:24+07:00"
+  }
 }

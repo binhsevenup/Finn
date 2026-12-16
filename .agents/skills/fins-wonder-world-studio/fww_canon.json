@@ -999,5 +999,12 @@
       "start_end track"
     ],
     "qc_focus": "start_end clips: check mid-clip crossfade/morph and identity drift around 40-60% of duration; start_frame clips: clones after hard cuts and tail hallucination"
+  },
+  "seedance_compiler": {
+    "style_prefix": "high-end",
+    "genre": "animated family",
+    "style_suffix": "Natural matte expressive cartoon eyes, max 2 human characters, zero glowing eyes.",
+    "voice_default": "warm, clear US family voices with A1-A2 English diction.",
+    "negative_default": "photorealistic live-action human, 2D anime, panel borders, storyboard grid, split screen, camera rig, film crew, morphing, duplicated characters, Vietnamese text, watermark"
   }
 }

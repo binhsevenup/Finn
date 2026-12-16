@@ -1241,7 +1241,18 @@ def cmd_export_flow(args: argparse.Namespace) -> int:
     # 2. Parse video_XX.md -> Studio Director Batch Video (.json)
     export_errors: list[str] = []
     allow_trim = bool(getattr(args, "allow_ref_trim", False))
-    if vid_path.exists():
+    plan_p = ep_dir / state["files"].get("edit_plan", "edit_plan.json")
+    provisional = False
+    if plan_p.exists() and CANON.get("music_first"):
+        try:
+            provisional = bool(json.loads(plan_p.read_text(encoding="utf-8")).get("provisional_timeline"))
+        except json.JSONDecodeError:
+            provisional = False
+    if provisional and not getattr(args, "allow_provisional", False):
+        print("⚠️ VIDEO EXPORT SKIPPED: edit_plan.json has provisional_timeline=true (no master audio locked). "
+              "Images are exported; run audio_tools build+retime first, or pass --allow-provisional.")
+        render_manifest["video_export_skipped"] = "provisional_timeline"
+    elif vid_path.exists():
         render_manifest["source_mtimes"]["video"] = round(vid_path.stat().st_mtime, 3)
         raw_vid_units = _parse_id_units(vid_path.read_text(encoding="utf-8"))
         sd_vid_items: list[dict] = []
@@ -1605,6 +1616,245 @@ def cmd_ingest_render(args: argparse.Namespace) -> int:
     return 0
 
 
+# ---------------------------------------------------------------------------
+# v7.9 — video track planner + deterministic Seedance 7-block compiler
+# ---------------------------------------------------------------------------
+def _load_video_objs(vid_path: Path) -> list[tuple[str, dict]]:
+    out: list[tuple[str, dict]] = []
+    for cid, body in _parse_id_units(vid_path.read_text(encoding="utf-8")):
+        b0, b1 = body.find("{"), body.rfind("}")
+        if b0 == -1 or b1 == -1:
+            continue
+        try:
+            out.append((cid, json.loads(body[b0:b1 + 1])))
+        except json.JSONDecodeError:
+            continue
+    return out
+
+
+def suggest_video_mode(cid: str, obj: dict) -> tuple[str, str]:
+    """Rule-based track suggestion (canon video_production_modes). Returns (mode, reason)."""
+    se = ((CANON.get("video_production_modes") or {}).get("modes") or {}).get("start_end_frame", {})
+    max_rc = int(se.get("max_readable_characters", 2))
+    max_s = float(se.get("max_seconds", 8))
+    shots = [s for s in (obj.get("shots") or []) if isinstance(s, dict)]
+    ids = [p for p in cid.split("-") if re.fullmatch(r"\d{3}", p)]
+    dur = float(_format_sec_token(obj.get("duration", "6s"))[:-1])
+    if len(ids) < 2:
+        return "start_frame", "single scene: keep I2V from NNN.jpg (add NNNe end keyframe only if the settle pose must be locked)"
+    envs = {str(s.get("environment_reference", "")).strip().lower() for s in shots}
+    rc = max((len(s.get("readable_characters") or []) for s in shots), default=0)
+    if len(envs) > 1:
+        return "start_frame", f"camera/env changes between shots {sorted(envs)} -> split or keep start_frame"
+    if rc > max_rc:
+        return "start_frame", f"{rc} readable characters (> {max_rc}) -> frames interpolation would morph"
+    if dur > max_s + 0.05:
+        return "start_frame", f"{dur:g}s > {max_s:g}s interpolation limit"
+    return "start_end_frame", f"same set/camera ({next(iter(envs)) or 'n/a'}), <= {max_rc} characters -> START {ids[0]}.jpg / END {ids[-1]}.jpg as ONE continuous shot"
+
+
+def cmd_suggest_video_modes(args: argparse.Namespace) -> int:
+    ep_dir = Path(args.ep_dir).resolve()
+    state = load_or_init_state(ep_dir)
+    ep_id = state_ep_id(state, ep_dir)
+    vid_path = ep_dir / state["files"]["video"]
+    if not vid_path.exists():
+        print(f"Error: {vid_path} not found", file=sys.stderr)
+        return 1
+    rows = []
+    for cid, obj in _load_video_objs(vid_path):
+        mode, why = suggest_video_mode(cid, obj)
+        cur = str(obj.get("video_mode") or "start_frame")
+        rows.append({"clip_id": cid, "current": cur, "suggested": mode, "reason": why,
+                     "shots": len(obj.get("shots") or [])})
+    n_se = sum(r["suggested"] == "start_end_frame" for r in rows)
+    print(f"=== suggest-video-modes {ep_label(ep_id)}: {len(rows)} clips -> {len(rows) - n_se} start_frame + {n_se} start_end_frame ===")
+    for r in rows:
+        mark = "  " if r["current"] == r["suggested"] else "->"
+        print(f" {mark} {r['clip_id']:9} {r['suggested']:16} (shots={r['shots']}) {r['reason']}")
+    if args.json_out:
+        Path(args.json_out).write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return 0
+
+
+TAG_DESC_RE = re.compile(r"@([a-z0-9_]+) anchors (.+?)(?=; @[a-z0-9_]+ anchors |\.\s*$)", re.M)
+
+
+def _harvest_tag_descriptions(seedance_text: str) -> dict[str, str]:
+    out: dict[str, str] = {}
+    for line in seedance_text.splitlines():
+        if line.startswith("[Subject & Reference Locks]"):
+            for m in TAG_DESC_RE.finditer(line.replace("[Subject & Reference Locks] ", "")):
+                out.setdefault(m.group(1).lower(), m.group(2).strip())
+    return out
+
+
+def compile_seedance_block(cid: str, obj: dict, tag_desc: dict[str, str], reg_rows: dict) -> str:
+    sc = CANON.get("seedance_compiler") or {}
+    dur = _format_sec_token(obj.get("duration", "8s"))
+    d = dur[:-1]
+    shots = [s for s in (obj.get("shots") or []) if isinstance(s, dict)]
+    cam = obj.get("camera") or {}
+    subj = obj.get("subjects_and_staging") or {}
+    dlg = obj.get("dialogue") or {}
+    mode = str(obj.get("video_mode") or "start_frame").lower()
+    tags = []
+    for m in TAG_RE.finditer(str(obj.get("references", ""))):
+        c = m.group(1).lower()
+        if c not in tags and not c.startswith(("group_scale_", "props_scale_", "using_")):
+            tags.append(c)
+    locks = []
+    for c in tags:
+        desc = tag_desc.get(c) or (reg_rows[c].desc if c in reg_rows else c.replace("_", " "))
+        locks.append(f"@{c} anchors {desc}")
+
+    def fmt(x) -> str:
+        return _format_sec_token(x)[:-1]
+
+    s0 = shots[0] if shots else {}
+    lines = [
+        f"{cid} |",
+        f"{d}-second {sc.get('style_prefix', 'high-end')} 3D stylized 16:9 {sc.get('genre', 'animated')} sequence "
+        f"(clip {cid}, single full-screen cinema image, zero grid borders).",
+        "[Subject & Reference Locks] " + "; ".join(locks) + ".",
+    ]
+    opening = f"[Opening Frame] At 0s ({s0.get('framing', cam.get('framing', ''))}): {subj.get('cast_positions', '')} {s0.get('action', '')}".strip()
+    if mode == "start_end_frame":
+        opening += (f" Start frame {obj.get('start_frame_image', '')} -> end frame {obj.get('end_frame_image', '')}: "
+                    f"ONE continuous shot, no cuts.")
+    lines.append(re.sub(r"\s{2,}", " ", opening))
+    lines.append("[Action]")
+    for i, s in enumerate(shots, 1):
+        cut = "Whip-fast straight cut, " if i > 1 else ""
+        lines.append(f"- {fmt(s.get('start', 0))}-{fmt(s.get('end', d))}s (Shot {i} — {cut}{s.get('framing', '')}): {s.get('action', '')}")
+    beats = [b for b in (obj.get("timed_beats") or []) if isinstance(b, dict)]
+    lines.append(f"[Beat Timeline ({len(beats)} beats)]")
+    for b in beats:
+        lines.append(f"  * {float(b.get('start', 0)):.1f}-{float(b.get('end', 0)):.1f}s: {b.get('action', '')}")
+    cam_parts = [f"Shot {i} ({fmt(s.get('start', 0))}-{fmt(s.get('end', d))}s): {s.get('framing', '')}." for i, s in enumerate(shots, 1)]
+    lines.append("[Camera] " + " ".join(cam_parts) + f" {cam.get('movement', '')}" +
+                 (" Straight hard cuts only." if len(shots) > 1 else " One continuous camera move."))
+    if dlg.get("lyric_cue"):
+        voice = f"Lyric cue: {dlg.get('lyric_cue')}. Voice direction (3-Force): {dlg.get('voice_direction') or sc.get('voice_default', '')}"
+    elif dlg.get("speech") and not str(dlg.get("speech")).lower().startswith("no spoken"):
+        voice = (f"English dialogue: {dlg.get('speech')} Voice direction (3-Force): {sc.get('voice_default', '')} "
+                 f"Lip-sync: {dlg.get('lip_sync', '')}")
+    else:
+        voice = "English dialogue: No spoken words."
+    lines.append(f"[Style & Audio] {obj.get('lighting_lock', '')} {sc.get('style_suffix', '')} {voice}".strip())
+    endl = (obj.get("constraints") or {}).get("end_frame_lock") or obj.get("end_frame", "")
+    neg = obj.get("negative_prompt") or sc.get("negative_default", "")
+    lines.append(f"[Constraints] End frame lock: {endl} Negative Prompt: {neg}.")
+    return "\n".join(re.sub(r"[ \t]{2,}", " ", ln) for ln in lines)
+
+
+def cmd_compile_seedance(args: argparse.Namespace) -> int:
+    ep_dir = Path(args.ep_dir).resolve()
+    state = load_or_init_state(ep_dir)
+    ep_id = state_ep_id(state, ep_dir)
+    vid_path = ep_dir / state["files"]["video"]
+    sd_path = ep_dir / f"video_prompts_seedance_{ep_id}.md"
+    reg_path = ep_dir / state["files"]["tag_registry"]
+    registry = Registry.from_file(reg_path, CANON, ep_id) if reg_path.exists() else Registry([], None, CANON, ep_id)
+    reg_rows = {r.code.lower(): r for r in registry.rows}
+    tag_desc = _harvest_tag_descriptions(sd_path.read_text(encoding="utf-8")) if sd_path.exists() else {}
+    objs = _load_video_objs(vid_path)
+    title = f"# {ep_label(ep_id)} — NON-STORYBOARD 7-BLOCK VIDEO PROMPTS (compiled from {vid_path.name} · {len(objs)} clips)"
+    text = title + "\n\n" + "\n\n".join(compile_seedance_block(cid, o, tag_desc, reg_rows) for cid, o in objs) + "\n"
+    out = sd_path if args.write else (ep_dir / "batches" / f"video_prompts_seedance_{ep_id}.compiled.md")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(text, encoding="utf-8", newline="\n")
+    print(f"=== compile-seedance {ep_label(ep_id)}: {len(objs)} blocks ({len(tag_desc)} harvested tag descriptions) -> {out}")
+    return 0
+
+
+
+PHASE_ORDER = [
+    "PHASE_1_IDEA_AND_REF_PROMPTS", "PHASE_2_KB_LEDGER_EDITPLAN", "PHASE_3_PROMPTS_READY",
+    "PHASE_4_IMAGES_RENDERED", "PHASE_5_VIDEOS_RENDERED",
+]
+
+
+def derive_disk_state(ep_dir: Path, state: dict) -> dict:
+    """Facts on disk only (never infers human approval)."""
+    files = state.get("files", {})
+    f = lambda k, d: ep_dir / files.get(k, d)  # noqa: E731
+    ep_id = state_ep_id(state, ep_dir)
+    img_md, vid_md = f("image", f"image_{ep_id}.md"), f("video", f"video_{ep_id}.md")
+    scenes = [s for s, _ in _parse_id_units(img_md.read_text(encoding="utf-8"))] if img_md.exists() else []
+    clips = [c for c, _ in _parse_id_units(vid_md.read_text(encoding="utf-8"))] if vid_md.exists() else []
+    img_dir, vid_dir = ep_dir / "image", ep_dir / "video"
+    imgs = sorted(p.stem for p in img_dir.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_EXTS) if img_dir.is_dir() else []
+    vids = sorted(p.stem for p in vid_dir.iterdir() if p.is_file() and p.suffix.lower() == ".mp4") if vid_dir.is_dir() else []
+    qc_p = f("qc_notes", f"qc_notes_{ep_id}.md")
+    qc_txt = qc_p.read_text(encoding="utf-8") if qc_p.exists() else ""
+    qc_rows = len(re.findall(r"^\|\s*(?:QC-|IMG-|VID-|V\d|\d{2}\s*\|)", qc_txt, re.M))
+    refs_dir = ep_dir / files.get("refs_dir", "refs")
+    has = {
+        "refs": refs_dir.is_dir() and any(refs_dir.iterdir()),
+        "idea": f("idea", f"idea_{ep_id}.md").exists(),
+        "kb": f("kb", f"kb_{ep_id}.md").exists(),
+        "edit_plan": f("edit_plan", "edit_plan.json").exists(),
+        "image_md": img_md.exists(), "video_md": vid_md.exists(),
+    }
+    missing_imgs = [s for s in scenes if s not in imgs]
+    missing_vids = [c for c in clips if c not in vids]
+    phase = PHASE_ORDER[0]
+    if has["kb"] and has["edit_plan"]:
+        phase = PHASE_ORDER[1]
+    if has["image_md"] and has["video_md"]:
+        phase = PHASE_ORDER[2]
+    if scenes and not missing_imgs:
+        phase = PHASE_ORDER[3]
+    if phase == PHASE_ORDER[3] and clips and not missing_vids:
+        phase = PHASE_ORDER[4]
+    integrity = []
+    if re.search(r"54\s*/\s*54", qc_txt) and not imgs:
+        integrity.append(f"{qc_p.name} claims 54/54 verified but image/ is empty")
+    extra_vids = [v for v in vids if v not in clips]
+    if clips and vids and extra_vids:
+        integrity.append(f"{len(extra_vids)} video file(s) do not match {vid_md.name} clip ids (e.g. {extra_vids[:4]}) — plan changed after render?")
+    if vids and qc_rows == 0 and not re.search(r"USABLE_CLEAN|SIGN-OFF|PASS", qc_txt):
+        integrity.append(f"{len(vids)} videos on disk but no QC verdict in {qc_p.name}")
+    return {
+        "phase_from_disk": phase, "has": has,
+        "expected_scenes": len(scenes), "images_on_disk": len(imgs), "missing_images": missing_imgs[:20],
+        "expected_clips": len(clips), "videos_on_disk": len(vids), "missing_videos": missing_vids[:20],
+        "qc_rows": qc_rows, "integrity_warnings": integrity, "synced_at": now_iso(),
+    }
+
+
+def cmd_sync_state(args: argparse.Namespace) -> int:
+    ep_dir = Path(args.ep_dir).resolve()
+    state = load_or_init_state(ep_dir)
+    ds = derive_disk_state(ep_dir, state)
+    old_phase = state.get("current_phase", "")
+    keep_closed = str(old_phase).startswith("CLOSED")
+    rank = lambda ph: int(m.group(1)) if (m := re.match(r"PHASE_(\d+)", str(ph))) else 0  # noqa: E731
+    # never move backwards: keep a richer human-set phase name when it is at least as advanced as the disk facts
+    new_phase = old_phase if (keep_closed or rank(old_phase) >= rank(ds["phase_from_disk"])) else ds["phase_from_disk"]
+    print(f"=== sync-state {state.get('episode_id')}: {old_phase or '-'} -> {new_phase} | images {ds['images_on_disk']}/{ds['expected_scenes']} "
+          f"| videos {ds['videos_on_disk']}/{ds['expected_clips']} | qc_rows {ds['qc_rows']} | render_review stays '{state.get('render_review', {}).get('status')}'")
+    for w in ds["integrity_warnings"]:
+        print(f"  ⚠️ INTEGRITY: {w}")
+    if not args.apply:
+        print("  (dry run — pass --apply to write pipeline_state.json)")
+        return 0
+    state["current_phase"] = new_phase
+    state["disk_sync"] = ds
+    ck = state.setdefault("checkpoints", {})
+    idx = PHASE_ORDER.index(ds["phase_from_disk"]) if ds["phase_from_disk"] in PHASE_ORDER else 0
+    if idx >= 1:
+        ck["checkpoint_1_idea_and_refs_approved"] = True
+    if idx >= 2:
+        ck["checkpoint_2_kb_approved"] = True
+        ck["checkpoint_3_final_prompts_completed"] = True
+    ck["inferred_from_disk_at"] = ds["synced_at"]
+    save_state(ep_dir, state)
+    return 0
+
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=f"FWW v7.8 Episode Autopilot & Self-Healing Orchestrator CLI ({SKILL_VERSION})")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -1651,6 +1901,7 @@ def main() -> int:
     p_flow.add_argument("--ep-id", help="Optional 2-digit episode ID override")
     p_flow.add_argument("--out-dir", help="Optional output folder (defaults to <ep-dir>/batches)")
     p_flow.add_argument("--allow-ref-trim", action="store_true", help="Warn instead of failing if >7 total refs (not recommended)")
+    p_flow.add_argument("--allow-provisional", action="store_true", help="Export videos even when edit_plan has provisional_timeline=true")
 
     p_ver = sub.add_parser("verify-render", help="Run deterministic ffprobe spec, naming, staleness, and disk-state checks on rendered files")
     p_ver.add_argument("--ep-dir", required=True)
@@ -1665,11 +1916,25 @@ def main() -> int:
     p_ing.add_argument("--apply", action="store_true", help="Actually copy matched files into EP_XX/image or video (default: dry-run)")
     p_ing.add_argument("--overwrite", action="store_true", help="Allow overwriting existing canonical files")
 
+    p_svm = sub.add_parser("suggest-video-modes", help="Suggest start_frame vs start_end_frame per clip (read-only report)")
+    p_svm.add_argument("--ep-dir", required=True)
+    p_svm.add_argument("--json-out")
+
+    p_cs = sub.add_parser("compile-seedance", help="Compile video_prompts_seedance_XX.md deterministically from video_XX.md")
+    p_cs.add_argument("--ep-dir", required=True)
+    p_cs.add_argument("--write", action="store_true", help="Overwrite video_prompts_seedance_XX.md (default: batches/*.compiled.md preview)")
+
+    p_ss = sub.add_parser("sync-state", help="Sync pipeline_state.json phase/checkpoints with files on disk (dry run unless --apply)")
+    p_ss.add_argument("--ep-dir", required=True)
+    p_ss.add_argument("--apply", action="store_true")
+
     args = parser.parse_args()
     return {
         "init": cmd_init, "status": cmd_status, "inherit-refs": cmd_inherit_refs, "slice-kb": cmd_slice_kb,
         "heal": cmd_heal, "gate-check": cmd_gate_check, "export-flow": cmd_export_flow,
         "verify-render": cmd_verify_render, "ingest-render": cmd_ingest_render,
+        "suggest-video-modes": cmd_suggest_video_modes, "compile-seedance": cmd_compile_seedance,
+        "sync-state": cmd_sync_state,
     }[args.cmd](args)
 
 

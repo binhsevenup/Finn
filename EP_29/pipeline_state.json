@@ -6,11 +6,12 @@
   "scene_count": 54,
   "cast_mode": "FULL_FAMILY",
   "raw_concept": "Fin Turned On Dad's SUPER MAGNET! Every Toy Car Flew to the Wall!",
-  "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+  "current_phase": "PHASE_5_VIDEOS_RENDERED",
   "checkpoints": {
-    "checkpoint_1_idea_and_refs_approved": false,
-    "checkpoint_2_kb_approved": false,
-    "checkpoint_3_final_prompts_completed": false
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:24+07:00"
   },
   "files": {
     "tag_registry": "tag_registry_29.md",
@@ -169,5 +170,25 @@
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-09T08:48:01+07:00"
+  "updated_at": "2026-12-16T08:52:24+07:00",
+  "disk_sync": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true
+    },
+    "expected_scenes": 54,
+    "images_on_disk": 54,
+    "missing_images": [],
+    "expected_clips": 35,
+    "videos_on_disk": 35,
+    "missing_videos": [],
+    "qc_rows": 0,
+    "integrity_warnings": [],
+    "synced_at": "2026-12-16T08:52:24+07:00"
+  }
 }

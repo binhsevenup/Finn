@@ -10,7 +10,8 @@
   "checkpoints": {
     "checkpoint_1_idea_and_refs_approved": true,
     "checkpoint_2_kb_approved": true,
-    "checkpoint_3_final_prompts_completed": true
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:25+07:00"
   },
   "files": {
     "tag_registry": "tag_registry_37.md",
@@ -169,5 +170,67 @@
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-15T10:32:59+07:00"
+  "updated_at": "2026-12-16T08:52:25+07:00",
+  "disk_sync": {
+    "phase_from_disk": "PHASE_3_PROMPTS_READY",
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true
+    },
+    "expected_scenes": 54,
+    "images_on_disk": 0,
+    "missing_images": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020"
+    ],
+    "expected_clips": 36,
+    "videos_on_disk": 0,
+    "missing_videos": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005-006",
+      "007-008",
+      "009",
+      "010",
+      "011-012",
+      "013",
+      "014",
+      "015-016",
+      "017",
+      "018-019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024-025",
+      "026"
+    ],
+    "qc_rows": 0,
+    "integrity_warnings": [],
+    "synced_at": "2026-12-16T08:52:25+07:00"
+  }
 }

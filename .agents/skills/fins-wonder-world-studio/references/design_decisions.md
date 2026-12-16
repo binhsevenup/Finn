@@ -54,3 +54,10 @@ Tài liệu này chốt các quyết định thiết kế kỹ thuật & vận h
   - **P1 (Đo được):** Xây bộ Auto-QC cục bộ RTX 5060 (Whisper WER/hụt âm, đếm người, DINOv2 so mặt `refs_single`, OCR chữ rác, optical flow đuôi clip, VLM checklist) + hiệu chỉnh ngưỡng trên `EP_35`.
   - **P2 (Một nguồn sự thật):** Tách lõi `studio_core` dùng chung Finn + Kid-song; chuyển sang `scene_graph.json` + Prompt Compiler (bỏ viết tay 5–6 lần); `beat_map` bằng `librosa` + tái sử dụng điệp khúc/Blender layout cho Kid-song.
   - **P3 (Tối ưu):** Thử nghiệm tách audio (TTS + ASR + Rhubarb lip-sync hậu kỳ) và A/B test prompt template trên golden set.
+
+## 5. Cập nhật v7.9 (2026-12-16) — sau khi người dùng duyệt P1
+- **Hai luồng video tách bạch** (`references/video_production_modes.md`): `start_frame` mặc định; `start_end_frame` (Flow `MODE: frames`, `START`+`END`, 1 shot liên tục, cùng bối cảnh, `<= 2` nhân vật, không ref) chỉ dùng có chọn lọc. `suggest-video-modes` đề xuất theo luật; gate + `export-flow` + `verify-render` kiểm cả hai luồng.
+- **Auto-QC cục bộ RTX 5060** tại `E:\studio_core\auto_qc` (Whisper verbatim, YOLO đếm người, CLIP so mặt với `refs_single`, EasyOCR, viền/vignette, crossfade/ghost, chuyển động đuôi); ngưỡng hiệu chỉnh trên nhãn người thật `EP_32/EP_33` → `qc_thresholds.json`. Người chỉ duyệt ca `FLAGGED`.
+- **Trạng thái tập do script ghi**: `sync-state` đồng bộ `pipeline_state.json` với đĩa (không bao giờ tự gắn `approved`).
+- **Seedance được biên dịch** từ `video_XX.md` (`compile-seedance`) thay vì viết tay lần hai.
+- **Git** cho cả hai workspace (media bị loại trừ bằng `.gitignore`).
