@@ -12,50 +12,114 @@
     "delivery_profiles": {
       "HYBRID_54": {
         "default_scene_count": 54,
-        "recommended_range": [48, 56],
+        "recommended_range": [
+          48,
+          56
+        ],
         "supports_continuous_real_mode": true,
         "description": "Default @FinsWonderWorld8888 hybrid format: Scenes 001..054 (~5.2-5.8 min) rendered as 3D AI Story (either with 2 Inline [TEACH] + [QUIZ_BOARD] + [SCEN_A] breaks, OR 100% [REAL] Continuous Narrative with A1-A2 grammar/vocab embedded naturally in dialogue per EP_32+ decisions); followed in NLE post by ~2 min Live Human ESL Teacher + Slide Breakdown."
       },
       "REAL_CONTINUOUS_54": {
         "default_scene_count": 54,
-        "recommended_range": [48, 56],
+        "recommended_range": [
+          48,
+          56
+        ],
         "description": "Continuous 100% [REAL] variant of HYBRID_54 (locked across EP_32..EP_40): zero [TEACH]/[QUIZ_BOARD]/[SCEN_A] cutaways; 2 grammar structures and 5 vocab items woven organically into character dialogue for Human Teacher reaction."
       },
       "FULL_AI_60": {
         "default_scene_count": 60,
-        "recommended_range": [58, 65],
+        "recommended_range": [
+          58,
+          65
+        ],
         "description": "Full AI self-contained format: Scenes 001..054 story/grammar/quiz/resolution + Scenes 055..059 (5x 10s 3D [VOCAB_CARD] flashcards) + Scene 060 ([CTA] family wave outro)."
       }
     },
     "allowed_scene_counts": [
-      48, 50, 52, 54, 55, 56, 58, 60, 62, 64, 65
+      48,
+      50,
+      52,
+      54,
+      55,
+      56,
+      58,
+      60,
+      62,
+      64,
+      65
     ],
     "default_scene_count": 54,
     "acts": {
       "54": {
-        "I": ["001", "004"],
-        "II": ["005", "022"],
-        "III": ["023", "044"],
-        "IV": ["045", "054"]
+        "I": [
+          "001",
+          "004"
+        ],
+        "II": [
+          "005",
+          "022"
+        ],
+        "III": [
+          "023",
+          "044"
+        ],
+        "IV": [
+          "045",
+          "054"
+        ]
       },
       "60": {
-        "I": ["001", "004"],
-        "II": ["005", "022"],
-        "III": ["023", "044"],
-        "IV": ["045", "054"],
-        "V": ["055", "060"]
+        "I": [
+          "001",
+          "004"
+        ],
+        "II": [
+          "005",
+          "022"
+        ],
+        "III": [
+          "023",
+          "044"
+        ],
+        "IV": [
+          "045",
+          "054"
+        ],
+        "V": [
+          "055",
+          "060"
+        ]
       }
     },
     "kb_batches": {
       "54": [
-        ["001", "020"],
-        ["021", "039"],
-        ["040", "054"]
+        [
+          "001",
+          "020"
+        ],
+        [
+          "021",
+          "039"
+        ],
+        [
+          "040",
+          "054"
+        ]
       ],
       "60": [
-        ["001", "020"],
-        ["021", "044"],
-        ["045", "060"]
+        [
+          "001",
+          "020"
+        ],
+        [
+          "021",
+          "044"
+        ],
+        [
+          "045",
+          "060"
+        ]
       ]
     },
     "default_cast_mode": "FIN_RUBY",
@@ -345,12 +409,29 @@
     ]
   },
   "entity_keywords": {
-    "char_fin": ["fin"],
-    "char_ben": ["ben", "dad", "daddy"],
-    "char_emma": ["emma", "mom", "mommy"],
-    "char_ruby": ["ruby"],
-    "char_alex": ["alex"],
-    "veh_01_family_suv": ["white suv", "family suv"]
+    "char_fin": [
+      "fin"
+    ],
+    "char_ben": [
+      "ben",
+      "dad",
+      "daddy"
+    ],
+    "char_emma": [
+      "emma",
+      "mom",
+      "mommy"
+    ],
+    "char_ruby": [
+      "ruby"
+    ],
+    "char_alex": [
+      "alex"
+    ],
+    "veh_01_family_suv": [
+      "white suv",
+      "family suv"
+    ]
   },
   "image_prompt_caps": {
     "hard_cap": 2400,
@@ -364,8 +445,14 @@
     "banned_frame_counts": [],
     "default_min_frames": 1,
     "single_frame_policy": "Default FWW mode: 1 full-screen 16:9 production image per scene (`001 |` -> `001.jpg`/`.png`)",
-    "target_avg_frames_per_clip": [1.0, 3.0],
-    "heavy_frames": [5, 7],
+    "target_avg_frames_per_clip": [
+      1.0,
+      3.0
+    ],
+    "heavy_frames": [
+      5,
+      7
+    ],
     "heavy_max_ratio": 0.15,
     "max_chain_depth": 2,
     "image_cap": 2400,
@@ -550,15 +637,41 @@
     "file": "continuity_ledger_{ep}.md",
     "required_from_episode": "01",
     "columns": [
-      {"key": "id", "header": "ID"},
-      {"key": "cast", "header": "Cast, position & direction"},
-      {"key": "props", "header": "Props + hand"},
-      {"key": "wardrobe", "header": "Wardrobe state"},
-      {"key": "body", "header": "Body marks + side"},
-      {"key": "count", "header": "Count real/visible"},
-      {"key": "change", "header": "Change + cause"}
+      {
+        "key": "id",
+        "header": "ID"
+      },
+      {
+        "key": "cast",
+        "header": "Cast, position & direction"
+      },
+      {
+        "key": "props",
+        "header": "Props + hand"
+      },
+      {
+        "key": "wardrobe",
+        "header": "Wardrobe state"
+      },
+      {
+        "key": "body",
+        "header": "Body marks + side"
+      },
+      {
+        "key": "count",
+        "header": "Count real/visible"
+      },
+      {
+        "key": "change",
+        "header": "Change + cause"
+      }
     ],
-    "empty_tokens": ["—", "-", "none", "n/a"],
+    "empty_tokens": [
+      "—",
+      "-",
+      "none",
+      "n/a"
+    ],
     "hand_pattern": "\\b(left|right|both|two-handed|stowed|not held|worn|on counter|on floor|on table)\\b",
     "side_pattern": "\\b(left|right|centre|center|both|front|back|face|cheeks|hands|curls)\\b",
     "occlusion_pattern": "\\b(hidden|occluded|off-frame|offscreen|off-screen|behind|under|covered|buried|out of frame)\\b"
@@ -633,8 +746,22 @@
   "visual_control_v75": {
     "template_leak_regex": "\\[([A-Z][A-Z0-9_]{3,})\\]",
     "template_leak_allowlist": [
-      "CONFIRM", "NEW", "REUSED", "TODO", "LOCKED", "PASS", "FAIL", "VETO", "APPROVED", "PENDING",
-      "REAL", "TEACH", "QUIZ_BOARD", "SCEN_A", "VOCAB_CARD", "CTA"
+      "CONFIRM",
+      "NEW",
+      "REUSED",
+      "TODO",
+      "LOCKED",
+      "PASS",
+      "FAIL",
+      "VETO",
+      "APPROVED",
+      "PENDING",
+      "REAL",
+      "TEACH",
+      "QUIZ_BOARD",
+      "SCEN_A",
+      "VOCAB_CARD",
+      "CTA"
     ],
     "legacy_token_patterns": [
       "--ar\\s+\\d+:\\d+",
@@ -663,7 +790,15 @@
       "\\bmacro\\s+eye\\s+detail\\b"
     ],
     "flat_voice_emotions": [
-      "angry", "sad", "scared", "happy", "mad", "afraid", "furious", "nervous", "upset"
+      "angry",
+      "sad",
+      "scared",
+      "happy",
+      "mad",
+      "afraid",
+      "furious",
+      "nervous",
+      "upset"
     ]
   },
   "video_render_qc_v76": {
@@ -676,7 +811,10 @@
       "\\bglobal\\s+map\\b"
     ],
     "map_safe_qualifiers": [
-      "fictional", "abstract", "cartoon globe", "stylized"
+      "fictional",
+      "abstract",
+      "cartoon globe",
+      "stylized"
     ],
     "glowing_eye_patterns": [
       "\\bglowing\\s+(?:red|crimson|scarlet)\\s+(?:eyes?|irises|pupils)\\b"
@@ -689,7 +827,10 @@
     ],
     "image_generation": {
       "default_model": "Nano Banana 2.1",
-      "fallback_chain": ["Nano Banana Pro", "Nano Banana 2 Lite"],
+      "fallback_chain": [
+        "Nano Banana Pro",
+        "Nano Banana 2 Lite"
+      ],
       "credit_cost": 0,
       "aspect_ratio": "16:9",
       "outputs_per_prompt": 1,
@@ -701,16 +842,33 @@
         "Omni Flash 1.2": {
           "role": "default_primary",
           "actual_observed_output": "1280x720 @ ~8.04s fixed default (use ffprobe + NLE trim/upscale)",
-          "duration_seconds": [3, 15],
-          "double_cost_range_seconds": [11, 15],
-          "preferred_durations_seconds": [6, 8, 10],
+          "duration_seconds": [
+            3,
+            15
+          ],
+          "double_cost_range_seconds": [
+            11,
+            15
+          ],
+          "preferred_durations_seconds": [
+            6,
+            8,
+            10
+          ],
           "max_reference_images": 7,
-          "supports_frame_anchors": ["@NNN:start", "@NNN:end"],
+          "supports_frame_anchors": [
+            "@NNN:start",
+            "@NNN:end"
+          ],
           "workflow": "Draft 360p (1 cr/s) for motion & lip-sync QC -> Approve & Render 720p (3 cr/s) -> Upscale 1080p/4K; use Refine (V2V Edit) or Extend (3-10s, <=3 refs) instead of full re-render for minor fixes."
         },
         "Veo 3.1 Lite": {
           "role": "budget_b_roll",
-          "duration_seconds": [4, 6, 8],
+          "duration_seconds": [
+            4,
+            6,
+            8
+          ],
           "resolution_lock": "720p",
           "max_reference_images": 3,
           "ingredients_duration_lock_seconds": 8
@@ -726,13 +884,36 @@
     },
     "execution_modes": {
       "studio_director_v515": {
-        "concurrent_pools": {"images": 10, "videos": 5},
-        "auto_fixed_prefixes": ["char_", "env_", "props_", "group_", "unit_", "creature_", "item_", "loc_", "box_"],
-        "manual_fixed_check_prefixes": ["veh_"],
-        "excluded_scene_ingredients": ["group_scale_", "props_scale_"]
+        "concurrent_pools": {
+          "images": 10,
+          "videos": 5
+        },
+        "auto_fixed_prefixes": [
+          "char_",
+          "env_",
+          "props_",
+          "group_",
+          "unit_",
+          "creature_",
+          "item_",
+          "loc_",
+          "box_"
+        ],
+        "manual_fixed_check_prefixes": [
+          "veh_"
+        ],
+        "excluded_scene_ingredients": [
+          "group_scale_",
+          "props_scale_"
+        ]
       },
       "direct_flow_browser": {
-        "pilot_scenes": ["001", "002", "003", "004"],
+        "pilot_scenes": [
+          "001",
+          "002",
+          "003",
+          "004"
+        ],
         "concurrent_wave_size": 5,
         "auto_filechooser_upload_allowed": false,
         "clear_prompt_box_after_wave": true,
@@ -744,8 +925,79 @@
       }
     },
     "flow_child_filter_avoid_words": [
-      "barefoot", "bare toes", "bare feet", "sleeveless", "chubby", "3yo",
-      "shoot", "blast", "slam", "slap", "slapstick", "fireworks", "volcanic", "erupt"
+      "barefoot",
+      "bare toes",
+      "bare feet",
+      "sleeveless",
+      "chubby",
+      "3yo",
+      "shoot",
+      "blast",
+      "slam",
+      "slap",
+      "slapstick",
+      "fireworks",
+      "volcanic",
+      "erupt"
     ]
+  },
+  "video_production_modes": {
+    "source": "2026-12-16 research: Flow Frames-to-Video (MODE: frames START/END) + DT Flow Auto v4.44 HUONG_DAN + KS EP_02 pilot (ep02_vid_001-002, 004-005)",
+    "default_mode": "start_frame",
+    "allowed_modes": [
+      "start_frame",
+      "start_end_frame"
+    ],
+    "frames_reference_naming": "job_name",
+    "frames_reference_naming_note": "job_name -> START: epXX_img_NNN (images generated in Flow by dt_flow_auto_images). Use 'file' (START: NNN.jpg) only when the approved images were uploaded to Flow under their file names.",
+    "modes": {
+      "start_frame": {
+        "label_vi": "Video khung dau (I2V + refs)",
+        "flow_mode": "video",
+        "flow_model": "Omni 1.2 Flash",
+        "inputs": "Image 1 = approved production image NNN.jpg (exact start frame) + <= 6 root refs (char/env/props); total <= 7",
+        "shots": "1 shot preferred; 2 shots only when unavoidable (MULTI-CUT CLONE RISK warning)",
+        "batch_file": "dt_flow_auto_videos_start_frame_{ep}.txt (+ flow_studio_director_videos_{ep}.json)"
+      },
+      "start_end_frame": {
+        "label_vi": "Video khung dau-cuoi (Frames to Video)",
+        "flow_mode": "frames",
+        "flow_model": "Omni 1.2 Flash",
+        "flow_model_fallback": "Veo 3.1 - Lite (fixed ~8s, duration not selectable)",
+        "inputs": "START = approved NNN.jpg, END = MMM.jpg (next scene inside the merged clip) or NNNe.jpg (end keyframe edited from NNN.jpg). REF:/@tags are NOT accepted in frames mode; identity comes from the two frames.",
+        "shots": "exactly 1 continuous shot (no hard cut; a cut renders as crossfade/morph)",
+        "max_readable_characters": 2,
+        "max_seconds": 8,
+        "end_keyframe_id": "NNNe",
+        "end_keyframe_rule": "Generate NNNe as an EDIT of NNN.jpg (REF: NNN first, same camera/framing/lens/lighting/background; only pose, expression, prop position change). Never a fresh generation.",
+        "prompt_guard": "No cuts, no crossfade, no dissolve, no morphing, no extra or duplicated characters, zero on-screen text.",
+        "batch_file": "dt_flow_auto_videos_start_end_{ep}.txt"
+      }
+    },
+    "choose_start_end_frame_when_all": [
+      "start and end frames share the same env and lighting (same kb @env, same or physically reachable camera cell)",
+      "the same <= 2 readable characters are visible in both frames (entering/exiting only from a frame edge)",
+      "the motion between them is ONE plausible continuous action that fits the duration",
+      "the end state matters: prop placed/handed over, character arrives on a mark, settle pose after dialogue, or the next clip must start from this exact state"
+    ],
+    "choose_start_end_frame_typical": [
+      "merged clip NNN-MMM whose scene MMM is a continuous evolution of NNN (replaces a 2-shot hard-cut clip -> removes MULTI-CUT CLONE RISK)",
+      "dialogue clip that tends to hallucinate tail action: lock the settle pose with NNNe",
+      "precise prop handoff or position change that continuity_ledger tracks"
+    ],
+    "keep_start_frame_when_any": [
+      "framing/angle changes (wide -> close-up, reverse shot) -> split into separate start_frame clips",
+      "env/location changes or time-of-day/lighting changes",
+      "a new character appears mid-frame (not from an edge) or > 2 readable characters",
+      "big camera orbit / fast action where the end state is not important",
+      "open-ended reaction shots; most scenes stay start_frame (start_end_frame is selective, not default)"
+    ],
+    "render_order": [
+      "images NNN.jpg",
+      "end keyframes NNNe.jpg (edits)",
+      "start_frame track",
+      "start_end track"
+    ],
+    "qc_focus": "start_end clips: check mid-clip crossfade/morph and identity drift around 40-60% of duration; start_frame clips: clones after hard cuts and tail hallucination"
   }
 }

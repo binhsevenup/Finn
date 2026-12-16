@@ -775,11 +775,12 @@ def cmd_gate_check(args: argparse.Namespace) -> int:
 # ---------------------------------------------------------------------------
 EXCLUDED_FLOW_SCALE_RE = re.compile(r"@?(?:group_scale|props_scale)_[A-Za-z0-9_]+", re.IGNORECASE)
 SCENE_REF_TAG_RE = re.compile(r"(?<!\w)@(\d{3})(?::(start|end))?(?![A-Za-z0-9_])")
+FRAME_FILE_RE = re.compile(r"^(\d{3})(e?)\.(?:jpe?g|png)$", re.I)
 
 
 def _parse_id_units(md_text: str) -> list[tuple[str, str]]:
     """Parse `001 |` or `002-003 |` blocks from image_XX.md / video_XX.md."""
-    header_re = re.compile(r"^(\d{3}(?:-\d{3})?)\s*\|\s*(.*)$", re.MULTILINE)
+    header_re = re.compile(r"^(\d{3}e?(?:-\d{3})?)\s*\|\s*(.*)$", re.MULTILINE)  # NNNe = end keyframe
     matches = list(header_re.finditer(md_text))
     units: list[tuple[str, str]] = []
     for idx, m in enumerate(matches):
@@ -846,6 +847,92 @@ def _format_sec_token(val: float | int | str) -> str:
     return f"{int(num)}s" if abs(num - round(num)) < 1e-6 else f"{num:.1f}s"
 
 
+def _frames_asset_name(ep_id: str, frame_file: str) -> str:
+    """Flow asset name used on START:/END:/REF: lines (canon video_production_modes.frames_reference_naming)."""
+    naming = str((CANON.get("video_production_modes") or {}).get("frames_reference_naming", "job_name")).lower()
+    if naming == "file":
+        return frame_file
+    return f"ep{ep_id}_img_{Path(frame_file).stem}"
+
+
+def _plain_prompt_text(txt: str) -> str:
+    txt = EXCLUDED_FLOW_SCALE_RE.sub("the locked cm scale", txt or "")
+    txt = SCENE_REF_TAG_RE.sub(lambda m: f"frame {m.group(1)}", txt)
+    return TAG_RE.sub(lambda m: m.group(1).replace("_", " "), txt)
+
+
+def _build_frames_video_item(clip_id: str, obj: dict, ep_id: str, dur_token: str) -> tuple[dict | None, str | None]:
+    """Track B — start_end_frame: Flow `MODE: frames` with START + END images, ONE continuous shot, no REF/@tags."""
+    vpm = CANON.get("video_production_modes") or {}
+    se = (vpm.get("modes") or {}).get("start_end_frame", {})
+    shots = obj.get("shots") or []
+    first_anchor = shots[0].get("image_anchor", "") if shots and isinstance(shots[0], dict) else ""
+    ids = [p for p in clip_id.split("-") if re.fullmatch(r"\d{3}", p)]
+    start_f = str(obj.get("start_frame_image") or first_anchor or (f"{ids[0]}.jpg" if ids else "")).strip()
+    end_f = str(obj.get("end_frame_image", "")).strip()
+    if not FRAME_FILE_RE.match(start_f) or not FRAME_FILE_RE.match(end_f):
+        return None, (f"[{clip_id}] FRAMES EXPORT: start '{start_f}' / end '{end_f}' must be 'NNN.jpg' / "
+                      f"'MMM.jpg' or 'NNNe.jpg'.")
+    if len(shots) > 1:
+        return None, f"[{clip_id}] FRAMES EXPORT: {len(shots)} shots — start_end_frame needs ONE continuous shot."
+
+    cam = obj.get("camera") or {}
+    subj = obj.get("subjects_and_staging") or {}
+    dlg = obj.get("dialogue") or {}
+    aud = obj.get("audio") or {}
+    action = str(shots[0].get("action", "")) if shots else str(subj.get("opening_frame", ""))
+    beats = obj.get("timed_beats") if isinstance(obj.get("timed_beats"), list) else []
+    beat_txt = " ".join(
+        f"{_format_sec_token(b.get('start', 0))}-{_format_sec_token(b.get('end', 0))}: {str(b.get('action', '')).strip()}"
+        for b in beats if isinstance(b, dict) and b.get("action")
+    )
+    speech_raw = str(dlg.get("speech") or dlg.get("lyric_cue") or "").strip()
+    lip_sync = str(dlg.get("lip_sync") or dlg.get("voice_direction") or "").strip()
+    spoken_clean = _extract_clean_spoken_english(speech_raw)
+    sfx = str(aud.get("on_set_sound") or aud.get("sfx") or "").strip()
+    lighting = str(obj.get("lighting_lock", "Crisp ~5500K neutral daylight, zero yellow cast.")).strip()
+
+    parts = [
+        "16:9. One continuous 3D stylized animated shot that begins exactly on the start frame and arrives exactly on "
+        "the end frame: same set, same lighting, same character designs and outfits.",
+        f"Camera: {cam.get('framing', '')}. {cam.get('movement', '')}".strip(),
+        f"Motion between the frames: {action}",
+        f"Timing: {beat_txt}" if beat_txt else "",
+        f"Lighting: {lighting}",
+        f"Dialogue & Lip-Sync: {speech_raw} ({lip_sync})" if spoken_clean else
+        f"Silent: {lip_sync or 'all visible characters keep lips naturally closed.'}",
+        f"Audio: {sfx}" if sfx else "",
+        se.get("prompt_guard", "No cuts, no crossfade, no dissolve, no morphing, no extra or duplicated characters, "
+                                "zero on-screen text."),
+    ]
+    prompt = re.sub(r"\s{2,}", " ", _plain_prompt_text(" ".join(p for p in parts if p))).strip()
+    dur_num = float(dur_token[:-1])
+    model = se.get("flow_model", "Omni 1.2 Flash")
+    job = f"ep{ep_id}_vid_{clip_id}"
+    dt_block = (
+        f"{job} |\nMODE: frames\nSTART: {_frames_asset_name(ep_id, start_f)}\nEND: {_frames_asset_name(ep_id, end_f)}\n"
+        f"MODEL: {model}\nDURATION: {int(round(dur_num))}\nX: 1\n{prompt}"
+    )
+    item = {
+        "scene_id": clip_id,
+        "job_name": job,
+        "expected_filename": f"{clip_id}.mp4",
+        "video_mode": "start_end_frame",
+        "flow_mode": "frames",
+        "flow_model": model,
+        "start_frame_file": start_f,
+        "end_frame_file": end_f,
+        "kb_trace": str(obj.get("kb_trace", "")),
+        "prompt": prompt,
+        "duration": dur_token,
+        "prompt_sha256": hashlib.sha256(dt_block.encode("utf-8")).hexdigest()[:16],
+        "dt_block": dt_block,
+    }
+    if spoken_clean:
+        item["dialogue"] = spoken_clean
+    return item, None
+
+
 def _build_studio_director_video_item(
     clip_id: str,
     obj: dict,
@@ -857,6 +944,9 @@ def _build_studio_director_video_item(
     """
     dur_token = _format_sec_token(obj.get("duration", "6s"))
     dur_num = float(dur_token[:-1])
+    vpm = CANON.get("video_production_modes") or {}
+    if str(obj.get("video_mode") or vpm.get("default_mode", "start_frame")).lower() == "start_end_frame":
+        return _build_frames_video_item(clip_id, obj, ep_id, dur_token)
 
     raw_refs = str(obj.get("references", ""))
     scene_anchors = [m.group(1) for m in SCENE_REF_TAG_RE.finditer(raw_refs)]
@@ -955,14 +1045,27 @@ def _build_studio_director_video_item(
 
     full_prompt = re.sub(r"\s{2,}", " ", " ".join(p for p in prompt_parts if p)).strip()
 
+    model_sf = ((vpm.get("modes") or {}).get("start_frame") or {}).get("flow_model", "Omni 1.2 Flash")
+    ref_names = [_frames_asset_name(ep_id, f"{sid}.jpg") for sid in scene_anchors] + root_tags
+    dt_block = (
+        f"ep{ep_id}_vid_{clip_id} |\nMODE: video\nREF: {', '.join(ref_names)}\nMODEL: {model_sf}\n"
+        f"DURATION: {int(round(dur_num))}\nX: 1\n16:9. Image 1 is the exact start frame. "
+        f"{_plain_prompt_text(full_prompt)}"
+    )
+
     item = {
         "scene_id": clip_id,
         "job_name": f"ep{ep_id}_vid_{clip_id}",
         "expected_filename": f"{clip_id}.mp4",
+        "video_mode": "start_frame",
+        "flow_mode": "video",
+        "flow_model": model_sf,
+        "start_frame_file": f"{scene_anchors[0]}.jpg",
         "kb_trace": str(obj.get("kb_trace", "")),
         "prompt": full_prompt,
         "duration": dur_token,
         "prompt_sha256": hashlib.sha256(full_prompt.encode("utf-8")).hexdigest()[:16],
+        "dt_block": dt_block,
     }
     if spoken_clean:
         item["dialogue"] = spoken_clean
@@ -1015,7 +1118,11 @@ def cmd_export_flow(args: argparse.Namespace) -> int:
             job_name = f"ep{ep_id}_img_{sid}"
             p_hash = hashlib.sha256(clean_p.encode("utf-8")).hexdigest()[:16]
             sd_img_blocks.append(f"{sid} | {clean_p}")
-            dt_img_blocks.append(f"{job_name} |\n{clean_p}")
+            if re.fullmatch(r"\d{3}e", sid):
+                # End keyframe for start_end_frame clips: an EDIT of the approved start image (same canvas/camera/light)
+                dt_img_blocks.append(f"{job_name} |\nREF: {_frames_asset_name(ep_id, sid[:3] + '.jpg')}\n{clean_p}")
+            else:
+                dt_img_blocks.append(f"{job_name} |\n{clean_p}")
             for c in asset_codes:
                 if c not in used_asset_codes:
                     used_asset_codes.append(c)
@@ -1138,6 +1245,8 @@ def cmd_export_flow(args: argparse.Namespace) -> int:
         render_manifest["source_mtimes"]["video"] = round(vid_path.stat().st_mtime, 3)
         raw_vid_units = _parse_id_units(vid_path.read_text(encoding="utf-8"))
         sd_vid_items: list[dict] = []
+        dt_start_blocks: list[str] = []
+        dt_frames_blocks: list[str] = []
         for cid, body in raw_vid_units:
             brace_start = body.find("{")
             brace_end = body.rfind("}")
@@ -1150,10 +1259,20 @@ def cmd_export_flow(args: argparse.Namespace) -> int:
                 export_errors.append(err)
                 continue
             assert item is not None
-            sd_vid_items.append(item)
+            dt_block = item.pop("dt_block", "")
+            if item.get("video_mode") == "start_end_frame":
+                dt_frames_blocks.append(dt_block)
+            else:
+                sd_vid_items.append(item)
+                dt_start_blocks.append(dt_block)
             render_manifest["videos"][cid] = {
                 "job_name": item["job_name"],
                 "expected_filename": item["expected_filename"],
+                "video_mode": item.get("video_mode", "start_frame"),
+                "flow_mode": item.get("flow_mode", "video"),
+                "flow_model": item.get("flow_model", ""),
+                "start_frame_file": item.get("start_frame_file", ""),
+                "end_frame_file": item.get("end_frame_file", ""),
                 "planned_duration_seconds": float(item["duration"][:-1]),
                 "prompt_sha256": item["prompt_sha256"],
                 "requires_audio": bool(item.get("dialogue") or (obj.get("audio") or {})),
@@ -1169,6 +1288,20 @@ def cmd_export_flow(args: argparse.Namespace) -> int:
         sd_vid_out = out_dir / f"flow_studio_director_videos_{ep_id}.json"
         sd_vid_out.write_text(json.dumps(sd_vid_items, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         exported_files.append(str(sd_vid_out))
+        # Two clearly separated production tracks (canon video_production_modes)
+        for track, blocks in (("start_frame", dt_start_blocks), ("start_end", dt_frames_blocks)):
+            track_out = out_dir / f"dt_flow_auto_videos_{track}_{ep_id}.txt"
+            if blocks:
+                track_out.write_text("\n\n".join(blocks) + "\n", encoding="utf-8", newline="\n")
+                exported_files.append(str(track_out))
+            elif track_out.exists() and not args.out_dir:
+                track_out.unlink()
+        render_manifest["video_mode_summary"] = {
+            "start_frame": len(dt_start_blocks),
+            "start_end_frame": len(dt_frames_blocks),
+            "render_order": "images (incl. NNNe end keyframes) -> start_frame track -> start_end track",
+        }
+        print(f"Video tracks: {len(dt_start_blocks)} start_frame + {len(dt_frames_blocks)} start_end_frame clips.")
     else:
         print(f"[SKIP] Video file not found yet: {vid_path}")
 
@@ -1231,11 +1364,12 @@ def cmd_verify_render(args: argparse.Namespace) -> int:
     img_files = sorted([f for f in img_dir.iterdir() if f.is_file() and f.suffix.lower() in IMAGE_EXTS]) if img_dir.is_dir() else []
     img_res_counts: dict[str, int] = {}
     img_map: dict[str, Path] = {}
+    img_dims: dict[str, str] = {}
     img_stale: list[str] = []
     img_prompt_mtime = img_prompt_p.stat().st_mtime if img_prompt_p.exists() else None
     for f in img_files:
-        if not re.fullmatch(r"\d{3}", f.stem):
-            errors.append(f"[image/{f.name}] MISNAMED: expected canonical 'NNN.jpg/.png'.")
+        if not re.fullmatch(r"\d{3}e?", f.stem):
+            errors.append(f"[image/{f.name}] MISNAMED: expected canonical 'NNN.jpg/.png' (or 'NNNe.jpg' end keyframe).")
         else:
             img_map[f.stem] = f
         info = ffprobe_media_info(f)
@@ -1243,6 +1377,7 @@ def cmd_verify_render(args: argparse.Namespace) -> int:
             errors.append(f"[image/{f.name}] FFPROBE ERROR: {info['error'] or 'missing dimensions'}")
             continue
         res = f"{info['width']}x{info['height']}"
+        img_dims[f.stem] = res
         img_res_counts[res] = img_res_counts.get(res, 0) + 1
         ar = info["aspect_ratio"] or 0.0
         if abs(ar - (16.0 / 9.0)) > 0.03:
@@ -1258,6 +1393,28 @@ def cmd_verify_render(args: argparse.Namespace) -> int:
         miss_img = [s for s in expected_scenes if s not in img_map]
         if miss_img:
             errors.append(f"MISSING IMAGES ({len(miss_img)}): {miss_img[:10]}")
+
+    # start_end_frame clips: START and END images must exist with identical pixel size (else Flow crossfades)
+    if vid_prompt_p.exists() and img_dims:
+        for cid, body in _parse_id_units(vid_prompt_p.read_text(encoding="utf-8")):
+            b0, b1 = body.find("{"), body.rfind("}")
+            if b0 == -1 or b1 == -1:
+                continue
+            try:
+                vobj = json.loads(body[b0:b1 + 1])
+            except json.JSONDecodeError:
+                continue
+            if str(vobj.get("video_mode", "")).lower() != "start_end_frame":
+                continue
+            shots_v = vobj.get("shots") if isinstance(vobj.get("shots"), list) else []
+            anchor = shots_v[0].get("image_anchor", "") if shots_v and isinstance(shots_v[0], dict) else ""
+            s_stem = Path(str(vobj.get("start_frame_image") or anchor or f"{cid.split('-')[0]}.jpg")).stem
+            e_stem = Path(str(vobj.get("end_frame_image", ""))).stem
+            missing_fr = [s for s in (s_stem, e_stem) if s and s not in img_dims]
+            if missing_fr:
+                errors.append(f"[{cid}] FRAMES NOT READY: start/end image(s) {missing_fr} not on disk — render them before the start_end track.")
+            elif img_dims[s_stem] != img_dims[e_stem]:
+                errors.append(f"[{cid}] FRAMES SIZE MISMATCH: {s_stem} is {img_dims[s_stem]} but {e_stem} is {img_dims[e_stem]} — normalize both frames to one size.")
 
     # Videos ffprobe & naming check
     vid_exts = (".mp4", ".mov", ".mkv", ".webm")

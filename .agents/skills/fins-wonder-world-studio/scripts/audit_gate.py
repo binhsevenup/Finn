@@ -1257,6 +1257,83 @@ def _boilerplate_report(boiler: dict) -> list[str]:
     return out
 
 
+VIDEO_FRAME_FILE_RE = re.compile(r"^(\d{3})(e?)\.(?:jpe?g|png)$", re.I)
+
+
+def video_mode_of(obj: dict) -> str:
+    cfg = CANON.get("video_production_modes", {})
+    return str(obj.get("video_mode") or cfg.get("default_mode", "start_frame")).strip().lower()
+
+
+def frames_of(cid: str, obj: dict) -> tuple[str, str]:
+    """Return (start_frame_file, end_frame_file) for a clip; end is '' when not declared."""
+    shots = obj.get("shots") if isinstance(obj.get("shots"), list) else []
+    first_anchor = shots[0].get("image_anchor", "") if shots and isinstance(shots[0], dict) else ""
+    ids = [p for p in cid.split("-") if re.fullmatch(r"\d{3}", p)]
+    start = str(obj.get("start_frame_image") or first_anchor or (f"{ids[0]}.jpg" if ids else "")).strip()
+    return start, str(obj.get("end_frame_image", "")).strip()
+
+
+def _check_video_production_mode(label: str, obj: dict) -> tuple[list[str], list[str]]:
+    """Two production tracks: `start_frame` (I2V + refs) vs `start_end_frame` (Flow MODE: frames, START+END, no refs)."""
+    cfg = CANON.get("video_production_modes", {})
+    allowed = cfg.get("allowed_modes", ["start_frame", "start_end_frame"])
+    se_cfg = (cfg.get("modes") or {}).get("start_end_frame", {})
+    errors: list[str] = []
+    warnings: list[str] = []
+    mode = video_mode_of(obj)
+    cid = label.strip("[]")
+    shots = obj.get("shots") if isinstance(obj.get("shots"), list) else []
+    if mode not in allowed:
+        errors.append(f"{label} VIDEO MODE: '{mode}' is not one of {allowed}.")
+        return errors, warnings
+    if mode == "start_frame":
+        if len(shots) >= 2:
+            warnings.append(
+                f"{label} MULTI-CUT CLONE RISK: {len(shots)} shots with a hard cut inside one generation — "
+                f"split into separate start_frame clips, or (if shot 2 is a continuous evolution of shot 1 in the same "
+                f"set/axis) convert to video_mode 'start_end_frame' with ONE continuous shot."
+            )
+        return errors, warnings
+
+    start_f, end_f = frames_of(cid, obj)
+    ms, me = VIDEO_FRAME_FILE_RE.match(start_f), VIDEO_FRAME_FILE_RE.match(end_f)
+    if not ms:
+        errors.append(f"{label} FRAMES START: start frame '{start_f}' must be an approved production image 'NNN.jpg'.")
+    elif ms.group(2):
+        errors.append(f"{label} FRAMES START: start frame '{start_f}' cannot be an end keyframe (NNNe).")
+    if not end_f:
+        errors.append(f"{label} FRAMES END MISSING: video_mode 'start_end_frame' needs end_frame_image ('MMM.jpg' of the "
+                      f"next scene inside this clip, or an edited end keyframe 'NNNe.jpg').")
+    elif not me:
+        errors.append(f"{label} FRAMES END: end_frame_image '{end_f}' must be 'MMM.jpg' or 'NNNe.jpg'.")
+    elif ms:
+        s_id, e_id, is_key = ms.group(1), me.group(1), bool(me.group(2))
+        ids = [p for p in cid.split("-") if re.fullmatch(r"\d{3}", p)]
+        if int(e_id) < int(s_id):
+            errors.append(f"{label} FRAMES ORDER: end frame {end_f} comes before start frame {start_f}.")
+        elif e_id == s_id and not is_key:
+            errors.append(f"{label} FRAMES END: end frame equals start frame ({end_f}) — use an edited end keyframe '{s_id}e.jpg'.")
+        elif is_key and e_id != s_id:
+            errors.append(f"{label} FRAMES END: end keyframe {end_f} must belong to the start scene ({s_id}e.jpg).")
+        elif not is_key and ids and e_id not in ids and not (len(ids) == 2 and int(ids[0]) <= int(e_id) <= int(ids[1])):
+            warnings.append(f"{label} FRAMES END: end frame {end_f} is outside clip range {cid}.")
+    if len(shots) > 1:
+        errors.append(f"{label} FRAMES HARD CUT: start_end_frame clips interpolate ONE continuous shot — {len(shots)} shots "
+                      f"would render as a crossfade/morph. Merge into 1 continuous shot or use start_frame clips.")
+    max_rc = int(se_cfg.get("max_readable_characters", 2))
+    for i, sh in enumerate(shots, 1):
+        rc = sh.get("readable_characters", []) if isinstance(sh, dict) else []
+        if isinstance(rc, list) and len(rc) > max_rc:
+            warnings.append(f"{label} FRAMES MORPH RISK: shot #{i} has {len(rc)} readable characters (start/end interpolation "
+                            f"is safest with <= {max_rc}).")
+    dur = parse_seconds(str(obj.get("duration", "")))
+    mx = se_cfg.get("max_seconds")
+    if dur is not None and mx and dur > float(mx) + 0.05:
+        warnings.append(f"{label} FRAMES DURATION: {dur:g}s > {mx}s — long interpolations stretch or warp the middle.")
+    return errors, warnings
+
+
 def check_v7_object(label: str, obj: dict, registry: Registry) -> tuple[list[str], list[str]]:
     """v7.0 Storyboard-to-Video / Direct 10s-15s JSON (`001 |`): schema, ref slots, shots, timed_beats."""
     sb = CANON.get("storyboard", {})
@@ -1292,9 +1369,10 @@ def check_v7_object(label: str, obj: dict, registry: Registry) -> tuple[list[str
     max_refs = sb.get("max_refs_per_generation", 7)
     effective_anchors = scene_refs if scene_refs else [p for p in cid_clean.split("-") if re.fullmatch(r"\d{3}[A-Z]?", p)]
     effective_total = len(effective_anchors) + len(clean_root_tags)
-    if n_refs > max_refs:
+    frames_mode = video_mode_of(obj) == "start_end_frame"
+    if n_refs > max_refs and not frames_mode:
         errors.append(f"{label} @REF LIMIT: {n_refs} reference images in \"references\" (video tool max {max_refs}).")
-    elif effective_total > max_refs:
+    elif effective_total > max_refs and not frames_mode:
         errors.append(
             f"{label} @REF LIMIT (EXPORT OVERFLOW): {effective_total} effective refs "
             f"({len(effective_anchors)} scene anchors {effective_anchors} + {len(clean_root_tags)} root tags > {max_refs} max) "
@@ -1324,6 +1402,10 @@ def check_v7_object(label: str, obj: dict, registry: Registry) -> tuple[list[str
     allowed = tb.get("clip_seconds_allowed", [10, 15])
     if dur is not None and all(abs(dur - a) > 0.05 for a in allowed):
         warnings.append(f"{label} CLIP LENGTH: {dur}s — v7.0 clips are {' or '.join(str(a) + 's' for a in allowed)}.")
+
+    vm_e, vm_w = _check_video_production_mode(label, obj)
+    errors += vm_e
+    warnings += vm_w
 
     # shots ------------------------------------------------------------------
     shots = obj.get("shots")
@@ -2246,6 +2328,50 @@ def check_video_vs_thoai(
     return errors
 
 
+def check_frames_mode_continuity(
+    video_objs: list[tuple[str, dict]],
+    image_ids: set[str] | None,
+    kb_cards: dict | None,
+    edit_plan_data: dict | None = None,
+) -> tuple[list[str], list[str]]:
+    """start_end_frame clips: both frames must exist as image units; same env/cell; edit_plan video_mode consistency."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    ep_modes: dict[str, str] = {}
+    if isinstance(edit_plan_data, dict):
+        for c in edit_plan_data.get("clips") or []:
+            if isinstance(c, dict) and c.get("clip_id") and c.get("video_mode"):
+                ep_modes[str(c["clip_id"])] = str(c["video_mode"]).lower()
+    for cid, obj in video_objs:
+        mode = video_mode_of(obj)
+        if cid in ep_modes and ep_modes[cid] != mode:
+            errors.append(f"[{cid}] VIDEO MODE SYNC: video_XX says '{mode}' but edit_plan.json says '{ep_modes[cid]}'.")
+        if mode != "start_end_frame":
+            continue
+        start_f, end_f = frames_of(cid, obj)
+        for f in (start_f, end_f):
+            m = VIDEO_FRAME_FILE_RE.match(f)
+            if not m:
+                continue
+            uid = m.group(1) + m.group(2)
+            if image_ids is not None and uid not in image_ids:
+                errors.append(f"[{cid}] FRAMES IMAGE MISSING: {f} has no `{uid} |` prompt in image_XX.md "
+                              f"(end keyframes NNNe must be generated as edits of NNN.jpg before video export).")
+        ms, me = VIDEO_FRAME_FILE_RE.match(start_f), VIDEO_FRAME_FILE_RE.match(end_f)
+        if kb_cards and ms and me and not me.group(2):
+            a, b = kb_cards.get(ms.group(1)), kb_cards.get(me.group(1))
+            if a is not None and b is not None:
+                env_a, env_b = getattr(a, "env", None), getattr(b, "env", None)
+                if env_a and env_b and env_a != env_b:
+                    errors.append(f"[{cid}] FRAMES ENV JUMP: start {start_f} is in @{env_a} but end {end_f} is in @{env_b} "
+                                  f"— interpolation would morph the set; split into start_frame clips.")
+                cell_a, cell_b = getattr(a, "sub", None), getattr(b, "sub", None)
+                if cell_a and cell_b and cell_a != cell_b:
+                    warnings.append(f"[{cid}] FRAMES CAMERA JUMP: start uses cell {cell_a}, end uses cell {cell_b} — "
+                                    f"only keep start_end_frame if the camera physically travels between them.")
+    return errors, warnings
+
+
 def check_registry_vs_kb(registry: Registry, kb_cards: dict | None) -> list[str]:
     """Warn when tag_registry descriptions declare 'Scenes NNN–MMM' inconsistent with kb_XX.md usage."""
     if not kb_cards or not registry.rows:
@@ -2476,6 +2602,16 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
         thoai_p = _resolve_sibling(path, getattr(args, "thoai", None), [f"thoai_{ep_id}.md"], no_cross)
         if thoai_p and thoai_p.exists() and parsed_v_objs:
             errors += check_video_vs_thoai(parsed_v_objs, edit_plan_data, thoai_p.read_text(encoding="utf-8"))
+        if parsed_v_objs:
+            img_p = _resolve_sibling(path, None, [f"image_{ep_id}.md"], no_cross)
+            img_ids = (
+                {m.group(1) for m in ID_HEADER_RE.finditer(img_p.read_text(encoding="utf-8"))}
+                if img_p and img_p.exists() else None
+            )
+            kb_fc = parse_kb_cards(Path(args.kb).read_text(encoding="utf-8")) if args.kb else None
+            fm_e, fm_w = check_frames_mode_continuity(parsed_v_objs, img_ids, kb_fc, edit_plan_data)
+            errors += fm_e
+            warnings += fm_w
         print(f"Audited {n_v} v7 `ID |` video JSON prompts (Storyboard-to-Video / Direct 10s-15s).")
         out_mode = "direct_video" if args.mode in ("direct_video", "all") else "video"
     elif id_image:

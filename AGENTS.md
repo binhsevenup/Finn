@@ -89,12 +89,12 @@ Với loại B/C, trước khi ghi file sản xuất đầu tiên, Agent phải:
 3. **Khóa Bộ Ba Hồ Sơ Nền Bước 3 (`kb_XX.md` + `continuity_ledger_XX.md` + `edit_plan.json`):**
    - Tách bạch rõ nhãn loại cảnh trong `kb_XX.md`:
      - `[REAL]` (mạch truyện chính) · `[TEACH]` (Fin/nhân vật nhìn ống kính dạy 2 cụm cấu trúc câu có chữ tiếng Anh chuẩn) · `[QUIZ_BOARD]` (bảng hỏi tương tác A/B) · `[SCEN_A]` (tình huống giả định sai ngắn 2–3 cảnh) · `[VOCAB_CARD]` & `[CTA]` *(tùy chọn theo chế độ `HYBRID_54` hay `FULL_AI_60`)*.
-   - `edit_plan.json` quyết định minh bạch cảnh nào đi đơn (khuyến nghị `8s` 1 cú máy khớp thực tế Omni) hoặc gộp đa cú máy (`002-003` `10s`, chỉ dùng khi `<= 2` nhân vật), đảm bảo `<= 7` tổng thẻ (`<= 6` thẻ gốc non-storyboard) và `0` thẻ `@group_scale`, vượt `--mode ledger` và `--mode edit_plan` với `0 lỗi`.
+   - `edit_plan.json` quyết định cảnh đi đơn (khuyến nghị `8s` 1 cú máy) hay gộp, và **luồng video** từng clip: `start_frame` (mặc định) hoặc `start_end_frame` (`START`+`END`, 1 shot liên tục, cùng `@env`, `<= 2` nhân vật — xem `references/video_production_modes.md`); `<= 7` tổng thẻ, `0` `@group_scale`, vượt `--mode ledger`/`edit_plan` `0 lỗi`.
    - Trong `image_XX.md`, dòng `Props:` chỉ liệt kê đạo cụ thực sự có trong khung hình (cấm copy danh sách cả hồi).
 
 4. **Xuất Mặc Định Ảnh Sản Xuất Đơn Khung + Video Sản Xuất Ở Bước 4 & Hậu Kiểm 4 Tầng:**
    - Xuất đồng bộ `image_XX.md` (`001 |` .. `NNN |`) và `video_XX.md` (+ `video_prompts_seedance_XX.md`), chạy `audit_gate.py` đạt **`0 errors`** (chặn cứng lỗi cắt cụt chuỗi JSON, rò placeholder, lặp `@tag`, nối đuôi `@using_`, chữ tiếng Việt lọt vào khung hình).
-   - Khi nhận file render trong `EP_XX/image/` và `EP_XX/video/`: chạy `make_review_sheet.py` xuất bảng duyệt `0.5s`, **xem + nghe trực tiếp `.mp4`** (kiểm khẩu hình tiếng Anh A1–A2, phát âm rõ chữ, không hụt âm cuối, đúng chính tả chữ trên bảng `[TEACH]`/`[QUIZ_BOARD]`) và phân loại 4 tầng (`MISNAMED / UNUSABLE_100% / PARTIAL_RESCUE / USABLE_CLEAN`).
+   - Khi nhận file render: `ingest-render` → `verify-render` → **Auto-QC cục bộ** (`E:\studio_core\auto_qc`: Whisper, đếm người, so mặt, OCR, viền, đuôi) → người chỉ duyệt ca bị gắn cờ, phân loại 4 tầng (`MISNAMED / UNUSABLE_100% / PARTIAL_RESCUE / USABLE_CLEAN`).
 
 ---
 
@@ -112,7 +112,7 @@ Với loại B/C, trước khi ghi file sản xuất đầu tiên, Agent phải:
 **Bắt buộc đọc toàn văn Phụ lục A trước mọi thao tác render/tải/upscale.** Tóm tắt không thay thế toàn văn:
 1. **Ảnh = `0 credit`:** `🍌 Nano Banana 2.1` · `Image · 16:9 · x1`; không dừng vì banner `low credits` của video.
 2. **Video:** cấm `Veo 3.1 Fast`, `Veo 3.1 Quality`, `Omni 1.1 Flash`, `Veo Extend`. Chủ lực `Omni Flash 1.2` (`Draft 360p` → `720p` → `Upscale`; lỗi nhỏ dùng `Refine`/`Extend`); tiết kiệm `Veo 3.1 Lite` (Ingredients chỉ khi `8s`).
-3. **Luôn chạy `fww_autopilot.py export-flow --ep-dir EP_XX`** sau khi gate `0 errors` (tự báo lỗi nếu vượt `7` ref); nhập/kiểm file render bằng `verify-render` / `ingest-render` (`ffprobe` + `dHash`). Cấm gửi prompt dài qua tin nhắn subagent.
+3. **Luôn chạy `fww_autopilot.py export-flow --ep-dir EP_XX`** sau gate `0 errors`: tách lô `dt_flow_auto_videos_start_frame_XX.txt` / `..._start_end_XX.txt` (`MODE: frames`, `START:`/`END:`, không ref); nhập/kiểm bằng `verify-render` / `ingest-render`. Cấm gửi prompt dài qua tin nhắn subagent.
 4. **Ingredients:** cấm auto-upload filechooser trên `flow.google.com`; `veh_` gán `fixed` thủ công; cấm đính kèm `group_scale_*` / `props_scale_*` vào cảnh.
 5. **Wave 5 cảnh song song** sau pilot `001–004`; xóa trắng ô prompt sau mỗi đợt; lưới Flow xếp mới nhất lên đầu — đối chiếu nội dung trước khi đặt tên `NNN.jpg`.
 6. **Tải `4K` tuần tự**; gặp `"Upscaling failed!"` → tải `1K` + `fww_upscale.py` (`3D_KEYFRAME_ESRGAN` cho `image/`; `REFERENCE_SAFE` cho `refs/`/`refs_single/`, cấm AI SR).

@@ -24,6 +24,8 @@ description: Step 4 Default Production Image & Video Prompt Agent for FIN'S WOND
 ---
 
 ## 2. QUY TẮC VÀNG CHO `image_XX.md` (ẢNH SẢN XUẤT ĐƠN KHUNG `16:9`)
+
+- **v7.9 — Khung cuối `NNNe |` (chỉ cho clip luồng `start_end_frame`):** viết như một **bản sửa** của `NNN.jpg` — câu mở bắt buộc *"Edit of NNN: same camera, same framing and lens, same lighting, same background."*, sau đó chỉ mô tả phần thay đổi (tư thế dừng, biểu cảm, vị trí đạo cụ, `<= 2` nhân vật như ảnh gốc). Không thêm nhân vật/đạo cụ mới, không đổi ô camera. `export-flow` tự gắn `REF: epXX_img_NNN`.
 1. **Header `NNN |` + 1 dòng `< 2,400` ký tự:** Mỗi cảnh từ `001` đến `NNN` xuất đúng 1 khối `NNN |`, dòng dưới bắt đầu bằng `(KB re-read: kb_XX.md lines AAAA–BBBB | kb location: ...)`.
 2. **Chấm dứt Daisy-Chain (`max_chain_depth <= 2`) & Khóa Tỷ Lệ Đạo Cụ Lớn & Vệ Sinh `Props:`:** Luôn gọi trực tiếp thẻ gốc (`@char_`, `@env_`, `@props_epXX_grid`, và `@props_scale_epXX` cho đạo cụ khổng lồ kèm số đo `cm` cố định). Dòng `**Props:**` chỉ liệt kê đạo cụ thực sự có mặt trong khung hình đó (cấm copy-paste toàn bộ đạo cụ cả hồi). Chỉ đính kèm tối đa 1 ảnh mốc cảnh trước (`@007`) khi cần giữ hình dạng đống bừa bộn phức tạp; tuyệt đối không nối `@001 -> @002 -> @003 -> @004`.
 3. **Bộ Lọc Chống Chặn Nhầm Chính Sách Trẻ Em Trên Google Flow / Imagen / Veo (`EP_26 Lesson`):**

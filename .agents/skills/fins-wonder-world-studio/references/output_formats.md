@@ -113,6 +113,8 @@ Mỗi cảnh trong `kb_XX.md` xuất **1 ảnh sản xuất đơn toàn khung `1
 ## 7. Đầu Ra Mặc Định Bước 4 — `video_XX.md` (`001 |` / `002-003 |` Video JSON) & `video_prompts_seedance_XX.md`
 
 ### 7.1. `video_XX.md` (Chuẩn JSON v7 đồng bộ `edit_plan.json`, không bao giờ cắt cụt câu):
+
+> **v7.9 — hai luồng video** (`references/video_production_modes.md`): trường tùy chọn `"video_mode": "start_frame" | "start_end_frame"` (mặc định `start_frame`). Luồng `start_end_frame` bắt buộc thêm `"start_frame_image": "NNN.jpg"`, `"end_frame_image": "MMM.jpg" | "NNNe.jpg"`, đúng **1** shot liên tục; khung cuối `NNNe` khai báo trong `image_XX.md` bằng tiêu đề `NNNe |` (bản sửa của `NNN.jpg`). `edit_plan.json` có thể lặp lại `"video_mode"` cho từng clip (gate kiểm `VIDEO MODE SYNC`).
 ```text
 002-003 |
 ```

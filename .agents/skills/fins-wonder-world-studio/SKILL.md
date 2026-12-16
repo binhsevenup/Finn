@@ -54,7 +54,7 @@ This skill orchestrates the complete **multi-episode** production pipeline for *
      python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py gate-check --ep-dir EP_26 --phase 2
      ```
 4. **Step 4 — Default Production Image & Video Prompts (`image_XX.md` + `video_XX.md` + `video_prompts_seedance_XX.md`) & Google Flow / Studio Director Export:**
-   - Read `references/prompt_agent.md`, `references/direct_video_agent.md`, `references/output_formats.md`, and **`references/flow_studio_director_agent.md`** (+ `E:\Finn\STUDIO_DIRECTOR_AGENT_GUIDE.md`).
+   - Read `references/prompt_agent.md`, `references/direct_video_agent.md`, `references/video_production_modes.md` (start_frame vs start_end_frame), `references/output_formats.md`, and **`references/flow_studio_director_agent.md`** (+ `E:\Finn\STUDIO_DIRECTOR_AGENT_GUIDE.md`).
    - Slice KB per batch (`fww_autopilot.py slice-kb`), write `image_XX.md` (`001 |` .. `NNN |` single-frame 16:9 prompts `< 2,400` chars) and `video_XX.md` (`001 |` / `002-003 |` JSON matching `edit_plan.json`) + `video_prompts_seedance_XX.md` (`--mode non_storyboard` 7-block prose), then run gates + export Flow batches:
      ```powershell
      python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py gate-check --ep-dir EP_26 --phase 3

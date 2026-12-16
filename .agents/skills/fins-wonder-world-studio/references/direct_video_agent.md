@@ -6,6 +6,13 @@ description: Synchronized Video JSON & 7-Block Seedance 2.0 / Flow Video Prompt 
 
 Hệ thống xuất song song 2 định dạng prompt video sạch 100% lỗi cắt chữ để dùng linh hoạt trên mọi công cụ render (**Seedance 2.0**, **Google Flow / Veo**, **Kling / Hailuo**):
 
+## 0. Chọn luồng sản xuất video trước khi viết prompt (`v7.9`)
+- Mỗi clip thuộc **đúng 1** trong 2 luồng — đọc chi tiết tại `references/video_production_modes.md`:
+  - **`start_frame`** (mặc định): Image 1 = `NNN.jpg` + `≤ 6` ref gốc; ưu tiên 1 shot. Clip `≥ 2` shot cắt cứng ⇒ cảnh báo `MULTI-CUT CLONE RISK` → tách clip hoặc chuyển luồng B.
+  - **`start_end_frame`** (chọn lọc): `"video_mode": "start_end_frame"`, `"start_frame_image": "NNN.jpg"`, `"end_frame_image": "MMM.jpg" | "NNNe.jpg"`, **đúng 1 shot liên tục**, cùng `@env`/ánh sáng, `≤ 2` nhân vật; Flow `MODE: frames` không gắn ref/`@tag`.
+- Khung cuối `NNNe.jpg` là **bản sửa** của `NNN.jpg` (khai báo `NNNe |` trong `image_XX.md`), không tạo mới.
+- `export-flow` tách lô: `dt_flow_auto_videos_start_frame_XX.txt` và `dt_flow_auto_videos_start_end_XX.txt`; `render_manifest_XX.json` ghi `video_mode` từng clip.
+
 ## 1. `EP_XX/video_XX.md` — Chuẩn JSON v7 Đồng Bộ `edit_plan.json`
 - Mỗi clip trong `edit_plan.json` là 1 khối `ID |` (`001 |` cho clip đơn, `002-003 |` cho clip gộp 2 cảnh, `030-032 |` cho clip gộp 3 cảnh) → tên file `.mp4` đầu ra luôn trùng khít header (`001.mp4`, `002-003.mp4`, `030-032.mp4`).
 - Trường `"references"` gọi ảnh sản xuất đã render (`@001`, hoặc `@002 @003`) + các thẻ gốc (`<= 7` tổng thẻ đính kèm cho `video_XX.md`, `<= 6` thẻ gốc cho `video_prompts_seedance_XX.md`, **0% `@group_scale`/`@props_scale`**).
