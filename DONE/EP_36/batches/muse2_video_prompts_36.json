@@ -1,0 +1,601 @@
+[
+  {
+    "clip_id": "001",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Fin"
+    ],
+    "entrance_exit_continuity": "Opening hook: Fin is already at the glasshouse doorway; his mischievous swing causes the gust disaster.",
+    "inputs": {
+      "image_1": "EP_36/image/001.jpg",
+      "image_2": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 1080p Full HD (1920x1080), 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2 inside the bright ~5500K sunlit white Victorian botanical glasshouse doorway looking out toward the blooming garden terrace from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Low doorway eye-level wide shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin excitedly swings the small honey-wood oval hand mirror with its dangling faceted crystal prism upward to catch an outdoor sunbeam—WHOOSH! A sudden strong garden breeze sweeps through the wide-open white double glass doors, lifting all 7 vivid hero butterflies and dozens of colorful distant butterflies straight out into the bright blue sky.\nShot 2 (3.2-6.0s) — Hard cut to a dynamic 3/4 medium close-up from just outside the doorway looking back at Fin on a locked static tripod, 50mm lens: Fin gasps in wide-eyed startled shock as petals and butterflies stream past his curls; he lowers the mirror slightly in his right hand, reaches his left hand out after the vanishing flock, and freezes in stunned worry on the limestone threshold. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Loud rushing sunlit garden wind gust, dramatic hundred-wing butterfly whoosh, soft startled toddler gasp; Fin speaks in a bright high-register US toddler boy voice with crisp A1-A2 pacing (0.4s-2.7s): \"Whoa! Big wind! Stop, butterflies!\" Then Fin closes his lips silently as the breeze fades into distant garden birds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only.",
+    "resolution": "1080p"
+  },
+  {
+    "clip_id": "002-003",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ruby",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Hearing Fin shout outside, Ruby hurries in through the rose arch from frame-left into the empty glasshouse.",
+    "inputs": {
+      "image_1": "EP_36/image/002.jpg",
+      "image_2": "EP_36/refs/char_ruby.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 1080p Full HD (1920x1080), 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunlit white glasshouse interior with central flowering rose arch and 120 cm three-tier wooden nectar stand from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Eye-level medium two-shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Ruby hurries into the central limestone plaza from behind the rose arch, skids to a stop, and claps both hands to her cheeks in shock seeing the completely empty glasshouse dome while Fin shrinks back clutching the wooden mirror.\nShot 2 (3.5-7.0s) — Hard cut to a reverse over-the-shoulder medium shot past Ruby toward the completely empty 120 cm wooden nectar stand on a slow gentle push-in, 50mm lens: Ruby steps closer pointing at the empty pastel nectar cups (strictly zero butterflies anywhere); Fin shuffles two tiny guilty steps forward looking up at the bare tiers as a faint rainbow flicker from his mirror trembles on the limestone floor.\nShot 3 (7.0-10.0s) — Hard cut to an intimate eye-level close-up of Fin on a locked static tripod, 50mm lens: Fin's big dark-brown eyes stay completely dry and wide with sheepish realization (strictly zero tears, zero crying) as he hugs the wooden mirror and crystal prism against his frog romper, furrows his brows in a determined pout, and thinks fast about how to fix it. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Brisk sneaker footsteps hurrying on limestone, startled sister gasp, quiet echoing empty glasshouse room tone; Ruby speaks urgently in a clear 7yo big-sister voice (0.3s-3.9s): \"Fin! The glasshouse is empty! They flew away!\" Then Fin replies softly with sheepish honest toddler urgency (5.4s-8.1s): \"Oh no... I opened the doors!\" Quiet determined toddler breath until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only.",
+    "resolution": "1080p"
+  },
+  {
+    "clip_id": "004",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Fin",
+      "Ruby"
+    ],
+    "entrance_exit_continuity": "EXIT: Driven by remorse, Fin charges bravely out the open doors while Ruby dashes right behind him, peeling toward the side hedge.",
+    "inputs": {
+      "image_1": "EP_36/image/004.jpg",
+      "image_2": "EP_36/refs/char_fin.png",
+      "image_3": "EP_36/refs/char_ruby.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 1080p Full HD (1920x1080), 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2; Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_3 inside the bright ~5500K white glasshouse limestone path looking toward the open double glass doors and sunlit garden terrace from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Reciprocal eye-level wide shot looking toward the open white doors on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin squares his shoulders bravely with bright dry eyes (strictly zero tears, zero crying), grips the wooden mirror tightly, and bolts bravely forward toward the sunlit open double doors while Ruby grabs her balance and runs right after him.\nShot 2 (3.2-6.0s) — Hard cut to a low-angle doorway tracking shot from outside the threshold looking back as they burst into the sunlight, 35mm lens: Fin charges straight out onto the bright flagstone terrace with mirror raised; right behind him, Ruby pauses a split-second at the doorway, spots stray butterflies near the left rose hedge, and darts purposefully toward frame-left to check that side while Fin sprints ahead. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Determined little footsteps pattering on limestone, brisk sneaker steps, bright outdoor garden breeze swelling as they cross the doorway; Fin calls out with brave A1-A2 resolve (0.4s-4.0s): \"I let them out! I'll bring them back!\" Crisp outdoor bird ambience in final 2 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only.",
+    "resolution": "1080p"
+  },
+  {
+    "clip_id": "005-006",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CONTINUITY: Having sprinted out of the glasshouse in 004, Fin runs solo across the open terrace chasing the high flock.",
+    "inputs": {
+      "image_1": "EP_36/image/005.jpg",
+      "image_2": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 1080p Full HD (1920x1080), 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2 inside the bright ~5500K sunbeam flagstone flower terrace bordered by pink roses, lavender, and white pergola under bright blue sky from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Wide terrace eye-level shot on a locked static tripod, 28mm lens (matching image_1): Starting from image_1, Fin runs out onto the sunlit flagstone terrace waving his wooden hand mirror and prism skyward, trying to catch the attention of the swirling rainbow cloud of butterflies soaring high above the rose pergola.\nShot 2 (3.5-7.0s) — Hard cut to a dramatic low-angle upward shot from Fin's knees looking past his raised mirror toward the high blue sky on a steady static tripod, 35mm lens: Fin stretches up on tiptoes straining both arms upward—the small rainbow spot from his mirror flickers weakly across the white pergola beams, far below the high-flying butterflies who barely notice.\nShot 3 (7.0-10.0s) — Hard cut to a medium front reaction shot of Fin on a locked static tripod, 50mm lens: Realizing his short reach cannot touch the sky, Fin drops his shoulders, lowers the mirror to his waist with a frustrated pout, and scans the terrace for something taller. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Quick toddler footsteps on warm flagstones, soft fluttering wings high overhead, light breezy garden rustle; Fin calls upward eagerly (0.3s-3.0s): \"Hey! Come down from the sky!\" Then sighs with disappointed energy (5.4s-8.1s): \"Too high! My rainbow cannot reach!\" Quiet terrace breeze until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only.",
+    "resolution": "1080p"
+  },
+  {
+    "clip_id": "007-008",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Spotting the tall pinwheel at the end of 006, Fin trots over to test it as a shiny beacon, but a gust ruins the attempt.",
+    "inputs": {
+      "image_1": "EP_36/image/007.jpg",
+      "image_2": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 1080p Full HD (1920x1080), 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2 inside the bright ~5500K sunbeam flower terrace beside a tall wooden flower planter with a colorful rainbow pinwheel from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — 45-degree diagonal medium shot beside the rainbow pinwheel on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin trots eagerly beside the tall rainbow pinwheel and angles his wooden mirror steadily at its spinning blades, beaming a sparkling rainbow patch that draws several colorful hero butterflies swooping down closer.\nShot 2 (2.8-5.5s) — Hard cut to a tight close-up of the spinning rainbow pinwheel and swooping Monarch and Blue Morpho butterflies on a locked static tripod, 50mm lens: Suddenly a strong playful gust hits the pinwheel, spinning it into a fast blur and sweeping the startled butterflies sideways away from the planter toward the far garden fence.\nShot 3 (5.5-8.0s) — Hard cut to a medium wide shot of Fin on a locked static tripod, 35mm lens: Fin twists toward frame-right clutching his mirror, watching the wind carry the flock away, then leans forward ready to chase them toward the fence. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Playful plastic pinwheel whirring faster in a sudden breeze, quick butterfly wing flutter, startled toddler groan; Fin encourages excitedly (0.3s-3.5s): \"Point it at the pinwheel! Come down!\" Then exclaims in dismay (4.2s-6.5s): \"Oh no! Wind took them!\" Fading breeze until 8s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only.",
+    "resolution": "1080p"
+  },
+  {
+    "clip_id": "009-010",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Chasing the flock from 008, Fin grabs the mint watering can to make a mist rainbow, splashes himself, and sits down overwhelmed.",
+    "inputs": {
+      "image_1": "EP_36/image/009.jpg",
+      "image_2": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 1080p Full HD (1920x1080), 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2 inside the bright ~5500K terrace flagstones near the low white wooden fence with a mint-green garden watering can from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — Medium-wide action shot along the terrace flagstones on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin tucks his wooden mirror safely under his right arm, lifts the mint-green watering can with his left hand, and tilts it eagerly toward the sunlight—spraying a lively arc of water droplets while butterflies zip right past the fence.\nShot 2 (2.8-5.5s) — Hard cut to an eye-level close-up of Fin getting lightly misted as the heavy can tilts down onto the flagstones on a locked static tripod, 50mm lens: The watering can splashes damp droplets across the flagstones; Fin blinks wide-eyed, sets the mint watering can down cleanly beside his wooden mirror, and lets out a tired little huff.\nShot 3 (5.5-8.0s) — Hard cut to a slightly higher 3/4 wide shot looking down at Fin seated on the warm flagstones on a locked static tripod, 35mm lens: Fin plops down cross-legged beside the damp watering can and mirror, rests his chin on his palms, and looks up toward the garden path realizing he cannot fix this giant mess alone. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Crisp splashing garden water spray, soft metal watering can thud on stone, deflated toddler sigh; Fin calls out urgently (0.3s-3.0s): \"Wait! Don't fly past the fence!\" Then admits tiredly (4.2s-6.5s): \"Ugh! Too many for me!\" Quiet sunlit garden ambience until 8s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only.",
+    "resolution": "1080p"
+  },
+  {
+    "clip_id": "011",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Ruby",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Returning from checking the side hedge (since 004), Ruby jogs back into frame carrying the bamboo wind chime and kneels warmly beside Fin.",
+    "inputs": {
+      "image_1": "EP_36/image/011.jpg",
+      "image_2": "EP_36/refs/char_ruby.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam terrace walkway overlooking the white rose pergola from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Eye-level medium two-shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Ruby jogs gently back onto the flagstone walkway from frame-right holding a honey-bamboo wind chime, spots discouraged Fin rising to his feet, and steps close to listen as Fin honestly holds out the wooden mirror and crystal prism with both hands.\nShot 2 (3.2-6.0s) — Hard cut to a warm over-the-shoulder close-up past Fin onto Ruby's reassuring big-sister smile on a locked static tripod, 50mm lens: Ruby's worried eyebrows soften into a kind, determined smile; she nods encouragingly, gently touches Fin's shoulder, and glances up at the sunlit white pergola beam with a bright idea. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Gentle sneaker footsteps arriving, soft musical bamboo chime clink, warm garden breeze; Fin speaks honestly with earnest toddler sincerity (0.4s-3.6s): \"Ruby, I messed up! Please help me!\" Gentle encouraging sister murmur and soft bamboo chime resonance in final 2 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "012-013",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ruby",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT & EXIT: Ruby executes her team plan—hanging the prism to create a giant rainbow that lures 7 hero butterflies onto her pink bow before a gust blows them toward the driveway.",
+    "inputs": {
+      "image_1": "EP_36/image/012.jpg",
+      "image_2": "EP_36/refs/char_ruby.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K white rose pergola corner with hanging bamboo wind chime overlooking open sunlit flagstones from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Medium two-shot beside the white pergola pillar on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Ruby hangs the bamboo chime on the white rose pergola hook and holds up the faceted crystal prism while Fin plants both feet and beams his wooden mirror straight into the crystal—bursting a huge bright rainbow across the terrace!\nShot 2 (3.5-7.0s) — Hard cut to a joyful 3/4 medium close-up of Ruby on a locked static tripod, 50mm lens: Drawn by the giant rainbow and musical chime, all 7 vivid hero butterflies swoop cleanly downward and flutter right around Ruby's pastel pink hair bow (on her anatomical left) as she giggles in delight.\nShot 3 (7.0-10.0s) — Hard cut to a wider diagonal shot looking past the pergola toward the driveway gate on a locked static tripod, 35mm lens: A sudden playful breeze lifts the glittering flock sideways toward the front garden driveway; Ruby waves Fin urgently toward the driveway while staying beside the pergola to steady the swinging chime as Fin takes off running toward frame-right. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Sparkling crystal rainbow shimmer, musical bamboo chime tinkle, joyful wing flutter and sister giggle; Ruby instructs brightly (0.3s-3.9s): \"Hang the prism! Let's make a big rainbow!\" Then cheers happily (5.4s-8.1s): \"Look! They are following my bow!\" Breezy chime rustle until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "014",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Alex",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Following the windblown flock from 013, Fin sprints onto the driveway; hearing Fin call, Alex jogs briskly into frame from the left adjusting his canvas backpack.",
+    "inputs": {
+      "image_1": "EP_36/image/014.jpg",
+      "image_2": "EP_36/refs/char_alex.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Alex (130 cm 9yo boy, messy brown hair, light freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunlit front garden driveway with green lawn, wooden fence, and parked family SUV in background from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Wide driveway action shot on a locked static tripod, 28mm lens (matching image_1): Starting from image_1, Fin sprints onto the sunlit driveway gripping his wooden mirror as the colorful flock of butterflies sweeps low across the lawn; from frame-left, Alex jogs briskly into the driveway adjusting his tan canvas backpack strap and braces his arms wide to shield the breeze.\nShot 2 (3.2-6.0s) — Hard cut to a dynamic medium close-up of Alex turning back toward Fin with an excited older-brother grin on a locked static tripod, 50mm lens: Alex spots the butterflies circling high near the breezy hedge, taps his backpack shoulder strap with a quick problem-solving grin, and gestures for Fin to aim the mirror right at him. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Energetic running footsteps on paved driveway, breezy lawn rustle, lively butterfly wing flutter; Fin calls out breathlessly (0.4s-3.1s): \"Alex! Block the wind! They escaped!\" Confident older-brother chuckle and steady outdoor ambience in final 2.5 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "015-016",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Alex",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Fin beams the mirror onto Alex's backpack; the 7 hero butterflies orbit Alex's bag cleanly, turning him into a walking rainbow magnet.",
+    "inputs": {
+      "image_1": "EP_36/image/015.jpg",
+      "image_2": "EP_36/refs/char_alex.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Alex (130 cm 9yo boy, messy brown hair, light freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunlit garden driveway beside green lawn bushes and wooden fence from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Low-angle dynamic two-shot on the driveway on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin plants both feet firmly on the driveway and aims his wooden mirror straight at Alex's tan canvas backpack, projecting a dazzling vivid rainbow beam right onto the bag as Alex turns sideways to catch the light.\nShot 2 (3.5-7.0s) — Hard cut to an eye-level tracking medium shot orbiting cleanly around Alex on a smooth slow push-in, 50mm lens: All 7 large vivid hero butterflies swoop right into the rainbow beam and orbit gracefully around Alex's backpack while Alex spins slowly with wide-eyed amazement and a big grin.\nShot 3 (7.0-10.0s) — Hard cut to a wider two-shot of Alex and Fin starting to lead the flock back toward the garden faucet on a locked static tripod, 35mm lens: Alex takes two careful guiding steps toward the red-brick garden wall with the glowing butterfly orbit following his backpack while Fin toddles happily beside him holding the mirror steady. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Magical shimmering beam hum, vibrant fluttering wings orbiting close, amazed boy laugh; Fin directs excitedly (0.3s-3.0s): \"Quick! Point it at your bag!\" Then Alex laughs in wonder (5.4s-8.1s): \"Whoa! They are following my bag!\" Cheerful outdoor ambience until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "017-018",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Alex",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT & EXIT: Another gust scatters the flock; Alex sprays a fine mist from the faucet/can while Fin beams a giant rainbow bridge guiding the butterflies back to the terrace, then Alex turns off the tap.",
+    "inputs": {
+      "image_1": "EP_36/image/017.jpg",
+      "image_2": "EP_36/refs/char_alex.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Alex (130 cm 9yo boy, messy brown hair, light freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K driveway beside the red-brick garden wall with brass faucet and mint-green watering can from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — Medium two-shot beside the red-brick brass faucet on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, a sudden swirling gust blows across the driveway, scattering the butterflies upward off Alex's backpack as Alex shields his eyes and points toward the brass garden tap and mint watering can.\nShot 2 (2.8-5.5s) — Hard cut to a dramatic low wide shot across the driveway into the sunbeams on a locked static tripod, 28mm lens: Alex swiftly sprays a shimmering fan of fine water mist into the sunlight from the mint watering can while Fin beams his wooden mirror straight through the mist—creating a giant glowing rainbow bridge arching back toward the flower terrace!\nShot 3 (5.5-8.0s) — Hard cut to a 3/4 medium shot of Fin dashing after the flock while Alex steps back to shut off the faucet on a locked static tripod, 35mm lens: The entire butterfly flock streams joyfully along the rainbow mist bridge toward the terrace; Alex gives Fin a thumbs-up as he turns back to close the brass tap while Fin sprints eagerly toward frame-right. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Rushing garden gust, crisp fine water mist spray, bright sparkling rainbow shimmer, happy wing flutter; Alex calls out urgently (0.3s-3.5s): \"Oh no! The gust scattered them again!\" Then Fin shouts brightly (4.2s-6.5s): \"Spray water! Make a rainbow!\" Gentle fading water spray until 8s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "019-020",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Emma",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Returning onto the terrace from the driveway (018), Fin sees Mom Emma walking calmly in carrying her wicker berry picnic basket just as the butterflies dive toward her fruit.",
+    "inputs": {
+      "image_1": "EP_36/image/019.jpg",
+      "image_2": "EP_36/refs/char_emma.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Mom Emma (167 cm warm mom, wavy honey-blonde hair, thin dark round glasses, lavender top under open cream cardigan, white floral skirt, white-lavender sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam flower terrace flagstones beside pink rose bushes and red-checkered wicker picnic basket from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Medium-wide terrace shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Mom Emma sets her open red-checkered wicker picnic basket filled with fresh strawberries and blueberries on the sunlit flagstones—just as the excited butterfly flock swoops down from the mist bridge straight toward the sweet berries!\nShot 2 (3.5-7.0s) — Hard cut to a low eye-level action shot of Fin dashing in from frame-left on a locked static tripod, 35mm lens: Spotting the danger to Mom's picnic, Fin sprints in, drops into a sturdy low crouch with both feet planted flat on the flagstones (zero climbing), and angles his wooden mirror sharply away from the basket toward the blooming pink roses beside Mom Emma.\nShot 3 (7.0-10.0s) — Hard cut to a medium two-shot showing the butterflies banking smoothly onto the pink roses on a locked static tripod, 50mm lens: The rainbow beam pulls the entire flock cleanly away from the fruit basket onto the pink rose bush; Mom Emma exhales in gentle relief and looks down warmly at panting, worried Fin. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft wicker basket thud on stone, bustling butterfly swoop, quick toddler footsteps skidding on flagstones; Fin warns eagerly (0.3s-3.5s): \"Watch out! They're heading for the fruit!\" Then calls out focused (5.4s-8.1s): \"Duck low! Turn the mirror away!\" Gentle fluttering wings settling on roses until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "021",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Emma",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Seeing Fin breathing fast and tense after deflecting the flock, Mom Emma steps closer and kneels down gently at his eye level.",
+    "inputs": {
+      "image_1": "EP_36/image/021.jpg",
+      "image_2": "EP_36/refs/char_emma.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Mom Emma (167 cm warm mom, wavy honey-blonde hair, thin dark round glasses, lavender top under open cream cardigan, white floral skirt, white-lavender sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam flower terrace beside the wooden garden bench and blooming lavender from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.0s) — Warm eye-level medium two-shot beside the wooden bench on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Mom Emma steps softly across the flagstones, kneels down gracefully at Fin's 85 cm eye level, and places a warm comforting hand beside his tense shoulders as Fin clutches his wooden mirror tightly.\nShot 2 (3.0-5.8s) — Hard cut to an intimate over-the-shoulder close-up of Fin's worried face looking up at Mom Emma on a locked static tripod, 50mm lens: Fin puffs out his cheeks with dry wide eyes (strictly zero tears, zero crying) as he glances toward the restless butterflies fluttering above the roses, showing he is trying so hard to fix his mistake all by himself.\nShot 3 (5.8-8.0s) — Hard cut to a gentle medium close-up of Mom Emma smiling reassuringly on a locked static tripod, 50mm lens: Mom Emma tilts her head with loving patience, opens her palms gently toward Fin's hands, and invites him to take one slow calming breath together. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft kneeling cloth rustle, calm sunlit garden breeze, gentle reassuring motherly tone; Mom Emma speaks warmly with slow A1-A2 clarity (0.4s-3.6s): \"Slow down, Fin! Why are you rushing?\" Soft toddler inhale and peaceful garden ambience in final 4 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "022-023",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Emma",
+      "Fin",
+      "Ben"
+    ],
+    "entrance_exit_continuity": "ENTRANCE & EXIT: Mom Emma steadies Fin's mirror hands; hearing them, Dad Ben strolls into frame from the rose arch holding out his wide-brim straw hat as Emma steps proudly aside with her basket.",
+    "inputs": {
+      "image_1": "EP_36/image/022.jpg",
+      "image_2": "EP_36/refs/char_emma.png",
+      "image_3": "EP_36/refs/char_fin.png",
+      "image_4": "EP_36/refs/char_ben.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Mom Emma (167 cm warm mom, wavy honey-blonde hair, thin dark round glasses, lavender top under open cream cardigan, white floral skirt, white-lavender sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3; Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_4 inside the bright ~5500K sunbeam flower terrace beside the wooden bench and climbing rose stone arch from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Close eye-level two-shot of Mom Emma guiding Fin's hands on a locked static tripod, 50mm lens (matching image_1): Starting from image_1, Mom Emma gently cups her hands over Fin's small hands on the wooden mirror, slowing his jittery beam into a calm steady golden-rainbow pool on the flagstones; instantly the butterflies stop darting and hover peacefully.\nShot 2 (3.5-7.0s) — Hard cut to a wider 3/4 terrace shot looking toward the rose stone arch on a locked static tripod, 35mm lens: From under the sunlit rose arch in the background, Dad Ben strolls warmly into frame adjusting his wide-brim straw hat with sage-green ribbon, sees the calm hovering flock, and steps forward holding his straw hat out playfully as a landing bridge.\nShot 3 (7.0-10.0s) — Hard cut to a joyful medium reaction shot of Fin looking up at Dad Ben while Mom Emma rises smoothly with her picnic basket on a locked static tripod, 35mm lens: Fin's face lights up with a huge inspired grin as Mom Emma stands up warmly, picks up her picnic basket, and steps gently out toward frame-left to give Dad Ben and Fin the center terrace. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft calm wing flutter, relaxed fatherly sneakers strolling on flagstones, gentle straw hat tap; Mom Emma coaches softly (0.3s-3.5s): \"Gentle hands, Fin! Don't scare their wings!\" Then Dad Ben offers cheerfully (5.2s-8.5s): \"Need a landing bridge? Aim at my hat!\" Warm family chuckles until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "024",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: With Mom Emma stepped aside, Dad Ben puts his straw hat back on and sits steady on the bench while Fin beams the mirror straight onto Dad's hat.",
+    "inputs": {
+      "image_1": "EP_36/image/024.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam flower terrace wooden bench bathed in bright midday sunlight from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Medium two-shot beside the wooden terrace bench on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Dad Ben settles steadily on the wooden bench wearing his wide-brim straw hat with sage ribbon while Fin plants both feet firmly on the flagstones and beams a crisp rainbow arc from his wooden mirror right onto the crown of Dad's hat.\nShot 2 (3.2-6.0s) — Hard cut to an upward 3/4 close-up of Dad Ben's straw hat as colorful hero butterflies spiral smoothly down to perch on the brim on a locked static tripod, 50mm lens: One by one, the Monarch, Blue Morpho, sunny yellow, and vibrant hero butterflies flutter gently down onto the straw hat crown; Dad Ben freezes with a proud, tickled grin ready to rise and walk them home. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft shimmering rainbow hum, delicate fluttering butterfly wings landing on woven straw, delighted toddler laugh; Fin cheers clearly (0.4s-3.1s): \"Yes! Point it at Daddy's hat!\" Gentle tickled dad chuckle and fluttering wings in final 2.5 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "025-026",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "HERO CLIMAX ENTRANCE: Dad Ben walks carefully from the terrace right through the open glasshouse doors with Fin marching beside him—then Ben tilts his head to peek and accidentally tips the straw brim over his eyes!",
+    "inputs": {
+      "image_1": "EP_36/image/025.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K white Victorian glasshouse entrance aisle looking through the wide-open double glass doors from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — Hero master wide shot inside the sunlit glasshouse doors on a slow dramatic push-in, 28mm lens (matching image_1): Starting from image_1, Dad Ben walks triumphantly through the wide-open white glasshouse doors while Fin stands firmly on both feet on the cream limestone floor beside him beaming the wooden mirror upward—all 7 vivid hero butterflies crown Dad's straw hat in rainbow light as dozens more stream inside behind them!\nShot 2 (2.8-5.5s) — Hard cut to a reciprocal eye-level medium shot looking back toward the open doors on a locked static tripod, 35mm lens: Curious to see the colorful wings atop his head, Dad Ben tries to peek upward—accidentally tipping the wide woven straw hat brim down over his round black glasses so the straw brim shades his eyes (strictly wearing only his regular glasses under the straw brim)!\nShot 3 (5.5-8.0s) — Hard cut to a comical medium close-up of Dad Ben freezing with hands raised wide while Fin giggles up at him on a locked static tripod, 50mm lens: Dad Ben freezes mid-step with a sheepish comedy grimace trying not to shake a single butterfly off his hat while Fin beams up at him ready to help. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Triumphant swirling butterfly chorus inside the glass dome, soft straw hat tip rustle, comical startled dad exclamation; Fin cheers joyfully (0.3s-3.0s): \"Whoa! You're the Butterfly King, Daddy!\" Then Dad Ben calls out comically (4.4s-6.2s): \"Uh-oh! I cannot see!\" Quiet tense comedy pause until 8s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "027",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: With his straw hat brim tipped low from 026, Dad Ben wobbles perilously close to the pink hibiscus stone planter and calls on Fin to guide him.",
+    "inputs": {
+      "image_1": "EP_36/image/027.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse limestone aisle beside the low pink hibiscus and lavender stone planter from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — 45-degree diagonal medium-wide shot beside the pink hibiscus stone planter on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, trying carefully not to bump the 7 vivid butterflies perched on his wide-brim straw hat, Dad Ben wobbles comically off-balance with arms outstretched dangerously close to the low pink hibiscus stone planter while Fin stands alert on the limestone floor holding his small wooden mirror.\nShot 2 (3.2-6.0s) — Hard cut to a tight low-angle shot near Dad Ben's white sneakers teetering inches from the stone planter curb on a locked static tripod, 50mm lens: Dad Ben's sneaker hovers an inch from the stone edge; Fin's eyes widen, he plants his feet with sudden brave Captain focus, and steps quickly forward to block Dad from bumping the planter. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Squeaky white sneakers wobbling on limestone, nervous dad balancing murmur, delicate rustle of wings on straw; Dad Ben calls out urgently yet warmly (0.4s-3.6s): \"Fin! Guide me inside! Don't drop them!\" Brief suspenseful sneaker creak in final 2 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "028",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Stepping in front of wobbling Dad from 027, Fin takes a deep breath and takes charge as calm Rescue Captain.",
+    "inputs": {
+      "image_1": "EP_36/image/028.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse central limestone plaza facing the flowering wooden rose arch from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — Center straight-on wide two-shot facing the rose arch on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin steps calmly right in front of wobbling Dad Ben, holds up one steady little palm to halt him inches before the stone planter, and grips his wooden mirror cleanly in his other hand while all 7 vivid butterflies sparkle atop Dad's straw hat.\nShot 2 (2.8-5.5s) — Hard cut to a heroic low-angle close-up of Fin taking a slow calming breath on a locked static tripod, 50mm lens: Remembering Mom Emma's lesson, Fin inhales deeply, puffs out his cheeks gently, and raises his small index finger like a calm, confident little orchestra conductor.\nShot 3 (5.5-8.0s) — Hard cut to a medium two-shot showing Dad Ben steadying both sneakers flat on the limestone floor on a locked static tripod, 35mm lens: Hearing Fin's calm steady voice, Dad Ben lowers his raised foot safely onto the limestone, exhales in relief, and nods slightly beneath his butterfly-crowned straw hat. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft calming toddler breath, steady sneaker landing safely on limestone, peaceful bright glasshouse room tone; Fin speaks with brave, calm A1-A2 leadership (0.4s-3.1s): \"Freeze, Daddy! Follow my voice slowly!\" Quiet relieved dad exhale in final 4 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "029-030",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Leading Dad Ben slowly step-by-step, Fin aims his mirror gently to lift 3 butterflies ahead toward the nectar stand.",
+    "inputs": {
+      "image_1": "EP_36/image/029.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse limestone plaza beside the wooden nectar stand and rose arch from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Medium two-shot beside the wooden nectar stand on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Dad Ben crouches and takes tiny careful steps following Fin's voice while Fin holds his wooden mirror steady, projecting a soft rainbow ribbon across the limestone toward the three-tier wooden nectar stand.\nShot 2 (3.5-7.0s) — Hard cut to a close-up of Dad Ben's straw hat as 3 vivid hero butterflies lift gracefully off the straw brim into the rainbow light on a locked static tripod, 50mm lens: Tickled by tiny fluttering wings lifting off his hat ribbon, Dad Ben suppresses a funny grin and freezes his shoulders while the Blue Morpho, Monarch, and coral-rose butterflies glide smoothly into Fin's rainbow beam!\nShot 3 (7.0-10.0s) — Hard cut to an upbeat eye-level two-shot of Fin smiling proudly as he steps smoothly backward guiding the 3 hovering butterflies on a locked static tripod, 35mm lens: Fin grins wide watching the 3 butterflies hover obediently in front of his mirror while Dad Ben balances the remaining 4 butterflies atop his straw hat. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Tiny tiptoeing sneaker taps, gentle butterfly wing takeoffs, warm playful dad chuckle; Dad Ben whispers comically (0.3s-3.5s): \"Gentle steps, Fin! One wiggle tickles me!\" Then Fin reports proudly (5.4s-8.1s): \"Three lifted off! Almost inside now!\" Cheerful fluttering ambience until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "031",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: Continuing their slow-motion parade across the central circle, Fin glides backward steering the rainbow while Dad Ben tiptoes in careful balance.",
+    "inputs": {
+      "image_1": "EP_36/image/031.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse central concentric cream limestone circle surrounded by curved flowerbeds from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.0s) — High 60-degree overhead shot looking down onto the concentric limestone circle on a locked static tripod, 28mm lens (matching image_1): Starting from image_1, seen from high above the concentric limestone floor pattern, Fin steers a glowing rainbow spot smoothly across the tiles with his wooden mirror while 3 vivid butterflies float ahead and Dad Ben tiptoes carefully balancing 4 butterflies on his straw hat.\nShot 2 (3.0-5.8s) — Hard cut to an eye-level tracking medium shot from the side showing Dad Ben's exaggerated slow-motion tiptoe balance on a locked static tripod, 50mm lens: Dad Ben holds both arms out like a gentle tightrope walker, taking one comical slow-motion step forward while smiling fondly down at Fin leading the way.\nShot 3 (5.8-8.0s) — Hard cut back to a warm front medium two-shot as Fin slows his mirror beam smoothly on a locked static tripod, 35mm lens: Fin glances up at Dad with a proud grin, slows his rainbow motion smoothly, and pauses right at the center of the limestone circle. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Playful soft tiptoe footsteps on limestone, delicate fluttering wings circling overhead, cheerful dad voice; Dad Ben encourages warmly (0.4s-3.1s): \"Slow down, Captain! Smooth and gentle!\" Peaceful sunlit glasshouse room tone in final 4 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "032-033",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "COMEDY OBSTACLE: Fin's elbow wobbles—bouncing the rainbow straight onto Dad Ben's glasses so the sunny yellow butterfly lands on his nose-bridge, triggering a hilarious near-sneeze!",
+    "inputs": {
+      "image_1": "EP_36/image/032.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse central limestone plaza facing the flowering rose arch from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Eye-level medium two-shot beside the rose arch on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin steps slightly sideways and his elbow wobbles—accidentally bouncing the mirror's rainbow beam straight up onto Dad Ben's round black glasses as a sunny lemon-yellow hero butterfly darts toward the sparkle!\nShot 2 (3.5-7.0s) — Hard cut to a hilarious tight close-up of Dad Ben's face wearing his butterfly-crowned straw hat on a locked static tripod, 50mm lens: The bright yellow butterfly flutters right beside the bridge of Dad Ben's round glasses bathed in soft rainbow light; Dad Ben scrunches his nose and eyes hilariously, fighting back a giant sneeze so he doesn't blow the 6 butterflies off his straw hat!\nShot 3 (7.0-10.0s) — Hard cut to a playful medium two-shot of bareheaded Fin giggling and covering his mouth on a locked static tripod, 35mm lens: Fin giggles warmly seeing Dad's funny nose-scrunch, then immediately notices why his mirror bounced and looks down at his wobbly elbows with a sudden clever thought. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Playful boing-like rainbow beam bounce shimmer, tiny fluttering wings near glasses, hilarious stifled dad nose-twitch inhale, cute toddler giggle; Fin gasps playfully (0.3s-2.6s): \"Oops! Wobbly mirror! It bounced!\" Then giggles (5.4s-7.7s): \"Hehe! Hold that sneeze, Daddy!\" Comical tense dad hold-breath sound until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "034-035",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "PROBLEM SOLVED: Learning from his wobbly bounce in 032-033, Fin tucks BOTH elbows tightly against his ribs to lock the mirror rock-steady—impressing Dad Ben!",
+    "inputs": {
+      "image_1": "EP_36/image/034.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse limestone plaza near the open white glass doors and flowering rose arch from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Eye-level medium two-shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin plants both feet wide on the limestone, grips his wooden mirror with BOTH small hands, and tucks BOTH elbows snugly against his green frog romper ribs to lock the rainbow beam completely steady!\nShot 2 (3.5-7.0s) — Hard cut to a tight close-up of Fin's locked hands and the rock-steady glowing rainbow beam pulling the yellow butterfly gently off Dad's glasses on a locked static tripod, 50mm lens: Zero wobble! The smooth steady rainbow spot glides smoothly away from Dad's glasses, luring the sunny yellow butterfly safely forward while Dad Ben finally breathes out in huge comic relief.\nShot 3 (7.0-10.0s) — Hard cut to a warm medium two-shot of Dad Ben kneeling proudly beside Fin giving an impressed nod on a locked static tripod, 35mm lens: Dad Ben kneels down beside Fin with a beaming proud smile and taps his own elbows playfully to copy Fin's clever trick as the calm butterflies hover right in front of the locked mirror. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Determined little toddler voice, smooth steady shimmering light hum, big relieved dad exhale; Fin announces proudly (0.3s-3.0s): \"Wait! Elbows in! Lock the mirror!\" Then Dad Ben praises warmly (5.4s-7.7s): \"Smart trick, Fin! Zero wiggle!\" Warm chuckles and gentle wings until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "036-037",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin",
+      "Ruby"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Following Fin's rock-steady beam, the butterflies glide toward the nectar stand; peeking through the open glass doors from the terrace, Ruby tiptoes quietly inside in wonder!",
+    "inputs": {
+      "image_1": "EP_36/image/036.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png",
+      "image_4": "EP_36/refs/char_ruby.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3; Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_4 inside the bright ~5500K glasshouse limestone plaza approaching the 120 cm three-tier wooden nectar stand from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Wide side-angle shot showing Dad Ben, Fin, and the tall wooden nectar stand on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Dad Ben kneels wearing his straw hat helping steady the rainbow beam while Fin points excitedly as the colorful butterfly flock glides smoothly across the sunlit dome straight toward the three-tier wooden nectar stand.\nShot 2 (3.5-7.0s) — Hard cut to a joyful medium shot by the open white glasshouse door on a locked static tripod, 35mm lens: Having checked the terrace outside, Ruby tiptoes quietly through the open white glasshouse doors into frame-left, eyes sparkling as she sees the butterflies streaming back toward the nectar stand, and gestures gently toward the bottom flower tier.\nShot 3 (7.0-10.0s) — Hard cut to a medium two-shot of Ruby and Fin beside the nectar stand as Ruby steps softly aside toward the doorway to give Fin clear space on a locked static tripod, 35mm lens: Fin nods eagerly with elbows tucked tight, aiming his wooden mirror right at the lowest floral tier of the nectar stand while Ruby steps gently back near the open door holding it steady. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Joyful fluttering chorus of butterfly wings, soft tiptoeing sneakers entering the doorway, amazed sister gasp; Fin calls out happily (0.3s-3.0s): \"Look! They are following the beam!\" Then Ruby whispers excitedly (5.4s-8.1s): \"Whoa! Point it at the bottom!\" Gentle sunlit dome ambience until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "038-039",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT: With Ruby stepping aside to hold the door, Fin locks his elbows and guides the first two hero butterflies cleanly onto Tier 1, then Dad Ben cheers him to aim higher.",
+    "inputs": {
+      "image_1": "EP_36/image/038.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K glasshouse central limestone plaza right beside the 120 cm three-tier wooden nectar stand from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Eye-level medium two-shot beside the nectar stand on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin stands rock-steady with elbows tucked in, aiming his wooden mirror onto the bottom tier of the wooden nectar stand while Dad Ben crouches attentively beside him watching in quiet awe.\nShot 2 (3.5-7.0s) — Hard cut to a lush close-up of the bottom nectar cups on a locked static tripod, 50mm lens: Softly bathed in Fin's steady rainbow glow, the Monarch and coral-rose hero butterflies fold their vivid wings gently and perch right on the pastel bottom nectar cups!\nShot 3 (7.0-10.0s) — Hard cut to an encouraging medium two-shot of Dad Ben and Fin raising the rainbow beam smoothly upward to the middle tier on a locked static tripod, 35mm lens: Dad Ben beams proudly and points gently upward toward the middle tier; Fin tilts his locked mirror smoothly higher, guiding the next wave of butterflies upward. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Delicate wing landings on wooden nectar cups, soft sparkling light shimmer, warm proud fatherly chuckle; Fin guides gently (0.3s-3.0s): \"Tier one! Land right here, friends!\" Then Dad Ben cheers softly (5.4s-7.7s): \"Two landed! Aim higher, Captain!\" Peaceful fluttering ambience until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "040-041",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin",
+      "Ruby"
+    ],
+    "entrance_exit_continuity": "ENTRANCE & EXIT: Fin guides the final butterflies onto the top tier; Ruby steps joyfully back inside clapping softly, then Dad Ben and Ruby step gently toward the bench/doorway to give Fin a quiet proud moment.",
+    "inputs": {
+      "image_1": "EP_36/image/040.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png",
+      "image_4": "EP_36/refs/char_ruby.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3; Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_4 inside the bright ~5500K glasshouse central limestone plaza beside the wooden nectar stand filled with colorful butterflies from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Low-angle medium two-shot looking up toward the top tier of the nectar stand on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin tilts his steady wooden mirror up to the top tier of the 120 cm wooden nectar stand while Dad Ben crouches grinning beside him—the electric Blue Morpho and final vivid hero butterflies glide gracefully onto the top flower bowls!\nShot 2 (3.5-7.0s) — Hard cut to a joyful wide-medium shot as Ruby steps back beside the blooming butterfly-filled stand on a locked static tripod, 35mm lens: Seeing all 7 hero butterflies and dozens of companions safely perched across all three tiers, Ruby steps joyfully into frame-right clapping softly with a huge proud smile while Fin lowers his mirror beaming.\nShot 3 (7.0-10.0s) — Hard cut to a warm medium shot of Fin admiring his success as Dad Ben and Ruby step quietly toward the sunlit doorway behind him on a locked static tripod, 35mm lens: Mission accomplished! Dad Ben gives Fin a quiet proud thumbs-up and walks softly with Ruby toward the glasshouse doorway—just as Fin notices a quiet flutter near the sunlit glass pane. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Joyful soft applause, gentle chorus of settling butterfly wings, warm triumphant family ambience; Fin announces proudly (0.3s-3.5s): \"Five safe! Point it at the top!\" Then Ruby cheers warmly (5.4s-8.1s): \"All home! You fixed it, Fin!\" Soft peaceful dome silence settling in final 2 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "042-043",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Fin",
+      "Emma"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: While Dad Ben and Ruby step back, Fin watches butterflies tapping wistfully against the sunlit glass; Mom Emma walks softly up behind Fin and kneels gently beside him.",
+    "inputs": {
+      "image_1": "EP_36/image/042.jpg",
+      "image_2": "EP_36/refs/char_fin.png",
+      "image_3": "EP_36/refs/char_emma.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2; Mom Emma (167 cm warm mom, wavy honey-blonde hair, thin dark round glasses, lavender top under open cream cardigan, white floral skirt, white-lavender sneakers) matching image_3 inside the bright ~5500K glasshouse doorway threshold looking out toward the wide sunlit blue sky and open garden from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Low doorway eye-level shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, just as Fin thinks his rescue mission is over, the electric Blue Morpho, Monarch, and sunny yellow butterflies lift off the wooden nectar stand and flutter softly against the sunlit glass pane, gazing wistfully out at the wide blue sky while Fin lowers his mirror thoughtfully.\nShot 2 (3.5-7.0s) — Hard cut to a tender close-up of the Blue Morpho's iridescent wings brushing gently against the sunlit white-framed glass toward the blooming outdoor trees on a locked static tripod, 50mm lens: Soft sunbeams shimmer across the Blue Morpho's wings as it hovers by the glass looking out at the open sunny garden; in the soft background, Mom Emma walks quietly across the limestone floor toward Fin.\nShot 3 (7.0-10.0s) — Hard cut to a warm eye-level two-shot as Mom Emma kneels lovingly beside Fin on a locked static tripod, 35mm lens: Mom Emma kneels beside Fin with gentle understanding as Fin looks up from the hovering butterflies into Mom's eyes with a soft, caring question. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Delicate soft butterfly wings tapping gently against glass, quiet sunlit breeze outside, tender thoughtful toddler voice; Fin wonders softly (0.3s-3.5s): \"Wait... why are they tapping the glass?\" Then asks gently looking at Mom (5.4s-8.1s): \"Mommy... do they want the sky?\" Soft emotional glasshouse room tone until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "044-045",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Emma",
+      "Fin",
+      "Ben"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Hearing Mom Emma's gentle wisdom, Dad Ben steps calmly forward beside the open white doors and crouches warmly next to Fin.",
+    "inputs": {
+      "image_1": "EP_36/image/044.jpg",
+      "image_2": "EP_36/refs/char_emma.png",
+      "image_3": "EP_36/refs/char_fin.png",
+      "image_4": "EP_36/refs/char_ben.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Mom Emma (167 cm warm mom, wavy honey-blonde hair, thin dark round glasses, lavender top under open cream cardigan, white floral skirt, white-lavender sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3; Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_4 inside the bright ~5500K glasshouse interior and open white double glass doors framing the lush sunlit garden from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Warm medium two-shot inside the sunlit glasshouse on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Mom Emma kneels beside Fin with her hand warmly on his shoulder, gesturing softly toward the strong colorful butterflies perched near the open light as Fin listens with shining, caring eyes.\nShot 2 (3.5-7.0s) — Hard cut to a sunlit doorway medium shot as Dad Ben steps forward from frame-right and crouches beside the white double doors on a locked static tripod, 35mm lens: Inspired by Mom's words, Fin toddles bravely over to the left white glass door and places his small hand on the door edge while Dad Ben steps warmly up beside him, crouching in his straw hat with a proud fatherly smile.\nShot 3 (7.0-10.0s) — Hard cut to a heartwarming close-up of Fin nodding with a huge radiant smile as Mom Emma steps back beside Dad to let the kids open the doors on a locked static tripod, 50mm lens: Fin nods eagerly with sparkling eyes, ready to give the butterflies their freedom as Mom and Dad step proudly back from the threshold. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Gentle sunlit breeze whispering through the open doors, soft loving family footsteps on limestone; Mom Emma asks softly with heartfelt warmth (0.3s-3.9s): \"Their wings are strong now. Set them free?\" Then Dad Ben asks proudly (5.2s-8.4s): \"Ready to open the doors together, Fin?\" Warm sunlit ambience until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "046",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Fin",
+      "Ruby"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Mom Emma and Dad Ben step back smiling proudly while Ruby jogs eagerly to the right glass door to push BOTH doors wide open with Fin!",
+    "inputs": {
+      "image_1": "EP_36/image/046.jpg",
+      "image_2": "EP_36/refs/char_fin.png",
+      "image_3": "EP_36/refs/char_ruby.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2; Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_3 inside the bright ~5500K white Victorian glasshouse doorway bursting with sunlit garden sky from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Iconic symmetrical doorway shot looking straight out into the bright sunbeams on a slow uplifting push-in, 28mm lens (matching image_1): Starting from image_1, Fin on the left and Ruby (jogging smoothly into place on the right) push BOTH tall white glasshouse doors all the way open together—unleashing a breathtaking golden-lit stream of 100 colorful butterflies soaring joyfully out into the sunlit garden!\nShot 2 (3.2-6.0s) — Hard cut to a joyful upward 3/4 medium shot of Fin and Ruby laughing as the shimmering rainbow cloud swirls overhead into the blue sky on a locked static tripod, 35mm lens: Fin and Ruby throw their hands up waving happily as the Blue Morpho and Monarch dip playfully past them on their way out into the bright open sky. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Crisp white wooden doors swinging wide open, exhilarating hundred-wing butterfly crescendo soaring into warm garden breeze; Fin cheers joyfully (0.4s-3.1s): \"Yes! Open wide! Fly free, butterflies!\" Uplifting wing flutter and happy sibling laughs in final 2.5 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "047",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Ruby",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CONTINUITY: Stepping out onto the sunlit terrace from the open doors (046), Fin and Ruby wave up at the dancing butterflies.",
+    "inputs": {
+      "image_1": "EP_36/image/047.jpg",
+      "image_2": "EP_36/refs/char_ruby.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam flower terrace flagstones looking back at the sparkling glasshouse and bright blue sky from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Wide celebratory terrace shot with the sparkling glasshouse behind them on a locked static tripod, 28mm lens (matching image_1): Starting from image_1, Ruby and Fin step out onto the sunlit flagstone terrace waving joyfully upward as dozens of colorful butterflies dance in bright arcs above the white glasshouse roof and climbing pink roses.\nShot 2 (3.2-6.0s) — Hard cut to a bright eye-level close-up of Ruby and Fin smiling up at the sky as Ruby glances toward the white rose pergola railing on a locked static tripod, 50mm lens: Ruby beams warmly pointing up at the soaring butterflies, then notices the crystal prism still dangling from Fin's mirror and smiles with one last sweet idea to welcome them back anytime. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Bright sunlit outdoor breeze, joyful distant garden birds, light fluttering wings overhead; Ruby exclaims happily (0.4s-3.6s): \"Look! Hundreds dancing in the sunny sky!\" Warm cheerful sibling giggles in final 2 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "048",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Ruby",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CAUSE-EFFECT & EXIT: Walking over to the rose pergola from 047, Ruby ties the crystal prism onto the white rail while Fin holds his wooden mirror neatly, then Fin trots toward the bench.",
+    "inputs": {
+      "image_1": "EP_36/image/048.jpg",
+      "image_2": "EP_36/refs/char_ruby.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K white pergola railing covered in climbing pink roses overlooking open sunlit flagstones from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Medium two-shot beside the white rose pergola rail on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Ruby uses both hands cleanly to tie the lavender cord of the faceted crystal prism onto the white pergola railing while Fin stands beside her gripping his wooden mirror neatly in his right hand as a gentle stationary rainbow blooms across the white slats.\nShot 2 (3.2-6.0s) — Hard cut to a close-up of the sparkling hanging prism casting a soft rainbow onto a pink rose and visiting Monarch butterfly on a locked static tripod, 50mm lens: A Monarch butterfly flutters happily past the prism's rainbow; in the soft background, Ruby steps back admiring her handiwork with hands on hips while Fin turns happily toward Mom Emma's wooden bench. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft cord tying rustle, delicate magical crystal chime shimmer, peaceful garden breeze; Ruby says warmly (0.4s-3.1s): \"Let's hang the prism right here!\" Soft happy toddler giggle and gentle breeze in final 2.5 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "049",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Emma",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: Leaving Ruby admiring the prism (048), Fin trots over to the wooden bench where Mom Emma sits opening her wicker berry picnic basket.",
+    "inputs": {
+      "image_1": "EP_36/image/049.jpg",
+      "image_2": "EP_36/refs/char_emma.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Mom Emma (167 cm warm mom, wavy honey-blonde hair, thin dark round glasses, lavender top under open cream cardigan, white floral skirt, white-lavender sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam flower terrace wooden bench framed by climbing pink roses and lavender from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Warm eye-level medium two-shot on the wooden terrace bench on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, seated warmly beside Fin on the wooden garden bench, Mom Emma opens her red-checkered wicker picnic basket and hands Fin a cheerful lavender cup of fresh strawberries and blueberries while two colorful butterflies flutter peacefully nearby.\nShot 2 (3.2-6.0s) — Hard cut to a heartwarming close-up of Fin grinning proudly as he holds up a juicy berry and Mom Emma kisses the top of his golden curls on a locked static tripod, 50mm lens: Fin's cheeks glow with pride as he takes a happy little bite of berry, then perks up seeing Alex jogging over onto the terrace from frame-right. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Soft wicker basket lid opening, cheerful outdoor garden birds, loving motherly voice; Mom Emma praises gently (0.4s-3.6s): \"You fixed your mistake with kindness, Fin!\" Warm happy toddler giggle in final 2 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "050",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Alex",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE & EXIT: Fin hops off the bench to greet Alex, who jogs into frame carrying a berry bowl; they clink berries in victory before heading happily toward the garden lawn.",
+    "inputs": {
+      "image_1": "EP_36/image/050.jpg",
+      "image_2": "EP_36/refs/char_alex.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Alex (130 cm 9yo boy, messy brown hair, light freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam terrace flagstones beside the low stone rose border and hanging crystal prism from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — Eye-level medium two-shot beside the low stone border on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Alex jogs warmly onto the sunlit terrace flagstones carrying a small bowl of fresh berries, kneels down to Fin's level beneath the hanging crystal prism, and reaches out a bright red strawberry to clink with Fin's berry!\nShot 2 (2.8-5.5s) — Hard cut to a playful close-up of Fin and Alex clinking strawberries together with huge brotherly grins on a locked static tripod, 50mm lens: Both brothers laugh warmly as they pop their berries and share a cheerful high-five beneath the sparkling prism rainbow.\nShot 3 (5.5-8.0s) — Hard cut to a wider terrace shot as Alex stands up and Fin trots joyfully alongside him toward the grassy side lawn on a locked static tripod, 35mm lens: Alex rises smoothly and beckons Fin toward the sunny lawn on frame-left as both boys head off happily, leaving the quiet rose-arched bench empty for Dad Ben. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Cheerful sneaker jog on flagstones, crisp playful berry cheer laugh, warm brotherly high-five; Alex celebrates brightly (0.4s-3.1s): \"Best rescue team ever! Berry cheers!\" Joyful sibling giggles fading smoothly into calm garden breeze in final 4 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "051",
+    "duration_sec": 6,
+    "shot_count": 2,
+    "new_angles_added": 1,
+    "cast": [
+      "Ben"
+    ],
+    "entrance_exit_continuity": "ENTRANCE: With the kids headed to the lawn (050), Dad Ben ambles leisurely under the rose stone arch, sets his straw hat on the bench, and leans back in pure relief.",
+    "inputs": {
+      "image_1": "EP_36/image/051.jpg",
+      "image_2": "EP_36/refs/char_ben.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2 inside the bright ~5500K wooden garden bench nestled under the climbing pink rose stone arch from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Medium-wide shot of the wooden bench under the rose stone arch on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Dad Ben ambles peacefully onto the sunlit bench, places his wide-brim straw hat with sage ribbon neatly beside him on the wooden slats, leans back with eyes closed, and lets out a long contented fatherly sigh.\nShot 2 (3.2-6.0s) — Hard cut to a comedic close-up of Dad Ben relaxing blissfully while a sneaky vivid electric Blue Morpho butterfly drifts quietly into the upper-right frame behind his ear on a locked static tripod, 50mm lens: Eyes still happily closed, Dad Ben smiles in total peace—completely unaware that the sparkling Blue Morpho butterfly is gliding silently toward his round black glasses! STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Relaxed wooden bench creak, long relieved fatherly sigh, peaceful chirping garden birds, tiny cheeky butterfly wing flutter; Dad Ben exhales happily (0.4s-3.1s): \"Phew! Finally, zero butterflies on me!\" Quiet comedic garden pause in final 2.5 seconds, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "052-053",
+    "duration_sec": 10,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "ENTRANCE & BUTTON GAG: Fin toddles back giggling and pointing at the glowing prism rainbow hitting Dad's glasses; Dad sits back on the bench with Fin beside him as the Blue Morpho lands right on Dad's nose!",
+    "inputs": {
+      "image_1": "EP_36/image/052.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K sunbeam flower terrace beside the hanging crystal prism and wooden garden bench from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Eye-level medium two-shot beside the white rose pergola on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin toddles eagerly back onto the terrace giggling and pointing up at the hanging crystal prism; Dad Ben crouches curiously beside Fin as a bright rainbow glint flashes right across Dad's round black glasses!\nShot 2 (3.5-7.0s) — Hard cut to a heartwarming medium two-shot back on the wooden bench with Dad Ben's straw hat resting beside them on a locked static tripod, 35mm lens: Dad Ben sits back on the wooden bench as Fin hops happily up beside him—and right on cue, the vivid electric Blue Morpho butterfly glides down and perches squarely on the tip of Dad Ben's nose!\nShot 3 (7.0-10.0s) — Hard cut to a hilarious close-up of Dad Ben going gently cross-eyed looking down at the Blue Morpho on his nose while Fin bursts into giggles on a locked static tripod, 50mm lens: Dad Ben freezes with a sheepish, loving comedy grin looking down at his bright blue nose-guest while Fin claps his little hands laughing. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Playful toddler footsteps returning, sparkling prism chime, delicate butterfly landing on nose, warm family laughter; Fin points giggling (0.3s-3.0s): \"Uh-oh! Daddy, your glasses are glowing!\" Then Dad Ben chuckles sheepishly (5.4s-7.2s): \"Oops! Spoke too soon!\" Warm delighted laughter until 10s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  },
+  {
+    "clip_id": "054",
+    "duration_sec": 8,
+    "shot_count": 3,
+    "new_angles_added": 2,
+    "cast": [
+      "Ben",
+      "Fin"
+    ],
+    "entrance_exit_continuity": "CLOSING PAYOFF: Holding the comical Butterfly King moment, Fin waves warmly goodbye to the viewer while Dad Ben stays frozen smiling with the Blue Morpho still perched on his nose!",
+    "inputs": {
+      "image_1": "EP_36/image/054.jpg",
+      "image_2": "EP_36/refs/char_ben.png",
+      "image_3": "EP_36/refs/char_fin.png"
+    },
+    "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels; strictly zero crying and zero tears on any character).\nCharacters & Setting: Keep Dad Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers) matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_3 inside the bright ~5500K wide sunlit flower terrace bench with the sparkling white glasshouse and soaring butterflies behind them from image_1.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — Medium-wide closing shot of Dad Ben and Fin seated on the wooden bench on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin sits joyfully beside Dad Ben on the sunlit wooden bench (straw hat resting neatly on the bench slats) laughing warmly while the electric Blue Morpho butterfly stays perched happily on the tip of Dad Ben's nose.\nShot 2 (2.8-5.5s) — Hard cut to an affectionate close-up two-shot of Fin turning straight toward the camera waving enthusiastically with both hands on a locked static tripod, 50mm lens: Fin waves big and bright straight at the viewer with a radiant toddler grin while Dad Ben gives a gentle frozen wink trying not to disturb the Blue Morpho on his nose.\nShot 3 (5.5-8.0s) — Hard cut to a grand uplifting wide pullback shot framing the wooden bench, blooming roses, sparkling white glasshouse, and colorful butterflies dancing across the bright blue sky on a smooth gentle dolly-out, 28mm lens: As colorful butterflies flutter peacefully across the sunlit terrace and glasshouse roof, Fin keeps waving happily beside Dad Ben until the warm family moment holds cleanly. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero tears, zero crying, zero text or subtitles.\nNative audio: Joyful toddler giggle, warm proud dad chuckle, peaceful sunny garden birds and soft fluttering butterfly wings; Fin laughs brightly waving goodbye (0.4s-2.7s): \"Hehe! Butterfly King forever, Daddy!\" Uplifting sunlit garden ambience holding smoothly to 8s, strictly zero background music, no BGM, no score, no musical soundtrack — pure voices, natural foley, and sunlit room tone only."
+  }
+]

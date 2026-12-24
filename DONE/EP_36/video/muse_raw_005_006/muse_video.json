@@ -1,0 +1,40 @@
+{
+  "jobid": "task_123f979b1382420d8d92",
+  "displayJobId": "j1797576802000-task_123f979b1382420d8d92-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-18T06:53:22Z",
+  "createdAtMs": 1797576802000,
+  "updatedAtMs": 1797576986000,
+  "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation starting from image_1 and progressing to image_2 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, golden-blonde curls, kelly-green frog-print romper, no shoes or socks) matching image_3 on the bright ~5500K sunlit flagstone flower terrace bordered by pink roses, lavender, and white rose pergola under blue sky matching image_1, image_2, and image_4.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Wide terrace eye-level shot on a locked static tripod, 28mm lens (matching image_1): Starting from image_1, having sprinted out of the glasshouse, Fin runs across the sunlit flagstone terrace waving his wooden hand mirror and crystal prism skyward, trying to attract the swirling colorful cloud of butterflies soaring high above the white pergola.\nShot 2 (3.5-7.0s) — Hard cut to a dramatic low-angle upward shot from Fin's knees looking past his raised mirror toward the bright blue sky on a locked static tripod, 35mm lens: Fin stretches up on tiptoes straining both arms skyward—the small rainbow spot from his mirror flickers weakly on the white pergola beam far below the high-flying butterflies.\nShot 3 (7.0-10.0s) — Hard cut to a front medium reaction shot of Fin on a locked static tripod, 50mm lens (matching image_2): Realizing he cannot reach that high, Fin drops his shoulders, lowers the mirror with a comical frustrated pout (strictly dry eyes, zero tears), and scans the terrace spotting a tall pinwheel ahead. STOP.\nEmotion rule: STRICTLY dry eyes, zero tears, zero crying, zero sobbing on any character.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero text or subtitles.\nNative audio: Quick toddler footsteps on warm flagstones, distant fluttering wings overhead, breezy sunlit garden rustle; Fin calls upward eagerly (0.3s-3.0s): \"Hey! Come down from the sky!\" Then puffs out a frustrated toddler sigh (5.4s-8.1s): \"Too high! My rainbow cannot reach!\" Quiet terrace breeze until 10s. Strictly NO background music, NO musical score, NO soundtrack.",
+  "accountId": "a2ff1e0da682",
+  "account": "abigail1984ifnt@monteam.net",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/ff03d6b6ec5645cf91f5a515be85977a.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/ff03d6b6ec5645cf91f5a515be85977a.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/ff03d6b6ec5645cf91f5a515be85977a.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/ff03d6b6ec5645cf91f5a515be85977a.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:ff03d6b6ec5645cf91f5a515be85977a.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 12965899,
+        "url": "http://127.0.0.1:8090/v1/media/ff03d6b6ec5645cf91f5a515be85977a.mp4"
+      }
+    ]
+  }
+}

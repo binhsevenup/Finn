@@ -62,3 +62,12 @@ Thứ tự render: ảnh `NNN.jpg` → khung cuối `NNNe.jpg` (sửa từ ảnh
 | `FRAMES ENV JUMP` | ERROR | Khung đầu/cuối khác `@env` trong `kb` |
 | `FRAMES CAMERA JUMP` / `FRAMES MORPH RISK` / `FRAMES DURATION` | WARNING | Khác ô camera / `> 2` nhân vật / `> 8s` |
 | `MULTI-CUT CLONE RISK` | WARNING | Luồng A có `≥ 2` shot cắt cứng |
+
+---
+
+## 6. Ánh xạ sang nhánh **Meta Muse Video 2 (`muse-video-2.0`)** *(chi tiết: `references/muse2_production_agent.md`)*
+
+- Muse Video 2 không dùng cặp `START:`/`END:` như Flow `MODE: frames`, mà thay thế bằng bộ đôi:
+  1. **Khóa đầu + biên dừng (`@Image1` + `STOP.`):** Ảnh `NNN.jpg` làm Clean First Frame + ảnh nhân vật/bối cảnh/đạo cụ trực tiếp từ `EP_XX/refs/` (kèm khóa `single uninterrupted full-frame 16:9, zero grid borders`) + khóa tư thế kết thúc kèm từ khóa `STOP.` để chặn bịa hành động đuôi.
+  2. **Nối cảnh liên tục (`previous_video` + Delta Prompt) & Sửa cục bộ (`reference_videos`):** Dùng cho các chuỗi hành động dài trong cùng phòng/ánh sáng (thay cho clip gộp cắt cứng dễ sinh clone) và sửa `1–2` chi tiết lỗi mà giữ nguyên diễn xuất.
+- Ưu tiên Muse Video 2 cho các cảnh cần **khóa giọng định kỳ bằng `@Audio1`** hoặc cần **`> 7` ảnh tham chiếu đơn**. Luôn upscale từ `720p @ 24fps` gốc lên `1080p`/`4K` ở hậu kỳ.

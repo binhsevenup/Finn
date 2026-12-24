@@ -1,0 +1,398 @@
+{
+  "episode": "EP_39",
+  "source_script": "kb_39.md",
+  "delivery_profile": "HYBRID_54",
+  "clips": [
+    {
+      "clip_id": "001",
+      "source_scenes": [
+        "001"
+      ],
+      "act": "I",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "002",
+      "source_scenes": [
+        "002"
+      ],
+      "act": "I",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "003",
+      "source_scenes": [
+        "003"
+      ],
+      "act": "I",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "004",
+      "source_scenes": [
+        "004"
+      ],
+      "act": "I",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "005-006",
+      "source_scenes": [
+        "005",
+        "006"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "007-008",
+      "source_scenes": [
+        "007",
+        "008"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "009",
+      "source_scenes": [
+        "009"
+      ],
+      "act": "II",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "010-011",
+      "source_scenes": [
+        "010",
+        "011"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "012",
+      "source_scenes": [
+        "012"
+      ],
+      "act": "II",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "013-014",
+      "source_scenes": [
+        "013",
+        "014"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "015-016",
+      "source_scenes": [
+        "015",
+        "016"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "017-018",
+      "source_scenes": [
+        "017",
+        "018"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "019-020",
+      "source_scenes": [
+        "019",
+        "020"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "021-022",
+      "source_scenes": [
+        "021",
+        "022"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "023",
+      "source_scenes": [
+        "023"
+      ],
+      "act": "II",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "024-025",
+      "source_scenes": [
+        "024",
+        "025"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "026",
+      "source_scenes": [
+        "026"
+      ],
+      "act": "II",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "027-028",
+      "source_scenes": [
+        "027",
+        "028"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "029-030",
+      "source_scenes": [
+        "029",
+        "030"
+      ],
+      "act": "II",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "031",
+      "source_scenes": [
+        "031"
+      ],
+      "act": "III",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "032",
+      "source_scenes": [
+        "032"
+      ],
+      "act": "III",
+      "duration_seconds": 8,
+      "source_duration_seconds": 6,
+      "delta_seconds": 2
+    },
+    {
+      "clip_id": "033",
+      "source_scenes": [
+        "033"
+      ],
+      "act": "III",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "034",
+      "source_scenes": [
+        "034"
+      ],
+      "act": "III",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "035-036",
+      "source_scenes": [
+        "035",
+        "036"
+      ],
+      "act": "III",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "037-038",
+      "source_scenes": [
+        "037",
+        "038"
+      ],
+      "act": "III",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "039-040",
+      "source_scenes": [
+        "039",
+        "040"
+      ],
+      "act": "III",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "041-042",
+      "source_scenes": [
+        "041",
+        "042"
+      ],
+      "act": "III",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "043-044",
+      "source_scenes": [
+        "043",
+        "044"
+      ],
+      "act": "III",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "045",
+      "source_scenes": [
+        "045"
+      ],
+      "act": "III",
+      "duration_seconds": 8,
+      "source_duration_seconds": 6,
+      "delta_seconds": 2
+    },
+    {
+      "clip_id": "046-047",
+      "source_scenes": [
+        "046",
+        "047"
+      ],
+      "act": "III",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "048",
+      "source_scenes": [
+        "048"
+      ],
+      "act": "III",
+      "duration_seconds": 8,
+      "source_duration_seconds": 6,
+      "delta_seconds": 2
+    },
+    {
+      "clip_id": "049-050",
+      "source_scenes": [
+        "049",
+        "050"
+      ],
+      "act": "IV",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "051-052",
+      "source_scenes": [
+        "051",
+        "052"
+      ],
+      "act": "IV",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "053",
+      "source_scenes": [
+        "053"
+      ],
+      "act": "IV",
+      "duration_seconds": 6,
+      "source_duration_seconds": 6,
+      "delta_seconds": 0
+    },
+    {
+      "clip_id": "054-055",
+      "source_scenes": [
+        "054",
+        "055"
+      ],
+      "act": "IV",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "056-057",
+      "source_scenes": [
+        "056",
+        "057"
+      ],
+      "act": "IV",
+      "duration_seconds": 10,
+      "source_duration_seconds": 12,
+      "delta_seconds": -2
+    },
+    {
+      "clip_id": "058",
+      "source_scenes": [
+        "058"
+      ],
+      "act": "IV",
+      "duration_seconds": 8,
+      "source_duration_seconds": 6,
+      "delta_seconds": 2
+    }
+  ]
+}

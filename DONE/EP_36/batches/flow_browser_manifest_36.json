@@ -1,0 +1,1230 @@
+{
+  "episode_id": "EP_36",
+  "generated_at": "2026-12-18T08:21:58+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_35]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_35]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_35]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_03_garden_driveway",
+        "tool_tag": "@env_03_garden_driveway",
+        "plain_name": "the family garden driveway",
+        "source": "[REUSED: EP_35]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\env_03_garden_driveway.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_35]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_35]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_17_butterfly_glasshouse",
+        "tool_tag": "@env_17_butterfly_glasshouse",
+        "plain_name": "the butterfly glasshouse",
+        "source": "[NEW: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\env_17_butterfly_glasshouse.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep36_grid",
+        "tool_tag": "@props_ep36_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\props_ep36_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_18_sunbeam_flower_terrace",
+        "tool_tag": "@env_18_sunbeam_flower_terrace",
+        "plain_name": "the sunbeam flower terrace",
+        "source": "[NEW: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_36\\refs\\env_18_sunbeam_flower_terrace.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "035",
+        "036",
+        "038",
+        "039",
+        "040"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "045"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "010"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "014",
+        "015",
+        "016",
+        "017",
+        "018"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "023",
+        "024",
+        "052",
+        "053",
+        "054"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "019",
+        "020",
+        "021",
+        "022",
+        "049"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "011",
+        "012",
+        "013",
+        "047",
+        "048"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "037",
+        "041",
+        "046"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "043",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "050"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_ben",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "051"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "scene_ids": [
+        "042"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep36_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1864,
+      "prompt_sha256": "f98a832b3ad1bd2e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: ZERO INTRO — opening at 0.0s straight in Fin's mischievous mistake: Fin throws BOTH white double glass conservatory doors wide open and swings prop #1 (honey-wood shatterproof acrylic hand mirror with dangling prop #2 crystal prism) to catch a bigger outdoor sunbeam — WHOOSH! A sudden strong garden gust rushes through the doorway and sweeps the ENTIRE butterfly flock (the 7 large vivid ~12 cm hero butterflies of prop #3 in sharp foreground leading a swirling colorful cloud of distant butterflies) straight out the open doors into the bright blue sky! **Environment:** @env_17_butterfly_glasshouse cell 9 (low doorway threshold view looking straight out through open white double glass doors toward the stone balustrade and sunlit terrace). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #2, prop #3) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit doorway backlight with clean front fill, zero yellow cast. **Camera:** Low Doorway Action Shot Looking Out, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep36_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1762,
+      "prompt_sha256": "634bb091d32f40c0",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Ruby rushes into the conservatory and stops cold staring up at the completely empty flowering wooden arch and empty 120 cm 3-tier carved wooden nectar stand (prop #6) — not a single butterfly remains indoors while Fin clutches prop #1 (acrylic mirror) with drooping shoulders! **Environment:** @env_17_butterfly_glasshouse cell 1 (master wide view from open white double glass doors down the limestone aisle toward the central flowering wooden arch and low stone planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K midday glasshouse skylight, stark empty arch. **Camera:** Wide Conservatory Establishing Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep36_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1554,
+      "prompt_sha256": "5ee7dfb3c76b9e14",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Looking at the empty nectar cups of prop #6 (120 cm wooden nectar stand) and the weak flicker of prop #10 (rainbow light spot) from prop #1 (wooden acrylic mirror with prop #2 prism) in his small hands, Fin's eyes well with genuine regret for causing the disaster. **Environment:** @env_17_butterfly_glasshouse cell 2 (center straight-on view from the central limestone plaza facing the flowering wooden arch flanked by hibiscus, lavender, and marigold planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #2, prop #6, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K neutral daylight, quiet emotional beat. **Camera:** Center Medium Close-Up on Fin, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep36_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1737,
+      "prompt_sha256": "fe6f5847538d24fe",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Action: Shaking off his fear, Fin wipes his cheek, grips prop #1 (wooden acrylic mirror) tightly with both hands, and bolts straight out the open white double glass doors toward the bright fluttering trail of colorful butterflies drifting high above the outdoor terrace! **Environment:** @env_17_butterfly_glasshouse cell 3 (true 180-degree reciprocal view looking back down the limestone path toward the open white double glass doors and sunlit garden). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K reciprocal sunlit doorway light, bright determination. **Camera:** 180-Degree Reciprocal Doorway Action Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep36_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1585,
+      "prompt_sha256": "16cfab95a018a2cc",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Outside on the wide flagstone terrace, Fin spots the 7 vivid hero butterflies of prop #3 leading a sparkling colorful cloud of dozens of butterflies drifting high above the stone archway and white pergola — Fin jumps waving prop #1 (acrylic mirror) frantically, trying to reach them alone! **Environment:** @env_18_sunbeam_flower_terrace cell 1 (master wide exterior terrace view showing the stone archway left, open glasshouse dome center, and white wooden pergola gazebo right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright wide outdoor afternoon sunlight, clear blue sky. **Camera:** Master Wide Terrace Shot Looking Upward, Slight Low Angle — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep36_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1509,
+      "prompt_sha256": "75c83e4f8cbbb7e1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Straining on tiptoe, Fin aims prop #1 (wooden acrylic mirror) straight up at the sky, but his small prop #10 (rainbow light spot) only flickers across the lower white pergola edge while the butterfly flock drifts higher out of reach! **Environment:** @env_18_sunbeam_flower_terrace cell 6 (low toddler eye-level ~65 cm view beside the left stone rose planter looking across cream flagstones toward the wooden bench and archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K low-angle outdoor terrace daylight. **Camera:** Low Toddler Eye-Level Shot (~65 cm) Showing Vast Sky — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep36_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1602,
+      "prompt_sha256": "2ede29c0cee29ca2",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Trying a clever solo lure, Fin beams prop #1 (wooden acrylic mirror) so prop #10 (rainbow light spot) lights up prop #8 (6-petal rainbow pinwheel) spinning in the pink rose planter — immediately 3 vivid hero butterflies of prop #3 (Monarch, Blue Morpho, sunny yellow) dip down curiously! **Environment:** @env_18_sunbeam_flower_terrace cell 4 (diagonal view facing the continuous white wooden pergola gazebo with attached white slat railing behind the low stone planter and open flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #8, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright afternoon sunlight beside white pergola. **Camera:** Diagonal Terrace Shot Facing White Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep36_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1580,
+      "prompt_sha256": "09e8346299cbd1e4",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Just as the 3 butterflies dip close to spinning prop #8 (pinwheel), a stronger garden gust whips across the terrace, sweeping all 7 vivid hero butterflies of prop #3 and the colorful flock up and over the stone archway toward the front garden while Fin grips prop #1 helplessly! **Environment:** @env_18_sunbeam_flower_terrace cell 5 (true 180-degree reciprocal view from beside the white pergola column across sunlit flagstones toward the slatted wooden bench and stone archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #8) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright windy terrace sunlight, swaying blooms. **Camera:** Reciprocal Medium Action Shot from Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep36_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1690,
+      "prompt_sha256": "81ddde58c52db422",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Sprinting across the flagstones trying to keep up alone, Fin stumbles softly against prop #4 (pastel mint-teal daisy watering can) beside the wooden bench — sending a sparkling arc of sunlit water mist into the air while keeping prop #1 (acrylic mirror) safely tucked under his left arm away from the brass spout! **Environment:** @env_18_sunbeam_flower_terrace cell 8 (medium close view of the warm slatted wooden terrace bench nestled between two low stone planters of pink roses, daisies, and lavender). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #4) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright terrace sunlight catching sparkling water droplets. **Camera:** Medium Close Bench & Ground Action Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). Keep prop #1 under Fin's left arm separate from prop #4 brass spout. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep36_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1559,
+      "prompt_sha256": "279aa0dd512e8d5a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Catching his breath beside spilled droplets from prop #4 (mint watering can), Fin watches the colorful butterfly trail drifting past the stone archway far too wide for his single prop #1 (acrylic mirror) — realizing he must admit his mistake and ask his family for help! **Environment:** @env_18_sunbeam_flower_terrace cell 2 (view from the cream flagstones looking straight back at the open white double glass doors, slatted wooden bench left, and white pergola right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #4) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit terrace, honest emotional beat. **Camera:** Medium-Wide Shot Facing Glasshouse Doors, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep36_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1723,
+      "prompt_sha256": "d6f6376de5680bd7",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Running straight up to Ruby outside the glasshouse doorway, Fin holds up prop #1 (wooden acrylic mirror with dangling prop #2 prism) with honest tearful determination while Ruby holds prop #7 (pastel bamboo wind chime) and listens closely! **Environment:** @env_18_sunbeam_flower_terrace cell 3 (true 180-degree reciprocal view from the open glasshouse doorway looking across cream flagstones at the slatted wooden bench and pink roses). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #2, prop #7) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K clear afternoon sunlight outside glass doors. **Camera:** Reciprocal Terrace Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep36_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1789,
+      "prompt_sha256": "9a03351cc04a07bd",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Jumping into action together, Ruby holds prop #2 (faceted crystal rainbow prism) beside prop #7 (bamboo chime) in a bright sunbeam while Fin aims prop #1 (acrylic mirror) straight into the prism — casting a giant sparkling prop #10 (rainbow light spot) beacon into the sky! **Environment:** @env_18_sunbeam_flower_terrace cell 9 (medium gazebo pillar and continuous white slat railing corner covered in climbing pink roses overlooking open unobstructed sunlit flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #2, prop #7, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit pergola rail casting wide rainbow sparkles. **Camera:** Medium Gazebo Pillar & Rail Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep36_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1768,
+      "prompt_sha256": "76dddd22e5716472",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: The giant beacon works! A bright wave of butterflies led by the 7 vivid hero butterflies of prop #3 swoops right down from the sky around prop #10 glowing across Ruby's pastel pink hair bow (anatomical left, viewer-right) while Fin cheers clutching prop #1! **Environment:** @env_18_sunbeam_flower_terrace cell 4 (diagonal view facing the continuous white wooden pergola gazebo with attached white slat railing behind the low stone planter and open flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright afternoon sunlight beside white pergola. **Camera:** Diagonal Terrace Two-Shot Facing White Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep36_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1798,
+      "prompt_sha256": "36595fba64bf13b3",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, light freckles, tousled brown hair, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Drifting past the garden hedge, the colorful flock (led by the 7 vivid hero butterflies of prop #3) sweeps out over the sunlit front lawn and grey-stone driveway toward the open street! Fin dashes up gripping prop #1 (acrylic mirror) and urgently flags down big brother Alex to block the windward side! **Environment:** @env_03_garden_driveway sub_1 (master wide sunlit front lawn on left and grey-stone paved driveway before the two-story red-brick house with cream double garage doors right, zero cars). Single full 16:9 exterior frame from this angle, no 2x2 grid. **Props:** @props_ep36_grid (prop #1, prop #3) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunny front-yard daylight, clear blue sky, zero yellow cast. **Camera:** Master Wide Front-Lawn & Driveway Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep36_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1780,
+      "prompt_sha256": "6cf8fe9dfaeafe21",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, light freckles, tousled brown hair, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Thinking fast to stop the butterflies before they cross the white picket fence, Fin beams prop #1 (acrylic mirror) straight onto Alex's canvas backpack — flashing a huge prop #10 (rainbow light spot) that pulls the 7 vivid hero butterflies (prop #3) and colorful flock diving back down from the treetops! **Environment:** @env_03_garden_driveway sub_2 (wide grey-stone paved driveway looking out across lush green lawn toward the bright white picket fence and sunny trees, zero cars). Single full 16:9 exterior frame from this angle, no 2x2 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit driveway toward white picket fence. **Camera:** Wide Grey-Stone Driveway Two-Shot toward Picket Fence, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep36_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1710,
+      "prompt_sha256": "d8ebd08faa2b3915",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, light freckles, tousled brown hair, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: All 7 vivid hero butterflies of prop #3 (surrounded by fluttering colorful companions) orbit swiftly around prop #10 glowing on Alex's spinning backpack like a dazzling rainbow tornado — pulling the whole escaped flock safely back down from the fence! **Environment:** @env_03_garden_driveway sub_2 (wide grey-stone paved driveway looking out across lush green lawn toward the bright white picket fence and sunny trees, zero cars). Single full 16:9 exterior frame from this angle, no 2x2 grid. **Props:** @props_ep36_grid (prop #3, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright afternoon driveway sunlight, vivid wing colors. **Camera:** Dynamic Medium-Wide Driveway Comedy Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep36_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1709,
+      "prompt_sha256": "951c8d161237af55",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, light freckles, tousled brown hair, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Another brisk gust sweeps past the red-brick wall and brass faucet, scattering the butterflies back upward away from Alex's backpack — Alex spots the mint watering can (prop #4) sitting beside the brass faucet while Fin suddenly remembers the water-mist rainbow he saw earlier! **Environment:** @env_03_garden_driveway sub_3 (medium corner view of the brass garden faucet mounted on the red-brick house wall beside sunlit flowerbeds and grey driveway stones). Single full 16:9 exterior frame from this angle, no 2x2 grid. **Props:** @props_ep36_grid (prop #4) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit brick-wall daylight. **Camera:** Medium Brick-Wall & Brass Faucet Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep36_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_03_garden_driveway",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1812,
+      "prompt_sha256": "74b51304952da238",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, light freckles, tousled brown hair, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Solving the wind obstacle himself, Fin directs Alex to tip prop #4 (mint watering can) spraying a fine sunlit mist arc while Fin shines prop #1 (acrylic mirror) right through the droplets — forming a glowing giant prop #10 rainbow bridge that guides the 7 hero butterflies (prop #3) and flock back toward the terrace! **Environment:** @env_03_garden_driveway sub_4 (reverse view from beside the cream garage doors looking back across the grey-stone driveway toward the sunlit green front lawn and porch). Single full 16:9 exterior frame from this angle, no 2x2 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #4, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K dazzling sunlit water-mist spectrum across driveway. **Camera:** Reverse Driveway Wide Shot Looking Toward Garden Lawn, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep36_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1694,
+      "prompt_sha256": "e29229d11756c423",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Guiding the colorful flock back onto the sunlit terrace, Fin gasps as the 7 vivid hero butterflies of prop #3 catch the sweet scent of berries and dive straight toward prop #9 (open woven honey-wicker picnic basket) right in front of startled Mom Emma! **Environment:** @env_18_sunbeam_flower_terrace cell 3 (true 180-degree reciprocal view from the open glasshouse doorway looking across cream flagstones at the slatted wooden bench and pink roses). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #9) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K clear outdoor afternoon sunlight. **Camera:** Reciprocal Terrace Action Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep36_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1885,
+      "prompt_sha256": "7ac8acee1bf06514",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Acting fast without scaring a single wing, Fin ducks smoothly behind the low stone planter (feet flat on flagstones) and tilts prop #1 (acrylic mirror) cleanly away from prop #9 (picnic basket), pulling prop #10 (rainbow light spot) and all 7 vivid hero butterflies (prop #3) safely down onto the pink roses! **Environment:** @env_18_sunbeam_flower_terrace cell 4 (diagonal view facing the continuous white wooden pergola gazebo with attached white slat railing behind the low stone planter and open flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #9, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright afternoon sunlight beside white pergola. **Camera:** Diagonal Terrace Two-Shot Facing White Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). Keep Fin's feet flat on flagstones behind planter (zero climbing). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, climbing on wall, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep36_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1731,
+      "prompt_sha256": "4aa5e5f20a7b7dac",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Seeing Fin panting and clutching prop #1 (wooden acrylic mirror) beside prop #9 (picnic basket), Mom Emma kneels gently to Fin's 85 cm height, realizing Fin isn't fooling around — he is trying hard to fix his big mistake while the 7 vivid butterflies (prop #3) hover nervously over the roses! **Environment:** @env_18_sunbeam_flower_terrace cell 8 (medium close view of the warm slatted wooden terrace bench nestled between two low stone planters of pink roses, daisies, and lavender). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #9) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K warm sunlit wooden terrace bench. **Camera:** Medium Close Bench Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep36_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1707,
+      "prompt_sha256": "78cd942ff3fa0131",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Mom Emma softly steadies Fin's grip on prop #1 (acrylic mirror) so prop #10 (rainbow light spot) stops shaking on the flagstones; instantly the 7 vivid hero butterflies (prop #3) stop darting wildly and float calmly around the glowing light! **Environment:** @env_18_sunbeam_flower_terrace cell 5 (true 180-degree reciprocal view from beside the white pergola column across sunlit flagstones toward the slatted wooden bench and stone archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K sunlit terrace backlight, warm clarity. **Camera:** Reciprocal Medium Two-Shot from Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep36_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1710,
+      "prompt_sha256": "3c250137646ad0fe",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Stepping right onto the path between the terrace roses and the open glasshouse doors, Dad Ben taps prop #5 (wide-brim natural straw garden hat with sage-green ribbon) with a warm heroic dad grin, offering his hat as a living landing bridge to carry the butterflies back indoors! **Environment:** @env_18_sunbeam_flower_terrace cell 2 (view from the cream flagstones looking straight back at the open white double glass doors, slatted wooden bench left, and white pergola right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright terrace sunlight facing conservatory doors. **Camera:** Medium Two-Shot Facing Glasshouse Doors, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep36_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1788,
+      "prompt_sha256": "3435a24f929752a0",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Staying calm and gentle, Fin tilts prop #1 (wooden acrylic mirror) smoothly upward in both hands — landing prop #10 (luminous rainbow light spot) dead-center atop the woven crown of Dad Ben's prop #5 straw hat as the 7 vivid hero butterflies (prop #3) and colorful outdoor flock spiral down toward Dad's hat! **Environment:** @env_18_sunbeam_flower_terrace cell 6 (low toddler eye-level ~65 cm view beside the left stone rose planter looking across cream flagstones toward the wooden bench and archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #5, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K low-angle terrace sunlight catching straw hat crown. **Camera:** Low Toddler Eye-Level Hero Shot (~65 cm) Showing 180 cm vs 85 cm Contrast — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep36_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1809,
+      "prompt_sha256": "7de1b9071f721c59",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: HERO THUMBNAIL CLIMAX: Crossing back into the sunlit glasshouse, all 7 large vivid ~12 cm hero butterflies from prop #3 (Monarch, Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) crown Dad Ben's wide-brim straw hat (prop #5) bathed in prop #10 rainbow light while dozens of colorful companions stream inside behind them! **Environment:** @env_17_butterfly_glasshouse cell 1 (master wide view from open white double glass doors down the limestone aisle toward the central flowering wooden arch and low stone planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #5, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K dazzling conservatory skylight, saturated hero wing colors. **Camera:** Wide Hero Entry Two-Shot, Slight Low Angle — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep36_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1679,
+      "prompt_sha256": "aecc2a442091c3e7",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Trying to peek up at the colorful wings atop his head, Dad Ben accidentally tilts prop #5 (wide-brim straw hat crowned with all 7 vivid hero butterflies prop #3) slightly forward over his round black glasses — hilariously blindfolding himself inside the conservatory! **Environment:** @env_17_butterfly_glasshouse cell 3 (true 180-degree reciprocal view looking back down the limestone path toward the open white double glass doors and sunlit garden). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright reciprocal sunlit doorway backlight. **Camera:** Reciprocal Medium Comedy Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep36_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1646,
+      "prompt_sha256": "cc2983efdcfbce90",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Afraid of bumping the butterflies off prop #5 (straw hat with all 7 vivid butterflies prop #3), blindfolded Dad Ben wobbles perilously close to the low pink hibiscus stone planter — calling on Fin to guide him safely down the aisle! **Environment:** @env_17_butterfly_glasshouse cell 4 (45-degree diagonal view from beside the left pink hibiscus and purple lavender planter across the floor toward the flowering arch). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K diagonal sunlit conservatory key light. **Camera:** 45-Degree Diagonal Comedy Action Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep36_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1764,
+      "prompt_sha256": "1326a951225ab25a",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Taking a deep steady breath, Fin steps calmly in front of wobbling Dad Ben holding up one steady palm and gripping prop #1 (wooden acrylic mirror with prop #2 prism) cleanly in his other hand — halting Dad inches before the stone planter while all 7 vivid butterflies (prop #3) sparkle atop prop #5! **Environment:** @env_17_butterfly_glasshouse cell 2 (center straight-on view from the central limestone plaza facing the flowering wooden arch flanked by hibiscus, lavender, and marigold planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #2, prop #3, prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright center conservatory skylight, crisp dramatic contrast. **Camera:** Center Hero Rescue Two-Shot, Toddler Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep36_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1709,
+      "prompt_sha256": "535dc1153b7c17d5",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Planting both feet flat on the cream limestone tiles, Fin lifts prop #1 (acrylic mirror) gently in both hands so prop #10 (luminous rainbow light spot) hovers smoothly inches ahead of Dad Ben's prop #5 straw brim aimed toward the tall 120 cm 3-tier nectar stand (prop #6) across the circle! **Environment:** @env_17_butterfly_glasshouse cell 6 (low toddler eye-level ~65 cm view along the cream limestone aisle beside the left hibiscus and marigold planter toward the arch). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #5, prop #6, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K low-angle sunlit aisle illumination. **Camera:** Low Toddler Eye-Level Two-Shot (~65 cm) — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep36_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1748,
+      "prompt_sha256": "239d39347aa54189",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Fin steps smoothly backward holding prop #1 (acrylic mirror) steady in both hands; immediately 3 vivid hero butterflies from prop #3 (Monarch orange, Blue Morpho, coral-rose) lift gracefully off Dad Ben's prop #5 straw hat to hover right over prop #10 (rainbow light spot) while 4 remain on Dad's brim! **Environment:** @env_17_butterfly_glasshouse cell 5 (true 180-degree reciprocal diagonal view across the central limestone circle toward the curved garden bench beside the right flowerbed). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #5, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright conservatory daylight across curved bench. **Camera:** Reciprocal Diagonal Action Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep36_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1745,
+      "prompt_sha256": "5e2fe77e8f6b24aa",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Across the concentric cream limestone circle, Fin glides backward steering prop #10 (rainbow light spot) smoothly with prop #1 (acrylic mirror) while Monarch, Blue Morpho, and coral-rose hover ahead and blindfolded Dad Ben tiptoes in careful slow-motion balancing the remaining 4 butterflies atop prop #5! **Environment:** @env_17_butterfly_glasshouse cell 7 (high 60-degree overhead view looking down onto the concentric cream limestone circle floor pattern encircled by curved stone flowerbeds). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #5, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K high overhead skylight illuminating concentric stone circle. **Camera:** High Overhead 60-Degree Tracking Shot — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep36_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1736,
+      "prompt_sha256": "09b312b3b20d0646",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Stepping backward over a raised stone seam by the wooden trellis, Fin wobbles just one tiny notch — jiggling prop #1 (wooden acrylic mirror) so prop #10 (rainbow light spot) bounces straight onto the center bridge of Dad Ben's round black glasses as the sunny yellow butterfly of prop #3 darts eagerly toward the sparkle! **Environment:** @env_17_butterfly_glasshouse cell 8 (medium trellis corner view near the warm wooden garden trellis and low stone flowerbed of hibiscus, marigolds, and lavender). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit trellis corner daylight. **Camera:** Medium Trellis Corner Reaction Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep36_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1739,
+      "prompt_sha256": "182e7bc00e882cf9",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: The sunny lemon-yellow hero butterfly from prop #3 perches lightly right on the bridge of Dad Ben's round black glasses bathed in prop #10 soft rainbow glow while the other 6 vivid butterflies remain perched on prop #5 (straw hat); Dad Ben scrunches his face hilariously fighting a sneeze! **Environment:** @env_17_butterfly_glasshouse cell 2 (center straight-on view from the central limestone plaza facing the flowering wooden arch flanked by hibiscus, lavender, and marigold planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #5, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright center conservatory light, crisp facial comedy. **Camera:** Center Medium-Close Comedy Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep36_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1648,
+      "prompt_sha256": "c4472d3ecb3d689b",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Solving the crisis all by himself, clever Fin plants his feet wide on the limestone tiles and tucks both small elbows tightly against his ribs, locking prop #1 (wooden acrylic mirror) completely rock-steady in both hands with zero shake! **Environment:** @env_17_butterfly_glasshouse cell 3 (true 180-degree reciprocal view looking back down the limestone path toward the open white double glass doors and sunlit garden). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit doorway backlight with clean front fill. **Camera:** Reciprocal Medium Shot, Toddler Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep36_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1664,
+      "prompt_sha256": "49210200c3c9a950",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: With Fin's braced elbow-lock holding prop #1 rock-steady, prop #10 (rainbow light spot) glides like silk off Dad Ben's round black glasses with zero bounce, lifting the sunny yellow butterfly (prop #3) cleanly back into sunlit air as Ben smiles wide! **Environment:** @env_17_butterfly_glasshouse cell 4 (45-degree diagonal view from beside the left pink hibiscus and purple lavender planter across the floor toward the flowering arch). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K diagonal sunlit conservatory key light. **Camera:** 45-Degree Diagonal Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep36_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1756,
+      "prompt_sha256": "d64649595c5608ab",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: All 7 large vivid hero butterflies from prop #3 lift smoothly off Dad Ben's wide-brim straw hat (prop #5) at once — freeing Dad's view! — and soar together in a dazzling colorful ribbon right behind prop #10 (rainbow light spot) cast steadily by prop #1 toward the 120 cm giant nectar stand (prop #6)! **Environment:** @env_17_butterfly_glasshouse cell 5 (true 180-degree reciprocal diagonal view across the central limestone circle toward the curved garden bench beside the right flowerbed). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #5, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright conservatory skylight, radiant rainbow shimmer. **Camera:** Sweeping Reciprocal Diagonal Medium-Wide, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep36_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1778,
+      "prompt_sha256": "e909db69e94b62c3",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Ruby beams wide-eyed inside the conservatory as Fin arrives beside prop #6 (120 cm 3-tier carved wooden nectar flower stand) keeping his elbows locked tightly around prop #1 (acrylic mirror) with all 7 vivid hero butterflies (prop #3) and colorful companions circling right beside the glowing blooms! **Environment:** @env_17_butterfly_glasshouse cell 1 (master wide view from open white double glass doors down the limestone aisle toward the central flowering wooden arch and low stone planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright conservatory entry daylight. **Camera:** Wide Conservatory Entry Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep36_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1736,
+      "prompt_sha256": "eb5f5f6bae6b4e81",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Keeping both elbows locked rock-steady, Fin aims prop #1 (acrylic mirror) so prop #10 (rainbow light spot) shines gently across the orange hibiscus blooms and pastel nectar cups of prop #6 Tier 1 (~45 cm) while all 7 vivid hero butterflies (prop #3) circle down eagerly! **Environment:** @env_17_butterfly_glasshouse cell 2 (center straight-on view from the central limestone plaza facing the flowering wooden arch flanked by hibiscus, lavender, and marigold planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #6, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K midday dome key light illuminating 120 cm stand. **Camera:** Center Medium Two-Shot beside Giant Nectar Stand, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep36_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1735,
+      "prompt_sha256": "a4143d1d521af56e",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Guided smoothly by prop #10 (rainbow light spot) from prop #1 (acrylic mirror), the Monarch orange and coral-rose butterflies of prop #3 fold their bright wings and settle peacefully onto Tier 1 (~45 cm) hibiscus blooms and nectar cups of prop #6 while the other 5 vivid butterflies hover gently above! **Environment:** @env_17_butterfly_glasshouse cell 8 (medium trellis corner view near the warm wooden garden trellis and low stone flowerbed of hibiscus, marigolds, and lavender). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #6, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit trellis corner daylight. **Camera:** Close Medium Two-Shot on Nectar Stand Tier 1, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep36_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1719,
+      "prompt_sha256": "859d70fd11612b19",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Without one single wobble, Fin tilts prop #1 (acrylic mirror) smoothly upward across Tier 2 (~85 cm) to the 120 cm top Tier 3 crown of prop #6 (giant nectar stand); emerald-teal, magenta-pink, and sunny yellow land on Tier 2 as Blue Morpho and sky-blue swallowtail glide gracefully onto the top flower crown! **Environment:** @env_17_butterfly_glasshouse cell 4 (45-degree diagonal view from beside the left pink hibiscus and purple lavender planter across the floor toward the flowering arch). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K diagonal sunlit conservatory key light. **Camera:** 45-Degree Diagonal Medium Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep36_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1748,
+      "prompt_sha256": "327c9b0235b08fd4",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: All 7 vivid hero butterflies of prop #3 now sparkle peacefully across all 3 flower tiers of prop #6 (120 cm giant nectar stand) sipping nectar as Fin lowers prop #1 (acrylic mirror) proudly and Ruby claps happily beside the glass doors! **Environment:** @env_17_butterfly_glasshouse cell 5 (true 180-degree reciprocal diagonal view across the central limestone circle toward the curved garden bench beside the right flowerbed). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright conservatory daylight across limestone circle. **Camera:** Reciprocal Diagonal Two-Shot Linking Doorway and Stand, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep36_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1591,
+      "prompt_sha256": "2781a56777c66cc3",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Just as Fin thinks his mission is over, the electric Blue Morpho, Monarch, and sunny yellow butterflies of prop #3 lift off prop #6 and flutter softly against the sunlit glass pane, looking wistfully out at the wide blue sky and blooming open garden while Fin lowers prop #1 thoughtfully. **Environment:** @env_17_butterfly_glasshouse cell 9 (low doorway threshold view looking straight out through open white double glass doors toward the stone balustrade and sunlit terrace). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright sunlit doorway backlight, tender emotional mood. **Camera:** Low Doorway Medium Close-Up Looking Out at Sky, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep36_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1677,
+      "prompt_sha256": "9054f6b9d5f388b0",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Looking back and forth between the sunlit glass dome and the 7 vivid hero butterflies of prop #3 fluttering eagerly toward the bright garden outside, Fin holds prop #1 (acrylic mirror) softly at his chest and asks Mom Emma with huge tender eyes! **Environment:** @env_17_butterfly_glasshouse cell 2 (center straight-on view from the central limestone plaza facing the flowering wooden arch flanked by hibiscus, lavender, and marigold planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #3) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K soft luminous dome skylight. **Camera:** Center Warm Two-Shot, Toddler Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep36_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1697,
+      "prompt_sha256": "be81b472b36e7303",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Placing a loving arm around Fin beside prop #6 (120 cm nectar stand), Mom Emma smiles watching the strong vibrant wings of all 7 hero butterflies (prop #3) shimmer in the midday sunbeam and asks Fin gently if they should set them free! **Environment:** @env_17_butterfly_glasshouse cell 1 (master wide view from open white double glass doors down the limestone aisle toward the central flowering wooden arch and low stone planters). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #6) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright conservatory daylight, warm emotional glow. **Camera:** Wide Warm Two-Shot beside Nectar Stand, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep36_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1640,
+      "prompt_sha256": "f112670ebd07d44f",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Having set prop #1 safely aside off-frame, Fin stands tall beside crouching Dad Ben (wearing prop #5 straw hat) with their hands on the white-framed double glass conservatory doors, nodding with a huge proud grown-up smile! **Environment:** @env_17_butterfly_glasshouse cell 3 (true 180-degree reciprocal view looking back down the limestone path toward the open white double glass doors and sunlit garden). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright reciprocal sunlit doorway backlight. **Camera:** 180-Degree Reciprocal Doorway Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep36_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_17_butterfly_glasshouse",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1822,
+      "prompt_sha256": "9f0a2f87ae88c04a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Action: On purpose this time, Fin and Ruby push BOTH white double glass doors wide open! A breathtaking colorful river of butterflies — led by all 7 vivid hero butterflies of prop #3 (Monarch, Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) — sweeps joyfully out through the sunlit doorway into the wide open sky! **Environment:** @env_17_butterfly_glasshouse cell 9 (low doorway threshold view looking straight out through open white double glass doors toward the stone balustrade and sunlit terrace). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K radiant sunlit doorway opening into vivid blue sky. **Camera:** Low Doorway Hero Shot Looking Out to Sky, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep36_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1742,
+      "prompt_sha256": "4ebcefd416426501",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Outside on the wide sunlit flagstone terrace, the 7 vivid hero butterflies of prop #3 lead a shimmering cloud of colorful butterflies dancing happily over the pink roses, stone archway, and climbing into the bright blue sky while Ruby and Fin watch beaming! **Environment:** @env_18_sunbeam_flower_terrace cell 1 (master wide exterior terrace view showing the stone archway left, open glasshouse dome center, and white wooden pergola gazebo right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K dazzling clear outdoor afternoon sunlight, vivid blue sky. **Camera:** Master Wide Exterior Terrace Shot, Slight Low Angle — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep36_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1932,
+      "prompt_sha256": "dc7ae64753016c5d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on anatomical left viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Beside the continuous white pergola rail covered in climbing roses, Ruby tucks prop #1 (acrylic mirror) safely under her left arm, detaches prop #2 (faceted crystal rainbow prism), and ties its lavender cord onto the white railing so a gentle stationary rainbow welcomes butterflies back to the terrace roses anytime! **Environment:** @env_18_sunbeam_flower_terrace cell 9 (medium gazebo pillar and continuous white slat railing corner covered in climbing pink roses overlooking open unobstructed sunlit flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #1, prop #2) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K afternoon garden sunlight on continuous white pergola rail. **Camera:** Medium Gazebo Pillar & Rail Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). Keep continuous white pergola rail intact and open foreground flagstones. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, floating fence fragments, broken railing, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep36_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1698,
+      "prompt_sha256": "3b094df707d8805b",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, thin dark round glasses, lavender knit top under open cream cardigan, white floral skirt, white-lavender sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Opening prop #9 (woven honey-wicker picnic basket with pastel gingham cloth corner) on the slatted wooden terrace bench, Mom Emma hands Fin a generous pastel cup of fresh berries with a warm loving smile for owning his mistake and setting the butterflies free! **Environment:** @env_18_sunbeam_flower_terrace cell 8 (medium close view of the warm slatted wooden terrace bench nestled between two low stone planters of pink roses, daisies, and lavender). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #9) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K warm afternoon terrace sunlight, zero yellow cast. **Camera:** Medium Close Bench Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep36_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1862,
+      "prompt_sha256": "70f64d40c64b9608",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, light freckles, tousled brown hair, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Beside the low stone planter where hanging prop #2 (crystal prism) on the continuous white pergola rail casts a calm stationary prop #10 (rainbow light spot) onto pink roses, Alex laughs proudly and gives Fin a cheerful brotherly fist-bump while both enjoy fresh berries! **Environment:** @env_18_sunbeam_flower_terrace cell 4 (diagonal view facing the continuous white wooden pergola gazebo with attached white slat railing behind the low stone planter and open flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #2, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K clear afternoon sunlight beside continuous white pergola. **Camera:** Diagonal Medium Two-Shot Facing White Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). Keep continuous white pergola rail intact and open foreground flagstones. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, floating fence fragments, broken railing, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep36_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1556,
+      "prompt_sha256": "6ce6a753ce185da8",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers). Action: Dad Ben lifts prop #5 (wide-brim straw garden hat with sage-green ribbon) off his head with both hands, sets it neatly beside him on the wooden bench, leans back bareheaded with eyes half-closed in total satisfaction, and lets out a huge relieved sigh! **Environment:** @env_18_sunbeam_flower_terrace cell 5 (true 180-degree reciprocal view from beside the white pergola column across sunlit flagstones toward the slatted wooden bench and stone archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright afternoon terrace sun, clean neutral shadows. **Camera:** Reciprocal Bench Medium Shot from Gazebo, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 1 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep36_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1820,
+      "prompt_sha256": "c5d0c807517cb183",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: CALLBACK SPARK: A cheeky garden breeze spins the hanging prop #2 (crystal rainbow prism) on the continuous white pergola rail — ZING! A tiny stray rainbow sparkle (prop #10) bounces straight off the rim of Dad Ben's round black glasses as Fin points giggling! **Environment:** @env_18_sunbeam_flower_terrace cell 9 (medium gazebo pillar and continuous white slat railing corner covered in climbing pink roses overlooking open unobstructed sunlit flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #2, prop #10) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K crisp afternoon sunlight sparking prism and round glasses. **Camera:** Medium Gazebo Rail & Bench Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). Keep continuous white pergola rail intact and open foreground flagstones. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, floating fence fragments, broken railing, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep36_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1848,
+      "prompt_sha256": "54f54b25c291eb1c",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: CALLBACK PAYOFF: Choosing to come say goodbye one last time, the playful electric-blue Morpho hero butterfly from prop #3 glides down toward the sparkle on Ben's glasses and lands delicately right on the tip of bareheaded Dad Ben's nose while prop #5 straw hat sits on the bench! **Environment:** @env_18_sunbeam_flower_terrace cell 9 (medium gazebo pillar and continuous white slat railing corner covered in climbing pink roses overlooking open unobstructed sunlit flagstones). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K bright afternoon sunlight illuminating iridescent blue wings. **Camera:** Medium-Close Gazebo Rail & Bench Two-Shot, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). Keep continuous white pergola rail intact and open foreground flagstones. **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, floating fence fragments, broken railing, text overlays, subtitles, captions, Vietnamese text, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep36_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_18_sunbeam_flower_terrace",
+        "props_ep36_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1798,
+      "prompt_sha256": "60dd76b8f9ab4526",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo shirt, cuffed beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, fluffy golden curls, green frog romper, no shoes or socks). Action: Dad Ben crosses his eyes with a big heartwarming laugh while keeping his head extra gentle so the electric-blue Morpho butterfly from prop #3 stays perched happily on his nose tip beside prop #5 straw hat resting on the bench; Fin giggles beside him and waves his right hand brightly toward the butterfly-filled sunlit sky! **Environment:** @env_18_sunbeam_flower_terrace cell 2 (view from the cream flagstones looking straight back at the open white double glass doors, slatted wooden bench left, and white pergola right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep36_grid (prop #3, prop #5) — locked 120 cm stand scale, shatterproof acrylic mirror, 7 distinct ~12 cm hero butterflies. **Lighting:** crisp ~5500K clear afternoon daylight (no yellow tint), vibrant crisp colors. **Camera:** Medium-Wide Closing Two-Shot Facing Sunlit Glasshouse Doors, Eye Level — full 16:9 frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, vibrant botanical palette, single 16:9 frame. **Consistency Lock:** 85/115/130/167/180 cm scale, max 2 human(s), Ruby left pink bow (viewer-right). **Negative Prompt:** photorealistic live-action human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, Vietnamese text, watermark."
+    }
+  ]
+}

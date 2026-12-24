@@ -1,0 +1,746 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "EP_39",
+  "delivery_mode": "muse2_macro",
+  "generated_at": "2026-12-23T09:52:07+07:00",
+  "source_refs": {
+    "edit_plan": "edit_plan.json",
+    "thoai": "thoai_39.md",
+    "macro_plan": "batches/muse2_full_20_30s_39.json"
+  },
+  "summary": {
+    "expected_clip_count": 14,
+    "present_clip_count": 14,
+    "total_duration_seconds": 320.1,
+    "edit_plan_scene_count": 58,
+    "covered_scene_count": 58,
+    "missing_scenes": [],
+    "duplicate_scenes": [],
+    "thoai_lines_total": 58,
+    "all_clips_have_audio": true,
+    "resolutions": [
+      "1280x720"
+    ],
+    "human_qc_approved": false,
+    "auto_qc_pass_count": 9,
+    "auto_qc_flagged_count": 5,
+    "auto_qc_generated_at": "2026-12-23T10:01:58"
+  },
+  "clips": [
+    {
+      "clip_id": "M01",
+      "scene_range": "001-004",
+      "scenes": [
+        "001",
+        "002",
+        "003",
+        "004"
+      ],
+      "filename": "M01_001-004_24s.mp4",
+      "relative_path": "video/M01_001-004_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: A-a-a... ACHOO!",
+        "Fin: Uh-oh! My sneeze pushed it!",
+        "Fin: Wait! Stop rolling downhill!",
+        "Fin: Whoa! It is getting bigger!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 24.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 30099854,
+      "sha256": "101901cee17010b51323f6ad6e398061e62dcf65365cb190de7959c68ff85d22",
+      "mtime": "2026-12-22T11:27:50+07:00",
+      "qc_flags": [
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.211,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M02",
+      "scene_range": "005-008",
+      "scenes": [
+        "005",
+        "006",
+        "007",
+        "008"
+      ],
+      "filename": "M02_005-008_22s.mp4",
+      "relative_path": "video/M02_005-008_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Too fast! Stop rolling!",
+        "Fin: Oh no! Not into town!",
+        "Fin: It is getting bigger and heavier!",
+        "Fin: Uh-oh! Straight toward our house!"
+      ],
+      "qc_verdict": "FLAGGED_WARN",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.042,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 7047551,
+      "sha256": "557075b4a1608a89ca851bc7056bf87c0056d8053dd28fc15877be5e6a569cad",
+      "mtime": "2026-12-22T11:26:48+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT",
+        "GHOST_SMEAR",
+        "TEXT_ON_SCREEN",
+        "TAIL_ACTION"
+      ],
+      "qc_wer": 0.0,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M03",
+      "scene_range": "009-012",
+      "scenes": [
+        "009",
+        "010",
+        "011",
+        "012"
+      ],
+      "filename": "M03_009-012_22s.mp4",
+      "relative_path": "video/M03_009-012_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Emma: Our snowman looks so pretty!",
+        "Ruby: Five minutes until our holiday photo!",
+        "Fin: Watch out! Stop! Stop!",
+        "Fin: Oh no! I smashed Mommy's snowman!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 27857575,
+      "sha256": "035d3a5dba1db9207e0ae2913563cdf89a42cd4e9867633f661355befd200ad7",
+      "mtime": "2026-12-22T11:21:08+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT",
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.0,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M04",
+      "scene_range": "013-016",
+      "scenes": [
+        "013",
+        "014",
+        "015",
+        "016"
+      ],
+      "filename": "M04_013-016_24s.mp4",
+      "relative_path": "video/M04_013-016_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Daddy! My sneeze smashed it!",
+        "Alex: Whoa! Five minutes before Mom comes out!",
+        "Ben: Secret mission! Let's rebuild it fast!",
+        "Ben: Alex, distract Ruby! We will rebuild!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 24.042,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4627443,
+      "sha256": "870c47a0ca8ed34be701f8d4aa2d1568985bb2a1802bacc295b819998d068070",
+      "mtime": "2026-12-22T11:27:07+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.0,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M05",
+      "scene_range": "017-020",
+      "scenes": [
+        "017",
+        "018",
+        "019",
+        "020"
+      ],
+      "filename": "M05_017-020_22s.mp4",
+      "relative_path": "video/M05_017-020_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Scoop fast! Clean the messy snow!",
+        "Alex: Hey Ruby! Look at my super sled!",
+        "Ruby: Cool sled! Where is our snowman?",
+        "Alex: Wait! Count the shiny porch lights first!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 21860878,
+      "sha256": "04c4ca8a55eb9671c094cc6983ce6ee3ce911d5047444ba21dfa958673b0acd3",
+      "mtime": "2026-12-22T12:05:56+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.115,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M06",
+      "scene_range": "021-025",
+      "scenes": [
+        "021",
+        "022",
+        "023",
+        "024",
+        "025"
+      ],
+      "filename": "M06_021-025_26s.mp4",
+      "relative_path": "video/M06_021-025_26s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 26,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Fin: Found the carrot and striped scarf!",
+        "Ben: Pack it round! Keep it neat!",
+        "Ruby: One, two, three... why are you sweating?",
+        "Alex: Winter workout! Check if cocoa is ready!",
+        "Fin: Phew! That was so close!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 26.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 24207829,
+      "sha256": "461940e83a35d429f81a7fc95ed2fdb0f58989e2b60ca43d56408ccb424b85e7",
+      "mtime": "2026-12-22T11:34:13+07:00",
+      "qc_flags": [
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.032,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M07",
+      "scene_range": "026-030",
+      "scenes": [
+        "026",
+        "027",
+        "028",
+        "029",
+        "030"
+      ],
+      "filename": "M07_026-030_24s.mp4",
+      "relative_path": "video/M07_026-030_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Fin: Whoa! It is getting taller!",
+        "Alex: Three minutes left! I brought extra snow!",
+        "Ben: Uh-oh! Mom is coming! I'll distract her!",
+        "Fin: Wait! Let's dump the whole sled fast!",
+        "Alex: Slow down, Fin—it will get lumpy!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 24.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 5093516,
+      "sha256": "d7d80c2a26dc9b696b3748b33edeb312d3025e8ff5c9f6a408441b872a8d726b",
+      "mtime": "2026-12-22T12:05:01+07:00",
+      "qc_flags": [
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.206,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M08",
+      "scene_range": "031-034",
+      "scenes": [
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "filename": "M08_031-034_26s.mp4",
+      "relative_path": "video/M08_031-034_26s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 26,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Super fast shortcut! One, two, dump!",
+        "Alex: Whoa—it looks like a lumpy potato!",
+        "Fin: Oops! Dead end! Too lumpy!",
+        "Alex: No shortcuts! Let's roll it smooth together!"
+      ],
+      "qc_verdict": "FLAGGED_ERROR",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 26.042,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 10275505,
+      "sha256": "c0fe449adab9f20674b3206295ab7641b8db6a37d7678288b2eb82f184e4eff1",
+      "mtime": "2026-12-22T12:12:25+07:00",
+      "qc_flags": [
+        "AUDIO_CUTOFF",
+        "AUDIO_TAIL_TIGHT",
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.8,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M09",
+      "scene_range": "035-038",
+      "scenes": [
+        "035",
+        "036",
+        "037",
+        "038"
+      ],
+      "filename": "M09_035-038_22s.mp4",
+      "relative_path": "video/M09_035-038_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Ben: Surprise! Porch cocoa taste-test first!",
+        "Ben: Yummy! Look how bright our wreath looks!",
+        "Fin: Pack tight, then boop! Carrot nose!",
+        "Alex: Two pine arms and Ruby's striped scarf!"
+      ],
+      "qc_verdict": "FLAGGED_WARN",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.042,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4711818,
+      "sha256": "f34bc2c86ce1d0637836d16d6101da1b3f5328b54d2ee64bf5bb07340b4a9725",
+      "mtime": "2026-12-22T11:49:46+07:00",
+      "qc_flags": [
+        "AUDIO_LINE_MISMATCH",
+        "AUDIO_EXTRA_SPEECH"
+      ],
+      "qc_wer": 0.808,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M10",
+      "scene_range": "039-042",
+      "scenes": [
+        "039",
+        "040",
+        "041",
+        "042"
+      ],
+      "filename": "M10_039-042_22s.mp4",
+      "relative_path": "video/M10_039-042_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Let's decorate fast! Red, blue, gold!",
+        "Ruby: Mommy, let's see our snowman right now!",
+        "Ben: Drumroll please! Count down from five!",
+        "Fin: Clean yard! Now the golden star!"
+      ],
+      "qc_verdict": "FLAGGED_ERROR",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 5379852,
+      "sha256": "90e47368bfb9509d386eb18091a54929d1eb8fb9b586f3e9c2307afd820a1895",
+      "mtime": "2026-12-22T11:51:42+07:00",
+      "qc_flags": [
+        "AUDIO_STUTTER",
+        "AUDIO_LINE_MISMATCH",
+        "AUDIO_EXTRA_SPEECH",
+        "AUDIO_CUTOFF",
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 1.16,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M11",
+      "scene_range": "043-045",
+      "scenes": [
+        "043",
+        "044",
+        "045"
+      ],
+      "filename": "M11_043-045_20s.mp4",
+      "relative_path": "video/M11_043-045_20s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 20,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 3,
+      "expected_dialogue": [
+        "Fin: Uh-oh! Too tall! I cannot reach!",
+        "Alex: Nice try, Fin—still way too short!",
+        "Ben: Team lift, Captain Fin! Let's go!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 20.083,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4635695,
+      "sha256": "a93a2f089b8e54434c332ce7eca0b9e48a3c7f9f9f5ceb7a7aaf78b2dccf2784",
+      "mtime": "2026-12-22T11:42:43+07:00",
+      "qc_flags": [
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.1,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M12",
+      "scene_range": "046-048",
+      "scenes": [
+        "046",
+        "047",
+        "048"
+      ],
+      "filename": "M12_046-048_20s.mp4",
+      "relative_path": "video/M12_046-048_20s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 20,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 3,
+      "expected_dialogue": [
+        "Fin: Ta-da! The golden star is on top!",
+        "Ben: Just in time! Act natural!",
+        "Ruby: Whoa! Our snowman looks even bigger!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 20.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 3786315,
+      "sha256": "a347c4d85062b74fce3d331627d73cbea1476eb9196c33c7bf462f5c83570be4",
+      "mtime": "2026-12-22T12:04:38+07:00",
+      "qc_flags": [
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.105,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M13",
+      "scene_range": "049-053",
+      "scenes": [
+        "049",
+        "050",
+        "051",
+        "052",
+        "053"
+      ],
+      "filename": "M13_049-053_26s.mp4",
+      "relative_path": "video/M13_049-053_26s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 26,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Emma: Warm cocoa for our secret builders!",
+        "Fin: Mmm! Sorry I sneezed—we rebuilt it!",
+        "Ruby: Aha! That's why we counted porch lights!",
+        "Ruby: You turned a giant mess into art!",
+        "Ben: Best secret cleanup team ever!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.958,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 9843296,
+      "sha256": "47d29a0ead5dc9b42a378c6ad3b75cfb64ed5b46967fdd925f31af4d21bedb57",
+      "mtime": "2026-12-22T12:01:50+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT"
+      ],
+      "qc_wer": 0.062,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M14",
+      "scene_range": "054-058",
+      "scenes": [
+        "054",
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "filename": "M14_054-058_26s.mp4",
+      "relative_path": "video/M14_054-058_26s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 26,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Fin: Hee-hee! One tiny baby snowball!",
+        "Fin: Uh-oh... a-a-a...",
+        "Ben: Bless you, Captain Sneeze! Not this time!",
+        "Fin: Haha! Safe and sound!",
+        "Fin: Happy snow day, everyone! See you next time!"
+      ],
+      "qc_verdict": "FLAGGED_WARN",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_39.json",
+        "qc_reports/auto_qc_39.md",
+        "qc_reports/auto_qc_flagged_39.jpg"
+      ],
+      "duration_seconds": 22.892,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 6320495,
+      "sha256": "65a3c0856ac31f41380a3811516b25ffb9b10830092b4726bdbf0783ebaca563",
+      "mtime": "2026-12-22T11:47:01+07:00",
+      "qc_flags": [
+        "AUDIO_LINE_MISMATCH",
+        "AUDIO_TAIL_TIGHT",
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.267,
+      "qc_sha256_match": true
+    }
+  ],
+  "extra_files_in_video_dir": [
+    {
+      "filename": "001.mp4",
+      "relative_path": "video/001.mp4",
+      "role": "upscaled_or_alternate_copy",
+      "note": "1920x1080 24.0s copy matching M01 duration; kept untouched pending user cleanup decision",
+      "duration_seconds": 24.0,
+      "width": 1920,
+      "height": 1080,
+      "resolution": "1920x1080",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 10963913,
+      "sha256": "385fc186e24afad45e0775c882649760ade8ebdb4497b7d1d38fb3b7f57bab80",
+      "mtime": "2026-12-22T11:17:14+07:00"
+    },
+    {
+      "filename": "002.mp4",
+      "relative_path": "video/002.mp4",
+      "role": "upscaled_or_alternate_copy",
+      "note": "1920x1080 22.04s copy matching M02 duration; kept untouched pending user cleanup decision",
+      "duration_seconds": 22.042,
+      "width": 1920,
+      "height": 1080,
+      "resolution": "1920x1080",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 20282680,
+      "sha256": "8acccd179cf7e5224fed8a2cfe26c7f5f3419d0e0ebe29f02be4a4c6f1db861c",
+      "mtime": "2026-12-22T11:16:47+07:00"
+    },
+    {
+      "filename": "thoai_39.md",
+      "relative_path": "video/thoai_39.md",
+      "role": "stray_text_copy",
+      "note": "Copy of thoai_39.md placed inside video/; kept untouched",
+      "size_bytes": 2739,
+      "sha256": "d94298d4a1297c9bd1625d424eab43d38b83205b94fbd4bd7e5e6577b1bca1bc"
+    }
+  ]
+}

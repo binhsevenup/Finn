@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep41_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0010–0015 | kb location: env_28_pizzeria_prep_patio cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Front Prep Table Shot, Eye Level. Brisk low-to-counter optical push-in centering on Fin's oversized flour sack tip-over; crisp locked landing Shot 1 (0s-6s): Medium Front Prep Table Shot, Eye Level: Fin hoists the sky-blue wheat-icon flour sack (prop #1) above his head with a bouncy knee-bend anticipation, flips it upside down over the sunny-yellow mixing bowl (prop #2), and shakes it vigorously like a giant maraca until a puffy white flour cloud whooshes out and dusts his rosy nose. Lighting: crisp ~5500K-6000K bright outdoor morning daylight under shaded vine patio, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.3s): \"All the dough! Biggest pizza ever!\" (Fin speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin).) Audio & Voice: lively flour-sack whoosh, soft powder puff, bright patio birdsong. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 001 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2e836ebf6c7f673f",
+    "dialogue": "All the dough! Biggest pizza ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Front Prep Table Shot, Eye Level: Fin hoists the sky-blue wheat-icon flour sack (prop #1) above his head with a bouncy knee-bend anticipation, flips it upside down over the sunny-yellow mixing bowl (prop #2), and shakes it vigorously like a giant maraca until a puffy white flour cloud whooshes out and dusts his rosy nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep41_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0017–0022 | kb location: env_28_pizzeria_prep_patio cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Closer Medium Counter Shot, Eye Level. Quick upward tilt following the swelling cream dough dome as it towers past Fin's tilted chef hat Shot 1 (0s-6s): Closer Medium Counter Shot, Eye Level: The 20 cm starter dough ball (prop #3) trembles with a rubbery wobble, then balloons with a springy cartoon POOF-SWELL into a colossal glossy 120 cm elastic cream dough mound (prop #4) overflowing the yellow bowl (prop #2) and nudging Fin's chef hat brim skyward. Lighting: crisp ~5500K-6000K bright daylight across white-veined marble prep table, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.1s): \"Whoa! Giant dough!\" (Fin speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin).) Audio & Voice: bouncy cartoon rising swell sound, soft dough puff, wide toddler gasp. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 002 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "20c7adf36b7ccbb9",
+    "dialogue": "Whoa! Giant dough!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Closer Medium Counter Shot, Eye Level: The 20 cm starter dough ball (prop #3) trembles with a rubbery wobble, then balloons with a springy cartoon POOF-SWELL into a colossal glossy 120 cm elastic cream dough mound (prop #4) overflowing the yellow bowl (prop #2) and nudging Fin's chef hat brim skyward."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep41_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0024–0029 | kb location: env_28_pizzeria_prep_patio cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Upward Dynamic Shot, 28mm. Snappy upward sweeping low-angle tilt tracking the giant spinning cream dough disc into the sunny patio air Shot 1 (0s-6s): Low Upward Dynamic Shot, 28mm: Fin squats into a dramatic mini-chef coil, scoops both arms under the bouncy 120 cm cream dough mound (prop #4), and launches it WHOOSH straight overhead where it spins flat like a wobbling giant white frisbee casting a moving shadow across the patio. Lighting: crisp ~5500K-6000K bright sunlit patio sky above white lattice vine fence, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.3s): \"Up, up, up like a chef!\" (Fin speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin).) Audio & Voice: elastic stretchy whoosh, cheerful chef giggle, bright outdoor ambience. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 003 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8685a35043fa1b87",
+    "dialogue": "Up, up, up like a chef!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Upward Dynamic Shot, 28mm: Fin squats into a dramatic mini-chef coil, scoops both arms under the bouncy 120 cm cream dough mound (prop #4), and launches it WHOOSH straight overhead where it spins flat like a wobbling giant white frisbee casting a moving shadow across the patio."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep41_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0031–0036 | kb location: env_28_pizzeria_prep_patio cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_ben_dough_hat_ep41 @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway Doorway Two-Shot, Eye Level. Brisk lateral pan catching Ben's archway entrance followed by an instant tight optical punch-in on his double-take Shot 1 (0s-8s): Medium Archway Doorway Two-Shot, Eye Level: Dad Ben strolls cheerfully through the stone archway just as the airborne 120 cm cream dough lands SPLAT-FLOP squarely atop his hair like a giant drooping chef hat, jolting his round black glasses slightly crooked while Fin claps both hands over his giggling mouth. Lighting: crisp ~5500K-6000K bright daylight streaming through sunlit stone archway, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–3.8s): \"Whoa! Wait... what is on my head?!\" (Ben speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=4.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft comedic dough *SPLAT-FLOP!*, surprised dad blink, tiny muffled toddler giggle. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 8s, characters hold a clean natural final pose matching the resolved beat of scene 004 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "82c796f917d93822",
+    "dialogue": "Whoa! Wait... what is on my head?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Archway Doorway Two-Shot, Eye Level: Dad Ben strolls cheerfully through the stone archway just as the airborne 120 cm cream dough lands SPLAT-FLOP squarely atop his hair like a giant drooping chef hat, jolting his round black glasses slightly crooked while Fin claps both hands over his giggling mouth."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep41_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0038–0043 | kb location: env_28_pizzeria_prep_patio cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_ben_dough_hat_ep41 @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot across marble prep table, Eye Level. Gentle optical push-in across the marble prep table as Ben pokes the wobbling dough brim Shot 1 (0s-6s): Medium Two-Shot across marble prep table, Eye Level: Ben reaches up with one cautious index finger to poke the overhanging cream dough brim above his forehead; it jiggles like a giant marshmallow pillow as Ben chuckles warmly and Fin rocks sheepishly heel-to-toe behind the counter. Lighting: crisp ~5500K-6000K bright daylight across prep patio, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–4.4s): \"Uh-oh! Fin, this dough is a giant hat!\" (Ben speaks clearly from t=0.3s to t=4.4s then closes mouth cleanly in character expression (>=1.6s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft rubbery dough wobble, warm dad chuckle, bright toddler giggle. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 005 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3834544eec00c406",
+    "dialogue": "Uh-oh! Fin, this dough is a giant hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot across marble prep table, Eye Level: Ben reaches up with one cautious index finger to poke the overhanging cream dough brim above his forehead; it jiggles like a giant marshmallow pillow as Ben chuckles warmly and Fin rocks sheepishly heel-to-toe behind the counter."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep41_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0045–0050 | kb location: env_28_pizzeria_prep_patio cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_fin @char_ben_dough_hat_ep41 @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Medium Side Two-Shot, Eye Level. Snappy lateral tracking pan following Fin's exaggerated lean-back as the sticky taffy dough stretches wide Shot 1 (0s-6s): Close-Medium Side Two-Shot, Eye Level: Fin grabs the drooping cream dough edge with both hands to help lift it off Ben's head, leans all the way back with braced sneakers, and stretches a thick glossy taffy band across the table that snaps him gently forward with a bouncy cartoon boing. Lighting: crisp ~5500K-6000K bright outdoor patio daylight, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.3s): \"It is too sticky!\" (Fin speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Ben keeps lips closed naturally while reacting.) Audio & Voice: comical elastic dough stretch squeak, soft sticky pull sound. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 006 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "42deb7ced33e8995",
+    "dialogue": "It is too sticky!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close-Medium Side Two-Shot, Eye Level: Fin grabs the drooping cream dough edge with both hands to help lift it off Ben's head, leans all the way back with braced sneakers, and stretches a thick glossy taffy band across the table that snaps him gently forward with a bouncy cartoon boing."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep41_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0052–0057 | kb location: env_28_pizzeria_prep_patio cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Table Shot, Eye Level. Crisp low-angle push-in as Fin dramatically presents the flattened empty flour sack Shot 1 (0s-8s): Low Child-Eye Table Shot, Eye Level: Fin peels his sticky fingers free with a pop, scoops up the crumpled empty sky-blue flour sack (prop #1), and shakes it dramatically upside down beside the yellow bowl (prop #2) until a single tiny puff of flour flutters out. Lighting: crisp ~5500K-6000K bright morning daylight on white-veined marble counter, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–4.8s): \"I used the whole bag for a big pizza!\" (Fin speaks clearly from t=0.3s to t=4.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: crisp paper sack crinkle, earnest bright toddler voice. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 8s, characters hold a clean natural final pose matching the resolved beat of scene 007 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "4b51429e39a97bc5",
+    "dialogue": "I used the whole bag for a big pizza!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Child-Eye Table Shot, Eye Level: Fin peels his sticky fingers free with a pop, scoops up the crumpled empty sky-blue flour sack (prop #1), and shakes it dramatically upside down beside the yellow bowl (prop #2) until a single tiny puff of flour flutters out."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep41_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0059–0064 | kb location: env_28_pizzeria_prep_patio cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_alex @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway Shot looking west, Eye Level. Energetic lateral whip-free pan westward to the stone archway as Alex lunges and catches the drifting dough loop Shot 1 (0s-6s): Medium Archway Shot looking west, Eye Level: A long glossy cream dough loop drifts sideways through the sunlit stone archway; Alex lunges forward like a baseball outfielder to catch it before it touches the flagstones, skids two brisk sneaker steps, and leans back steadily like a tug-of-war coach. Lighting: crisp ~5500K-6000K bright daylight streaming through sunlit stone archway, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–3.8s): \"Whoa! Stretch it out. Pull it slowly!\" (Alex speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=2.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: smooth rubbery dough stretch, energetic big-brother cadence. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 008 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f7a4dd20304ac241",
+    "dialogue": "Whoa! Stretch it out. Pull it slowly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway Shot looking west, Eye Level: A long glossy cream dough loop drifts sideways through the sunlit stone archway; Alex lunges forward like a baseball outfielder to catch it before it touches the flagstones, skids two brisk sneaker steps, and leans back steadily like a tug-of-war coach."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep41_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0066–0071 | kb location: env_27_courtyard_pizzeria cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_ben_dough_hat_ep41 @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Courtyard Entry Two-Shot, Eye Level. Brisk horizontal tracking glide across the sunlit courtyard linking Ben's dough hat to Alex's braced pull Shot 1 (0s-6s): Wide Courtyard Entry Two-Shot, Eye Level: Pulled gently forward by the stretchy cream dough band connecting his head to Alex's hands like a giant glossy jump-rope, Ben shuffles out into the sunny courtyard with comical tip-toe balance and wide laughing eyes. Lighting: crisp ~5500K-6000K vibrant sunny courtyard daylight under pastel-bunting timber pergola, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.8s): \"Whoa! It is too stretchy!\" (Ben speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Alex keeps lips closed naturally while reacting.) Audio & Voice: playful elastic twang, warm laughing dad baritone, bright birdsong. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 009 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f820f81b9ffb6d72",
+    "dialogue": "Whoa! It is too stretchy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Courtyard Entry Two-Shot, Eye Level: Pulled gently forward by the stretchy cream dough band connecting his head to Alex's hands like a giant glossy jump-rope, Ben shuffles out into the sunny courtyard with comical tip-toe balance and wide laughing eyes."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep41_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0073–0078 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_fin @char_ben @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Side Oak Table Two-Shot, Eye Level. Snappy optical follow tilting from Ben's springing hair down to the heavy dough PLOP on oak table 1 Shot 1 (0s-6s): Medium Side Oak Table Two-Shot, Eye Level: With a rubbery elastic peel-off, the colossal 120 cm cream dough (prop #4) slides smoothly off Ben's hair and lands with a wobbly heavy PLOP squarely atop honey-oak picnic table 1; Ben's chestnut hair springs upright in fluffy relief as he pats his head. Lighting: crisp ~5500K-6000K bright outdoor courtyard daylight, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.8s): \"Phew! Free hair at last!\" (Ben speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft rubbery slide, heavy dough *PLOP!* on oak wood, relieved dad laugh. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 010 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "403081bb7ff00499",
+    "dialogue": "Phew! Free hair at last!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Side Oak Table Two-Shot, Eye Level: With a rubbery elastic peel-off, the colossal 120 cm cream dough (prop #4) slides smoothly off Ben's hair and lands with a wobbly heavy PLOP squarely atop honey-oak picnic table 1; Ben's chestnut hair springs upright in fluffy relief as he pats his head."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep41_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0080–0085 | kb location: env_27_courtyard_pizzeria cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Bench Angle Solo Shot, Eye Level. Tightening optical push-in on the oak table as the red-handled rolling pin gets swallowed by sticky elastic dough Shot 1 (0s-6s): Medium Bench Angle Solo Shot, Eye Level: Determined to flatten the giant 120 cm dough mound (prop #4), Fin presses the red-handled wooden rolling pin (prop #5) briskly back and forth — until the glossy dough wraps around the barrel with a sticky SQUELCH and traps it tight while Fin's feet lift off the bench! Lighting: crisp ~5500K-6000K bright sunlit courtyard daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.8s): \"Roll, roll... oh no, stuck!\" (Fin speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: gentle wood roll, sticky dough suction *SQUELCH!*, startled toddler squeak. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 011 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e816d87f124f1431",
+    "dialogue": "Roll, roll... oh no, stuck!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Bench Angle Solo Shot, Eye Level: Determined to flatten the giant 120 cm dough mound (prop #4), Fin presses the red-handled wooden rolling pin (prop #5) briskly back and forth — until the glossy dough wraps around the barrel with a sticky SQUELCH and traps it tight while Fin's feet lift off the bench!"
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep41_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0087–0092 | kb location: env_27_courtyard_pizzeria cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_ruby @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Reverse Gate Two-Shot, Eye Level. Snappy reverse-angle push-in as Ruby skids to a halt at the courtyard gate and stares up at the dough mountain Shot 1 (0s-6s): Medium Reverse Gate Two-Shot, Eye Level: Ruby skips brightly into the courtyard and skids to an instant cartoon freeze, her eyes widening like saucers as she stares at the colossal cream dough mountain (prop #4) overflowing oak table 1 with the trapped rolling pin (prop #5) poking straight up like a flagpole. Lighting: crisp ~5500K-6000K crisp sunny courtyard daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–3.8s): \"Fin! Why is the dough so big?\" (Ruby speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=2.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: light sneaker footsteps on stone pavers, surprised big-sister tone. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 012 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b9a2076b8425cbab",
+    "dialogue": "Fin! Why is the dough so big?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Reverse Gate Two-Shot, Eye Level: Ruby skips brightly into the courtyard and skids to an instant cartoon freeze, her eyes widening like saucers as she stares at the colossal cream dough mountain (prop #4) overflowing oak table 1 with the trapped rolling pin (prop #5) poking straight up like a flagpole."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep41_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0094–0099 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_ruby @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Opposing Side Table Two-Shot, Eye Level. Dynamic horizontal center-frame framing capturing Ruby and Fin bracing heels in opposing cartoon tug-of-war Shot 1 (0s-6s): Medium Opposing Side Table Two-Shot, Eye Level: Ruby and Fin grab opposite rims of the colossal elastic dough around the stuck rolling pin (prop #5), brace their heels in unison, and lean far back in a goofy sibling tug-of-war — stretching the glossy cream sheet dramatically wider across the gap. Lighting: crisp ~5500K-6000K bright courtyard daylight under timber pergola, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.8s): \"Okay, pull it back, Fin!\" (Ruby speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: stretchy elastic hum, determined playful sibling effort. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 013 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a7111c23f37716b8",
+    "dialogue": "Okay, pull it back, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Opposing Side Table Two-Shot, Eye Level: Ruby and Fin grab opposite rims of the colossal elastic dough around the stuck rolling pin (prop #5), brace their heels in unison, and lean far back in a goofy sibling tug-of-war — stretching the glossy cream sheet dramatically wider across the gap."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep41_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0101–0106 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_fin @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Dramatic Stretch Angle Two-Shot, 28mm. Low-angle wide horizontal sweep following the glossy 220 cm cream dough bridge spanning from oak table 1 to oak table 2 Shot 1 (0s-6s): Low Dramatic Stretch Angle Two-Shot, 28mm: With a rubbery BOING-STRETCH, the colossal elastic dough pulls 220 cm wide right across the sunny walkway from honey-oak table 1 onto honey-oak table 2, turning into a gleaming giant cream bridge while Fin drops his jaw. Lighting: crisp ~5500K-6000K bright outdoor courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.3s): \"It is too big!\" (Fin speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Ruby keeps lips closed naturally while reacting.) Audio & Voice: comical stretching rubber-band boing, amazed toddler exclamation. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 014 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ee0427fc0115745e",
+    "dialogue": "It is too big!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Dramatic Stretch Angle Two-Shot, 28mm: With a rubbery BOING-STRETCH, the colossal elastic dough pulls 220 cm wide right across the sunny walkway from honey-oak table 1 onto honey-oak table 2, turning into a gleaming giant cream bridge while Fin drops his jaw."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep41_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0108–0113 | kb location: env_27_courtyard_pizzeria cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Pergola Corner Shot, tilting slightly upward. Snappy upward tilt following the floppy dough loop flipping off Alex's oak peel board onto the 240 cm pergola post Shot 1 (0s-6s): Medium Pergola Corner Shot, tilting slightly upward: Hustling in with the round oak peel board (prop #6) to prop up the sagging middle, Alex accidentally flicks a floppy elastic loop upward — it flies TWANG-HOOK straight onto a 240 cm timber pergola post and snags neatly overhead! Lighting: crisp ~5500K-6000K bright sunlit pergola daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–2.8s): \"Oops! Up on the post!\" (Alex speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: quick elastic *TWANG-HOOK!* on timber beam, surprised brother chuckle. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 015 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a13f44b20d639698",
+    "dialogue": "Oops! Up on the post!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Pergola Corner Shot, tilting slightly upward: Hustling in with the round oak peel board (prop #6) to prop up the sagging middle, Alex accidentally flicks a floppy elastic loop upward — it flies TWANG-HOOK straight onto a 240 cm timber pergola post and snags neatly overhead!"
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep41_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0115–0120 | kb location: env_27_courtyard_giant_dough_ep41 single",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_fin @char_alex @env_27_courtyard_giant_dough_ep41 @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Courtyard Establishing Two-Shot, Eye Level. Slow steady pull-back revealing the full colossal cream dough canopy draped across both oak tables and the pergola post Shot 1 (0s-6s): Wide Courtyard Establishing Two-Shot, Eye Level: Wide architectural reveal matching the stretched-dough courtyard anchor: the colossal glossy cream dough now spans both honey-oak tables and arches high to the timber pergola post like a gigantic white trampoline canopy while Fin bounces on his toes in awe. Lighting: crisp ~5500K-6000K vibrant sunny courtyard daylight with pastel bunting overhead, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.3s): \"It looks like a giant bed!\" (Fin speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Alex keeps lips closed naturally while reacting.) Audio & Voice: comic grand brass-free gentle breeze rustle, awestruck toddler giggle. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 016 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b7940362e5db2e22",
+    "dialogue": "It looks like a giant bed!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Courtyard Establishing Two-Shot, Eye Level: Wide architectural reveal matching the stretched-dough courtyard anchor: the colossal glossy cream dough now spans both honey-oak tables and arches high to the timber pergola post like a gigantic white trampoline canopy while Fin bounces on his toes in awe."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep41_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0122–0127 | kb location: env_28_pizzeria_prep_patio cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_emma @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Front Prep Patio Shot, Eye Level. Crisp eye-level lateral track following Mom Emma from the marble prep counter toward the sunny archway Shot 1 (0s-6s): Medium Front Prep Patio Shot, Eye Level: NEAR-MISS CAMEO: Mom Emma breezes into the prep patio carrying the cold red tomato sauce bowl (prop #7), stops with a puzzled head-tilt at the empty flour sack (prop #1) and dusty white counter, and leans toward the archway calling warmly for Fin. Lighting: crisp ~5500K-6000K bright shaded patio daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–3.3s): \"Fin? Is everything okay out there?\" (Emma speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin).) Audio & Voice: gentle ceramic bowl set-down, warm curious mom melody. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 017 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a5a327a2054d9b0c",
+    "dialogue": "Fin? Is everything okay out there?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Front Prep Patio Shot, Eye Level: NEAR-MISS CAMEO: Mom Emma breezes into the prep patio carrying the cold red tomato sauce bowl (prop #7), stops with a puzzled head-tilt at the empty flour sack (prop #1) and dusty white counter, and leans toward the archway calling warmly for Fin."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep41_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0129–0134 | kb location: env_27_courtyard_pizzeria cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway-Facing Solo Shot, Eye Level. Snappy push-in on Fin popping straight upright beside the stone archway to hide the giant drooping dough edge Shot 1 (0s-6s): Medium Archway-Facing Solo Shot, Eye Level: Startled by Mom's voice, Fin snaps bolt-upright beside the stone archway like a tiny toy soldier, swiftly tucks a drooping glossy cream dough corner behind his frog romper, and calls back with oversized innocent eyes and a huge sunny grin. Lighting: crisp ~5500K-6000K bright courtyard sunlight framing stone archway, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.8s): \"Yes, Mommy! Big pizza coming!\" (Fin speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: quick playful tiptoe stop, bright cheerful toddler call. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 018 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9575502f2fc45029",
+    "dialogue": "Yes, Mommy! Big pizza coming!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway-Facing Solo Shot, Eye Level: Startled by Mom's voice, Fin snaps bolt-upright beside the stone archway like a tiny toy soldier, swiftly tucks a drooping glossy cream dough corner behind his frog romper, and calls back with oversized innocent eyes and a huge sunny grin."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep41_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0136–0141 | kb location: env_27_courtyard_pizzeria cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_ruby @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Courtyard Two-Shot, Eye Level. Quick optical pan from Ruby's urgent tiptoe whisper up to the gigantic swaying cream dough hammock overhead Shot 1 (0s-6s): Medium Courtyard Two-Shot, Eye Level: Ruby tiptoes over beside Fin, cups both hands around her mouth for an urgent whisper while pointing back toward the prep patio, as the colossal cream dough canopy dips and sways like a giant hammock right behind her. Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.8s): \"Mommy is coming back soon!\" (Ruby speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft swaying elastic creak, quiet hurried sister whisper. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 019 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8fb0dc3063350921",
+    "dialogue": "Mommy is coming back soon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Courtyard Two-Shot, Eye Level: Ruby tiptoes over beside Fin, cups both hands around her mouth for an urgent whisper while pointing back toward the prep patio, as the colossal cream dough canopy dips and sways like a giant hammock right behind her."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep41_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0143–0150 | kb location: env_27_courtyard_pizzeria cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_ben @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Courtyard Overview Two-Shot. High 3/4 wide pull-back showing Ben and Alex propping up the sagging dough canopy with wooden peel boards Shot 1 (0s-6s): High 3/4 Courtyard Overview Two-Shot: Racing to keep the heavy sagging center off the stone pavers, Ben and Alex hoist wooden peel boards (prop #6) skyward like circus tent poles — accidentally stretching the glossy white canopy even wider over both honey-oak tables! Lighting: crisp ~5500K-6000K bright overhead sunny courtyard daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.8s): \"Hold on! Pull it slowly!\" (Ben speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Alex keeps lips closed naturally while reacting.) Audio & Voice: gentle wooden press, wide elastic stretch groan, cheerful dad coaching. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 020 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e14879f37f789b08",
+    "dialogue": "Hold on! Pull it slowly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Courtyard Overview Two-Shot: Racing to keep the heavy sagging center off the stone pavers, Ben and Alex hoist wooden peel boards (prop #6) skyward like circus tent poles — accidentally stretching the glossy white canopy even wider over both honey-oak tables!"
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep41_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0152–0157 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Angle Under Canopy Solo Shot, Eye Level. Low upward angle under the glowing dough ceiling with a snappy micro-bounce following Fin's chef hat pop Shot 1 (0s-6s): Low Angle Under Canopy Solo Shot, Eye Level: Stepping curiously beneath the taut cream dough canopy, Fin pokes the plump underside with one tiny finger — it rebounds BOING-BOING like a giant marshmallow drum and playfully boops the top of his white chef hat (prop #8) crooked! Lighting: crisp ~5500K-6000K bright sunlit courtyard daylight bouncing softly off white dough underside, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.1s): \"Whoa! Boing, boing!\" (Fin speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin).) Audio & Voice: playful cartoon rubbery *BOING-BOING!*, delighted toddler laughter. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 021 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0d65336a368977f8",
+    "dialogue": "Whoa! Boing, boing!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Angle Under Canopy Solo Shot, Eye Level: Stepping curiously beneath the taut cream dough canopy, Fin pokes the plump underside with one tiny finger — it rebounds BOING-BOING like a giant marshmallow drum and playfully boops the top of his white chef hat (prop #8) crooked!"
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep41_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0159–0164 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_ben @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Two-Shot by bench, Eye Level. Intimate medium two-shot optical push-in as a drooping dough ribbon sneaks down onto Ben's sage polo shoulder Shot 1 (0s-6s): Medium Close-Up Two-Shot by bench, Eye Level: Kneeling beside the oak bench to straighten Fin's crooked chef hat (prop #8), Ben doesn't notice a sneaky drooping ribbon loop from the canopy slowly lowering like a curtain until it lands STICK-TAP right across his sage polo shoulder! Lighting: crisp ~5500K-6000K bright outdoor courtyard daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.8s): \"Careful! It is too sticky!\" (Ben speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft sticky tap on fabric, warm chuckling dad voice. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 022 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ed75c7955ed1d06c",
+    "dialogue": "Careful! It is too sticky!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Two-Shot by bench, Eye Level: Kneeling beside the oak bench to straighten Fin's crooked chef hat (prop #8), Ben doesn't notice a sneaky drooping ribbon loop from the canopy slowly lowering like a curtain until it lands STICK-TAP right across his sage polo shoulder!"
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep41_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0166–0171 | kb location: env_27_courtyard_pizzeria cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_ruby @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Opposite Oak Table Two-Shot, Eye Level. Brisk lateral tracking shift from Ruby's fanning checkered towel to Alex popping the rolling pin free with a flourish Shot 1 (0s-6s): Medium Opposite Oak Table Two-Shot, Eye Level: Ruby briskly fans the wobbling dough edge with the red-white checkered towel (prop #8) like an eager kitchen teammate while Alex twists, tugs, and pops the trapped red-handled rolling pin (prop #5) cleanly free with a triumphant victory spin! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–2.3s): \"Got the rolling pin!\" (Alex speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Ruby keeps lips closed naturally while reacting.) Audio & Voice: breezy cloth swoosh, crisp *POP!* release, triumphant brother cheer. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 023 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "abc1cae7869a2994",
+    "dialogue": "Got the rolling pin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Opposite Oak Table Two-Shot, Eye Level: Ruby briskly fans the wobbling dough edge with the red-white checkered towel (prop #8) like an eager kitchen teammate while Alex twists, tugs, and pops the trapped red-handled rolling pin (prop #5) cleanly free with a triumphant victory spin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep41_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0173–0178 | kb location: env_27_courtyard_pizzeria cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Tight Sunny Table Corner Close-Up, Eye Level. Snappy dramatic optical push-in onto Fin's sparkling eyes as his bold toddler brainstorm strikes Shot 1 (0s-6s): Tight Sunny Table Corner Close-Up, Eye Level: Staring up at the puffy white canopy spanning the courtyard, Fin freezes for half a beat, snaps his dark-brown eyes huge with a bright cartoon brainstorm, and smacks his little palms together horizontally to mime squishing it flat! Lighting: crisp ~5500K-6000K bright warm-neutral sunny courtyard corner light, soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.8s): \"I know! Make it flat!\" (Fin speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: bright playful lightbulb chime, confident toddler grin. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 024 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8efcf1255471e350",
+    "dialogue": "I know! Make it flat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Tight Sunny Table Corner Close-Up, Eye Level: Staring up at the puffy white canopy spanning the courtyard, Fin freezes for half a beat, snaps his dark-brown eyes huge with a bright cartoon brainstorm, and smacks his little palms together horizontally to mime squishing it flat!"
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep41_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0180–0185 | kb location: env_27_courtyard_giant_dough_ep41 single",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_fin @char_ruby @env_27_courtyard_giant_dough_ep41 @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Hero Establishing Two-Shot, Eye Level. Sweeping panoramic wide reveal matching the stretched-dough courtyard anchor across both oak tables and pergola posts Shot 1 (0s-8s): Wide Hero Establishing Two-Shot, Eye Level: THUMBNAIL CLIMAX: Full panoramic reveal matching the stretched-dough courtyard anchor — the colossal cream pizza dough bridges both honey-oak tables and arches high across the timber pergola posts while Ruby spreads both arms wide in hilarious disbelief and Fin beams proudly. Lighting: crisp ~5500K-6000K brilliant sunny courtyard daylight with pastel bunting, clean crisp shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–3.8s): \"The dough stretched across the whole restaurant!\" (Ruby speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=4.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: comical grand elastic stretch hum, amazed big-sister exclamation. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 8s, characters hold a clean natural final pose matching the resolved beat of scene 025 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "611e2a30fff784a5",
+    "dialogue": "The dough stretched across the whole restaurant!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Wide Hero Establishing Two-Shot, Eye Level: THUMBNAIL CLIMAX: Full panoramic reveal matching the stretched-dough courtyard anchor — the colossal cream pizza dough bridges both honey-oak tables and arches high across the timber pergola posts while Ruby spreads both arms wide in hilarious disbelief and Fin beams proudly."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep41_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0187–0192 | kb location: env_27_courtyard_pizzeria cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_ben @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway Upward-Tilted Solo Shot. Upward-tilted medium push-in on Ben peeling the last ribbon off his polo and laughing skyward Shot 1 (0s-6s): Medium Archway Upward-Tilted Solo Shot: Neatly peeling the last stray white ribbon off his sage polo shoulder, Ben tilts his head all the way back to survey the giant swaying canopy overhead, adjusts his round black glasses, and bursts into a hearty good-natured dad laugh. Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.8s): \"That is one giant pizza!\" (Ben speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: gentle elastic sway overhead, warm booming dad laugh. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 026 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "53788b78671d03b7",
+    "dialogue": "That is one giant pizza!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway Upward-Tilted Solo Shot: Neatly peeling the last stray white ribbon off his sage polo shoulder, Ben tilts his head all the way back to survey the giant swaying canopy overhead, adjusts his round black glasses, and bursts into a hearty good-natured dad laugh."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep41_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0194–0199 | kb location: env_27_courtyard_pizzeria cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Herb-Planter Edge Solo Shot, Eye Level. Comedic deadpan slow optical push-in from the tiny mozzarella bowl in Alex's hands to the gigantic dough canopy behind him Shot 1 (0s-6s): Medium Herb-Planter Edge Solo Shot, Eye Level: Alex holds up the tiny cold mozzarella cheese bowl (prop #7) right beside the gigantic courtyard-wide dough canopy, glances deadpan from the tiny bowl up to the massive canopy and back, and shakes his head with dry big-brother comedy. Lighting: crisp ~5500K-6000K bright sunny courtyard daylight beside herb planters, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–2.8s): \"We need a hundred cheeses!\" (Alex speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: comic dry chuckle, soft ceramic bowl tilt, sunny courtyard ambience. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 027 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b0c4b77722b0593a",
+    "dialogue": "We need a hundred cheeses!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Herb-Planter Edge Solo Shot, Eye Level: Alex holds up the tiny cold mozzarella cheese bowl (prop #7) right beside the gigantic courtyard-wide dough canopy, glances deadpan from the tiny bowl up to the massive canopy and back, and shakes his head with dry big-brother comedy."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep41_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0201–0206 | kb location: env_28_pizzeria_prep_patio cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_emma @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Prep Patio Archway Shot, Eye Level. Brisk lateral tracking glide following Mom Emma as she folds the checkered towel and steps toward the archway Shot 1 (0s-6s): Medium Prep Patio Archway Shot, Eye Level: Having wiped the marble counter sparkling clean with the folded red-white checkered towel (prop #8), Mom Emma sets it down with a crisp pat, turns brightly toward the garden archway, and calls out the cheerful countdown to roll the dough. Lighting: crisp ~5500K-6000K bright morning daylight across clean prep patio, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–3.3s): \"Time to roll the dough, kids!\" (Emma speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin).) Audio & Voice: crisp towel pat on marble, warm inviting mom call. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 028 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e4ed9d0a76680570",
+    "dialogue": "Time to roll the dough, kids!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Prep Patio Archway Shot, Eye Level: Having wiped the marble counter sparkling clean with the folded red-white checkered towel (prop #8), Mom Emma sets it down with a crisp pat, turns brightly toward the garden archway, and calls out the cheerful countdown to roll the dough."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep41_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0208–0213 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_fin @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot beside low dough overhang, Eye Level. Snappy two-shot push-in as Fin and Ruby whip their heads toward the archway then point straight at the wooden peel board Shot 1 (0s-6s): Medium Two-Shot beside low dough overhang, Eye Level: At Mom's call, Fin and Ruby whip their heads toward the archway in comic alarm, then Fin whispers his speedy flatten-it scheme pointing excitedly at the sturdy round oak peel board (prop #6) beside a thick dough lobe draped low on the stone terrace! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.3s): \"Quick! Use the big wooden board!\" (Fin speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Ruby keeps lips closed naturally while reacting.) Audio & Voice: eager whispered toddler voice, quick excited nod. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 029 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d4a4ba807d1530eb",
+    "dialogue": "Quick! Use the big wooden board!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot beside low dough overhang, Eye Level: At Mom's call, Fin and Ruby whip their heads toward the archway in comic alarm, then Fin whispers his speedy flatten-it scheme pointing excitedly at the sturdy round oak peel board (prop #6) beside a thick dough lobe draped low on the stone terrace!"
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep41_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0215–0220 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_fin @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Terrace Edge Two-Shot, Eye Level. Low floor-level tracking glide as Fin and Ruby hustle the round oak board squarely onto the ground-level dough cushion Shot 1 (0s-6s): Low Terrace Edge Two-Shot, Eye Level: Safe ground-level staging: hustling right at stone-paver floor level (never on any high table), Fin and Ruby carry the round oak peel board (prop #6) together and press it squarely PAT onto the thick elastic cream dough cushion draped over the terrace stones. Lighting: crisp ~5500K-6000K crisp sunlit courtyard stone pavers, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.8s): \"Put it flat right here!\" (Ruby speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft cushioned wood-on-dough *PAT!*, confident sister cadence. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 030 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "92cc38b27c74dfe7",
+    "dialogue": "Put it flat right here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Terrace Edge Two-Shot, Eye Level: Safe ground-level staging: hustling right at stone-paver floor level (never on any high table), Fin and Ruby carry the round oak peel board (prop #6) together and press it squarely PAT onto the thick elastic cream dough cushion draped over the terrace stones."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep41_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0222–0227 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_fin @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Courtyard Floor Two-Shot, Eye Level. Brisk floor-level optical push-in as Fin and Ruby clasp hands and coil their knees for a synchronized countdown hop Shot 1 (0s-6s): Medium Courtyard Floor Two-Shot, Eye Level: WRONG-CHOICE DEAD-END 1/4: Clasping hands right at stone-paver floor level beside the round oak board (prop #6), Fin and Ruby coil their knees in an exaggerated springy cartoon countdown, bobbing twice before their gentle synchronized hop. Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.8s): \"Jump on the board! Make it flat!\" (Fin speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=2.2s silent tail margin); Ruby keeps lips closed naturally while reacting.) Audio & Voice: eager toddler countdown bounce, lively sunlit outdoor ambience. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 031 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "04a4ce451ee4b548",
+    "dialogue": "Jump on the board! Make it flat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Courtyard Floor Two-Shot, Eye Level: WRONG-CHOICE DEAD-END 1/4: Clasping hands right at stone-paver floor level beside the round oak board (prop #6), Fin and Ruby coil their knees in an exaggerated springy cartoon countdown, bobbing twice before their gentle synchronized hop."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep41_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0229–0234 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Bouncy Action Two-Shot, Eye Level. Snappy low-angle vertical micro-tilt matching the joyful 15 cm pillow-trampoline bounce of both kids Shot 1 (0s-8s): Low Bouncy Action Two-Shot, Eye Level: WRONG-CHOICE DEAD-END 2/4: Both kids hop gently onto the ground-level oak board (prop #6) — instantly the plump elastic cream dough springs right back BOING-BOING like a marshmallow trampoline, lifting both laughing kids 15 cm into the sunny air! Lighting: crisp ~5500K-6000K bright sunlit courtyard daylight, clean crisp shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.1s): \"Whoa! Boing, boing!\" (Ruby speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=5.9s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: comic soft trampoline *BOING-BOING!*, delighted sibling giggles. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 8s, characters hold a clean natural final pose matching the resolved beat of scene 032 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "6ff09c3aab27658f",
+    "dialogue": "Whoa! Boing, boing!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Bouncy Action Two-Shot, Eye Level: WRONG-CHOICE DEAD-END 2/4: Both kids hop gently onto the ground-level oak board (prop #6) — instantly the plump elastic cream dough springs right back BOING-BOING like a marshmallow trampoline, lifting both laughing kids 15 cm into the sunny air!"
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep41_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0236–0241 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_ruby @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Low Terrace Floor Two-Shot. Low-angle horizontal sweep from Ruby's stuck sneaker to Fin's lifted shoe stretching twin glossy white taffy strands Shot 1 (0s-6s): Close Low Terrace Floor Two-Shot: WRONG-CHOICE DEAD-END 3/4: Landing safely beside the oak board (prop #6), Ruby lifts one pink-white sneaker and Fin lifts one little foot — twin glossy white elastic dough strands stretch comically straight from the terrace dough to their soles like chewing gum! Lighting: crisp ~5500K-6000K bright sunlit stone pavers, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–3.3s): \"Uh-oh! It is too sticky!\" (Ruby speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: comical sticky taffy stretch squeak, startled funny sister gasp. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 033 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a3be14d2ca38c3cf",
+    "dialogue": "Uh-oh! It is too sticky!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Low Terrace Floor Two-Shot: WRONG-CHOICE DEAD-END 3/4: Landing safely beside the oak board (prop #6), Ruby lifts one pink-white sneaker and Fin lifts one little foot — twin glossy white elastic dough strands stretch comically straight from the terrace dough to their soles like chewing gum!"
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep41_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0243–0248 | kb location: env_27_courtyard_pizzeria cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_fin @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Bench Corner Two-Shot, Eye Level. Gentle medium pull-back from the kids peeling elastic strands on the bench to reveal the giant dough canopy still untouched above Shot 1 (0s-8s): Medium Bench Corner Two-Shot, Eye Level: WRONG-CHOICE DEAD-END 4/4: Perched safely on the oak bench peeling gentle taffy strands off their soles while the colossal dough canopy still stretches completely intact overhead, Fin laughs sheepishly admitting their bouncy plan flopped. Lighting: crisp ~5500K-6000K bright sunlit courtyard table corner, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–4.3s): \"Oops! Jumping did not work! Pull it back!\" (Fin speaks clearly from t=0.3s to t=4.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Ruby keeps lips closed naturally while reacting.) Audio & Voice: playful taffy pull sound, laughing defeated toddler sigh. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 8s, characters hold a clean natural final pose matching the resolved beat of scene 034 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "80801361ff45810c",
+    "dialogue": "Oops! Jumping did not work! Pull it back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Bench Corner Two-Shot, Eye Level: WRONG-CHOICE DEAD-END 4/4: Perched safely on the oak bench peeling gentle taffy strands off their soles while the colossal dough canopy still stretches completely intact overhead, Fin laughs sheepishly admitting their bouncy plan flopped."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep41_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0250–0255 | kb location: env_27_courtyard_giant_dough_ep41 single",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_emma @char_fin @env_27_courtyard_giant_dough_ep41 @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Courtyard Entry Two-Shot, Eye Level. Smooth optical push-in from the stone archway as Mom Emma enters, spots the colossal dough tent, and breaks into a warm laugh Shot 1 (0s-6s): Wide Courtyard Entry Two-Shot, Eye Level: Mom Emma steps into the sunlit courtyard carrying the pastel-blue dry flour shaker (prop #9), stops short at the colossal cream dough canopy spanning both tables and pergola post, tilts her head, and bursts into warm amused good humor instead of anger! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–2.3s): \"Well, hello, giant pizza!\" (Emma speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: calm cheerful mom laugh, gentle metal shaker rattle. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 035 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "027cedb3a3014eaf",
+    "dialogue": "Well, hello, giant pizza!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Courtyard Entry Two-Shot, Eye Level: Mom Emma steps into the sunlit courtyard carrying the pastel-blue dry flour shaker (prop #9), stops short at the colossal cream dough canopy spanning both tables and pergola post, tilts her head, and bursts into warm amused good humor instead of anger!"
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep41_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0257–0262 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_emma @char_ruby @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Bench Cleanup Two-Shot, Eye Level. Crisp low bench-level push-in focusing on the sparkling white flour snowfall breaking the dough's stickiness Shot 1 (0s-6s): Low Bench Cleanup Two-Shot, Eye Level: Mom Emma shakes a sparkling snow-like dusting of dry white flour SHAKA-PUFF from the pastel-blue shaker (prop #9) onto Ruby's sticky dough strands and taps lightly — instantly the taffy releases and Ruby's pink-white sneakers pop 100% clean! Lighting: crisp ~5500K-6000K crisp sunlit stone pavers, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–2.8s): \"Dry flour stops sticky dough!\" (Emma speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Ruby keeps lips closed naturally while reacting.) Audio & Voice: soft flour-shaker *SHAKA-PUFF!*, crisp clean release tap, delighted sister giggle. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 036 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9a9ad3109f257356",
+    "dialogue": "Dry flour stops sticky dough!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Bench Cleanup Two-Shot, Eye Level: Mom Emma shakes a sparkling snow-like dusting of dry white flour SHAKA-PUFF from the pastel-blue shaker (prop #9) onto Ruby's sticky dough strands and taps lightly — instantly the taffy releases and Ruby's pink-white sneakers pop 100% clean!"
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep41_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0264–0269 | kb location: env_27_courtyard_pizzeria cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_emma @char_ben @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Oak Table Edge Two-Shot, Eye Level. Lively lateral pan following the snowy white flour puff across Ben's sticky fingers and his joyful jazz-hands wiggle Shot 1 (0s-6s): Medium Oak Table Edge Two-Shot, Eye Level: Emma dusts a soft sparkling cloud of dry white flour from shaker (prop #9) across Ben's fingers and the sticky tabletop corner; Ben slides his hands effortlessly free and wiggles his spotless fingers like a magician in delighted amazement! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.1s): \"Whoa! Magic snow!\" (Ben speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin); Emma keeps lips closed naturally while reacting.) Audio & Voice: gentle shaker puff, crisp smooth hand slide, amused dad cheer. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 037 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ef3e36ac9c260a11",
+    "dialogue": "Whoa! Magic snow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Oak Table Edge Two-Shot, Eye Level: Emma dusts a soft sparkling cloud of dry white flour from shaker (prop #9) across Ben's fingers and the sticky tabletop corner; Ben slides his hands effortlessly free and wiggles his spotless fingers like a magician in delighted amazement!"
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep41_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0271–0276 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_emma @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Pergola Post Release Two-Shot, Eye Level. Clean upward-to-downward tilt tracking the flour-dusted dough loop gliding smoothly off the timber pergola post Shot 1 (0s-6s): Medium Pergola Post Release Two-Shot, Eye Level: After Emma puffs a quick snowy arc of dry flour (prop #9) onto the snagged pergola loop, she coaches Alex to lift it gently — the silky non-stick cream dough glides smoothly off the 240 cm timber post without a single snag! Lighting: crisp ~5500K-6000K bright sunlit courtyard daylight under pergola, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–2.3s): \"Pull it slowly, Alex!\" (Emma speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Alex keeps lips closed naturally while reacting.) Audio & Voice: soft flour rustle, smooth gentle fabric-like dough slide off timber. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 038 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "df7f08b51981bda6",
+    "dialogue": "Pull it slowly, Alex!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Pergola Post Release Two-Shot, Eye Level: After Emma puffs a quick snowy arc of dry flour (prop #9) onto the snagged pergola loop, she coaches Alex to lift it gently — the silky non-stick cream dough glides smoothly off the 240 cm timber post without a single snag!"
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep41_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0278–0283 | kb location: env_27_courtyard_pizzeria cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_ben @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Overview Two-Shot. Smooth high 3/4 optical push-in as Ben and Alex rhythmically fold the giant flour-dusted dough sheet like a cozy quilt Shot 1 (0s-6s): High 3/4 Overview Two-Shot: Now coated in silky non-stick dry flour, the colossal cream dough folds neatly FLOP-PAT, FLOP-PAT across both honey-oak tables as Ben and Alex tuck each side inward like folding a giant fluffy white picnic blanket into one plump manageable bundle! Lighting: crisp ~5500K-6000K crisp sunny overhead courtyard daylight, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–2.3s): \"Pull it back... slowly!\" (Alex speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Ben keeps lips closed naturally while reacting.) Audio & Voice: crisp rhythmic soft dough fold *FLOP-PAT!*, satisfied brother-dad teamwork. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 039 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ce77d11cca008ca1",
+    "dialogue": "Pull it back... slowly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Overview Two-Shot: Now coated in silky non-stick dry flour, the colossal cream dough folds neatly FLOP-PAT, FLOP-PAT across both honey-oak tables as Ben and Alex tuck each side inward like folding a giant fluffy white picnic blanket into one plump manageable bundle!"
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep41_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0285–0292 | kb location: env_27_courtyard_pizzeria cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_fin @char_emma @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway-Facing Two-Shot, Eye Level. Cheerful lateral tracking glide matching Emma and Fin marching back through the sunlit stone archway Shot 1 (0s-6s): Medium Archway-Facing Two-Shot, Eye Level: With the sunny courtyard tables sparkling clear again, Mom Emma carries the tidy flour-dusted dough bundle on the round oak peel board (prop #6) through the stone archway while Fin marches briskly beside her, patting the non-stick dough proudly! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight framing sunlit stone archway, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.3s): \"It is not too sticky now!\" (Fin speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Emma keeps lips closed naturally while reacting.) Audio & Voice: cheerful marching footsteps on stone pavers, proud toddler voice. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 040 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a06181ec22f6d1be",
+    "dialogue": "It is not too sticky now!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway-Facing Two-Shot, Eye Level: With the sunny courtyard tables sparkling clear again, Mom Emma carries the tidy flour-dusted dough bundle on the round oak peel board (prop #6) through the stone archway while Fin marches briskly beside her, patting the non-stick dough proudly!"
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep41_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0294–0299 | kb location: env_28_pizzeria_prep_patio cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_emma @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Front Prep Table Two-Shot, Eye Level. Warm eye-level optical push-in centering on Emma flashing five outstretched fingers over the flour-dusted dough mound Shot 1 (0s-6s): Medium Front Prep Table Two-Shot, Eye Level: Back at the bright spotless prep patio, Emma centers the neat flour-dusted dough bundle on the white-veined marble counter, flashes five wide outstretched fingers with a sparkling smile, and invites Fin to turn one giant mound into five mini pizzas! Lighting: crisp ~5500K-6000K bright morning daylight under shaded vine patio, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–3.3s): \"One giant dough makes five pizzas!\" (Emma speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft dough pat on marble, warm uplifting mom voice. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 041 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3bf5889e78bc17a7",
+    "dialogue": "One giant dough makes five pizzas!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Front Prep Table Two-Shot, Eye Level: Back at the bright spotless prep patio, Emma centers the neat flour-dusted dough bundle on the white-veined marble counter, flashes five wide outstretched fingers with a sparkling smile, and invites Fin to turn one giant mound into five mini pizzas!"
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep41_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0301–0306 | kb location: env_28_pizzeria_prep_patio cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_ruby @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Prep Counter Two-Shot, Eye Level. Crisp straight-on optical push-in along the marble counter as Ruby and Fin tap-divide five neat equal mini dough balls Shot 1 (0s-6s): Straight-On Prep Counter Two-Shot, Eye Level: Using only the child-safe blunt rounded mint silicone spatula (prop #5 — zero sharp knives!), Ruby guides Fin's hands in five lively rhythmic TAP-TAP presses, dividing the big mound into five adorable equal round mini dough balls clustered naturally across the marble! Lighting: crisp ~5500K-6000K bright daylight on marble counter, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.8s): \"One, two, three, four, five!\" (Ruby speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft silicone press-tap on marble, cheerful rhythmic counting. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 042 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bf1c3f603e2578ab",
+    "dialogue": "One, two, three, four, five!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Prep Counter Two-Shot, Eye Level: Using only the child-safe blunt rounded mint silicone spatula (prop #5 — zero sharp knives!), Ruby guides Fin's hands in five lively rhythmic TAP-TAP presses, dividing the big mound into five adorable equal round mini dough balls clustered naturally across the marble!"
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep41_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0308–0313 | kb location: env_28_pizzeria_prep_patio cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_fin @char_emma @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Counter Side Two-Shot, Eye Level. Smooth rhythmic side-counter push-in tracking Fin's effortless rolling-pin glide across the flour-dusted marble Shot 1 (0s-6s): Medium Counter Side Two-Shot, Eye Level: Now on lightly flour-dusted marble, Fin rolls his mini dough ball briskly back and forth with the red-handled wooden rolling pin (prop #5) — gliding effortlessly into a neat round circle with zero sticking as Mom Emma claps proudly! Lighting: crisp ~5500K-6000K crisp daylight across marble prep counter, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.8s): \"Roll, roll, roll! I can do it!\" (Fin speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=2.2s silent tail margin); Emma keeps lips closed naturally while reacting.) Audio & Voice: rhythmic wooden rolling pin glide on marble, beaming toddler pride. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 043 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8a621964350ccb4e",
+    "dialogue": "Roll, roll, roll! I can do it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Counter Side Two-Shot, Eye Level: Now on lightly flour-dusted marble, Fin rolls his mini dough ball briskly back and forth with the red-handled wooden rolling pin (prop #5) — gliding effortlessly into a neat round circle with zero sticking as Mom Emma claps proudly!"
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep41_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0315–0320 | kb location: env_28_pizzeria_prep_patio cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_ruby @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Child-Eye Shaping Solo Shot, Eye Level. Gentle child-eye optical push-in as Ruby pinches two adorable long bunny ears onto her mini dough circle Shot 1 (0s-6s): Low Child-Eye Shaping Solo Shot, Eye Level: With nimble big-sister artistry, Ruby pinches and curves two adorable tall floppy bunny ears atop her smooth round mini dough base beside the wooden rolling pin (prop #5), tilting her head with a delighted smile! Lighting: crisp ~5500K-6000K bright outdoor patio daylight on marble counter, soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.8s): \"My pizza is a bunny!\" (Ruby speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: soft gentle dough pat, joyful big-sister tone. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 044 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e3cfe9286df135a0",
+    "dialogue": "My pizza is a bunny!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Child-Eye Shaping Solo Shot, Eye Level: With nimble big-sister artistry, Ruby pinches and curves two adorable tall floppy bunny ears atop her smooth round mini dough base beside the wooden rolling pin (prop #5), tilting her head with a delighted smile!"
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep41_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0322–0327 | kb location: env_28_pizzeria_prep_patio cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_alex @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Topping Counter Side Solo Shot, Eye Level. Snappy side-counter push-in catching Alex's brisk five-point pinch flourish shaping a bright star pizza Shot 1 (0s-6s): Medium Topping Counter Side Solo Shot, Eye Level: Alex briskly pinches five crisp symmetrical star points around his rolled mini dough base beside the wooden rolling pin (prop #5), spins the marble-dusted star slightly like a pro, and flashes a big-brother grin! Lighting: crisp ~5500K-6000K bright outdoor patio daylight across marble counter, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–2.8s): \"Look! A bright star pizza!\" (Alex speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: soft dough pat, lively upbeat brother voice. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 045 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "73a1bfe7bae93a2f",
+    "dialogue": "Look! A bright star pizza!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Topping Counter Side Solo Shot, Eye Level: Alex briskly pinches five crisp symmetrical star points around his rolled mini dough base beside the wooden rolling pin (prop #5), spins the marble-dusted star slightly like a pro, and flashes a big-brother grin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep41_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0329–0334 | kb location: env_28_pizzeria_prep_patio cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_ben @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Counter Two-Shot, Eye Level. Warm eye-level two-shot push-in capturing Ben adding teddy-bear ears while Fin proudly presents his smiley circle Shot 1 (0s-6s): Medium Counter Two-Shot, Eye Level: Ben adds two adorable round teddy-bear ears to his mini dough base while Fin leans in tilting his neat round mini pizza base toward Dad — both tap elbows in warm father-son chef teamwork! Lighting: crisp ~5500K-6000K bright daylight on marble counter, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–2.3s): \"Best tiny pizza team!\" (Ben speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: gentle playful dough pat, warm proud dad baritone. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 046 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "41a13b795d46b9bb",
+    "dialogue": "Best tiny pizza team!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Counter Two-Shot, Eye Level: Ben adds two adorable round teddy-bear ears to his mini dough base while Fin leans in tilting his neat round mini pizza base toward Dad — both tap elbows in warm father-son chef teamwork!"
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep41_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0336–0341 | kb location: env_28_pizzeria_prep_patio cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_emma @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Sauce Station Two-Shot, Eye Level. Steady close-medium push-in following Fin's focused wooden-spoon spiral of bright red cold tomato sauce Shot 1 (0s-6s): Medium Sauce Station Two-Shot, Eye Level: Mom Emma steadies the cold tomato sauce bowl (prop #7) while Fin sticks out the tip of his tongue in adorable concentration, swirling one neat bright-red spiral onto the Heart and Smiley Face dough bases without spilling a single drop! Lighting: crisp ~5500K-6000K bright daylight on white-veined marble counter, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–3.3s): \"One spoon of sauce... nicely done!\" (Emma speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft wooden spoon swirl, warm encouraging mom praise. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 047 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "257a8324a1d3d859",
+    "dialogue": "One spoon of sauce... nicely done!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Sauce Station Two-Shot, Eye Level: Mom Emma steadies the cold tomato sauce bowl (prop #7) while Fin sticks out the tip of his tongue in adorable concentration, swirling one neat bright-red spiral onto the Heart and Smiley Face dough bases without spilling a single drop!"
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep41_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0343–0348 | kb location: env_28_pizzeria_prep_patio cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_fin @char_ruby @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway-Side Counter Two-Shot, Eye Level. Lively horizontal tabletop glide across all five colorful mini pizzas as Fin and Ruby sprinkle toppings in rhythm Shot 1 (0s-6s): Medium Archway-Side Counter Two-Shot, Eye Level: Working side by side with the three cold topping bowls (prop #7), Fin and Ruby shower all five shaped mini pizzas (Bear, Bunny, Star, Heart, Smiley Face) with snowy mozzarella, sweet red and yellow bell peppers, and crisp green basil leaves! Lighting: crisp ~5500K-6000K bright sunlit archway light across marble counter, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.1s): \"So colorful!\" (Ruby speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft cheese sprinkle rustle, joyful sister sparkle. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 048 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8f191133e9f709c1",
+    "dialogue": "So colorful!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway-Side Counter Two-Shot, Eye Level: Working side by side with the three cold topping bowls (prop #7), Fin and Ruby shower all five shaped mini pizzas (Bear, Bunny, Star, Heart, Smiley Face) with snowy mozzarella, sweet red and yellow bell peppers, and crisp green basil leaves!"
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep41_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0350–0355 | kb location: env_28_pizzeria_prep_patio cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_alex @char_ben @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Tidy Prep Two-Shot. Snappy high 3/4 optical sweep from Alex's sparkling counter wipe across to Ben lining up all five mini pizzas on the board Shot 1 (0s-6s): High 3/4 Tidy Prep Two-Shot: With brisk comic flair, Alex whisks the marble prep counter sparkling spotless using the red-white checkered towel (prop #8) while Ben neatly arranges all five cute shaped mini pizzas onto the wooden serving board (prop #10)! Lighting: crisp ~5500K-6000K bright high-angle morning daylight across clean prep patio, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.3s–2.1s): \"All clean!\" (Alex speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin); Ben keeps lips closed naturally while reacting.) Audio & Voice: crisp cloth wipe on marble, neat wooden tray tap, upbeat brother voice. Cut. Alex's lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 049 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4bdf71128e593fc2",
+    "dialogue": "All clean!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Tidy Prep Two-Shot: With brisk comic flair, Alex whisks the marble prep counter sparkling spotless using the red-white checkered towel (prop #8) while Ben neatly arranges all five cute shaped mini pizzas onto the wooden serving board (prop #10)!"
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep41_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0357–0362 | kb location: env_28_pizzeria_prep_patio cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_emma @char_fin @env_28_pizzeria_prep_patio @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway Exit Two-Shot, Eye Level. Joyful lateral tracking glide following Mom Emma and marching Fin out through the sunlit stone archway Shot 1 (0s-6s): Medium Archway Exit Two-Shot, Eye Level: Sunny time-skip transition (zero hot ovens or flames shown): Mom Emma carries the wooden serving board (prop #10) brimming with five ready golden-baked animal and shape mini pizzas out through the stone archway while Fin marches proudly beside her! Lighting: crisp ~5500K-6000K bright golden-white midday sunlight through sunlit stone archway, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–2.8s): \"Ready for our pizza picnic!\" (Emma speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: lively joyful footsteps, warm cheerful mom voice, bright birdsong. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 050 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "89841184d928d6bf",
+    "dialogue": "Ready for our pizza picnic!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway Exit Two-Shot, Eye Level: Sunny time-skip transition (zero hot ovens or flames shown): Mom Emma carries the wooden serving board (prop #10) brimming with five ready golden-baked animal and shape mini pizzas out through the stone archway while Fin marches proudly beside her!"
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep41_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0364–0369 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_ben @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Oak Table Centerpiece Two-Shot, Eye Level. Warm optical push-in onto the centerpiece wooden serving board displaying all five golden animal-and-shape mini pizzas Shot 1 (0s-6s): Medium Oak Table Centerpiece Two-Shot, Eye Level: Back in the completely spotless sunlit courtyard, Ben sets the wooden serving board (prop #10) proudly dead-center on honey-oak table 1, presenting all five golden mini pizzas — Teddy Bear, Bunny, Star, Heart, and Smiley Face — as Fin claps eagerly! Lighting: crisp ~5500K-6000K vibrant sunny courtyard daylight under pastel-bunting pergola, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–3.3s): \"Look at those five mini pizzas!\" (Ben speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: soft wooden board thud on oak, happy toddler claps, warm dad baritone. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 051 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4396dfccde2570a3",
+    "dialogue": "Look at those five mini pizzas!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Oak Table Centerpiece Two-Shot, Eye Level: Back in the completely spotless sunlit courtyard, Ben sets the wooden serving board (prop #10) proudly dead-center on honey-oak table 1, presenting all five golden mini pizzas — Teddy Bear, Bunny, Star, Heart, and Smiley Face — as Fin claps eagerly!"
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep41_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0371–0376 | kb location: env_27_courtyard_pizzeria cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_ruby @char_alex @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Joyful Sibling Table Two-Shot, Eye Level. Cheerful horizontal two-shot framing as Ruby admires her Bunny pizza and Alex raises his Star pizza in a picnic toast Shot 1 (0s-6s): Medium Joyful Sibling Table Two-Shot, Eye Level: Ruby beams admiring her golden Bunny mini pizza on board (prop #10) while Alex raises his crisp five-point Star mini pizza high in a cheerful sibling picnic toast, both clinking their plates gently in bright laughter! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.3s–2.3s): \"Small pizzas are better!\" (Ruby speaks clearly from t=0.3s to t=2.3s then closes mouth cleanly in character expression (>=3.7s silent tail margin); Alex keeps lips closed naturally while reacting.) Audio & Voice: cheerful family picnic laughter, bright sunny courtyard birdsong. Cut. Ruby's clear medium-high US 7yo big-sister voice (warm, expressive, cheerful cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 052 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1247fd062f051d3e",
+    "dialogue": "Small pizzas are better!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Joyful Sibling Table Two-Shot, Eye Level: Ruby beams admiring her golden Bunny mini pizza on board (prop #10) while Alex raises his crisp five-point Star mini pizza high in a cheerful sibling picnic toast, both clinking their plates gently in bright laughter!"
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep41_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0378–0383 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_emma @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Warm Eye-Level Family Two-Shot. Gentle loving optical push-in as Mom Emma dabs away the last tiny white flour dot on Fin's rosy nose Shot 1 (0s-6s): Warm Eye-Level Family Two-Shot: Mom Emma leans in warmly and dabs away the very last tiny white flour dot on Fin's rosy nose using the red-white checkered cloth towel (prop #8), delivering the tender teamwork heart of the episode as Fin scrunches his nose in a happy giggle! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.3s–2.8s): \"Teamwork makes the best pizza!\" (Emma speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: gentle soft cloth dab, happy toddler giggle, warm loving mom voice. Cut. Emma's warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 053 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9ea5237637e76cc5",
+    "dialogue": "Teamwork makes the best pizza!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Warm Eye-Level Family Two-Shot: Mom Emma leans in warmly and dabs away the very last tiny white flour dot on Fin's rosy nose using the red-white checkered cloth towel (prop #8), delivering the tender teamwork heart of the episode as Fin scrunches his nose in a happy giggle!"
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep41_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0385–0390 | kb location: env_27_courtyard_pizzeria cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Playful Table Corner Solo Shot, Eye Level. Snappy comic push-in shifting from Fin's Smiley Face pizza to the tiny 8 cm leftover dough ball and his cheeky grin Shot 1 (0s-6s): Close Playful Table Corner Solo Shot, Eye Level: Admiring his golden Smiley Face mini pizza on board (prop #10), Fin's eyes dart sideways to spot one tiny 8 cm leftover raw cream dough ball sitting neatly in a corner saucer — instantly his eyebrows bounce into an adorable mischievous grin! Lighting: crisp ~5500K-6000K crisp sunny courtyard table corner light, clean neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.1s): \"Wait... one more!\" (Fin speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin).) Audio & Voice: tiny playful twinkle chime, sneaky cute toddler whisper. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 054 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "07d4c3a62e1199a2",
+    "dialogue": "Wait... one more!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Playful Table Corner Solo Shot, Eye Level: Admiring his golden Smiley Face mini pizza on board (prop #10), Fin's eyes dart sideways to spot one tiny 8 cm leftover raw cream dough ball sitting neatly in a corner saucer — instantly his eyebrows bounce into an adorable mischievous grin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep41_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0392–0397 | kb location: env_27_courtyard_pizzeria cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Bench Solo Shot, Eye Level. Playful eye-level push-in tracking Fin's nimble mini stretch turning the tiny dough ball into a 15 cm floppy chef cap Shot 1 (0s-6s): Medium Bench Solo Shot, Eye Level: BUTTON GAG CALLBACK 1/4: Fin playfully stretches the tiny leftover cream dough ball between his small hands — PULL, PULL, STRETCH! — shaping it into an adorable 15 cm floppy mini chef-hat disc while giggling mischievously! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.8s): \"Stretch, stretch... tiny chef hat!\" (Fin speaks clearly from t=0.3s to t=2.8s then closes mouth cleanly in character expression (>=3.2s silent tail margin).) Audio & Voice: cute mini elastic stretch sound, giggling mischievous toddler voice. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 055 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a53501cbdb7ed135",
+    "dialogue": "Stretch, stretch... tiny chef hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Bench Solo Shot, Eye Level: BUTTON GAG CALLBACK 1/4: Fin playfully stretches the tiny leftover cream dough ball between his small hands — PULL, PULL, STRETCH! — shaping it into an adorable 15 cm floppy mini chef-hat disc while giggling mischievously!"
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep41_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0399–0404 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_fin @char_ben @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Oak Table Two-Shot, Eye Level. Brisk two-shot optical glide following Fin tiptoeing up on the bench to crown Dad Ben's hair with the tiny dough cap Shot 1 (0s-6s): Medium Oak Table Two-Shot, Eye Level: BUTTON GAG CALLBACK 2/4: While Ben smiles happily holding his golden Teddy Bear mini pizza from board (prop #10), Fin tiptoes silently up on the oak bench and gently sets the tiny 15 cm floppy cream dough cap PLOP right atop Dad's wavy brown hair! Lighting: crisp ~5500K-6000K vibrant sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–2.1s): \"Ta-da!\" (Fin speaks clearly from t=0.3s to t=2.1s then closes mouth cleanly in character expression (>=3.9s silent tail margin); Ben keeps lips closed naturally while reacting.) Audio & Voice: tiny comedic *PLOP!*, joyful toddler cheer. Cut. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 056 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2af9d86e44f68437",
+    "dialogue": "Ta-da!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Oak Table Two-Shot, Eye Level: BUTTON GAG CALLBACK 2/4: While Ben smiles happily holding his golden Teddy Bear mini pizza from board (prop #10), Fin tiptoes silently up on the oak bench and gently sets the tiny 15 cm floppy cream dough cap PLOP right atop Dad's wavy brown hair!"
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep41_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0406–0411 | kb location: env_27_courtyard_pizzeria cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_ben @char_fin @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Oak Table Two-Shot, Eye Level. Warm joyful push-in from Ben's playful mock-surprise double-take into a big laughing father-son hug Shot 1 (0s-6s): Medium Oak Table Two-Shot, Eye Level: BUTTON GAG CALLBACK 3/4: Ben does a hilarious slow-blink mock-surprise double-take tapping the silly tiny dough cap perched on his hair, bursts into a booming belly laugh, and sweeps giggling Fin into a big warm father-son hug beside the five mini pizzas! Lighting: crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.3s–3.3s): \"Hey! My pizza hat is back!\" (Ben speaks clearly from t=0.3s to t=3.3s then closes mouth cleanly in character expression (>=2.7s silent tail margin); Fin keeps lips closed naturally while reacting.) Audio & Voice: warm booming dad belly laugh, joyful toddler giggles, bright birdsong. Cut. Ben's warm resonant US dad baritone (good-humored, gentle, steady reassuring fatherly cadence with clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 6s, characters hold a clean natural final pose matching the resolved beat of scene 057 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4775faee403ba71c",
+    "dialogue": "Hey! My pizza hat is back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Oak Table Two-Shot, Eye Level: BUTTON GAG CALLBACK 3/4: Ben does a hilarious slow-blink mock-surprise double-take tapping the silly tiny dough cap perched on his hair, bursts into a booming belly laugh, and sweeps giggling Fin into a big warm father-son hug beside the five mini pizzas!"
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep41_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_41.md lines 0413–0418 | kb location: env_27_courtyard_pizzeria cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin @char_ben @env_27_courtyard_pizzeria @props_ep41_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Establishing Two-Shot, Eye Level. Steady celebratory wide pull-back framing Fin and Ben waving warmly behind all five golden mini pizzas Shot 1 (0s-8s): Wide Establishing Two-Shot, Eye Level: BUTTON GAG CALLBACK 4/4 (CLEAN 1-VOICE FINALE): Behind the spotless honey-oak picnic table displaying wooden serving board (prop #10) with all five golden mini pizzas, Fin and Ben (still wearing his tiny dough cap) wave enthusiastically straight at the viewer for a clean single-voice sendoff! Lighting: crisp ~5500K-6000K brilliant sunlit courtyard daylight under pastel-bunting pergola, soft clean shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.3s–3.8s): \"Bye-bye! Make pizza with your family!\" (Fin speaks clearly from t=0.3s to t=3.8s then closes mouth cleanly in character expression (>=4.2s silent tail margin); Ben keeps lips closed naturally while reacting.) Audio & Voice: joyful waves, bright cheerful single-voice farewell, sunny courtyard birdsong. Fade out. Fin's bright bouncy US toddler boy voice (curious, eager, joyful enthusiasm with light breath and clear slow A1-A2 pacing). Quiet bright outdoor courtyard/patio ambience, no background music. End Frame: At 8s, characters hold a clean natural final pose matching the resolved beat of scene 058 with zero morphing or tail drift. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "2e6ad8f817403097",
+    "dialogue": "Bye-bye! Make pizza with your family!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Wide Establishing Two-Shot, Eye Level: BUTTON GAG CALLBACK 4/4 (CLEAN 1-VOICE FINALE): Behind the spotless honey-oak picnic table displaying wooden serving board (prop #10) with all five golden mini pizzas, Fin and Ben (still wearing his tiny dough cap) wave enthusiastically straight at the viewer for a clean single-voice sendoff!"
+      }
+    ]
+  }
+]

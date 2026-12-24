@@ -8,7 +8,7 @@ description: Step 3.0 Reverse Visual Truth Sync & Step 3 Detailed Production Scr
 - Xuất bảng `refs_contact_sheet` kiểm tra toàn bộ ảnh trong `EP_XX/refs/`.
 - **Tuyệt đối khớp trang phục & bất đối xứng theo ảnh Ref thật:** Nếu `char_fin` trong `refs/` mặc romper ếch xanh đi chân trần, `kb_XX.md` bắt buộc tả đúng romper ếch xanh đi chân trần (cấm viết lệch thành đồ ngủ hay tạp dề vàng nếu chưa tạo Ref biến thể riêng!).
 - Khóa chiều cao bất biến: `Fin 85 cm` (luôn đứng ghế đẩu `25 cm` khi thao tác trên bàn bếp `90 cm`), `Ruby 115 cm`, `Alex 130 cm`, `Emma 167 cm`, `Ben 180 cm`.
-- Tách góc đơn sạch vào `EP_XX/refs_single/` và ghi `EP_XX/00_visual_truth_XX.md`.
+- Khóa và ghi `EP_XX/00_visual_truth_XX.md` sau khi người dùng duyệt Checkpoint 1.
 
 ## 2. Cổng Duyệt Raccord & Bù Cảnh Cầu Nối (`Pre-Prompt Continuity & Bridge Gate`)
 Trước khi chuyển sang Bước 4, rà toàn bộ cú cắt `001 → NNN`:

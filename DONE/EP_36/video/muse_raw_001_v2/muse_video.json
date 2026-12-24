@@ -1,0 +1,40 @@
+{
+  "jobid": "task_367d9eccc6c54696a119",
+  "displayJobId": "j1797575512000-task_367d9eccc6c54696a119-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-18T06:31:52Z",
+  "createdAtMs": 1797575512000,
+  "updatedAtMs": 1797575654000,
+  "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_2 inside the bright ~5500K sunlit white Victorian botanical glasshouse doorway matching image_1 and image_3.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.2s) — Low doorway eye-level wide shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin excitedly swings the small honey-wood oval hand mirror with its dangling faceted crystal prism upward to catch an outdoor sunbeam—WHOOSH! A sudden strong garden breeze sweeps through the wide-open white double glass doors, lifting all 7 vivid hero butterflies and dozens of colorful distant butterflies straight out into the bright blue sky.\nShot 2 (3.2-6.0s) — Hard cut to a dynamic 3/4 medium close-up from just outside the doorway looking back at Fin on a locked static tripod, 50mm lens: Fin gasps in wide-eyed startled shock as petals and butterflies stream past his curls; he lowers the mirror slightly in his right hand, reaches his left hand out after the vanishing flock, and freezes in stunned worry on the limestone threshold. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero text or subtitles.\nNative audio: Loud rushing sunlit garden wind gust, dramatic hundred-wing butterfly whoosh, soft startled toddler gasp; Fin speaks in a bright high-register US toddler boy voice with crisp A1-A2 pacing (0.4s-2.7s): \"Whoa! Big wind! Stop, butterflies!\" Then Fin closes his lips silently as the breeze fades into distant garden birds, no background music.",
+  "accountId": "d52da1346ee3",
+  "account": "parkerhenry604xb@monteam.net",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 6,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/9d096f89a4ec4e788fd52647a35b55d4.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/9d096f89a4ec4e788fd52647a35b55d4.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/9d096f89a4ec4e788fd52647a35b55d4.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/9d096f89a4ec4e788fd52647a35b55d4.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:9d096f89a4ec4e788fd52647a35b55d4.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 1965895,
+        "url": "http://127.0.0.1:8090/v1/media/9d096f89a4ec4e788fd52647a35b55d4.mp4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "scene_id": "A01",
+    "kb_trace": "Scenario A extension (Quiz Option A: Leave the oranges and chase the blimp) | location: env_12_weekend_fruit_market cell 2",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @A01:start @char_fin @char_grocer_leo @env_12_weekend_fruit_market @props_ep33_grid; keep exact character faces, proportions, outfits, and market geometry. Camera: Shot 1 (0-8s): Straight-On Medium-Wide Market Aisle Shot tracking smoothly as Fin dashes forward past the spilled oranges. Action (0s-8s): Choosing to ignore the scattered bright oranges of prop #5 on the buff flagstones, 85 cm Fin jogs eagerly forward waving his short 75 cm pastel butterfly net (prop #3) up at prop #1 (pastel sky-blue helium toy blimp with smiling green plush frog clipped underneath) floating ahead toward the right lemonade stall, while behind him Grocer Leo kneels alone beside his tipped wooden crate trying to gather the rolling oranges by himself. Lighting: crisp ~5500K midday neutral outdoor sunlight, soft natural bounce light, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s-4.0s): \"Sorry, Uncle Leo! I have to chase my blimp!\" (Fin speaks clearly from t=0.5s to t=4.0s while Grocer Leo keeps lips naturally closed reacting with gentle surprise, then all mouths stay gently closed with >=1.5s clean visual tail margin.) Audio & Voice: light quick toddler footsteps on stone, soft rolling oranges clatter, playful curious marimba plucks. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: rushed, eager, playful energy with crisp slow A1-A2 enunciation. Strictly ONE sky-blue blimp WITH Froggy clipped underneath; zero hook pole, zero foam ring, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Sorry, Uncle Leo! I have to chase my blimp!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Straight-On Medium-Wide Market Aisle Shot: Fin jogs past the scattered oranges waving his short butterfly net after the floating blimp with Froggy, leaving Grocer Leo kneeling alone to gather the rolling fruit."
+      }
+    ]
+  },
+  {
+    "scene_id": "A02",
+    "kb_trace": "Scenario A extension (Quiz Option A: Leave the oranges and chase the blimp) | location: env_12_weekend_fruit_market cell 6",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @A02:start @char_fin @char_grocer_leo @env_12_weekend_fruit_market @props_ep33_grid; keep exact character faces, proportions, outfits, and market geometry. Camera: Shot 1 (0-8s): Low Toddler Eye-Level Stone-Aisle Shot (65 cm) holding steady for playful physical comedy. Action (0s-8s): Stepping straight onto two loose rolling bright oranges of prop #5 on the buff flagstones, 85 cm Fin glides and wobbles comically in place like tiny roller skates, waving both arms and his pastel butterfly net (prop #3) to keep his balance safely upright while bright oranges scatter softly around him! Behind him Grocer Leo watches with gentle concern, and overhead prop #1 (sky-blue toy blimp carrying Froggy) drifts further away toward the yellow-and-white striped awning. Lighting: crisp ~5500K midday neutral outdoor sunlight, soft natural bounce light, zero yellow cast. Dialogue & Lip-Sync: Fin (0.6s-4.2s): \"Whoa! Whoa! Too many rolling oranges!\" (Fin speaks clearly from t=0.6s to t=4.2s while Grocer Leo keeps lips closed reacting warmly, then Fin regains safe balance with >=1.5s clean visual tail margin.) Audio & Voice: playful cartoon slide-whistle wobble, gentle rolling fruit pops, light xylophone comedy riff. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: goofy, surprised, lighthearted cartoon energy with clear slow A1-A2 pacing. Safe cartoon wobble only (zero injury, zero crying); strictly ONE blimp with Froggy; zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Whoa! Whoa! Too many rolling oranges!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Toddler Eye-Level Stone-Aisle Shot (65 cm): Fin wobbles comically upright on rolling oranges waving his butterfly net as the blimp with Froggy drifts ahead toward the lemonade awning."
+      }
+    ]
+  },
+  {
+    "scene_id": "A03",
+    "kb_trace": "Scenario A extension (Quiz Option A: Leave the oranges and chase the blimp) | location: env_12_weekend_fruit_market cell 5",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @A03:start @char_fin @env_12_weekend_fruit_market @props_ep33_grid; keep exact character face, proportions, outfit, and lemonade stall geometry. Camera: Shot 1 (0-8s): Straight-On Medium-Wide Shot facing the 85 cm oak lemonade counter and 215 cm yellow-and-white striped awning. Action (0s-8s): Standing on tiptoe on the buff flagstones before the lemonade stall, 85 cm Fin stretches his short 75 cm pastel butterfly net (prop #3) straight up twice with tiny hops, trying to reach prop #1 (pastel sky-blue helium toy blimp carrying the smiling green plush frog) tucked high under the 215 cm scalloped striped awning valance — his short net falls way short by 60 cm, so Fin lowers the net with puffed rosy cheeks and a puzzled sigh! Lighting: crisp ~5500K midday neutral outdoor sunlight, soft natural bounce light, zero yellow cast. Dialogue & Lip-Sync: Fin (0.6s-4.4s): \"Oh no! My short net is too small to reach!\" (Fin speaks clearly from t=0.6s to t=4.4s then closes lips gently with a cute puzzled sigh, keeping >=1.5s clean visual tail margin.) Audio & Voice: two tiny safe sneaker hops, soft whoosh of butterfly net in air, gentle comic bassoon 'wah-wah' sigh. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: earnest, puzzled, gentle disappointment with crisp slow A1-A2 enunciation. Strictly ONE blimp with Froggy tucked under awning; zero hook pole, zero Ruby, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Oh no! My short net is too small to reach!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Straight-On Medium-Wide Shot facing lemonade stall: Fin stretches his short butterfly net upward twice toward the blimp with Froggy high under the 215 cm striped awning, falling way short and sighing."
+      }
+    ]
+  },
+  {
+    "scene_id": "A04",
+    "kb_trace": "Scenario A extension (Quiz Option A: Leave the oranges and chase the blimp) | location: env_12_weekend_fruit_market cell 3",
+    "prompt": "3D stylized animated scene [SCEN_A] anchored from @A04:start @char_fin @char_grocer_leo @env_12_weekend_fruit_market @props_ep33_grid; keep exact character faces, proportions, outfits, and market geometry. Camera: Shot 1 (0-8s): 180-Degree Reciprocal Wide Shot from grassy parklet threshold looking back down the messy stone market aisle. Action (0s-8s): Holding his lowered short butterfly net (prop #3) in one hand, 85 cm Fin turns back toward the market aisle with a thoughtful, sheepish look as bright oranges of prop #5 remain scattered across the flagstones around Grocer Leo kneeling alone by the right fruit stall, while high above them prop #1 (pastel sky-blue helium toy blimp carrying Froggy) drifts even higher away into the clear sky! Lighting: crisp ~5500K midday neutral outdoor sunlight, soft natural bounce light, zero yellow cast. Dialogue & Lip-Sync: Fin (0.5s-4.8s): \"Uh-oh... I left a big mess, and Froggy floated away!\" (Fin speaks clearly from t=0.5s to t=4.8s while Grocer Leo stays quietly gathering oranges in the background, then Fin lowers his head thoughtfully with >=1.5s clean visual tail margin.) Audio & Voice: gentle outdoor breeze, soft reflective ukulele chord, warm thoughtful pause. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: gentle, thoughtful, honest realization with crisp slow A1-A2 enunciation. Strictly ONE blimp with Froggy high overhead; zero crying, zero anger, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Uh-oh... I left a big mess, and Froggy floated away!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "180-Degree Reciprocal Wide Shot looking back down market aisle: Fin looks back thoughtfully at the scattered oranges around Grocer Leo while the blimp with Froggy drifts even higher out of reach."
+      }
+    ]
+  }
+]

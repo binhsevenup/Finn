@@ -1,0 +1,687 @@
+{
+  "episode": "EP_40",
+  "model": "muse-image-2.0",
+  "count": 58,
+  "frames": [
+    {
+      "scene_id": "001",
+      "title": "Hook Beat 1: Exhausted Dad Collapses THUMP! Onto Sofa",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_1.jpg",
+        "image_2": "EP_40/refs_single/char_ben_exhausted_ep40.jpg",
+        "image_3": "EP_40/refs_single/char_fin_front.png",
+        "image_4": "EP_40/refs_single/props_ep40_scattered_gifts.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Wide Establishing Two-Shot, Eye Level — full 16:9 cinema frame capturing Ben's comical sofa collapse, tumbling gifts, and shocked Fin. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: exhausted Ben (180 cm dad, tousled chestnut-brown hair, slightly askew round black glasses, heavy half-shut sleepy eyes, trimmed beard, sage-olive polo, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm exhausted sleep-deprived dad, Center-Left staggering and collapsing straight down onto the cream-beige 3-seat sofa with heavy half-shut eyes, askew round black glasses, tousled wavy chestnut-brown hair, huge sleepy yawn, sage-olive polo, beige chinos, white sneakers, body falling lengthwise head toward Screen-Right pillow and feet toward Screen-Left) and Fin (85 cm young toddler boy, Center-Right standing flat on the woven rug frozen in wide-eyed jaw-dropped cartoon shock with both small hands raised near his rosy cheeks; golden curls, kelly-green frog romper). Props: props_ep40_scattered_gifts — colorful wrapped Christmas gift boxes, unrolled red gold-star and green polka-dot wrapping paper rolls, and mini bows tumbling mid-fall from Ben's arms and scattering across the woven rug and sofa edge. Scattered holiday gift boxes and unrolled red-star and green polka-dot wrapping rolls matching image_4. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "002",
+      "title": "Instant Loud Snoring Amid Scattered Gifts",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_exhausted_ep40.jpg",
+        "image_3": "EP_40/refs_single/char_fin_front.png",
+        "image_4": "EP_40/refs_single/props_ep40_scattered_gifts.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot, Eye Level — full 16:9 frame pairing instantly snoring Ben with wide-eyed shocked Fin. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: exhausted Ben (180 cm dad, tousled chestnut-brown hair, slightly askew round black glasses, heavy half-shut sleepy eyes, trimmed beard, sage-olive polo, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm dad, stretched flat lengthwise fast asleep on the cream-beige sofa the instant he hit the pillow; head on Screen-Right cream pillow 100% uncovered, tousled chestnut hair, round black glasses slightly askew, eyes shut tight and mouth wide open in an instant loud cartoon snore, sage-olive polo, beige chinos, crisp white sneakers at Screen-Left) and Fin (85 cm toddler, Screen-Left standing flat on the woven rug beside the sofa clapping both small hands onto his rosy cheeks in total wide-eyed disbelief; golden curls, kelly-green frog romper). Props: props_ep40_scattered_gifts — tumbled colorful Christmas gift boxes, unrolled red gold-star and green polka-dot wrapping paper rolls, and mini bows scattered across the woven rug and beside the sofa cushions. Scattered holiday gift boxes and unrolled red-star and green polka-dot wrapping rolls matching image_4. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "003",
+      "title": "Hook Beat 2: Fin's Giant Christmas Present Lightbulb Idea",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_1.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png",
+        "image_4": "EP_40/refs_single/props_ep40_scattered_gifts.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Wide Establishing Two-Shot, Eye Level — full 16:9 cinema frame showing snoring Ben, scattered gifts, and inspired Fin. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm dad, lying fast asleep lengthwise on the cream-beige 3-seat sofa; head on Screen-Right pillow 100% uncovered, white sneakers at Screen-Left; wavy brown hair, trimmed beard, round glasses, sage-olive polo, beige chinos) and Fin (85 cm toddler, Center-Right standing flat on the woven rug beside the Christmas tree glancing from the scattered gifts and empty tree spot to snoring Ben with a sudden mischievous lightbulb grin; golden curls, green frog romper). Props: props_ep40_scattered_gifts — scattered Christmas gift boxes and unrolled red-star and green polka-dot wrapping rolls resting around the woven rug and oak coffee table. Scattered holiday gift boxes and unrolled red-star and green polka-dot wrapping rolls matching image_4. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "004",
+      "title": "Hook Beat 3 (Lock-the-Exit): Giant Bow & Hallway Warning",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_front.png",
+        "image_4": "EP_40/refs_single/props_ep40_scattered_gifts.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot, Eye Level — full 16:9 frame capturing Fin's comic freeze beside snoring Ben. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat on the floor beside the cream sofa with curls level with the 80 cm sofa backrest, stopping abruptly like a tiny statue with wide startled dark-brown eyes and both hands frozen mid-air right after setting a giant red bow on Ben's chest) and Ben (180 cm, lying fast asleep on the center sofa with head on the Screen-Right pillow, eyes shut behind round glasses, mouth open slightly in a cartoon snore, crisp white sneakers at Screen-Left; entire head and face 100% uncovered). Props: prop #3 giant 30 cm shiny red satin gift bow perched right atop Ben's chest; props_ep40_scattered_gifts scattered gift boxes and wrapping rolls resting along the woven rug below. Scattered holiday gift boxes and unrolled red-star and green polka-dot wrapping rolls matching image_4. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "005",
+      "title": "Clear Stake Locked: Stealth Mission Begins",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Medium Close-Up — full 16:9 frame at 85 cm eye level highlighting Fin's playful stealth focus. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo crouching slightly beside the low oak coffee table on the woven rug, glancing sideways toward the hallway with wide determined eyes while pressing his right index finger gently against his lips in a quiet stealth shush; left hand resting on the tabletop edge). Props: neatly stacked Christmas wrapping supplies resting cleanly on the oak coffee tabletop beside Fin. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "006",
+      "title": "Snatching Red Star Wrapping Paper",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_9.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Close-Up Tabletop Shot, slight high angle — full 16:9 frame focusing on Fin and the bright wrapping paper. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo leaning eagerly over the sunlit oak coffee table, chest clearing the tabletop cleanly as both small hands snatch up a smooth pre-cut rectangular sheet of festive red-and-gold star wrapping paper with an excited stealth grin). Props: prop #1 bright red wrapping paper sheet printed with cheerful gold five-point stars lifted in Fin's hands; prop #2 green polka-dot paper and prop #5 sky-blue plastic tape dispenser resting neatly on the tabletop. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "007",
+      "title": "Draping Loose Red Star Paper Below Shoulders",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot, Eye Level — full 16:9 frame showing loose below-shoulder draping clearly. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat on the floor beside the cream sofa, reaching gently to drape a loose festive red wrapping sheet over Ben's blanket) and Ben (180 cm, lying peacefully asleep on the sofa with head on Screen-Right cream pillow, eyes closed behind round glasses, white sneakers visible at Screen-Left; head, face, neck, and sage-olive shoulders 100% uncovered). Props: prop #1 loose red gold-star wrapping sheet draped gently over prop #10 plaid blanket across Ben's waist and legs strictly below his shoulders; prop #3 giant red bow resting aside on the left sofa cushion edge. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "008",
+      "title": "Grabbing Safe Blue Plastic Tape Dispenser",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_9.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Close-Up Tabletop Shot — full 16:9 frame highlighting Fin's concentrated expression and the safe plastic tape dispenser. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo leaning intently over the sunlit oak coffee table, biting the corner of his lip in cute toddler focus as his left hand steadies a rounded sky-blue plastic tape dispenser and his right fingers pull a glistening strip of clear tape). Props: prop #5 rounded child-friendly sky-blue plastic tape dispenser with blunt plastic edge and clear tape strip in Fin's small hands; prop #2 green polka-dot paper beside it (zero scissors). Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "009",
+      "title": "Sticky Tape Mishap Snaps ZZZIP!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Sofa Shot — full 16:9 frame foregrounding Fin's sticky-tape mishap beside napping Ben. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing beside the sofa with startled wide eyes and open 'oh!' mouth, tugging frantically with his right hand at a clear strip of tape stuck to his own kelly-green romper shoulder strap while holding the blue tape dispenser in his left hand) and Ben (180 cm, lying peacefully asleep on the cream sofa, head on Screen-Right pillow 100% uncovered, white sneakers at Screen-Left). Props: prop #5 rounded sky-blue plastic tape dispenser in Fin's left hand with curly clear tape stuck to his green romper strap; prop #1 loose red-star paper over prop #10 blanket below Ben's shoulders, prop #3 giant red bow on cushion edge. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "010",
+      "title": "Dad Mutters Sleepily & Shifts White Sneaker",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame keeping Ben solo and clearly showing his shifting white sneaker. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2. Ben (180 cm, solo lying fast asleep on the cream-beige sofa, head resting on the Screen-Right pillow with eyes shut tightly behind round glasses, nose crinkled in a sleepy mumble while gently shifting his left crisp white sneaker at Screen-Left under the edge of the loose red wrapping sheet; entire head, face, neck, and shoulders 100% uncovered). Props: prop #1 loose red gold-star paper draped over prop #10 plaid blanket strictly below Ben's shoulders; prop #3 giant red bow resting on the cushion beside Ben's knees. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "011",
+      "title": "Freeze-Frame Stealth Dive Behind Oak Coffee Table",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Close-Up across tabletop — full 16:9 frame capturing Fin's cute peeking stealth crouch. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo ducked completely low behind the sunlit warm oak coffee table in classic cartoon stealth, clutching the blue plastic tape dispenser tucked near his chin as only the top of his fluffy golden curls, raised brows, and wide dark-brown eyes peek right over the flat tabletop edge in wide-eyed relief). Props: prop #5 rounded sky-blue plastic tape dispenser tucked snugly in Fin's right hand just below the oak tabletop edge; prop #2 green polka-dot paper waiting on top. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "012",
+      "title": "Adding Green Polka-Dot Wrapping Paper",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot — full 16:9 frame linking the taped red paper to the incoming green polka-dot sheet. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat beside the sofa smiling in happy relief, pressing a neat clear tape strip onto the red paper edge near Ben's knee with his right hand while holding up a bright pre-cut green polka-dot wrapping sheet in his left hand) and Ben (180 cm, lying fast asleep on the sofa with head on Screen-Right pillow 100% uncovered and white sneakers visible Screen-Left). Props: prop #1 loose red gold-star paper taped neatly over prop #10 plaid blanket below Ben's shoulders, prop #2 green polka-dot paper lifted in Fin's left hand, prop #3 giant red bow waiting on the cushion edge. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "013",
+      "title": "Centering the Giant Red Satin Bow",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot, Eye Level — full 16:9 frame establishing the mid-wrap anchor cleanly. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_3. Fin (85 cm, Center-Left leaning cheerfully beside the cream sofa with both small hands carefully placing a giant red satin bow squarely atop colorful layered wrapping sheets across Ben's midsection) and Ben (180 cm, lying fast asleep on the sofa with head on the Screen-Right cream pillow, round black glasses, trimmed beard, and sage-olive polo shoulders 100% uncovered, crisp white sneakers poking out cleanly at Screen-Left). Props: prop #1 red gold-star paper and prop #2 green polka-dot paper draped loosely over prop #10 plaid blanket strictly below Ben's shoulders, topped centrally by prop #3 giant 30 cm shiny red satin bow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "014",
+      "title": "Hallway Footsteps Startle Fin",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_8.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: High 3/4 Overview Two-Shot — full 16:9 frame capturing the whole wrapped scene and Fin's startled turn toward the doorway. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_3. Fin (85 cm, Center standing on the woven rug with hands frozen by his hips, curly head snapping abruptly toward the open hallway doorway off-screen as sudden footsteps startle him) and Ben (180 cm, lying asleep on the cream sofa under loose festive layers strictly below his uncovered shoulders and Screen-Right pillow). Props: prop #1, prop #2, and prop #3 resting loosely below Ben's shoulders over prop #10; prop #5, prop #6, prop #7, and prop #9 waiting on the oak coffee table. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "015",
+      "title": "Near-Miss: Ruby Peeks Through Hallway Doors",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_7.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot facing open white hallway doors — full 16:9 frame highlighting Ruby's curious entrance and 115cm-to-85cm sibling height contrast. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ruby (115 cm 7yo older sister, Center-Right leaning eagerly around the open white double hallway doors with one hand on the doorframe and curious squinting eyes gazing past Fin toward the sofa off-screen; wavy chestnut-brown shoulder-length hair with pastel pink bow clip on her anatomical left temple viewer-right, light freckles, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) and Fin (85 cm, Center-Left near the rug popping up quickly with wide startled eyes and an awkward innocent smile). Props: none held in either character's hands; tidy sunlit entryway visible through the open doorway. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "016",
+      "title": "Fin's Tiny Arm Blockade",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_4.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Reciprocal Two-Shot, Eye Level — full 16:9 frame contrasting 85 cm Fin's tiny blockade against 115 cm Ruby. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat on the rug stretching both small arms as wide as possible in front of Ruby with a nervous wide-eyed grin trying to block her view) and Ruby (115 cm, Screen-Right towering cheerfully a full head above Fin, leaning sideways with hands on her pink pinafore pockets trying to peek past him; pastel pink bow clip on her anatomical left temple viewer-right). Props: none held in either sibling's hands; warm battery LED fairy lights glowing softly inside the flame-free mantle in far background. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "017",
+      "title": "The Giveaway: Dad's Crisp White Sneakers",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame framing the giveaway white sneakers clearly beside the colorful wrapping paper. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2. Ben (180 cm, solo lying comfortably asleep on the cream-beige sofa, head resting on the Screen-Right cream pillow with entire head, face, glasses, and sage-olive shoulders 100% uncovered; shifting his left ankle gently in his sleep so both unmistakable crisp white sneakers poke straight out clearly beyond the green polka-dot wrapping sheet on Screen-Left). Props: prop #1 red gold-star paper, prop #2 green polka-dot paper, and prop #3 giant red bow resting loosely over prop #10 plaid blanket below Ben's shoulders, with crisp white sneakers protruding visibly Screen-Left. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "018",
+      "title": "Mini-Twist #1: Ruby Spots Dad's Shoes & Loves It!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame capturing Ruby's delighted twist reaction and Fin's surprised face. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ruby (115 cm, Screen-Right beside the decorated Christmas tree pointing excitedly off-screen toward the sofa with her right index finger as realization lights up her face in an ecstatic mischievous grin; pastel pink bow clip on her anatomical left temple viewer-right) and Fin (85 cm, Screen-Left startled with round rosy cheeks and huge blinking eyes wondering why she is grinning). Props: none held; neatly wrapped decorative holiday display boxes beneath the Christmas tree in background. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "019",
+      "title": "Ruby Joins the Stealth Mission With Mini Bows",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Two-Shot beside oak coffee table — full 16:9 frame placing kneeling Ruby and Fin eye-to-eye. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ruby (115 cm, Screen-Right kneeling warmly down to Fin's 85 cm eye level beside the oak coffee table, winking conspiratorially while holding up a bright pack of four shiny colorful mini bows with both hands; pastel pink bow clip on her anatomical left temple viewer-right) and Fin (85 cm, Screen-Left beaming from ear to ear with sparkling dark-brown eyes thrilled to have his big sister on the team). Props: prop #4 cheerful pack of four shiny mini star bows (blue, yellow, red, green) held prominently in Ruby's hands. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "020",
+      "title": "Quiet Stealth Sibling High-Five",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_snoring_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Two-Shot — full 16:9 frame celebrating the siblings' silent stealth high-five. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep exhausted sleeping snoring Dad Ben continuously visible lying lengthwise on the background cream sofa (head Screen-Right, white sneakers Screen-Left) exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left bouncing joyfully on the woven rug, raising his right hand high to give Ruby a quiet stealth high-five with a huge proud grin) and Ruby (115 cm, Screen-Right kneeling happily at Fin's eye level, meeting Fin's small hand gently with her right palm while holding the colorful mini-bow pack in her left hand; pastel pink bow clip on her anatomical left temple viewer-right). Props: prop #4 pack of four colorful mini star bows held safely in Ruby's left hand. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "021",
+      "title": "Sealing Dad Neck-to-Toe — Only His Head Shows!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot — full 16:9 frame clearly showing Ruby finishing the full neck-to-toe wrap while ONLY Ben's head remains uncovered on Screen-Right. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_3. Ruby (115 cm, Screen-Left crouching carefully at the foot of the cream sofa, smiling mischievously as her hands finish tucking green polka-dot wrapping paper snugly over Ben's feet and pressing colorful mini bows onto the wrapped foot-end; pastel pink bow clip on her anatomical left temple viewer-right) and Ben (180 cm, wrapped completely neck-to-toe like a giant cartoon Christmas present in red gold-star and green polka-dot wrapping paper with gold satin ribbon bands and giant red bow, leaving STRICTLY ONLY his peacefully napping head and upper neck 100% uncovered on the Screen-Right cream pillow). Props: prop #2 green polka-dot paper sealing Ben's feet cleanly on Screen-Left, prop #4 four shiny colorful mini bows stuck onto the wrapped foot-end, prop #1 red gold-star paper, prop #3 giant red bow on chest. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "022",
+      "title": "Grabbing the Blank Cream Gift Tag & Santa Hat",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_9.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Close-Up Tabletop Shot — full 16:9 frame keeping Fin and the completely blank cream gift tag sharp. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo standing beside the sunlit oak coffee table with a triumphant grin, lifting a completely blank oversized cream cardstock gift tag with red braided string in his left hand and a fluffy red-and-white plush Santa hat in his right hand). Props: prop #6 oversized cream-white cardstock gift tag with red braided string (100% BLANK cream surface, completely empty with zero writing or letters) in Fin's left hand, and prop #9 plush red velvet Santa hat with white fur trim and pom-pom in his right hand; prop #7 gold ribbon spool resting on table. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "023",
+      "title": "Tucking Blank Tag & Setting Santa Hat Beside Pillow",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot — full 16:9 frame showing every festive detail clearly. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_3. Fin (85 cm, Center standing flat beside the cream sofa, carefully tucking the red string of an oversized blank cream gift tag neatly beneath the giant red bow on wrapped Ben's chest while setting a plush red Santa hat beside the Screen-Right sofa pillow without touching Ben's face) and Ben (180 cm, lying peacefully asleep wrapped completely from neck to toe in red-star and green polka-dot paper with gold satin ribbon bands, leaving STRICTLY ONLY his head and upper neck 100% uncovered on the Screen-Right pillow). Props: prop #6 completely BLANK cream gift tag (zero text) tucked under prop #3 giant red bow on Ben's wrapped chest, prop #9 plush Santa hat resting gently beside Ben's Screen-Right pillow, and prop #4 colorful mini bows on the wrapped foot-end Screen-Left. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "024",
+      "title": "Tying Shimmering Gold Ribbon From Neck to Toe",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot — full 16:9 frame capturing the shimmering gold ribbon finishing touch. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_3. Ruby (115 cm, Center walking softly along the front of the cream sofa with a delighted smile, smoothing wide shimmering metallic gold satin ribbon lengthwise and in two neat cross-bands around wrapped Ben from neck to toe; pastel pink bow clip on her anatomical left temple viewer-right) and Ben (180 cm, lying peacefully asleep wrapped completely neck-to-toe like a giant holiday present, leaving STRICTLY ONLY his head and upper neck 100% uncovered on the Screen-Right pillow). Props: prop #7 wide shimmering metallic gold satin ribbon finished lengthwise and in cross-bands around prop #1 red-star and prop #2 green polka-dot wrap; prop #3 giant red bow, prop #6 100% BLANK cream tag, prop #9 Santa hat beside pillow, prop #4 mini bows on wrapped foot-end. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "025",
+      "title": "Thumbnail Hero Climax: Biggest Christmas Present Ever!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Wide Straight-On Sofa Hero Shot — full 16:9 thumbnail-worthy centerpiece composition. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_3. Fin (85 cm, Screen-Left standing flat on the woven rug beside the cream sofa throwing both small arms wide open in a dazzling proud ta-da pose with a beaming smile) and Ben (180 cm, lying peacefully asleep lengthwise on the cream sofa wrapped completely from neck to toe like a giant cartoon Christmas present in red gold-star paper, green polka-dot paper, gold satin ribbon bands, giant red bow, and blank cream tag, leaving STRICTLY ONLY his peacefully napping head and upper neck 100% uncovered on the Screen-Right pillow). Props: complete PEAK full-body wrap matching the full-body wrapped Ben reference: prop #1 red gold-star paper, prop #2 green polka-dot paper, prop #7 wide shimmering gold satin ribbon bands, prop #3 giant 30 cm red satin bow centered on chest, prop #6 100% BLANK cream gift tag tucked under bow, prop #9 plush Santa hat resting beside Screen-Right pillow, prop #4 colorful mini bows on wrapped foot-end Screen-Left. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "026",
+      "title": "Sibling Fist-Bump Beside the Christmas Tree",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame capturing the joyful sibling victory bump. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left grinning proudly as he bumps his small right fist gently against Ruby's fist) and Ruby (115 cm, Screen-Right leaning down cheerfully beside the twinkling Christmas tree to bump Fin's fist with an excited conspiratorial smile; pastel pink bow clip on her anatomical left temple viewer-right). Props: none held; decorative holiday display gift boxes neatly arranged beneath the Christmas tree. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "027",
+      "title": "Mini-Twist #2: Dramatic-Irony Dad Wink!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Close-Up Sofa Shot — full 16:9 frame spotlighting wrapped Ben's hilarious wide-awake wink behind his glasses. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_2. Ben (180 cm, solo lying lengthwise on the cream sofa wrapped completely neck-to-toe like a giant Christmas present leaving STRICTLY ONLY his head and upper neck uncovered on the Screen-Right pillow, right eye popped wide open in a hilarious mischievous wink behind his round black glasses and a huge playful smirk under his trimmed beard). Props: complete PEAK full-body wrap: prop #1, prop #2, prop #3 giant red bow, prop #4 mini bows on wrapped foot-end, prop #6 100% BLANK cream tag, prop #7 gold satin ribbon bands, prop #9 Santa hat beside pillow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "028",
+      "title": "Dad Secretly Checks Mom's Real Gift Box #8 Behind Pillow",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Sofa Shot — full 16:9 frame clearly revealing the hidden real gift box prop #8 behind Ben's pillow. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_2. Ben (180 cm, solo lying on the cream sofa wrapped neck-to-toe in festive paper leaving his head uncovered on Screen-Right, smiling warmly behind his round black glasses as his right hand slips gently out of the paper collar seam behind the Screen-Right sofa pillow to pat a real neatly wrapped square sage-green Christmas gift box hidden secretly there). Props: prop #8 real square wrapped sage-green gift box with white pine trees and red satin bow tucked behind the Screen-Right pillow touched by Ben's right hand; prop #1, prop #2, prop #3, prop #6 100% BLANK tag, prop #7 gold ribbon bands, prop #9 Santa hat beside pillow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "029",
+      "title": "Dad Snaps Eyes Shut Back Into Fake Snoring",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame capturing wrapped Ben's comical fake-sleeping smirk. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_2. Ben (180 cm, solo lying flat on the cream sofa wrapped completely neck-to-toe leaving STRICTLY ONLY his head uncovered on Screen-Right, tucking his hand back inside the festive wrap and squeezing both eyes shut tightly behind his round glasses with a hilarious barely-hidden playful smirk as he pretends to snore). Props: complete PEAK full-body wrap: prop #1, prop #2, prop #3 giant red bow, prop #4 mini bows on wrapped foot-end, prop #6 100% BLANK cream tag, prop #7 gold satin ribbon bands, prop #9 Santa hat beside pillow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "030",
+      "title": "Fin Eyes the Empty Spot Under the Christmas Tree",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame setting up Fin's hilarious stubborn wrong-choice detour. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat beside the sparkling Christmas tree tapping his chin thoughtfully while pointing down at the empty floor space beneath the lower branches with a sudden stubborn lightbulb grin) and Ruby (115 cm, Screen-Right folding her arms with a playful skeptical raised brow; pastel pink bow clip on her anatomical left temple viewer-right). Props: none held; colorful decorative display boxes neatly framing an open floor space beneath the Christmas tree. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "031",
+      "title": "Wrong-Choice Branch Beat 1: Push the Whole Present Under the Tree!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_4.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Reciprocal Two-Shot, Eye Level — full 16:9 frame capturing Fin's stubborn Cartoon-Logic plan. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat on the woven rug puffing out his rosy cheeks like a stubborn tiny boss, pointing firmly with his right hand toward the sparkling Christmas tree) and Ruby (115 cm, Screen-Right holding both hands out with an amused skeptical smile trying to reason with him; pastel pink bow clip on her anatomical left temple viewer-right). Props: none held; warm battery LED fairy lights glowing softly inside the flame-free mantle in far background. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "032",
+      "title": "Wrong-Choice Branch Beat 2: Leaning Together Against the Heavy Sofa Armrest",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Side Two-Shot — full 16:9 frame emphasizing tiny Fin and Ruby vs the immovable heavy cream sofa. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left planting both feet flat on the woven rug and bracing both small palms and shoulder eagerly against the side of the 80 cm cream sofa armrest with puffed rosy cheeks and scrunched determined eyes) and Ruby (115 cm, Center-Left leaning right beside Fin pushing the upper cream sofa armrest with comedic straining effort; pastel pink bow clip on her anatomical left temple viewer-right). Props: none held; edge of the sturdy 80 cm cream sofa armrest firmly anchored on the woven rug. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "033",
+      "title": "Wrong-Choice Branch Beat 3: Sofa Doesn't Budge & Wrapped Feet Wiggle",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame contrasting the rock-solid sofa with Dad's cheeky wiggling wrapped feet. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_2. Ben (180 cm, solo lying completely unmoved on the sturdy 220 cm cream sofa wrapped neck-to-toe leaving STRICTLY ONLY his head uncovered on the Screen-Right pillow, one eye twinkling mischievously behind his round black glasses and a huge suppressed grin under his trimmed beard, secretly wiggling the green polka-dot wrapped foot-end at Screen-Left). Props: complete PEAK full-body wrap: prop #1, prop #2, prop #3 giant red bow, prop #4 colorful mini bows gleaming on the wiggling green polka-dot wrapped foot-end Screen-Left, prop #6 100% BLANK cream tag, prop #7 gold ribbon bands, prop #9 Santa hat beside pillow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "034",
+      "title": "Wrong-Choice Branch Beat 4: Dead End! Bring Tree Magic to the Sofa!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_ruby_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Two-Shot — full 16:9 frame celebrating the funny dead-end realization and upbeat pivot. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing back upright on the woven rug wiping his forehead dramatically with the back of his right hand and bursting into an adorable sheepish laugh) and Ruby (115 cm, Screen-Right giggling warmly with hands on her hips nodding in agreement; pastel pink bow clip on her anatomical left temple viewer-right). Props: none held; tidy oak coffee table edge visible beside Fin. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "035",
+      "title": "Fin Leads Big Brother Alex Inside",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_7.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_alex_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot facing open white hallway doors — full 16:9 frame highlighting 130cm-to-85cm brother height contrast. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Alex (130 cm 9yo older brother, tousled brown hair, light freckles, open blue denim jacket over dark-green T-Rex dinosaur tee, khaki cargo shorts, blue-white sneakers) strictly matching image_3. Fin (85 cm, Center-Left standing flat on the floor waving excitedly with both small hands to pull his brother inside) and Alex (130 cm 9yo older brother, Center-Right striding eagerly through the open white hallway double doors with a curious grin; tousled chestnut-brown hair, light freckles, open blue denim jacket layered over dark-green T-Rex dinosaur tee, khaki cargo shorts, white socks, blue-white sneakers). Props: none held; bright tidy entryway visible through the open doorway. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "036",
+      "title": "Alex Asks What Is Inside This Giant Present",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_alex_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Two-Shot — full 16:9 frame pairing amazed Alex with proud little Fin. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Alex (130 cm 9yo older brother, tousled brown hair, light freckles, open blue denim jacket over dark-green T-Rex dinosaur tee, khaki cargo shorts, blue-white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Alex (130 cm, Screen-Right crouching down beside the low oak coffee table with wide amazed eyes and hands resting on his knees, gazing off-screen toward the sofa; open blue denim jacket over dark-green T-Rex tee) and Fin (85 cm, Screen-Left standing flat on the woven rug beaming with puffed-out pride). Props: none held; tidy oak coffee table edge visible beside Alex. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "037",
+      "title": "Ruby Tips Alex Off About the Wiggling Gift Feet",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_alex_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame capturing the older siblings sharing the joke. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; Alex (130 cm 9yo older brother, tousled brown hair, light freckles, open blue denim jacket over dark-green T-Rex dinosaur tee, khaki cargo shorts, blue-white sneakers) strictly matching image_3. Ruby (115 cm, Screen-Right standing beside the sparkling Christmas tree cupping her left hand beside her smiling mouth while pointing playfully off-screen toward the sofa with her right index finger; pastel pink bow clip on her anatomical left temple viewer-right) and Alex (130 cm, Screen-Left leaning in with a huge delighted grin catching on immediately; open blue denim jacket over dark-green T-Rex tee). Props: none held; decorative holiday gift boxes beneath the Christmas tree. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "038",
+      "title": "Counter-Prank Move #1: Dad Wiggles Wrapped Gift Feet!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame capturing both Dad's sneaky grin and the wiggling wrapped foot-end clearly. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_2. Ben (180 cm, solo lying lengthwise on the cream sofa wrapped neck-to-toe leaving STRICTLY ONLY his head uncovered on the Screen-Right pillow, peeking one mischievous twinkling eye behind his round black glasses with a joyful grin while playfully wiggling the bow-decorated green polka-dot wrapped foot-end back and forth at Screen-Left). Props: complete PEAK full-body wrap: prop #1, prop #2, prop #3 giant red bow, prop #4 four colorful mini bows sparkling on the wiggling wrapped foot-end Screen-Left, prop #6 100% BLANK cream tag, prop #7 gold ribbon bands, prop #9 Santa hat beside pillow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "039",
+      "title": "Fin Thinks the Present Is Magic!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png",
+        "image_3": "EP_40/refs_single/char_alex_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Two-Shot — full 16:9 frame contrasting Fin's wide-eyed awe with Alex's laughing reaction. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2; Alex (130 cm 9yo older brother, tousled brown hair, light freckles, open blue denim jacket over dark-green T-Rex dinosaur tee, khaki cargo shorts, blue-white sneakers) strictly matching image_3. Fin (85 cm, Screen-Left standing flat on the woven rug clapping both small hands to his rosy cheeks with huge sparkling amazed eyes) and Alex (130 cm, Screen-Right bending slightly in delighted laughter gesturing toward the hallway to go get Mom; open blue denim jacket over dark-green T-Rex tee). Props: none held; tidy sunlit oak coffee table edge beside Fin. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "040",
+      "title": "Fin Leads Mom Emma Inside",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_7.jpg",
+        "image_2": "EP_40/refs_single/char_emma_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot facing open white hallway doors — full 16:9 frame showing warm 167cm-to-85cm mother-son contrast. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Emma (167 cm mom, wavy honey-blonde hair, thin round glasses, lavender sweater under unbuttoned cream knit cardigan, pastel floral skirt, white-lavender sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Emma (167 cm mom, Center-Right stepping warmly through the open white hallway double doors with a loving curious smile; wavy shoulder-length honey-blonde hair, thin dark round glasses, soft lavender buttoned sweater under an unbuttoned cream knit cardigan, white pastel floral skirt, white-lavender sneakers) and Fin (85 cm, Center-Left standing flat on the floor eagerly holding Emma's left hand with his right hand). Props: none held; tidy sunlit entryway visible through the open doorway. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "041",
+      "title": "Mom Emma Plays Along Beside Flame-Free Mantle",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_6.jpg",
+        "image_2": "EP_40/refs_single/char_emma_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Shot beside flame-free mantle — full 16:9 frame keeping Emma solo and the flame-free LED mantle crystal clear. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Emma (167 cm mom, wavy honey-blonde hair, thin round glasses, lavender sweater under unbuttoned cream knit cardigan, pastel floral skirt, white-lavender sneakers) strictly matching image_2. Emma (167 cm, Center solo standing beside the white wooden mantle clasping both hands warmly near her chest with delighted sparkling eyes behind her round glasses, playing along as she gazes off-screen toward the giant wrapped present; lavender sweater under cream knit cardigan, pastel floral skirt). Props: none held; decorative pine garland, three Christmas stockings, and battery LED curtain lights on mantle. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "042",
+      "title": "Fin Whispers It Is a Magic Christmas Surprise",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_emma_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Two-Shot — full 16:9 frame capturing Emma and Fin's warm eye-to-eye excitement. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Emma (167 cm mom, wavy honey-blonde hair, thin round glasses, lavender sweater under unbuttoned cream knit cardigan, pastel floral skirt, white-lavender sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Emma (167 cm, Screen-Right crouching warmly down to eye level on the woven rug with an affectionate amused smile; lavender sweater under cream knit cardigan, round glasses) and Fin (85 cm, Screen-Left standing flat on the rug gesturing enthusiastically with both small hands and sparkling dark-brown eyes). Props: none held; tidy oak coffee table edge softly visible. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "043",
+      "title": "Ruby Warns Mom the Present Likes to Wiggle",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_emma_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame capturing Ruby and Emma sharing the playful joke. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; Emma (167 cm mom, wavy honey-blonde hair, thin round glasses, lavender sweater under unbuttoned cream knit cardigan, pastel floral skirt, white-lavender sneakers) strictly matching image_3. Ruby (115 cm, Screen-Left standing beside the sparkling Christmas tree giving a hilarious knowing wink while pointing off-screen toward the sofa with her right hand; pastel pink bow clip on her anatomical left temple viewer-right) and Emma (167 cm, Screen-Right covering a warm amused laugh with one hand; lavender sweater under cream knit cardigan, round glasses). Props: none held; decorative holiday gift boxes beneath the Christmas tree. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "044",
+      "title": "Counter-Prank Move #2: Ho, Ho, Ho! Merry Christmas!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_wrapped_ep40.jpg"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame spotlighting wrapped Ben's jolly Santa counter-prank. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: full-body gift-wrapped Ben (180 cm dad wrapped snugly neck-to-toe in red gold-star & green polka-dot wrapping paper with wide gold satin ribbon bands, giant red bow on chest, 100% BLANK cream gift tag, leaving STRICTLY ONLY his peacefully napping head and round glasses 100% uncovered on Screen-Right) strictly matching image_2. Ben (180 cm, solo lying on the cream sofa wrapped completely neck-to-toe leaving STRICTLY ONLY his head uncovered on the Screen-Right pillow, laughing heartily with a huge jolly Santa grin and twinkling eyes behind his round black glasses). Props: complete PEAK full-body wrap: prop #1, prop #2, prop #3 giant red bow, prop #4 mini bows on wrapped foot-end, prop #6 100% BLANK cream tag, prop #7 gold ribbon bands, prop #9 Santa hat beside pillow. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "045",
+      "title": "Fin Believes His Present Can Talk!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_living_ben_wrapped_3x3_ep40_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Close-Up — full 16:9 frame capturing Fin's unforgettable talking-present awe. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Keep full-body gift-wrapped Dad Ben (wrapped neck-to-toe in red-star & green polka-dot paper, gold ribbon, giant red bow, leaving STRICTLY ONLY his napping head uncovered on Screen-Right) continuously visible on the background cream sofa exactly as in image_1 — NEVER an empty sofa. Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo standing flat on the cream-sage woven rug clapping both small hands onto his rosy round cheeks with huge wide-eyed cartoon amazement and an open delighted 'whoa!' smile; golden curls, kelly-green frog romper). Props: none held; tidy oak coffee table edge softly visible. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "046",
+      "title": "Climax Pop-Out Confetti Reveal!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Wide Straight-On Sofa Shot — full 16:9 dynamic holiday climax frame. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2. Ben (180 cm, solo bursting cheerfully upright out of the full-body gift-wrap cocoon into a seated pose at the center of the cream sofa, flinging both arms wide open with a radiant joyful laugh behind his round black glasses; sage-olive polo, beige chinos, white sneakers). Props: prop #1 red gold-star paper, prop #2 green polka-dot paper, and prop #7 shimmering gold satin ribbon fluttering gracefully mid-air like festive confetti around Ben; prop #3 giant red bow resting on Ben's lap, prop #9 plush Santa hat on Screen-Right cushion. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "047",
+      "title": "Dad Pulls Mom's Real Gift Box #8 From Behind Pillow!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Shot — full 16:9 frame spotlighting the heartwarming real gift reveal. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2. Ben (180 cm, solo sitting cheerfully on the cream sofa holding out a real neatly wrapped square sage-green Christmas gift box with both hands toward the camera, beaming proudly behind his round black glasses). Props: prop #8 real square wrapped sage-green gift box with white pine trees and snowflakes tied with red satin bow held prominently in Ben's hands; settled loose prop #1, prop #2, prop #3, prop #7, prop #9, and prop #10 resting loosely on the sofa cushions. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "048",
+      "title": "Mom Emma Laughs & Hugs Ben Over Real Gift #8",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png",
+        "image_3": "EP_40/refs_single/char_emma_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot — full 16:9 frame capturing the warm laughing couple moment. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2; Emma (167 cm mom, wavy honey-blonde hair, thin round glasses, lavender sweater under unbuttoned cream knit cardigan, pastel floral skirt, white-lavender sneakers) strictly matching image_3. Ben (180 cm, Screen-Left sitting happily on the cream sofa handing the wrapped sage-green gift box to Emma with a loving grin) and Emma (167 cm, Screen-Right sitting beside him laughing joyfully as she accepts the gift box and leans into a warm affectionate holiday hug; lavender sweater under cream knit cardigan, round glasses). Props: prop #8 real square wrapped sage-green gift box with red satin bow held between Ben and Emma; loose prop #1, prop #2, and prop #7 settled loosely on the far sofa cushion. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "049",
+      "title": "Fin Hops & Giggles Realizing Dad Was Awake!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Close-Up — full 16:9 frame celebrating Fin's contagious holiday laughter. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo standing flat on the sunlit woven rug clapping both small hands together in bright delighted laughter with happy crescent eyes and rosy cheeks; golden curls, kelly-green frog romper). Props: none held; tidy oak coffee table edge softly visible. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "050",
+      "title": "Warm Father-Son Hug at Fin's Eye Level",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_1.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Wide Establishing Two-Shot — full 16:9 heartwarming father-son hug frame. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm, Screen-Left kneeling warmly on the sunlit woven rug wrapping both arms around Fin in a gentle proud father-son hug; sage-olive polo, beige chinos, round glasses) and Fin (85 cm, Screen-Right standing flat on the rug hugging Ben's neck back with radiant happy eyes). Props: loose prop #1, prop #2, and prop #7 resting on the cream sofa cushions awaiting cleanup. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "051",
+      "title": "Teamwork Cleanup Beat 1: Folding Wrapping Paper Neatly",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_8.jpg",
+        "image_2": "EP_40/refs_single/char_ruby_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: High 3/4 Overview Two-Shot — full 16:9 frame showcasing sibling teamwork cleanup. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ruby (115 cm 7yo older sister, wavy chestnut-brown hair with pastel pink bow clip strictly on anatomical left temple viewer-right, white puff-sleeve blouse, pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ruby (115 cm, Screen-Left kneeling neatly beside the low oak coffee table smoothly creasing colorful festive wrapping sheets into tidy rectangles; pastel pink bow clip on her anatomical left temple viewer-right, pink daisy pinafore) and Fin (85 cm, Screen-Right kneeling eagerly opposite her pressing both small palms proudly flat on a folded sheet). Props: prop #1 red gold-star paper and prop #2 green polka-dot paper folded into a neat flat stack on the oak coffee tabletop; prop #3 giant red bow resting neatly beside them. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "052",
+      "title": "Teamwork Cleanup Beat 2: Rolling the Gold Ribbon Spotless",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_9.jpg",
+        "image_2": "EP_40/refs_single/char_alex_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Close-Up Tabletop Two-Shot — full 16:9 frame spotlighting brotherly cleanup teamwork. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Alex (130 cm 9yo older brother, tousled brown hair, light freckles, open blue denim jacket over dark-green T-Rex dinosaur tee, khaki cargo shorts, blue-white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Alex (130 cm, Screen-Left smiling warmly while holding a wooden ribbon spool steady in his left hand over the sunlit oak coffee table; blue denim jacket over dark-green T-Rex tee) and Fin (85 cm, Screen-Right focusing proudly as he winds wide shimmering gold satin ribbon neatly back onto the spool with both small hands). Props: prop #7 wide shimmering metallic gold satin ribbon being rolled smoothly around its wooden spool; neatly folded stack of prop #1 and prop #2 resting tidily on the spotless tabletop. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "053",
+      "title": "Mom Emma's Warm Thank-You Hug Beside the Tree",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_emma_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame capturing the heartwarming mother-son thank-you hug. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Emma (167 cm mom, wavy honey-blonde hair, thin round glasses, lavender sweater under unbuttoned cream knit cardigan, pastel floral skirt, white-lavender sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Emma (167 cm, Screen-Right kneeling lovingly beside the sparkling Christmas tree cradling her wrapped gift box in her left arm while wrapping her right arm around Fin with a radiant warm smile; lavender sweater under cream knit cardigan, round glasses) and Fin (85 cm, Screen-Left standing flat on the floor beaming bashfully with happy closed-crescent eyes). Props: prop #8 real square wrapped sage-green gift box with white pine trees and red satin ribbon cradled safely in Emma's left arm. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "054",
+      "title": "Heartfelt Holiday Message: The Best Gift Is Family",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_6.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside flame-free mantle — full 16:9 frame emphasizing the heartfelt family message. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm, Screen-Left kneeling warmly on the rug beside the flame-free mantle resting his right hand gently on Fin's shoulder with a tender heartfelt smile) and Fin (85 cm, Center-Right standing flat on the rug gazing up brightly at Dad with glowing dark-brown eyes and a sweet happy smile). Props: none held; decorative pine garland, three stockings, and battery LED fairy lights on mantle. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "055",
+      "title": "Fin Echoes: Yes! The Best Gift Is Family!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Close-Up — full 16:9 frame holding tenderly on Fin's sweet family message. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo standing flat on the woven rug hugging his own chest warmly with both small arms, tilting his curly head gently with radiant dark-brown eyes and a heartwarming sincere smile). Props: none held; spotless oak coffee table corner softly out of focus beside Fin. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "056",
+      "title": "Callback Button Gag: Dad Sticks Mini Bow on Fin's Nose!",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_2.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Straight-On Sofa Two-Shot — full 16:9 frame setting up the playful nose-bow callback. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm, Screen-Left kneeling warmly beside the spotless cream sofa wearing a fluffy red-and-white plush Santa hat on his head, winking playfully as his right hand gently presses one last shiny sky-blue mini bow right onto the tip of Fin's tiny nose) and Fin (85 cm, Center-Right standing flat on the rug scrunching his rosy cheeks in huge delighted surprise and giggles). Props: prop #9 plush red velvet Santa hat with white fur trim and pom-pom worn jauntily on Ben's head, prop #4 one shiny sky-blue mini star bow perched gently on the tip of Fin's nose, and prop #10 plaid blanket neatly folded on the tidy sofa armrest. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "057",
+      "title": "Callback Payoff: Fin Giggles Cross-Eyed at Nose Bow",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_5.jpg",
+        "image_2": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Low Toddler-Eye Close-Up — full 16:9 frame highlighting Fin's adorable cross-eyed bow giggle. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_2. Fin (85 cm, Center solo close-up on the woven rug crossing both big dark-brown eyes adorably down toward the shiny sky-blue mini bow perched cleanly on the tip of his nose, scrunching his rosy cheeks in the sweetest contagious holiday giggle). Props: prop #4 single shiny sky-blue mini star bow sticking playfully atop the tip of Fin's nose. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    },
+    {
+      "scene_id": "058",
+      "title": "Clean 1-Speaker Christmas Farewell Beside the Tree",
+      "aspect_ratio": "16:9",
+      "model": "muse-image-2.0",
+      "references": {
+        "image_1": "EP_40/refs_single/env_26_christmas_living_room_cell_3.jpg",
+        "image_2": "EP_40/refs_single/char_ben_front.png",
+        "image_3": "EP_40/refs_single/char_fin_front.png"
+      },
+      "prompt": "In exact 16:9 widescreen aspect ratio, single uninterrupted 3D stylized animated feature film still (zero panels, zero grid borders, zero text or subtitles). Camera & Framing: Medium Two-Shot beside Christmas Tree — full 16:9 frame delivering a clean warm Christmas farewell wave. Setting: Match the exact room geometry, camera angle, and sunlit holiday decor of image_1 (flame-free white wooden mantle lit ONLY by warm battery LED fairy lights, zero fireplace flames). Characters & Action: Ben (180 cm dad, wavy chestnut-brown hair bareheaded, neatly trimmed beard, round black glasses, sage-olive polo shirt, beige chinos, crisp white sneakers) strictly matching image_2; Fin (85 cm young cartoon boy, fluffy golden-blonde curls bareheaded, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, feet flat on floor/rug) strictly matching image_3. Ben (180 cm, Screen-Left kneeling cheerfully beside the brightly lit sunlit Christmas tree wearing the fluffy red-and-white plush Santa hat and waving warmly straight to the viewer with his right hand) and Fin (85 cm, Screen-Right standing flat on the spotless floor right beside Ben wearing the shiny sky-blue mini bow on the tip of his nose and waving both small hands enthusiastically toward the camera). Props: prop #9 plush red Santa hat worn by Ben and prop #4 single shiny sky-blue mini bow on Fin's nose; wrapped decorative holiday boxes cleanly under the tree. Lighting: Crisp ~5500K bright natural winter window daylight from frame-right with soft white-wall ambient bounce, clean neutral shadows, zero yellow cast. Constraints: Keep exact height ratios (Ben 180 cm, Emma 167 cm, Alex 130 cm, Ruby 115 cm with pink bow on anatomical left temple viewer-right, Fin 85 cm with feet flat on floor/rug); Ben's head & face 100% uncovered; blank cream gift tag with zero writing; zero scissors; zero fireplace flames."
+    }
+  ]
+}

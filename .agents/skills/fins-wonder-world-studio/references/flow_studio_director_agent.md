@@ -119,7 +119,7 @@ Mọi Agent sản xuất tập phim khi bước sang khâu xuất/render trên *
      `python .agents/skills/fins-wonder-world-studio/scripts/fww_upscale.py --input EP_XX/image --output EP_XX/image_4k_ai --preset 3D_KEYFRAME_ESRGAN`
    - **Quy tắc chọn preset bắt buộc (từ `FFmpeg_Upscale_Handbook_VI.md`):**
      - `EP_XX/image/` (cảnh sản xuất 3D): dùng `3D_KEYFRAME_ESRGAN` (đạt ~95% độ nét Flow AI 4K, `~6.4s`/ảnh, 0 credit, không reCAPTCHA) hoặc `3D_KEYFRAME_FFMPEG` (`Lanczos + unsharp 0.3`) khi cần chữa cháy CPU tức thì.
-     - `EP_XX/refs/` & `refs_single/`: chỉ dùng `REFERENCE_SAFE` (`Lanczos` thuần PNG `rgb24`, **cấm AI SR / cấm `unsharp`** để không biến dạng mặt nhân vật). Luôn giữ thư mục ảnh gốc bất biến và ghi file tạm atomic trước khi đổi tên.
+     - `EP_XX/refs/`: chỉ dùng `REFERENCE_SAFE` (`Lanczos` thuần PNG `rgb24`, **cấm AI SR / cấm `unsharp`** để không biến dạng mặt nhân vật). Luôn giữ thư mục ảnh gốc bất biến và ghi file tạm atomic trước khi đổi tên.
 
 ## Phụ lục V — Hai luồng video khi chạy Flow (`v7.9`)
 - Chạy lô theo thứ tự: ảnh `NNN` → khung cuối `NNNe` (bản sửa, có `REF:` ảnh gốc) → `dt_flow_auto_videos_start_frame_XX.txt` (`MODE: video`, `REF: epXX_img_NNN, <ref gốc>`) → `dt_flow_auto_videos_start_end_XX.txt` (`MODE: frames`, `START:`/`END:`, **không** `REF:`/`@tên`).

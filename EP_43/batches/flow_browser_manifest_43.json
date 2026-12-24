@@ -1,0 +1,1358 @@
+{
+  "episode_id": "EP_43",
+  "generated_at": "2026-12-23T10:39:10+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_31_supermarket_produce",
+        "tool_tag": "@env_31_supermarket_produce",
+        "plain_name": "the supermarket produce section",
+        "source": "[NEW: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\env_31_supermarket_produce.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep43_grid",
+        "tool_tag": "@props_ep43_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\props_ep43_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_31_produce_tumbled_ep43",
+        "tool_tag": "@env_31_produce_tumbled_ep43",
+        "plain_name": "the tumbled watermelon produce section",
+        "source": "[NEW: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\env_31_produce_tumbled_ep43.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_32_supermarket_aisles",
+        "tool_tag": "@env_32_supermarket_aisles",
+        "plain_name": "the supermarket aisles",
+        "source": "[NEW: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\env_32_supermarket_aisles.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_32_aisle_tissue_mess_ep43",
+        "tool_tag": "@env_32_aisle_tissue_mess_ep43",
+        "plain_name": "the tissue-covered supermarket aisle",
+        "source": "[NEW: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_43\\refs\\env_32_aisle_tissue_mess_ep43.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "009",
+        "013"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "016",
+        "017",
+        "018",
+        "023",
+        "025"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "036"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "008",
+        "010",
+        "012",
+        "021",
+        "024"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "027",
+        "029",
+        "030",
+        "031"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "020",
+        "035",
+        "038",
+        "039",
+        "040"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "042",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_emma",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "015",
+        "028",
+        "041",
+        "043"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "014",
+        "022",
+        "026"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "047",
+        "049"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "019",
+        "037"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_31_produce_tumbled_ep43",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "051",
+        "052"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_32_aisle_tissue_mess_ep43",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "033",
+        "034"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "054"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_31_produce_tumbled_ep43",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "046"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "053"
+      ]
+    },
+    {
+      "wave_index": 18,
+      "shared_ingredients": [
+        "char_emma",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "045"
+      ]
+    },
+    {
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_fin",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "050"
+      ]
+    },
+    {
+      "wave_index": 20,
+      "shared_ingredients": [
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "048"
+      ]
+    },
+    {
+      "wave_index": 21,
+      "shared_ingredients": [
+        "env_32_aisle_tissue_mess_ep43",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "032"
+      ]
+    },
+    {
+      "wave_index": 22,
+      "shared_ingredients": [
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "scene_ids": [
+        "011"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep43_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2113,
+      "prompt_sha256": "2995505db1d54271",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). HOOK BEAT 1 (0.0s In-Media-Res): Already locked onto the biggest glossy striped watermelon in the entire store, Fin wraps both small hands around giant 55 cm watermelon (prop #1) sitting at the very bottom row of the stacked pyramid in the padded kelly-green foam wooden bin (prop #10), leaning back eagerly as medium melons (prop #2) and one tiny mini melon (prop #3) rest perched above it (VC-01). **Environment:** @env_31_supermarket_produce cell 2 (row 1, column 2, single full-frame view: straight-on medium view of the 50 cm light-oak wooden watermelon display bin with kelly-green quilted foam liner and neat wooden produce tables behind it under bright skylights). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #3 tiny baby mini watermelon (16 cm, small green leaf); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Straight-On Produce Bin Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep43_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1870,
+      "prompt_sha256": "6912c75c59440e2c",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). HOOK BEAT 2: Fin plants his feet and tugs giant 55 cm watermelon (prop #1) halfway past the rounded wooden rim with both hands; instantly, the stacked medium striped melons (prop #2) above shift and wobble forward with a low hollow rumble (VC-05). **Environment:** @env_31_supermarket_produce cell 6 (row 2, column 3, single full-frame view: low 85 cm child-eye-level view right beside the rounded front oak rim of the 50 cm wooden produce bin, kelly-green foam liner, and glossy cream-grey terrazzo floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Angle (85 cm) — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep43_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_31_produce_tumbled_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2007,
+      "prompt_sha256": "7a8784ae1a362cea",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). HOOK BEAT 3 (LOCK-THE-EXIT): Medium watermelons (prop #2) tumble gently down onto the padded kelly-green foam liner (prop #10) and roll harmlessly onto the clean cream-grey terrazzo floor around the bin, while giant 55 cm watermelon (prop #1) pops free over the rim and starts bowling straight toward the main supermarket corridor! **Environment:** @env_31_produce_tumbled_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket produce section after the pyramid tumble, showing the 50 cm light-oak bin with an open center gap and intact medium green-striped watermelons scattered harmlessly on the glossy terrazzo floor around the bin). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Wide Establishing Produce Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep43_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2030,
+      "prompt_sha256": "e5978ef763421808",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). Giant 55 cm watermelon (prop #1) picks up smooth bowling-ball momentum right down the center of the gleaming terrazzo corridor directly toward Mom Emma and her pastel-red shopping cart (prop #9) far ahead; Emma pauses and glances slightly back feeling the gentle floor rumble. **Environment:** @env_31_supermarket_produce cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view from behind the wooden produce bin looking straight down the long sunlit central supermarket corridor toward colorful grocery aisles and bright front glass doors). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #9 glossy pastel-red rounded shopping cart. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Corridor Sightline Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep43_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1755,
+      "prompt_sha256": "3bb8448b9cbdfd5d",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin dashes out of produce into the sunlit central supermarket aisle, pumping his tiny arms as giant 55 cm watermelon (prop #1) spins briskly ahead down the polished center lane like a green striped bowling ball (GR-02, VC-02). **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Wide Central Aisle Tracking Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep43_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1829,
+      "prompt_sha256": "993eb1ebd02e2947",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). From a thrilling 30 cm ground-level bowling-ball perspective, giant 55 cm watermelon (prop #1) speeds smoothly straight toward a neat rounded endcap stacked with fluffy pastel plush pillows (prop #5: white star, mint bolster, coral cushion) (GR-01). **Environment:** @env_32_supermarket_aisles cell 7 (row 3, column 1, single full-frame view: low 30 cm ground-level bowling-ball perspective straight down the gleaming terrazzo center lane of the sunlit supermarket corridor between colorful endcaps). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #5 pastel plush pillows (white star, mint bolster, coral cushion). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low 30 cm Ground-Level Aisle Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep43_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1967,
+      "prompt_sha256": "19daff7df6b12cff",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). BOING! Giant 55 cm watermelon (prop #1) taps gently into the soft pastel pillow stack (prop #5), making the white star pillow and coral cushion pop upward into the air in a harmless fluffy puff while the melon rebounds smoothly onto a fresh curve toward the next aisle past the plush toy basket (prop #8)! **Environment:** @env_32_supermarket_aisles cell 5 (row 2, column 2, single full-frame view: cheerful rounded aisle endcap stocked with pastel plush throw pillows, fluffy star cushions, and low woven baskets of cute plush teddy bears and friendly green plush dinosaurs). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #5 pastel plush pillows (white star, mint bolster, coral cushion); prop #8 honey-tan plush teddy bear & green plush dinosaur. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Endcap Action Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep43_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2087,
+      "prompt_sha256": "0a7233ced6607057",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Near-miss cameo: Ruby (115 cm) steps cheerfully from behind the pillow endcap clutching the soft honey-tan teddy bear (prop #8) and blinks in playful surprise as Fin zooms past pointing after the runaway melon (VC-01). **Environment:** @env_32_supermarket_aisles cell 5 (row 2, column 2, single full-frame view: cheerful rounded aisle endcap stocked with pastel plush throw pillows, fluffy star cushions, and low woven baskets of cute plush teddy bears and friendly green plush dinosaurs). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #5 pastel plush pillows (white star, mint bolster, coral cushion); prop #8 honey-tan plush teddy bear & green plush dinosaur. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Endcap Corner, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep43_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1916,
+      "prompt_sha256": "83b0d4db1b6c3691",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin skids smoothly around the shelf corner into the colorful cereal aisle lined with cheerful unbranded pastel cereal boxes (prop #6: red, sunny-yellow, and teal boxes with simple sun, star, and berry icons, zero text) as giant 55 cm watermelon (prop #1) rolls briskly ahead (VC-03). **Environment:** @env_32_supermarket_aisles cell 2 (row 1, column 2, single full-frame view: bright supermarket cereal aisle stocked with cheerful unbranded pastel red, yellow, teal, and sky-blue cereal boxes decorated only with simple sun, star, and berry icons (zero letters or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #6 unbranded pastel cereal boxes (sun/star/berry icons, zero text). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Straight-On Cereal Aisle Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep43_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2074,
+      "prompt_sha256": "9b3612bc6b0840e0",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Ruby (115 cm) catches up smoothly beside Fin (85 cm) in the sunlit cereal aisle; both siblings widen their eyes and point ahead at a neat low floor display of lightweight unbranded cereal boxes (prop #6) directly in the watermelon's path (GR-01). **Environment:** @env_32_supermarket_aisles cell 2 (row 1, column 2, single full-frame view: bright supermarket cereal aisle stocked with cheerful unbranded pastel red, yellow, teal, and sky-blue cereal boxes decorated only with simple sun, star, and berry icons (zero letters or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #6 unbranded pastel cereal boxes (sun/star/berry icons, zero text). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot in Cereal Aisle, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep43_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1759,
+      "prompt_sha256": "69d91f3c82c11fa6",
+      "prompt": "**Identity Anchor:** zero human characters on screen; focus strictly on locked supermarket environment and episode props. **Subject:** [REAL] Zero human characters. Giant 55 cm watermelon (prop #1) glides smoothly past the display edge, gently nudging the corner of the bottom lightweight unbranded cereal box (prop #6) and setting off a hilarious slow-motion domino cascade of colorful empty-feeling cardboard boxes tipping harmlessly across the shiny floor while the intact melon keeps rolling. **Environment:** @env_32_supermarket_aisles cell 7 (row 3, column 1, single full-frame view: low 30 cm ground-level bowling-ball perspective straight down the gleaming terrazzo center lane of the sunlit supermarket corridor between colorful endcaps). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #6 unbranded pastel cereal boxes (sun/star/berry icons, zero text). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low 30 cm Aisle Tracking Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep43_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2043,
+      "prompt_sha256": "8a7328a4bab616c7",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Two lightweight unbranded cereal boxes (prop #6) settle harmlessly flat on the glossy floor near Fin's feet; Fin points excitedly after the receding giant melon while Ruby beckons him forward (GR-02, VC-02). **Environment:** @env_32_supermarket_aisles cell 2 (row 1, column 2, single full-frame view: bright supermarket cereal aisle stocked with cheerful unbranded pastel red, yellow, teal, and sky-blue cereal boxes decorated only with simple sun, star, and berry icons (zero letters or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #6 unbranded pastel cereal boxes (sun/star/berry icons, zero text). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Reverse Two-Shot in Cereal Aisle, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep43_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1936,
+      "prompt_sha256": "b9814e8d514abccf",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin takes a cheerful little hop right over a flat cereal box (prop #6) and sprints past the woven basket of smiling plush teddy bears and friendly green plush dinosaurs (prop #8), reaching both hands toward rolling giant 55 cm watermelon (prop #1) ahead (VC-04). **Environment:** @env_32_supermarket_aisles cell 5 (row 2, column 2, single full-frame view: cheerful rounded aisle endcap stocked with pastel plush throw pillows, fluffy star cushions, and low woven baskets of cute plush teddy bears and friendly green plush dinosaurs). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #6 unbranded pastel cereal boxes (sun/star/berry icons, zero text); prop #8 honey-tan plush teddy bear & green plush dinosaur. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Tracking Shot Past Toy Endcap, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep43_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1836,
+      "prompt_sha256": "be320f7248aa4749",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). From a bright high three-quarter aisle overview, Ruby (115 cm) jogs parallel down the open lane waving a cute green plush dinosaur (prop #8) from the endcap to point Fin straight down the main corridor toward the front of the store (VC-03). **Environment:** @env_32_supermarket_aisles cell 8 (row 3, column 2, single full-frame view: high three-quarter overview from near the sunlit skylight rafters looking down across the wide main supermarket intersection connecting pillow, cereal, tissue, and checkout aisles). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #8 honey-tan plush teddy bear & green plush dinosaur. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** High Three-Quarter Corridor Overview — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep43_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1752,
+      "prompt_sha256": "a53220c06a8551c8",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). At the bright sunlit pastel mint checkout lane near the glass exit doors, Mom Emma (167 cm) hums cheerfully while rolling her pastel-red shopping cart (prop #9) up beside the empty conveyor belt, totally unaware of the giant watermelon rolling steadily down the central corridor behind her. **Environment:** @env_32_supermarket_aisles cell 6 (row 2, column 3, single full-frame view: sunlit pastel mint-and-cream supermarket checkout lane with rounded conveyor belt counter, soft scanner pad, open lane clearance, and sunny glass exit doors behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #9 glossy pastel-red rounded shopping cart. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Checkout Lane Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep43_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1758,
+      "prompt_sha256": "29132ff3a1f32eb2",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Peeking around the colorful shelf endcap, Fin spots giant 55 cm watermelon (prop #1) rolling straight down the wide sunlit terrazzo lane directly toward the checkout area where Mom Emma stands in the distance (GR-01)! **Environment:** @env_32_supermarket_aisles cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view from near the pastel checkout lane looking straight back down the long sunlit central terrazzo corridor toward the distant green produce section). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Sightline Close-to-Wide Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep43_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1723,
+      "prompt_sha256": "9392346dd25fe109",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin pours on full toddler speed down the wide central aisle, closing within inches of giant 55 cm watermelon (prop #1) as the shiny striped sphere curves gently toward the plush pillow side display (VC-04). **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Wide Corridor Tracking Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep43_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1781,
+      "prompt_sha256": "6e46067d5567a178",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin dives gently forward, misses the curving giant watermelon by inches, and lands with a soft muffled POOF! right onto a fluffy cloud-white star pillow (prop #5) lying on the floor beside the endcap, blinking up with a delighted grin! **Environment:** @env_32_supermarket_aisles cell 5 (row 2, column 2, single full-frame view: cheerful rounded aisle endcap stocked with pastel plush throw pillows, fluffy star cushions, and low woven baskets of cute plush teddy bears and friendly green plush dinosaurs). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #5 pastel plush pillows (white star, mint bolster, coral cushion). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Floor-Level Endcap Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep43_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1781,
+      "prompt_sha256": "9fb69013bb8cd8b6",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Big brother Alex (130 cm) steps out beside the floor-level shopping basket rack carrying a big rounded sky-blue plastic basket (prop #4) and blinks in amazed disbelief as giant 55 cm watermelon (prop #1) zooms cleanly past his sneakers (VC-01)! **Environment:** @env_32_supermarket_aisles cell 9 (row 3, column 3, single full-frame view: medium corner view beside the rounded floor-level plastic shopping basket rack holding neat stacks of smooth sky-blue and sunny-yellow baskets under bright skylight daylight). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Basket-Rack Corner Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep43_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1984,
+      "prompt_sha256": "9f6c7eedf082f0b1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Alex (130 cm) helps Fin (85 cm) bounce back onto his feet off the soft white star pillow (prop #5); both brothers stare down the bright central aisle as the giant watermelon glides swiftly toward the tissue section (GR-02, VC-02). **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets; prop #5 pastel plush pillows (white star, mint bolster, coral cushion). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot in Central Aisle, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep43_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2055,
+      "prompt_sha256": "80e458c7271bfc2f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Fin dashes into the soft tissue aisle to meet Ruby (115 cm), who points eagerly up at tall neat rows of fluffy pastel-blue wrapped six-packs of soft white toilet paper rolls (prop #7, plain cloud icons only, zero text). **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Tissue Aisle Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep43_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1874,
+      "prompt_sha256": "f8804153b6a5b9d9",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Ruby (115 cm) gently squeezes a puffy pastel-blue wrapped tissue multi-pack (prop #7) with both hands and nods with totally confident big-sister cartoon logic: soft pillows bounced the melon before, so soft tissue packs will stop it! **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Close-Up in Tissue Aisle, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep43_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1768,
+      "prompt_sha256": "ac7a0c81cce8694b",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin (85 cm) bounces happily clapping both small hands with huge sparkling dark-brown eyes, 100% sold on Ruby's squishy soft wall plan beside the pastel-blue tissue packs (prop #7). **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Close-Up (85 cm) — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep43_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2072,
+      "prompt_sha256": "85042fe517f21f37",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Working fast like tiny engineers, Fin (85 cm) and Ruby (115 cm) carry lightweight pastel-blue wrapped tissue multi-packs (prop #7) and stack them into a neat waist-high squishy wall spanning right across the gleaming terrazzo corridor. **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Wide Tissue Aisle Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep43_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1892,
+      "prompt_sha256": "4e891e2c42fd834a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). THUMBNAIL HERO CLIMAX: Fin sets the final pastel-blue soft tissue pack (prop #7) squarely on top of the squishy wall and freezes in hilarious jaw-dropped cartoon surprise as the glossy 55 cm giant striped watermelon (prop #1) zooms dead-center down the sunlit corridor straight toward them! **Environment:** @env_32_supermarket_aisles cell 7 (row 3, column 1, single full-frame view: low 30 cm ground-level bowling-ball perspective straight down the gleaming terrazzo center lane of the sunlit supermarket corridor between colorful endcaps). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Dynamic Low 30 cm Hero Perspective Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep43_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1864,
+      "prompt_sha256": "9a1cbc157268569d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Ruby (115 cm) plants her pink-white sneakers behind the soft pastel-blue tissue pack wall (prop #7), bending her knees and spreading both arms wide with a determined big-sister grin ready to scoop up the melon (VC-04). **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Side Angle Behind Tissue Wall, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep43_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2045,
+      "prompt_sha256": "bd0ed8c878e3bc6f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Fin (85 cm) and Ruby (115 cm) peek side-by-side over the top row of soft pastel-blue tissue packs (prop #7), eyes locked straight down the sunlit corridor as Fin raises one tiny hand like a traffic guard (VC-01). **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Over-Wall Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep43_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1706,
+      "prompt_sha256": "05b3b9ca02d045b7",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). At the pastel mint checkout lane, Mom Emma (167 cm) gently places groceries from her pastel-red cart (prop #9) onto the smooth conveyor belt, pausing with a warm curious smile to look down the long sunlit aisle wondering where the kids are. **Environment:** @env_32_supermarket_aisles cell 6 (row 2, column 3, single full-frame view: sunlit pastel mint-and-cream supermarket checkout lane with rounded conveyor belt counter, soft scanner pad, open lane clearance, and sunny glass exit doors behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #9 glossy pastel-red rounded shopping cart. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Checkout Conveyor Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep43_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2146,
+      "prompt_sha256": "e5381e42e9b3f667",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Rolling cleanly past two flat cereal boxes (prop #6) in the middle distance, giant 55 cm watermelon (prop #1) lines up dead-center with the pastel-blue soft tissue wall (prop #7) where Fin and Ruby brace behind it! **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #6 unbranded pastel cereal boxes (sun/star/berry icons, zero text); prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Long Central Corridor Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep43_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2069,
+      "prompt_sha256": "6e3e5738ce18b2e9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Fin (85 cm) squeezes his tiny shoulders up grinning bravely beside Ruby (115 cm) behind the pastel-blue soft tissue wall (prop #7) as the smooth round shadow of the approaching giant watermelon stretches across the glossy floor. **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Close Two-Shot Behind Wall, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep43_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2117,
+      "prompt_sha256": "2fc3af43fe471092",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). WRONG-CHOICE DEAD-END START: Giant 55 cm watermelon (prop #1) glides straight into the center of the lightweight pastel-blue tissue pack wall (prop #7) at full bowling-ball speed, bowing the squishy packs instantly inward (GR-01)! **Environment:** @env_32_supermarket_aisles cell 4 (row 2, column 1, single full-frame view: bright soft tissue aisle lined with tall neat stacks of fluffy white toilet paper multi-packs wrapped in plain pastel-blue and pastel-pink plastic with tiny cloud icons (zero text or logos)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Tissue Aisle Impact Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep43_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "env_32_aisle_tissue_mess_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1813,
+      "prompt_sha256": "406861145e16542b",
+      "prompt": "**Identity Anchor:** zero human characters on screen; focus strictly on locked supermarket environment and episode props. **Subject:** [REAL] Zero human characters. Giant 55 cm watermelon (prop #1) pushes right through the lightweight pastel-blue tissue wall (prop #7) effortlessly, popping dozens of fluffy white tissue rolls upward into a hilarious harmless slow-motion fountain of fluttering white paper ribbons across the sunlit terrazzo aisle while the intact melon keeps rolling smoothly onward! **Environment:** @env_32_aisle_tissue_mess_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket aisle covered in a hilarious harmless tumble of dozens of soft white unrolled tissue rolls, fluttering white paper ribbons, and pastel-wrapped soft paper packs across the glossy terrazzo floor). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Wide Low-Angle Aisle Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep43_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_aisle_tissue_mess_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2286,
+      "prompt_sha256": "02e456918603c56e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Sitting harmlessly amid the scattered pastel tissue packs and soft white paper streamers (prop #7) on the glossy aisle floor, Fin and Ruby blink at the loose white ribbons draped lightly over their arms and waists (heads, faces, and necks 100% uncovered!) as the giant watermelon rolls right on down the aisle (VC-05). **Environment:** @env_32_aisle_tissue_mess_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket aisle covered in a hilarious harmless tumble of dozens of soft white unrolled tissue rolls, fluttering white paper ribbons, and pastel-wrapped soft paper packs across the glossy terrazzo floor). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot on Tissue-Covered Floor, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin's and Ruby's heads, faces, eyes, noses, and mouths 100% uncovered above any loose waist/arm tissue ribbons. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep43_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_32_aisle_tissue_mess_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2185,
+      "prompt_sha256": "cb76a9bbf18149ca",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). DEAD-END END: Ruby (115 cm) giggles, shakes the loose soft tissue ribbon cleanly off her wrists, and points past the harmless white tissue mess (prop #7) straight down the bright main aisle toward big brother Alex (VC-03). **Environment:** @env_32_aisle_tissue_mess_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket aisle covered in a hilarious harmless tumble of dozens of soft white unrolled tissue rolls, fluttering white paper ribbons, and pastel-wrapped soft paper packs across the glossy terrazzo floor). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #7 pastel-blue wrapped 6-packs of fluffy white tissue rolls & loose white ribbons. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Wide Tissue-Mess Aisle Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin's and Ruby's heads, faces, eyes, noses, and mouths 100% uncovered above any loose waist/arm tissue ribbons. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep43_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1968,
+      "prompt_sha256": "c4e25c2f04b9b34f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Fin (85 cm) dashes cleanly out of the tissue aisle (zero paper ribbons left!) straight to big brother Alex (130 cm) beside the basket rack, where Alex holds a big rounded sky-blue plastic basket in his right hand and extends a matching sunny-yellow plastic basket (prop #4) to Fin! **Environment:** @env_32_supermarket_aisles cell 9 (row 3, column 3, single full-frame view: medium corner view beside the rounded floor-level plastic shopping basket rack holding neat stacks of smooth sky-blue and sunny-yellow baskets under bright skylight daylight). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at Basket Rack, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep43_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1737,
+      "prompt_sha256": "7f1582e46de4d958",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin (85 cm) grips both rounded side handles of the smooth sunny-yellow plastic shopping basket (prop #4) proudly in front of his frog romper, nodding with bright fearless toddler determination. **Environment:** @env_32_supermarket_aisles cell 9 (row 3, column 3, single full-frame view: medium corner view beside the rounded floor-level plastic shopping basket rack holding neat stacks of smooth sky-blue and sunny-yellow baskets under bright skylight daylight). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Shot (85 cm) — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep43_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1700,
+      "prompt_sha256": "0b5224f1a70b9114",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Alex (130 cm) eyes giant 55 cm watermelon (prop #1) gliding smoothly down the wide sunlit central lane toward the pastel checkout area and signals a sharp flanking maneuver (GR-02, VC-02). **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Hallway Action Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep43_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1961,
+      "prompt_sha256": "176ff20a3e0869f2",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Fin (85 cm) on the left with his sunny-yellow basket and Alex (130 cm) on the right with his sky-blue basket (prop #4) sprint smoothly in tandem on either side of giant 55 cm watermelon (prop #1), forming twin curved guard rails! **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Wide Tracking Shot Along Central Aisle — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep43_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1954,
+      "prompt_sha256": "7ca1708968e7de25",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Matching its rolling speed, Alex (130 cm) gently presses the smooth rounded side of his sky-blue plastic basket (prop #4) against giant 55 cm watermelon (prop #1), smoothly curving its trajectory inward without a single bump (VC-01)! **Environment:** @env_32_supermarket_aisles cell 1 (row 1, column 1, single full-frame view: wide sunlit central supermarket aisle with glossy cream-grey terrazzo floor, colorful pastel shelving bays, and bright pastel mint checkout lane in the far background). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Wide Floor-Level Tracking Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep43_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1965,
+      "prompt_sha256": "08a2fde8a24a8d83",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Seen from a bright high three-quarter corridor overview, Fin and Alex smoothly bank giant 55 cm watermelon (prop #1) in a wide sweeping curve across the open main aisle intersection, steering cleanly past every display shelf (VC-03)! **Environment:** @env_32_supermarket_aisles cell 8 (row 3, column 2, single full-frame view: high three-quarter overview from near the sunlit skylight rafters looking down across the wide main supermarket intersection connecting pillow, cereal, tissue, and checkout aisles). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** High Three-Quarter Overview Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep43_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1671,
+      "prompt_sha256": "58fb3e29d93300bf",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). Hearing brisk playful footsteps and a low smooth rumble approaching her pastel mint checkout lane, Mom Emma (167 cm) turns around beside her pastel-red shopping cart (prop #9) blinking in surprised wonder! **Environment:** @env_32_supermarket_aisles cell 6 (row 2, column 3, single full-frame view: sunlit pastel mint-and-cream supermarket checkout lane with rounded conveyor belt counter, soft scanner pad, open lane clearance, and sunny glass exit doors behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #9 glossy pastel-red rounded shopping cart. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Checkout Reaction Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep43_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2018,
+      "prompt_sha256": "4402fb836ec2acf0",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Just yards short of the pastel checkout lane, Fin and Alex smoothly bank giant 55 cm watermelon (prop #1) through a crisp wide U-turn using both rounded plastic baskets (prop #4), sending it rolling cleanly back down the wide sunlit corridor toward the produce section (GR-02, VC-02)! **Environment:** @env_32_supermarket_aisles cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view from near the pastel checkout lane looking straight back down the long sunlit central terrazzo corridor toward the distant green produce section). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Corridor Action Shot — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep43_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1689,
+      "prompt_sha256": "febce3146de2d6e0",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). Mom Emma (167 cm) lets out a warm relieved laugh and claps gently beside her completely untouched pastel-red shopping cart (prop #9), admiring how calmly and safely the kids steered the giant watermelon back toward produce! **Environment:** @env_32_supermarket_aisles cell 6 (row 2, column 3, single full-frame view: sunlit pastel mint-and-cream supermarket checkout lane with rounded conveyor belt counter, soft scanner pad, open lane clearance, and sunny glass exit doors behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #9 glossy pastel-red rounded shopping cart. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Checkout Reaction Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep43_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_32_supermarket_aisles",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1974,
+      "prompt_sha256": "f68b84d718918a80",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Fin (85 cm) and Alex (130 cm) sprint steadily down the bright sunlit straightaway toward the green produce archway, tapping their yellow and blue baskets (prop #4) gently beside giant 55 cm watermelon (prop #1) to keep it dead-center (GR-01)! **Environment:** @env_32_supermarket_aisles cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view from near the pastel checkout lane looking straight back down the long sunlit central terrazzo corridor toward the distant green produce section). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Wide Tracking Shot Facing Produce — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep43_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1713,
+      "prompt_sha256": "97ae5e97421e6870",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). Mom Emma (167 cm) jogs calmly into the bright skylight produce corridor behind her pastel-red shopping cart (prop #9), smiling brightly and waving the kids onward as the wooden watermelon display bin comes into clear view. **Environment:** @env_31_supermarket_produce cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view from behind the wooden produce bin looking straight down the long sunlit central supermarket corridor toward colorful grocery aisles and bright front glass doors). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #9 glossy pastel-red rounded shopping cart. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Produce Corridor Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep43_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_31_produce_tumbled_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2072,
+      "prompt_sha256": "7a924f09449a9d41",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Reaching the tumbled produce floor where scattered medium melons rest safely around the edges, Alex (130 cm) points straight at the wide open center of the low 50 cm light-oak wooden bin lined with soft kelly-green quilted foam (prop #10)! **Environment:** @env_31_produce_tumbled_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket produce section after the pyramid tumble, showing the 50 cm light-oak bin with an open center gap and intact medium green-striped watermelons scattered harmlessly on the glossy terrazzo floor around the bin). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets; prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Wide Produce Establishing Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep43_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2077,
+      "prompt_sha256": "0f5d620a4ec5076d",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Crouching right beside the low 50 cm rounded oak bin rim, Fin (85 cm) and Alex (130 cm) tilt their smooth yellow and blue plastic baskets (prop #4) inward together, creating a clean gentle funnel guiding giant 55 cm watermelon (prop #1) smoothly up and over the padded green rim (prop #10)! **Environment:** @env_31_supermarket_produce cell 6 (row 2, column 3, single full-frame view: low 85 cm child-eye-level view right beside the rounded front oak rim of the 50 cm wooden produce bin, kelly-green foam liner, and glossy cream-grey terrazzo floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets; prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Bin Rim Shot (85 cm) — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep43_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1676,
+      "prompt_sha256": "4bf3384c27af73e9",
+      "prompt": "**Identity Anchor:** zero human characters on screen; focus strictly on locked supermarket environment and episode props. **Subject:** [REAL] Zero human characters. Giant 55 cm striped watermelon (prop #1) glides smoothly over the rounded light-oak rim, lands softly onto the thick kelly-green quilted foam bumper liner (prop #10), rocks gently twice, and settles completely still at dead-center without a single scratch! **Environment:** @env_31_supermarket_produce cell 8 (row 3, column 2, single full-frame view: tight medium close-up inside the 50 cm light-oak wooden produce bin highlighting the thick kelly-green quilted foam liner and smooth rounded wood rim). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Tight Close-Up Inside Produce Bin — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep43_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2095,
+      "prompt_sha256": "4c33864dd87b08b2",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Setting their yellow and blue plastic baskets (prop #4) neatly on the terrazzo floor, Fin (85 cm) and Alex (130 cm) throw their arms up cheering and share a crisp joyful high-five right above the safely cradled giant 55 cm watermelon (prop #1) in the padded bin (prop #10) (VC-04)! **Environment:** @env_31_supermarket_produce cell 2 (row 1, column 2, single full-frame view: straight-on medium view of the 50 cm light-oak wooden watermelon display bin with kelly-green quilted foam liner and neat wooden produce tables behind it under bright skylights). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #4 smooth rounded sky-blue & sunny-yellow plastic baskets; prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Straight-On Produce Bin Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep43_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1808,
+      "prompt_sha256": "0d001c82034ffa58",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper). Fin (85 cm) leans gently over the rounded oak rim, patting the cool glossy dark-and-light green striped rind of giant 55 cm watermelon (prop #1) nestled in the kelly-green foam liner (prop #10) and lets out a huge relieved toddler giggle (VC-05). **Environment:** @env_31_supermarket_produce cell 8 (row 3, column 2, single full-frame view: tight medium close-up inside the 50 cm light-oak wooden produce bin highlighting the thick kelly-green quilted foam liner and smooth rounded wood rim). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Close-Up at Bin Rim — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep43_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_31_produce_tumbled_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1987,
+      "prompt_sha256": "0e47038ef168515c",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). Mom Emma (167 cm) kneels gently beside the wooden produce bin holding giant watermelon (prop #1) and dabs a tiny speck of dust off Fin's rosy cheek with the soft folded cream cotton towel (prop #10), smiling with warm pride. **Environment:** @env_31_produce_tumbled_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket produce section after the pyramid tumble, showing the 50 cm light-oak bin with an open center gap and intact medium green-striped watermelons scattered harmlessly on the glossy terrazzo floor around the bin). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Warm Two-Shot at 85 cm Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep43_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_31_produce_tumbled_ep43",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1954,
+      "prompt_sha256": "1e8e9ecd06a7e4e4",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Emma (167 cm mom, honey-blonde wavy hair, round glasses, lavender top, cream cardigan, pastel floral skirt, white sneakers). Fin (85 cm) gives Mom Emma a cute sheepish smile, then nods bright-eyed and points straight upward toward the top of the watermelon display showing he truly learned why bottom melons stay put! **Environment:** @env_31_produce_tumbled_ep43 (single full-frame 16:9 environment-state anchor: sunlit supermarket produce section after the pyramid tumble, showing the 50 cm light-oak bin with an open center gap and intact medium green-striped watermelons scattered harmlessly on the glossy terrazzo floor around the bin). Single full 16:9 frame. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Warm Medium Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep43_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1968,
+      "prompt_sha256": "4be42810daaab83f",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, freckles, wavy chestnut hair with pastel pink bow on anatomical left, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Returning spotless from tidying the tissue aisle (zero paper ribbons anywhere!), Ruby (115 cm) beams and hands a neat 28 cm medium striped watermelon (prop #2) to big brother Alex (130 cm) beside the sunlit apple and banana crates so they can rebuild the pyramid together! **Environment:** @env_31_supermarket_produce cell 4 (row 2, column 1, single full-frame view: 45-degree angle across wooden apple and banana display crates with silver hanging dial scale and blank green chalkboards under skylight daylight). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #2 medium striped watermelons (28 cm). **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot Beside Produce Crates, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Ruby's pastel pink hair bow strictly on her anatomical left side. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep43_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2202,
+      "prompt_sha256": "76c918ea2b866a1d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo, beige chinos, white sneakers); Alex (130 cm 9yo boy, tousled brown hair, open blue denim jacket over green dino tee, khaki shorts, blue-white sneakers). Dad Ben (180 cm) kneels beside the spotless sunlit wooden produce bin (prop #10) and gently sets the final 28 cm medium watermelon (prop #2) into the perfectly restacked pyramid—with giant 55 cm watermelon (prop #1) tucked securely at the center base and adorable tiny baby mini melon (prop #3) perched safely on the very top! **Environment:** @env_31_supermarket_produce cell 1 (row 1, column 1, single full-frame view: wide sunlit supermarket produce section with green-and-yellow decorative pennants, blank green chalkboards, angled wooden fruit crates, and the low 50 cm light-oak wooden watermelon display bin lined with kelly-green quilted foam on glossy cream-grey terrazzo floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #3 tiny baby mini watermelon (16 cm, small green leaf); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Wide Produce Establishing Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep43_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2109,
+      "prompt_sha256": "205c939ab2054c7d",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo, beige chinos, white sneakers). BUTTON GAG SETUP: With the spotless watermelon pyramid restored—giant 55 cm watermelon (prop #1) locked safely at the bottom center and tiny 16 cm mini melon (prop #3) gleaming at the peak—Dad Ben kneels to Fin's eye level with a warm playful grin (VC-01). **Environment:** @env_31_supermarket_produce cell 2 (row 1, column 2, single full-frame view: straight-on medium view of the 50 cm light-oak wooden watermelon display bin with kelly-green quilted foam liner and neat wooden produce tables behind it under bright skylights). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #3 tiny baby mini watermelon (16 cm, small green leaf); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Straight-On Produce Bin Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep43_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2074,
+      "prompt_sha256": "93b27f5c230bff44",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo, beige chinos, white sneakers). Fin (85 cm) shakes his golden curls emphatically at giant bottom watermelon (prop #1), then reaches one tiny finger dramatically straight UP pointing right at the adorable 16 cm baby mini watermelon (prop #3) perched safely on the very TOP of the pyramid! **Environment:** @env_31_supermarket_produce cell 6 (row 2, column 3, single full-frame view: low 85 cm child-eye-level view right beside the rounded front oak rim of the 50 cm wooden produce bin, kelly-green foam liner, and glossy cream-grey terrazzo floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #3 tiny baby mini watermelon (16 cm, small green leaf); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Angle (85 cm) — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep43_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2106,
+      "prompt_sha256": "6c5ecef28b81b26d",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo, beige chinos, white sneakers). Dad Ben (180 cm) gently lifts the adorable 16 cm baby mini watermelon (prop #3) right off the top peak and places it into Fin's tiny outstretched hands; Fin hugs it effortlessly with a dazzling triumphant grin—zero wobble, zero heavy tug (VC-04, VC-05)! **Environment:** @env_31_supermarket_produce cell 2 (row 1, column 2, single full-frame view: straight-on medium view of the 50 cm light-oak wooden watermelon display bin with kelly-green quilted foam liner and neat wooden produce tables behind it under bright skylights). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #3 tiny baby mini watermelon (16 cm, small green leaf); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Medium Straight-On Produce Bin Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep43_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_31_supermarket_produce",
+        "props_ep43_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2191,
+      "prompt_sha256": "47145eb2c4c28255",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden-blonde curls, kelly-green frog romper); Ben (180 cm dad, wavy chestnut hair, trimmed beard, round black glasses, sage-olive polo, beige chinos, white sneakers). In the bright sunlit spotless produce section beside the perfectly stacked watermelon pyramid, Fin (85 cm) beams proudly hugging his tiny 16 cm mini watermelon (prop #3) while Dad Ben (180 cm) raises one hand in a warm friendly wave straight to the camera! **Environment:** @env_31_supermarket_produce cell 1 (row 1, column 1, single full-frame view: wide sunlit supermarket produce section with green-and-yellow decorative pennants, blank green chalkboards, angled wooden fruit crates, and the low 50 cm light-oak wooden watermelon display bin lined with kelly-green quilted foam on glossy cream-grey terrazzo floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep43_grid — prop #1 giant round striped watermelon (55 cm); prop #2 medium striped watermelons (28 cm); prop #3 tiny baby mini watermelon (16 cm, small green leaf); prop #10 kelly-green quilted foam bin liner & folded cream towel. **Lighting:** crisp ~5500K-6000K bright natural skylight supermarket daylight, soft clean neutral shadows, zero yellow cast. **Camera:** Wide Warm Produce Outro Two-Shot, Eye Level — full 16:9 cinema frame with sharp focus on hero action. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, glossy watermelon rind highlights, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** preserve exact ~5500K bright supermarket palette, unbranded shelves (zero text/logos), and intact glossy striped watermelon. Keep Fin 85 cm tall relative to 50 cm produce bin and 55 cm giant watermelon. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, brand logos, readable text, subtitles, captions, speech bubbles, covered faces, broken smashed fruit, watermark."
+    }
+  ]
+}

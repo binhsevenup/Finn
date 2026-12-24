@@ -1,0 +1,1453 @@
+{
+  "episode_id": "EP_44",
+  "generated_at": "2026-12-23T10:39:35+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_43]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "creature_piggy_ep44",
+        "tool_tag": "@creature_piggy_ep44",
+        "plain_name": "the baby piggy",
+        "source": "[NEW: EP_44]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\creature_piggy_ep44.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_33_sunny_farm_barn",
+        "tool_tag": "@env_33_sunny_farm_barn",
+        "plain_name": "the sunny farm barn",
+        "source": "[NEW: EP_44]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\env_33_sunny_farm_barn.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "creature_piggy_states_ep44",
+        "tool_tag": "@creature_piggy_states_ep44",
+        "plain_name": "the baby piggy mess states",
+        "source": "[NEW: EP_44]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\creature_piggy_states_ep44.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_34_farm_mud_meadow",
+        "tool_tag": "@env_34_farm_mud_meadow",
+        "plain_name": "the farm mud meadow",
+        "source": "[NEW: EP_44]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\env_34_farm_mud_meadow.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep44_grid",
+        "tool_tag": "@props_ep44_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_44]",
+        "local_ref_path": "E:\\Finn\\EP_44\\refs\\props_ep44_grid.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "007",
+        "008",
+        "012",
+        "016",
+        "020"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "021",
+        "041",
+        "042",
+        "043",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "045",
+        "046"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "023",
+        "025",
+        "030",
+        "031"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "032",
+        "033",
+        "034",
+        "037",
+        "038"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "058"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "006",
+        "009",
+        "011",
+        "019",
+        "039"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "040"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "022",
+        "055",
+        "056"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow"
+      ],
+      "scene_ids": [
+        "027",
+        "028",
+        "029"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "024",
+        "036",
+        "057"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_ben",
+        "char_ruby",
+        "env_34_farm_mud_meadow"
+      ],
+      "scene_ids": [
+        "026",
+        "049"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "047",
+        "050"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "013",
+        "015"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn"
+      ],
+      "scene_ids": [
+        "010",
+        "018"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_alex",
+        "char_emma",
+        "env_34_farm_mud_meadow"
+      ],
+      "scene_ids": [
+        "052"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "char_alex",
+        "char_emma",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "048"
+      ]
+    },
+    {
+      "wave_index": 18,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "017"
+      ]
+    },
+    {
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "014"
+      ]
+    },
+    {
+      "wave_index": 20,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "env_34_farm_mud_meadow"
+      ],
+      "scene_ids": [
+        "054"
+      ]
+    },
+    {
+      "wave_index": 21,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "051"
+      ]
+    },
+    {
+      "wave_index": 22,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "053"
+      ]
+    },
+    {
+      "wave_index": 23,
+      "shared_ingredients": [
+        "char_fin",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "scene_ids": [
+        "035"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep44_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2295,
+      "prompt_sha256": "b5f33107211846bc",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Left; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). HOOK BEAT 1 (0.0s In-Media-Res): Mom Emma taps her wristwatch with a warm cheerful smile and gestures toward the spotless rosy-pink baby piggy (the baby piggy, 40 cm shoulder height, big sparkling dark-brown eyes, floppy ears, curly tail, prop #1) sitting happily on clean straw inside the closed white wooden pen; Fin nods eagerly with both small hands resting on the low white fence slat . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 1 (row 1, column 1, single full-frame view: bright sunlit front barn courtyard with cheerful red painted wooden barn, crisp white trim, open double barn doors, white fenced piggy pen with rounded wooden latch on left, wooden outdoor wash deck on right, golden haystack under left overhang, white chicken coop corner on far left, and open white meadow archway gate on far right under light-blue sky). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Establishing Two-Shot, Eye Level — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** clean rosy-pink baby piggy inside closed white wooden pen · spotless courtyard. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep44_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1989,
+      "prompt_sha256": "e12b4d5c16d33a6a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right walking; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Left; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Emma pivots briskly toward the sunny meadow gate while pointing gently back at the closed wooden pen latch where the clean baby piggy (the baby piggy) peeks between white slats; Alex flashes a confident thumbs-up salute as Emma steps out of the barn yard. Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 2 (row 1, column 2, single full-frame view: straight-on medium frontal view of the clean white-wood baby piggy pen with rounded wooden latch, soft straw bedding inside, and bright red vertical barn siding behind). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot at piggy pen front — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** pen latch closed · clean piggy inside pen · Emma walking toward meadow gate. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep44_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1949,
+      "prompt_sha256": "2a116d13d54a5827",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). HOOK BEAT 2: The very second Mom steps through the archway, Fin grins wide and lifts the rounded wooden pen latch with his right hand to give the excited clean baby piggy (the baby piggy) one gentle pat—the piggy pops its nose straight through the opening with sparkling eyes ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 9 (row 3, column 3, single full-frame view: low toddler-eye-level (85 cm) detail view of the rounded wooden pen gate latch, clean white fence slats, soft straw wisps, and sunlit red barn planks). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** wooden pen latch lifted open · joyful clean piggy bursting forward. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep44_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2191,
+      "prompt_sha256": "1308bdba8518087e",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Left; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. HOOK BEAT 3 (LOCK-THE-EXIT): BOING-SPLASH! The joyful baby piggy (the baby piggy muddy state, prop #2) leaps right off the green meadow grass and lands tummy-first in the center of the shallow glossy chocolate-brown mud puddle, tossing playful cartoon mud droplets into the sunlit air as Fin and Alex skid to a halt ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 1 (row 1, column 1, single full-frame view: wide sunny green countryside meadow under crisp light-blue sky, shallow glossy chocolate-brown mud puddle on center-left ringed by soft green grass tufts, rustic wooden post-and-rail fence with stacked golden hay bales on left, wide clean grassy center buffer, spotless wildflower daisy-and-buttercup family-photo grass patch on right, and distant red barn roof on back-left horizon). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Meadow Two-Shot, Eye Level — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy dives straight into glossy brown mud puddle · muddy state #2 · tiny drops on Fin. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep44_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1977,
+      "prompt_sha256": "786759d4a0c32474",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. Fin points wide-eyed at the grinning muddy baby piggy (the baby piggy muddy state) rolling happily in the shallow chocolate-brown puddle while Alex swiftly lifts the pastel-blue wash tub (35 cm rim height, prop #4) ready for rescue . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 2 (row 1, column 2, single full-frame view: straight-on medium front view of the shallow glossy brown mud puddle ringed with soft green grass tufts, backed cleanly by the wooden post-and-rail fence and neatly stacked golden hay bales). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Puddle Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy cheerfully coated in glossy brown mud · Alex lifting pastel-blue wash tub prop #4. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep44_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2074,
+      "prompt_sha256": "1380390f6a4d8a0f",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. Back on the sunny wooden wash deck, Alex swirls shimmering white soap bubbles in the pastel-blue wash tub (the episode props prop #4) while Fin gently scrubs the giggly muddy baby piggy (the baby piggy muddy-to-soapy state) using the bright yellow soft sponge (prop #5) . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 4 (row 2, column 1, single full-frame view: sunlit wooden outdoor wash station deck along the right red barn wall with silver brass water spigot, sturdy low wooden bench, and neat wall rail beside the white fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Wash-Deck Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy inside foamy pastel-blue wash tub · Fin scrubbing with yellow sponge prop #5. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep44_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2032,
+      "prompt_sha256": "844d2744efec322d",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Sparkling clean! Fin wraps the bright rosy-pink clean baby piggy (the baby piggy) snugly in the fluffy pastel-mint cotton towel (the episode props prop #6) and taps its clean pink snout gently . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 8 (row 3, column 2, single full-frame view: high three-quarter overview looking cleanly down across the red barn facade, fenced piggy pen, wooden wash deck, golden haystack corner, coop nook, and meadow archway gate). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy sparkling clean rosy-pink · wrapped snugly in pastel-mint towel prop #6. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep44_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2097,
+      "prompt_sha256": "d58addf645d5b461",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Just as Fin sets his golden straw hat (prop #8) onto the white fence post, the clean rosy-pink baby piggy (the baby piggy) sneezes one shimmering soap bubble—ACHOO!—hops off the mint towel, and zooms sideways straight toward the golden haystack! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view looking from the open red barn doorway outward across the white-wood piggy pen and clean sunny courtyard toward the green farm meadow and sunlit distant hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel; prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** clean piggy sneezes one soap bubble and bolts right toward golden haystack. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep44_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1955,
+      "prompt_sha256": "96154ca8e992da79",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Left; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. POOF! The joyful baby piggy dives straight into the tall golden haystack under the barn overhang and pops right back up coated in fluffy golden straw wisps tucked around its floppy ears and curly tail (the baby piggy straw-covered state)! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 5 (row 2, column 2, single full-frame view: 180-degree reciprocal view from the outdoor wash station looking diagonally across the sunny courtyard toward the golden haystack mound and white wooden chicken coop corner along the left fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Diagonal Haystack Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy pops out of golden haystack covered in fluffy straw wisps. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep44_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1663,
+      "prompt_sha256": "459d31637996ca34",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Center; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. Fin holds both hands to his rosy cheeks blinking comically as two loose golden hay wisps settle on his curly hair while the straw-covered baby piggy (the baby piggy straw state) grins proudly beside his knees . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 2 (row 1, column 2, single full-frame view: straight-on medium frontal view of the clean white-wood baby piggy pen with rounded wooden latch, soft straw bedding inside, and bright red vertical barn siding behind). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Solo Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** golden hay wisps gently tumbling onto Fin's frog romper · straw-covered piggy grinning. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep44_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1992,
+      "prompt_sha256": "bbf66801fce9fd59",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. Alex gently combs fluffy golden straw wisps off the wiggling baby piggy (the baby piggy straw-to-clean transition) using the wooden-handle farm brush with soft pastel-blue bristles (the episode props prop #5) while Fin cheers beside him . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 7 (row 3, column 1, single full-frame view: medium-wide view facing straight through the open white wooden meadow archway gate revealing a bright sunlit green grassy path sloping toward the open meadow). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush; prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Gate-Path Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex brushing golden straw off wiggling piggy with pastel-blue brush prop #5. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep44_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1944,
+      "prompt_sha256": "a875ff05d2530019",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Clean again! Fin kneels close whispering kindly to the spotless rosy-pink baby piggy (the baby piggy) right as Mom Emma's warm voice calls from off-screen across the sunny meadow reminding them only two minutes remain . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 9 (row 3, column 3, single full-frame view: low toddler-eye-level (85 cm) detail view of the rounded wooden pen gate latch, clean white fence slats, soft straw wisps, and sunlit red barn planks). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Close Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy clean again · Fin kneeling close · Mom Emma calls off-screen. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep44_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2192,
+      "prompt_sha256": "67f2fab89f30b4c6",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel pink bow clip on her anatomical left side, white puff-sleeve blouse under pastel pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) at Screen-Left; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). MID-STORY NEAR-MISS CAMEO: Big sister Ruby skips cheerfully into the sunny barn courtyard looking around for the baby piggy (the baby piggy peeking behind Fin's knees), catching Fin completely off guard ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 1 (row 1, column 1, single full-frame view: bright sunlit front barn courtyard with cheerful red painted wooden barn, crisp white trim, open double barn doors, white fenced piggy pen with rounded wooden latch on left, wooden outdoor wash deck on right, golden haystack under left overhang, white chicken coop corner on far left, and open white meadow archway gate on far right under light-blue sky). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Ruby enters courtyard unexpectedly · Fin freezes holding towel. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep44_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2029,
+      "prompt_sha256": "f7c4f489cef2660e",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_alex; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel pink bow clip on her anatomical left side, white puff-sleeve blouse under pastel pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right. Alex casually leans back and spreads his denim jacket wide to conceal the bubbly pastel-blue wash tub (the episode props prop #4) and yellow sponge (prop #5) behind his back, flashing Ruby an overly bright innocent grin as one stray soap bubble floats past his ear ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 4 (row 2, column 1, single full-frame view: sunlit wooden outdoor wash station deck along the right red barn wall with silver brass water spigot, sturdy low wooden bench, and neat wall rail beside the white fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Wash-Deck Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex stretches denim jacket wide hiding foamy pastel-blue tub behind him. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep44_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2072,
+      "prompt_sha256": "b6c9e205a366e57a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel pink bow clip on her anatomical left side, white puff-sleeve blouse under pastel pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) at Screen-Left leaving; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Fin hugs the towel-wrapped clean baby piggy (the baby piggy, mint towel the episode props prop #6) close to his chest with a huge angelic smile; satisfied, Ruby waves brightly and skips back out toward the sunny photo grass! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view looking from the open red barn doorway outward across the white-wood piggy pen and clean sunny courtyard toward the green farm meadow and sunlit distant hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Courtyard Exit Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin hugs towel-wrapped clean piggy · Ruby waves and exits toward meadow. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep44_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1988,
+      "prompt_sha256": "a28225e0d7078b7e",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Both brothers let out a huge relieved sigh—just as the wiggly clean baby piggy (the baby piggy) hops neatly out of the mint towel and trots giggling straight toward the white wooden chicken coop corner! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 5 (row 2, column 2, single full-frame view: 180-degree reciprocal view from the outdoor wash station looking diagonally across the sunny courtyard toward the golden haystack mound and white wooden chicken coop corner along the left fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Diagonal Yard Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin & Alex exhale in relief · clean piggy hops free toward white chicken coop corner. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep44_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1804,
+      "prompt_sha256": "85b359aa5eb96318",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @char_alex; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right. FLUTTER-POOF! The joyful baby piggy bounces right into the round woven wicker basket overflowing with fluffy clean white chicken feathers (the episode props prop #7), launching soft swirling feather clouds into the bright ~5500K sunlight! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 6 (row 2, column 3, single full-frame view: medium close-up of the white-painted wooden chicken coop corner and low wooden nest alcove framed by soft grass and clean fence rails). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #7 woven wicker basket overflowing with fluffy white chicken feathers. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Chicken-Coop Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy bounces straight into woven wicker basket of fluffy white feathers prop #7. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep44_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1649,
+      "prompt_sha256": "81f66eced82e1f83",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Center; baby farm piggy (40 cm shoulder) matching fluffy white feather-covered comedy state. Two soft white feathers settle on Fin's golden curls while the baby piggy (the baby piggy feather-covered state, prop #3) trots proudly beside him puffed up like a giant rosy marshmallow bird! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 2 (row 1, column 2, single full-frame view: straight-on medium frontal view of the clean white-wood baby piggy pen with rounded wooden latch, soft straw bedding inside, and bright red vertical barn siding behind). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Solo Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy hilariously puffed up in fluffy white feathers · two feathers on Fin's curls. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep44_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2011,
+      "prompt_sha256": "8730f8433f0dd5ff",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching fluffy white feather-covered comedy state. Alex bursts into a warm big-brother laugh and gently carries the fluffy feather-covered baby piggy (the baby piggy feather state) back toward the pastel-blue wash tub (the episode props prop #4) on the sunlit wooden deck . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 4 (row 2, column 1, single full-frame view: sunlit wooden outdoor wash station deck along the right red barn wall with silver brass water spigot, sturdy low wooden bench, and neat wall rail beside the white fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Wash-Deck Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex scoops feathered piggy gently toward the pastel-blue bubble tub. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep44_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2092,
+      "prompt_sha256": "1c5ff959da0d95ca",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Alex sprays a gentle sparkling mist from the green garden hose (prop #9) over the pastel-blue tub (prop #4), floating every fluffy white feather cleanly off the giggling baby piggy (the baby piggy) while Fin cheers happily ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 8 (row 3, column 2, single full-frame view: high three-quarter overview looking cleanly down across the red barn facade, fenced piggy pen, wooden wash deck, golden haystack corner, coop nook, and meadow archway gate). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #9 coiled kelly-green rubber garden water hose with yellow mist nozzle. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex sprays gentle mist from green garden hose prop #9 · feathers float cleanly off piggy. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep44_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2178,
+      "prompt_sha256": "7886fe4173fc5287",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Squeaky clean! Alex finishes patting the sparkling rosy-pink baby piggy (the baby piggy) dry with the fluffy pastel-mint towel (the episode props prop #6) while Fin beams proudly—ready to head straight for the family photo meadow ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 1 (row 1, column 1, single full-frame view: bright sunlit front barn courtyard with cheerful red painted wooden barn, crisp white trim, open double barn doors, white fenced piggy pen with rounded wooden latch on left, wooden outdoor wash deck on right, golden haystack under left overhang, white chicken coop corner on far left, and open white meadow archway gate on far right under light-blue sky). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy spotless rosy-pink again · Alex pats dry with mint towel · Fin gives double thumbs-up. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep44_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2029,
+      "prompt_sha256": "d3354d62caa13297",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Guiding the sparkling clean baby piggy (the baby piggy) past the sunny meadow fence, Fin whispers earnestly—just as a bright cheerful yellow butterfly flutters right over the glossy brown mud puddle, locking the piggy's big sparkling eyes ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 2 (row 1, column 2, single full-frame view: straight-on medium front view of the shallow glossy brown mud puddle ringed with soft green grass tufts, backed cleanly by the wooden post-and-rail fence and neatly stacked golden hay bales). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Meadow-Border Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** boys walking clean piggy along meadow border · bright yellow butterfly flutters over puddle. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep44_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2189,
+      "prompt_sha256": "62c48ab4338b5621",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Left; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. BIGGEST SPLASH! Chasing the fluttering yellow butterfly, the joyful baby piggy (the baby piggy muddy state) launches into a cheerful cartoon arc and lands tummy-first dead center in the shallow glossy brown mud puddle, sending a crown of shimmering chocolate mud droplets upward ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 1 (row 1, column 1, single full-frame view: wide sunny green countryside meadow under crisp light-blue sky, shallow glossy chocolate-brown mud puddle on center-left ringed by soft green grass tufts, rustic wooden post-and-rail fence with stacked golden hay bales on left, wide clean grassy center buffer, spotless wildflower daisy-and-buttercup family-photo grass patch on right, and distant red barn roof on back-left horizon). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** piggy leaps after butterfly and lands tummy-first in mud puddle · peak cartoon splash. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep44_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1790,
+      "prompt_sha256": "d45d9b2032599526",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Center-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. HERO THUMBNAIL MOMENT: Fin stares in jaw-dropped cartoon disbelief holding the clean mint towel (the episode props prop #6) while the gloriously glossy chocolate-brown muddy baby piggy (the baby piggy muddy state, prop #2) sits grinning proudly in the puddle right beside him! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 6 (row 2, column 3, single full-frame view: low toddler-eye-level (85 cm) framing skimming just above the smooth edge of the shallow glossy brown mud puddle reflecting crisp sky blue and fluffy white clouds). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Hero Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** low toddler-eye hero shot · Fin clutching clean mint towel · grinning muddy piggy in puddle. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep44_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1926,
+      "prompt_sha256": "b7a2766dc65e39e0",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. The muddy baby piggy (the baby piggy muddy state) trots onto the grass border and does a joyful dizzy wiggle, tossing tiny harmless drops onto the clover while Fin groans comically . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view standing beside the wooden fence and golden hay bales looking outward across the shallow glossy mud puddle toward the clean sunlit wildflower photo grass patch and rolling green hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Meadow Shot from Fence — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** muddy piggy spins joyfully on grass border · Fin groans playfully hands on hips. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep44_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_ruby",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1809,
+      "prompt_sha256": "79a8d8b6494f529c",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_ruby; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, neatly trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers) at Screen-Left; Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel pink bow clip on her anatomical left side, white puff-sleeve blouse under pastel pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) at Screen-Right. Across the wide clean meadow far from the puddle, Dad Ben checks his watch with a warm sunny smile while Ruby happily points out the brightest spot on the spotless wildflower grass ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 4 (row 2, column 1, single full-frame view: completely spotless bright green meadow family-photo grass patch sprinkled with cheerful white daisies and yellow buttercups under crisp blue sky (zero mud visible in this clean zone)). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium-Wide Clean Photo-Grass Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** spotless wildflower photo grass · Ben checking camera strap & watch · Ruby waving. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep44_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1896,
+      "prompt_sha256": "fe6c35b3c6c4f8bd",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. Spotting Dad Ben's silhouette waving in the bright sunlit distance, Fin tugs Alex's sleeve with wide determined eyes while the muddy baby piggy (the baby piggy muddy state) sniffs clover happily nearby! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 5 (row 2, column 2, single full-frame view: 180-degree reciprocal view standing inside the spotless wildflower photo grass patch looking back across the clean grassy buffer toward the shallow mud puddle, wooden fence, stacked golden hay bales, and red barn roof). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Reciprocal Meadow Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin tugs Alex's denim sleeve peeking toward distant sunny photo grass. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep44_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1922,
+      "prompt_sha256": "fc0617cd5dea3ebe",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. Lightbulb moment! Fin points eagerly at the neat stack of soft golden rectangular hay bales (40 cm tall) resting along the clean wooden post-and-rail fence—he has a grand plan to keep the muddy baby piggy (the baby piggy muddy state) from running off again! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 7 (row 3, column 1, single full-frame view: medium view of the neat stack of soft golden rectangular hay bales (40 cm tall) resting along the clean rustic wooden fence beside the flat-topped wooden fence post on clean green grass). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Hay-Bale Fence Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin spots neat stack of soft golden rectangular hay bales along rustic wooden fence. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep44_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1908,
+      "prompt_sha256": "7dff38a396ae0181",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. Teamwork hustle! Fin pushes a waist-low soft golden hay bale while Alex slides two bales smoothly into a cozy low circle around the amused muddy baby piggy (the baby piggy muddy state) sitting calmly in the middle. Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 8 (row 3, column 2, single full-frame view: high three-quarter overview from above the sunny meadow mapping the shallow mud puddle on left, stacked hay bales along upper-left fence, wide clean grassy center buffer, and spotless wildflower photo grass patch on right). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Meadow Overview Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin & Alex sliding soft golden hay bales into a circle around muddy piggy. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep44_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1883,
+      "prompt_sha256": "588d4f6694524ba9",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. The cozy low hay-bale circle closes neatly around the grinning muddy baby piggy (the baby piggy muddy state); Fin pops his golden straw hat (prop #8) onto his head and high-fives Alex in premature victory! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 9 (row 3, column 3, single full-frame view: ground-level sunlit detail view of lush vibrant green clover grass, delicate white daisies, and golden buttercups on the spotless family-photo side). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Ground-Level Close Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** hay-bale ring closed · Fin puts straw hat prop #8 on curls & high-fives Alex. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep44_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2137,
+      "prompt_sha256": "9aa05f2c472ab040",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. WRONG-CHOICE DEAD-END (031–034): Fin leans proudly over the low golden hay-bale wall wagging a gentle playful finger at the seated muddy baby piggy (the baby piggy muddy state), completely sure their fortress is unbreakable . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 1 (row 1, column 1, single full-frame view: wide sunny green countryside meadow under crisp light-blue sky, shallow glossy chocolate-brown mud puddle on center-left ringed by soft green grass tufts, rustic wooden post-and-rail fence with stacked golden hay bales on left, wide clean grassy center buffer, spotless wildflower daisy-and-buttercup family-photo grass patch on right, and distant red barn roof on back-left horizon). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** WRONG-CHOICE BRANCH 031-034 START · Fin leans proudly over hay ring wagging finger. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep44_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1998,
+      "prompt_sha256": "6bb2a41f7c17ebb4",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. Clever escape! The muddy baby piggy (the baby piggy muddy state) tilts its floppy ears, sniffs the fluffy gap under a loose hay bale, and cheerfully wiggles straight underneath—vanishing out of the ring while Fin and Alex stare at empty grass! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 5 (row 2, column 2, single full-frame view: 180-degree reciprocal view standing inside the spotless wildflower photo grass patch looking back across the clean grassy buffer toward the shallow mud puddle, wooden fence, stacked golden hay bales, and red barn roof). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Inside-Ring Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** muddy piggy sniffs bottom gap and tunnels playfully right underneath loose hay bale. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep44_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2046,
+      "prompt_sha256": "7b994dceda7a53e8",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Left; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. WHOOMPH! Leaning too far over the loose hay ring to peek, Fin and Alex tip softly into a fluffy cushion of golden straw as Fin's straw hat (the episode props prop #8) tumbles off—and the muddy baby piggy (the baby piggy muddy state) pops up right behind them wearing Fin's straw hat crookedly on its ears! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 2 (row 1, column 2, single full-frame view: straight-on medium front view of the shallow glossy brown mud puddle ringed with soft green grass tufts, backed cleanly by the wooden post-and-rail fence and neatly stacked golden hay bales). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Tumble Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin & Alex tumble softly into loose golden hay · piggy pops out behind wearing Fin's straw hat prop #8. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep44_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2015,
+      "prompt_sha256": "990573b9697e8170",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. WRONG-CHOICE DEAD-END RESOLVED: Sitting softly in fluffy golden hay wisps, Fin giggles wiping a straw off his nose while the muddy baby piggy (the baby piggy muddy state) grins proudly wearing Fin's straw hat (the episode props prop #8) crookedly between its ears. Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view standing beside the wooden fence and golden hay bales looking outward across the shallow glossy mud puddle toward the clean sunlit wildflower photo grass patch and rolling green hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Meadow Reaction Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** WRONG-CHOICE BRANCH END · boys laughing in fluffy hay · hat-wearing piggy grinning. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep44_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1609,
+      "prompt_sha256": "0f073b9a0dbc9f8e",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Center. A much gentler idea! Spotting a rustic wicker picnic basket resting beside the wooden fence post, Fin lifts out one plump glossy bright red farm apple (prop #10) with a green leaf and beams with pure toddler brilliance! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 6 (row 2, column 3, single full-frame view: low toddler-eye-level (85 cm) framing skimming just above the smooth edge of the shallow glossy brown mud puddle reflecting crisp sky blue and fluffy white clouds). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Hero Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin lifts glossy bright red farm apple prop #10 from picnic basket by fence post. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep44_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1895,
+      "prompt_sha256": "3bc882c60cc9edc0",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left edge holding apple; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. EAR PERK! Wearing Fin's floppy golden straw hat (the episode props prop #8) crookedly, the muddy baby piggy (the baby piggy muddy state) freezes mid-trot, twitches its pink snout twice, and stares with huge starry eyes straight at the shiny red apple (prop #10)! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 2 (row 1, column 2, single full-frame view: straight-on medium front view of the shallow glossy brown mud puddle ringed with soft green grass tufts, backed cleanly by the wooden post-and-rail fence and neatly stacked golden hay bales). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Meadow Close Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** hat-wearing muddy piggy freezes mid-trot sniffing eagerly toward red apple prop #10. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep44_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2028,
+      "prompt_sha256": "8470c418aafff299",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. Fin sways the glossy red apple (the episode props prop #10) gently left and right; wearing Fin's straw hat (prop #8), the muddy baby piggy (the baby piggy muddy state) tilts its head left and right in exact comical rhythm while Alex marvels! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 4 (row 2, column 1, single full-frame view: completely spotless bright green meadow family-photo grass patch sprinkled with cheerful white daisies and yellow buttercups under crisp blue sky (zero mud visible in this clean zone)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin waves red apple gently left and right · piggy nods left and right in sync. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep44_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2255,
+      "prompt_sha256": "ddcd057d2f19f665",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right walking; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Left; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. Leading with kindness! Fin walks slowly backward holding the shiny red apple (the episode props prop #10) while the hat-wearing muddy baby piggy (the baby piggy muddy state) trots cheerfully step-for-step straight away from the mud puddle toward the barn! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 1 (row 1, column 1, single full-frame view: wide sunny green countryside meadow under crisp light-blue sky, shallow glossy chocolate-brown mud puddle on center-left ringed by soft green grass tufts, rustic wooden post-and-rail fence with stacked golden hay bales on left, wide clean grassy center buffer, spotless wildflower daisy-and-buttercup family-photo grass patch on right, and distant red barn roof on back-left horizon). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin walks backward holding apple #10 · muddy piggy trots happily away from mud puddle. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep44_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2190,
+      "prompt_sha256": "bdba347dcd0c6bdb",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. Back in the sunny barn courtyard, Fin gently lifts his woven golden straw hat (the episode props prop #8) off the smiling muddy baby piggy (the baby piggy muddy state), dusts it lightly, and pops it back on his curls with a warm grin! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 1 (row 1, column 1, single full-frame view: bright sunlit front barn courtyard with cheerful red painted wooden barn, crisp white trim, open double barn doors, white fenced piggy pen with rounded wooden latch on left, wooden outdoor wash deck on right, golden haystack under left overhang, white chicken coop corner on far left, and open white meadow archway gate on far right under light-blue sky). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** arriving at clean barn yard · Fin gently lifts straw hat prop #8 back off piggy ear. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep44_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2142,
+      "prompt_sha256": "6889817acf5a92ac",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. No chasing needed! Alex holds the shiny red apple (the episode props prop #10) just above the shimmering white bubbles of the pastel-blue tub (prop #4), and the muddy baby piggy (the baby piggy muddy state) trots joyfully right up the low wooden mini ramp into the warm bath! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 4 (row 2, column 1, single full-frame view: sunlit wooden outdoor wash station deck along the right red barn wall with silver brass water spigot, sturdy low wooden bench, and neat wall rail beside the white fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Wash-Deck Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex holds red apple #10 over warm foamy blue tub · piggy walks happily up wooden ramp. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep44_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2271,
+      "prompt_sha256": "8d81c1a6aa28a0f2",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Cozy foam wig! A towering crown of shimmering white soap bubbles perches comically on the smiling baby piggy (the baby piggy soapy-clean state) inside the pastel-blue tub (the episode props prop #4) while Fin and Alex gently wash away every last drop of mud! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 8 (row 3, column 2, single full-frame view: high three-quarter overview looking cleanly down across the red barn facade, fenced piggy pen, wooden wash deck, golden haystack corner, coop nook, and meadow archway gate). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #4 pastel-blue bubbly farm wash tub (35 cm rim height) with mini wooden ramp; prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush; prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** towering white soap bubbles crown smiling piggy · Fin & Alex gently scrub ears & hooves. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep44_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2062,
+      "prompt_sha256": "46cef22ca339f6f2",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). A gentle sparkling mist from the coiled green garden hose (the episode props prop #9) rinses away the last soap bubbles until the baby piggy (the baby piggy) shines 100% spotless rosy-pink from its snout tip to its curly tail ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 9 (row 3, column 3, single full-frame view: low toddler-eye-level (85 cm) detail view of the rounded wooden pen gate latch, clean white fence slats, soft straw wisps, and sunlit red barn planks). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #9 coiled kelly-green rubber garden water hose with yellow mist nozzle. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Close Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** soft warm mist from green hose prop #9 rinses bubbles away · piggy spotless rosy-pink. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep44_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1974,
+      "prompt_sha256": "4299453f6705da37",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Alex wraps the spotless rosy-pink baby piggy (the baby piggy) snugly in the soft pastel-mint towel (the episode props prop #6) and pats it gently dry as the piggy wiggles its clean curly pink tail happily. Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 6 (row 2, column 3, single full-frame view: medium close-up of the white-painted wooden chicken coop corner and low wooden nest alcove framed by soft grass and clean fence rails). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Courtyard Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex pats spotless rosy piggy dry in fluffy mint towel prop #6. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep44_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2253,
+      "prompt_sha256": "fe1675f1badc93b1",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Fin brushes the last hay wisp off his green frog romper while Alex affectionately dabs the tiny mud flecks completely off Fin's rosy cheeks with the clean corner of the mint towel (the episode props prop #6)—both brothers and the piggy (the baby piggy) are 100% spotless ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 2 (row 1, column 2, single full-frame view: straight-on medium frontal view of the clean white-wood baby piggy pen with rounded wooden latch, soft straw bedding inside, and bright red vertical barn siding behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush; prop #6 folded fluffy pastel-mint cotton terry bath towel; prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex gently dabs the last tiny mud flecks off Fin's rosy cheek with clean towel corner. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep44_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2130,
+      "prompt_sha256": "53ff03acf1ae4bc0",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Fast teamwork cleanup! Fin lines up the yellow sponge and soft brush (the episode props prop #5) neatly on the wooden bench while Alex coils the green hose (prop #9) beside the barn wall as the spotless baby piggy (the baby piggy) watches proudly . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 5 (row 2, column 2, single full-frame view: 180-degree reciprocal view from the outdoor wash station looking diagonally across the sunny courtyard toward the golden haystack mound and white wooden chicken coop corner along the left fence). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush; prop #9 coiled kelly-green rubber garden water hose with yellow mist nozzle. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Diagonal Yard Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin sets yellow sponge & brush on bench · Alex coils hose neatly · barn spotless. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep44_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_33_sunny_farm_barn",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2157,
+      "prompt_sha256": "bc27bdab87be0235",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Holding the shiny red apple (the episode props prop #10) smoothly ahead, Fin beams brightly and leads the sparkling clean rosy-pink baby piggy (the baby piggy) straight out through the white wooden archway toward the sunlit photo meadow ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_33_sunny_farm_barn cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view looking from the open red barn doorway outward across the white-wood piggy pen and clean sunny courtyard toward the green farm meadow and sunlit distant hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel; prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Courtyard Exit Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin leads spotless rosy-pink piggy through white meadow gate using shiny red apple. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep44_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2040,
+      "prompt_sha256": "1d9fdce8a5778f22",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Left; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). On the spotless wildflower photo grass, Mom Emma clasps her hands joyfully admiring the gleaming rosy-pink baby piggy (the baby piggy) sitting proudly right beside Fin ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 4 (row 2, column 1, single full-frame view: completely spotless bright green meadow family-photo grass patch sprinkled with cheerful white daisies and yellow buttercups under crisp blue sky (zero mud visible in this clean zone)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium-Wide Photo-Grass Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** spotless wildflower photo grass · Mom Emma clasps hands in joyful amazement at clean piggy. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep44_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_alex",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1742,
+      "prompt_sha256": "d912525c8f0ff2e5",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_alex; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right. Alex rubs the back of his tousled brown hair with a playful proud grin while Mom Emma laughs tenderly at the brothers' epic clean-up teamwork . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 7 (row 3, column 1, single full-frame view: medium view of the neat stack of soft golden rectangular hay bales (40 cm tall) resting along the clean rustic wooden fence beside the flat-topped wooden fence post on clean green grass). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #6 folded fluffy pastel-mint cotton terry bath towel. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Alex rubs back of neck grinning · Mom Emma shares warm amused laugh. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep44_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_ruby",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1816,
+      "prompt_sha256": "3de64d9a800d2ebc",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_ruby; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, neatly trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers) at Screen-Left; Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel pink bow clip on her anatomical left side, white puff-sleeve blouse under pastel pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) at Screen-Right. Ben kneels smoothly checking his camera focus on the sunlit wildflower grass while Ruby waves brightly calling Fin, Alex, and the spotless piggy into the brightest photo light! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 8 (row 3, column 2, single full-frame view: high three-quarter overview from above the sunny meadow mapping the shallow mud puddle on left, stacked hay bales along upper-left fence, wide clean grassy center buffer, and spotless wildflower photo grass patch on right). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Ben kneels adjusting camera near yellow buttercups · Ruby waves warmly. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep44_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2107,
+      "prompt_sha256": "3595d66f168b72fa",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Left; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Fin proudly offers the crunchy red apple (the episode props prop #10) to the sparkling clean baby piggy (the baby piggy), which takes one delighted crunchy nibble right beside Fin's straw hat (prop #8) as Emma beams warmly! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view standing beside the wooden fence and golden hay bales looking outward across the shallow glossy mud puddle toward the clean sunlit wildflower photo grass patch and rolling green hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band; prop #10 plump glossy crunchy bright red farm apple with green leaf. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Meadow Close Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin offers crunchy red apple prop #10 to spotless piggy · Emma smiles warmly. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep44_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1944,
+      "prompt_sha256": "f54d9488402fd2f7",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, neatly trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers) at Screen-Left; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). PHOTO PAIR 1: Dad Ben crouches smiling warmly beside Fin on the spotless wildflower grass with the gleaming rosy-pink baby piggy (the baby piggy) sitting happily right between them ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 4 (row 2, column 1, single full-frame view: completely spotless bright green meadow family-photo grass patch sprinkled with cheerful white daisies and yellow buttercups under crisp blue sky (zero mud visible in this clean zone)). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium-Wide Photo-Grass Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Dad Ben crouches beside Fin with spotless pink piggy sitting between them. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep44_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_alex",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1705,
+      "prompt_sha256": "94d1a4d93fd08db4",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_alex; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right. PHOTO PAIR 2: Mom Emma gives Alex a warm proud side hug on the sunlit daisy grass while Alex beams a big victorious thumbs-up toward the camera lens . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 7 (row 3, column 1, single full-frame view: medium view of the neat stack of soft golden rectangular hay bales (40 cm tall) resting along the clean rustic wooden fence beside the flat-topped wooden fence post on clean green grass). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Mom Emma gives Alex affectionate side hug · Alex beams proud thumbs-up. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep44_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2054,
+      "prompt_sha256": "30192580968d13ff",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby, @char_fin and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel pink bow clip on her anatomical left side, white puff-sleeve blouse under pastel pink daisy corduroy pinafore, white frilly socks, pink-white sneakers) at Screen-Left; Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). PHOTO PAIR 3: CLICK! Ruby kneels warmly beside Fin with the spotless smiling rosy-pink baby piggy (the baby piggy) posing proudly between them on the wildflower grass ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 8 (row 3, column 2, single full-frame view: high three-quarter overview from above the sunny meadow mapping the shallow mud puddle on left, stacked hay bales along upper-left fence, wide clean grassy center buffer, and spotless wildflower photo grass patch on right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Photo-Grass Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Ruby kneels beside Fin holding spotless pink piggy between them · CLICK!. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep44_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "env_34_farm_mud_meadow"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1668,
+      "prompt_sha256": "212da3a17a965d50",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_emma; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, neatly trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers) at Screen-Left; Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under unbuttoned cream knit cardigan, pastel floral skirt, white sneakers) at Screen-Right. Dad Ben tilts the camera screen toward Mom Emma on the sunlit wildflower grass; both share a tender, happy laugh admiring the crisp spotless family farm pictures . Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 9 (row 3, column 3, single full-frame view: ground-level sunlit detail view of lush vibrant green clover grass, delicate white daisies, and golden buttercups on the spotless family-photo side). Single full frame from this cell, no 3x3 grid. **Props:** Natural farm environment only. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Ground-Level Meadow Close Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Ben tilts camera screen softly toward Mom Emma · warm joyful laugh. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep44_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2217,
+      "prompt_sha256": "3eaadeff077e2537",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). BUTTON GAG SETUP: Relaxing right after the family photos, Fin proudly pats the spotless rosy-pink baby piggy (the baby piggy) while that exact same bright yellow butterfly flutters playfully back over the shallow glossy mud puddle ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 1 (row 1, column 1, single full-frame view: wide sunny green countryside meadow under crisp light-blue sky, shallow glossy chocolate-brown mud puddle on center-left ringed by soft green grass tufts, rustic wooden post-and-rail fence with stacked golden hay bales on left, wide clean grassy center buffer, spotless wildflower daisy-and-buttercup family-photo grass patch on right, and distant red barn roof on back-left horizon). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Wide Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin relaxes patting spotless piggy · yellow butterfly drifts back over distant mud puddle. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep44_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2061,
+      "prompt_sha256": "542640e2223887bc",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching clean sparkling rosy-pink state (40 cm shoulder, 48 cm ears, big dark-brown eyes, floppy ears, curly tail). Both brothers turn their heads slowly in playful disbelief as the sparkling pink baby piggy (the baby piggy) playfully scoops Fin's floppy golden straw hat (the episode props prop #8) onto its ears and bounces three joyful steps toward the shimmering puddle edge! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 2 (row 1, column 2, single full-frame view: straight-on medium front view of the shallow glossy brown mud puddle ringed with soft green grass tufts, backed cleanly by the wooden post-and-rail fence and neatly stacked golden hay bales). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Meadow Two-Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** boys turn heads in playful disbelief · piggy scoops Fin's straw hat and bounces toward puddle. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep44_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1822,
+      "prompt_sha256": "4372aad9e330006f",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Center-Right; baby farm piggy (40 cm shoulder) matching golden straw-covered comedy state. BUTTON GAG CALLBACK: PLOP! Wearing Fin's golden straw hat (the episode props prop #8) crookedly, the joyful baby piggy (the baby piggy muddy state) hops gently onto the shallow mud puddle edge, kicks ONE tiny playful splash right onto Fin's nose tip, and gives the camera a cheeky wink ! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 6 (row 2, column 3, single full-frame view: low toddler-eye-level (85 cm) framing skimming just above the smooth edge of the shallow glossy brown mud puddle reflecting crisp sky blue and fluffy white clouds). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler-Eye Hero Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** BUTTON GAG · piggy wears Fin's straw hat, hops into mud edge, kicks one tiny drop onto Fin's nose & winks!. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep44_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "creature_piggy_states_ep44",
+        "env_34_farm_mud_meadow",
+        "props_ep44_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2194,
+      "prompt_sha256": "58193456d1e564b1",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin, @char_alex and @creature_piggy_states_ep44; keep exact faces, hair, outfits, and piggy identity. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy round cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper) at Screen-Left; Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers) at Screen-Right; baby farm piggy (40 cm shoulder) matching glossy chocolate-brown muddy comedy state. CHEERFUL OUTRO: Both brothers burst into warm sunny laughter holding up the yellow sponge (the episode props prop #5) and pastel-mint towel (prop #6) beside the grinning hat-wearing muddy baby piggy (the baby piggy muddy state), waving happily straight to the viewer! Exact height ladder (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm, piggy 40 cm). **Environment:** @env_34_farm_mud_meadow cell 3 (row 1, column 3, single full-frame view: 180-degree reciprocal view standing beside the wooden fence and golden hay bales looking outward across the shallow glossy mud puddle toward the clean sunlit wildflower photo grass patch and rolling green hills). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep44_grid — prop #5 bright yellow soft bath sponge and pastel-blue bristle wooden farm brush; prop #6 folded fluffy pastel-mint cotton terry bath towel; prop #8 floppy woven golden straw farm hat with kelly-green ribbon band. **Lighting:** crisp ~5500K midday daylight, soft neutral shadows, zero yellow cast. **Camera:** 180-Degree Sunny Meadow Outro Shot — full 16:9 frame, sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** Fin & Alex burst into warm laughter holding sponge & mint towel beside hat-wearing muddy piggy, waving bye. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated props, text overlays, subtitles, captions, watermark."
+    }
+  ]
+}

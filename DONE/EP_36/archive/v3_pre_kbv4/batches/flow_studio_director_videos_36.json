@@ -1,0 +1,778 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep36_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0012–0018 | kb location: env_17_butterfly_glasshouse cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @001:start @char_fin @char_ruby @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Dynamic Wide Entry Two-Shot, Eye Level (cell 1). Clip 001 (env_17_butterfly_glasshouse cell 1): purposeful energetic 3D cinema camera motion tracking Instant Action Hook: Reckless Mirror Swing & Open Door!; straight hard cuts only. Shot 1 (0s-6s): Dynamic Wide Entry Two-Shot, Eye Level (cell 1): ZERO INTRO — opening at 0.0s right in the middle of Fin's reckless mischief: propping the white double glass door open with his foot, Fin swings prop #1 (rounded honey-wood shatterproof acrylic hand mirror with prop #2 faceted crystal prism) straight into the skylight beam — ZING! Prop #10 (luminous radial rainbow spot) flashes across prop #6 (120 cm 3-tier nectar stand) and startles all 7 large vivid hero butterflies (prop #3: Monarch orange, Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) straight into the air as Ruby lunges to stop him! Lighting: Clip 001: crisp ~5500K neutral sunlit botanical daylight across cell 1, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–4.0s): \"Fin! Close the glass door! Don't wake them!\" (Shot 1: Ruby speaks clearly from t=0.4s to t=4.0s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 001: crisp door latch kick, bright rainbow zing, sudden startled 7-butterfly flutter. Voice direction (3-Force): Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 6s, cleanly completing production still 001.jpg (Instant Action Hook: Reckless Mirror Swing & Open Door!) in env_17_butterfly_glasshouse cell 1 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2407ac8719fb92ec",
+    "dialogue": "Fin! Close the glass door! Don't wake them!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Dynamic Wide Entry Two-Shot, Eye Level (cell 1): ZERO INTRO — opening at 0.0s right in the middle of Fin's reckless mischief: propping the white double glass door open with his foot, Fin swings prop #1 (rounded honey-wood shatterproof acrylic hand mirror with prop #2 faceted crystal prism) straight into the skylight beam — ZING! Prop #10 (luminous radial rainbow spot) flashes across prop #6 (120 cm 3-tier nectar stand) and startles all 7 large vivid hero butterflies (prop #3: Monarch orange, Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) straight into the air as Ruby lunges to stop him!"
+      }
+    ]
+  },
+  {
+    "scene_id": "002-003",
+    "job_name": "ep36_vid_002-003",
+    "expected_filename": "002-003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0019–0032 | kb location: env_17_butterfly_glasshouse cell 9",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @002:start @003 @char_fin @char_ruby @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Doorway Threshold Two-Shot Looking Out, Eye Level (cell 9) | Shot 2 (5-10s): 180-Degree Reciprocal Doorway Action Shot, Eye Level (cell 3). Clip 002-003 (env_17_butterfly_glasshouse cell 9): purposeful energetic 3D cinema camera motion tracking THE DISASTER: Wind Sweeps All Seven Away!; straight hard cuts only. Shot 1 (0s-5s) (matching @002): Low Doorway Threshold Two-Shot Looking Out, Eye Level (cell 9): Laughing stubbornly as he waves prop #1 (wooden acrylic mirror with prop #2 prism), Fin keeps the white glass door propped wide open — suddenly a strong afternoon wind gust rushes straight through the doorway, rattling hanging prop #7 (bamboo wind chime) wildly outside and whipping the glasshouse fern fronds! Shot 2 (5s-10s) (matching @003): 180-Degree Reciprocal Doorway Action Shot, Eye Level (cell 3): THE DISASTER STRIKES! The swirling afternoon draft sweeps straight through the glasshouse — WHOOSH! Caught in the gust, all 7 large vivid hero butterflies from prop #3 are carried right past stunned Fin (clutching prop #1 mirror) and Ruby straight out through the wide-open white glass doors into the vast open sky! Lighting: Clip 002-003: crisp ~5500K neutral sunlit botanical daylight across cell 9, cell 3, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Relax, Ruby! Watch my rainbow magic!\" | Ruby (5.2s–8.5s): \"Oh no! The wind blew all seven away!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ruby keeps lips closed in silent reaction. Shot 2: Ruby speaks clearly from t=5.2s to t=8.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 002: loud rushing wind gust, rapid bamboo chime clatter outside, rustling leaves. Scene 003: dramatic whooshing draft, frantic receding 7-wing flutter, shocked gasp. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 10s, cleanly completing production still 003.jpg (THE DISASTER: Wind Sweeps All Seven Away!) in env_17_butterfly_glasshouse cell 3 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "434de051b5b8f725",
+    "dialogue": "Relax, Ruby! Watch my rainbow magic! Oh no! The wind blew all seven away!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Doorway Threshold Two-Shot Looking Out, Eye Level (cell 9): Laughing stubbornly as he waves prop #1 (wooden acrylic mirror with prop #2 prism), Fin keeps the white glass door propped wide open — suddenly a strong afternoon wind gust rushes straight through the doorway, rattling hanging prop #7 (bamboo wind chime) wildly outside and whipping the glasshouse fern fronds!"
+      },
+      {
+        "duration": "5s",
+        "description": "180-Degree Reciprocal Doorway Action Shot, Eye Level (cell 3): THE DISASTER STRIKES! The swirling afternoon draft sweeps straight through the glasshouse — WHOOSH! Caught in the gust, all 7 large vivid hero butterflies from prop #3 are carried right past stunned Fin (clutching prop #1 mirror) and Ruby straight out through the wide-open white glass doors into the vast open sky!"
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep36_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0033–0039 | kb location: env_17_butterfly_glasshouse cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @004:start @char_fin @char_ruby @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Center Straight-On Dramatic Two-Shot, Eye Level (cell 2). Clip 004 (env_17_butterfly_glasshouse cell 2): purposeful energetic 3D cinema camera motion tracking Empty Nectar Tower; straight hard cuts only. Shot 1 (0s-6s): Center Straight-On Dramatic Two-Shot, Eye Level (cell 2): Standing beside prop #6 (120 cm 3-tier carved wooden nectar flower stand) now completely EMPTY with zero butterflies left on its blooms, Fin's eyes widen with genuine guilt over his mistake — he grips prop #1 (wooden acrylic mirror with prop #2 prism) tightly in both hands and turns boldly toward the open doors! Lighting: Clip 004: crisp ~5500K neutral sunlit botanical daylight across cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"My fault! I will bring all seven back!\" (Shot 1: Fin speaks clearly from t=0.4s to t=4.0s then closes lips cleanly while Ruby keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 004: quiet hollow greenhouse hush, resolute determined toddler cadenc. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 6s, cleanly completing production still 004.jpg (Empty Nectar Tower) in env_17_butterfly_glasshouse cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e42972f8cc9f24c1",
+    "dialogue": "My fault! I will bring all seven back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Center Straight-On Dramatic Two-Shot, Eye Level (cell 2): Standing beside prop #6 (120 cm 3-tier carved wooden nectar flower stand) now completely EMPTY with zero butterflies left on its blooms, Fin's eyes widen with genuine guilt over his mistake — he grips prop #1 (wooden acrylic mirror with prop #2 prism) tightly in both hands and turns boldly toward the open doors!"
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "job_name": "ep36_vid_005-006",
+    "expected_filename": "005-006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0040–0053 | kb location: env_18_sunbeam_flower_terrace cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @005:start @006 @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Reciprocal Terrace Action Shot, Eye Level (cell 3) | Shot 2 (5-10s): Diagonal Terrace Shot Facing White Gazebo, Eye Level (cell 4). Clip 005-006 (env_18_sunbeam_flower_terrace cell 3): purposeful energetic 3D cinema camera motion tracking Solo Failure: Waving Too Fast Scares Them Higher!; straight hard cuts only. Shot 1 (0s-5s) (matching @005): Reciprocal Terrace Action Shot, Eye Level (cell 3): Racing out onto the windy flagstone terrace gripping prop #1 (wooden acrylic mirror), Fin spots 3 vivid hero butterflies from prop #3 (Monarch orange, Blue Morpho, sunny yellow) clinging tightly to the swaying pink roses by the bench while the other 4 drift high past the stone archway toward the front garden driveway! Shot 2 (5s-10s) (matching @006): Diagonal Terrace Shot Facing White Gazebo, Eye Level (cell 4): SOLO FAILURE #1: Trying to herd the 3 terrace butterflies alone by waving prop #1 (acrylic mirror) wildly side to side, Fin makes prop #10 (rainbow light spot) bounce erratically off the continuous white pergola rail — startling Monarch, Blue Morpho, and sunny yellow butterflies of prop #3 higher into the windy air instead of bringing them down! Lighting: Clip 005-006: crisp ~5500K neutral sunlit botanical daylight across cell 3, cell 4, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Three on the roses! Four flew farther!\" | Fin (5.2s–8.4s): \"Hey! Come back! Why won't you listen?!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.5s then closes lips naturally in expressive silent reaction. Shot 2: Fin speaks clearly from t=5.2s to t=8.4s then closes lips naturally in expressive silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 005: gusty outdoor breeze, quick determined toddler footsteps on flagstones. Scene 006: frantic whoosh-zing flashes, startled fluttering wings rising in win. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 006.jpg (Solo Failure: Waving Too Fast Scares Them Higher!) in env_18_sunbeam_flower_terrace cell 4 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "5608b93276bd8942",
+    "dialogue": "Three on the roses! Four flew farther! Hey! Come back! Why won't you listen?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal Terrace Action Shot, Eye Level (cell 3): Racing out onto the windy flagstone terrace gripping prop #1 (wooden acrylic mirror), Fin spots 3 vivid hero butterflies from prop #3 (Monarch orange, Blue Morpho, sunny yellow) clinging tightly to the swaying pink roses by the bench while the other 4 drift high past the stone archway toward the front garden driveway!"
+      },
+      {
+        "duration": "5s",
+        "description": "Diagonal Terrace Shot Facing White Gazebo, Eye Level (cell 4): SOLO FAILURE #1: Trying to herd the 3 terrace butterflies alone by waving prop #1 (acrylic mirror) wildly side to side, Fin makes prop #10 (rainbow light spot) bounce erratically off the continuous white pergola rail — startling Monarch, Blue Morpho, and sunny yellow butterflies of prop #3 higher into the windy air instead of bringing them down!"
+      }
+    ]
+  },
+  {
+    "scene_id": "007-008",
+    "job_name": "ep36_vid_007-008",
+    "expected_filename": "007-008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0054–0067 | kb location: env_18_sunbeam_flower_terrace cell 6",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @007:start @008 @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-4s): Low Toddler Eye-Level Close Shot (~65 cm) (cell 6) | Shot 2 (4-8s): Medium Close Bench Shot, Eye Level (cell 8). Clip 007-008 (env_18_sunbeam_flower_terrace cell 6): purposeful energetic 3D cinema camera motion tracking Self-Solve Payoff: Three Safe Behind the Bench!; straight hard cuts only. Shot 1 (0s-4s) (matching @007): Low Toddler Eye-Level Close Shot (~65 cm) (cell 6): Realizing wild waving only scares them, Fin stops, takes a breath, and spots prop #8 (6-petal rainbow pinwheel) tucked beside the low stone planter out of the main draft — his eyes light up as he aims prop #1 (acrylic mirror) steadily toward the colorful petals! Shot 2 (4s-8s) (matching @008): Medium Close Bench Shot, Eye Level (cell 8): Fin plants prop #8 (6-petal rainbow pinwheel) snugly in the sheltered rose planter behind the wooden bench and beams prop #10 (rainbow light spot) calmly onto it with prop #1 — IT WORKS! Monarch, Blue Morpho, and sunny yellow butterflies of prop #3 swoop down out of the gust and orbit the glowing sheltered pinwheel calmly! Lighting: Clip 007-008: crisp ~5500K neutral sunlit botanical daylight across cell 6, cell 8, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Wait! Point it at the pinwheel!\" | Fin (4.2s–6.5s): \"Yes! Three safe right here!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips naturally in expressive silent reaction. Shot 2: Fin speaks clearly from t=4.2s to t=6.5s then closes lips naturally in expressive silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 007: bright lightbulb chime, gentle leaf rustl. Scene 008: soft peaceful pinwheel whirr, calm relieved fluttering wings. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 008.jpg (Self-Solve Payoff: Three Safe Behind the Bench!) in env_18_sunbeam_flower_terrace cell 8 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "baea483324b7c047",
+    "dialogue": "Wait! Point it at the pinwheel! Yes! Three safe right here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Low Toddler Eye-Level Close Shot (~65 cm) (cell 6): Realizing wild waving only scares them, Fin stops, takes a breath, and spots prop #8 (6-petal rainbow pinwheel) tucked beside the low stone planter out of the main draft — his eyes light up as he aims prop #1 (acrylic mirror) steadily toward the colorful petals!"
+      },
+      {
+        "duration": "4s",
+        "description": "Medium Close Bench Shot, Eye Level (cell 8): Fin plants prop #8 (6-petal rainbow pinwheel) snugly in the sheltered rose planter behind the wooden bench and beams prop #10 (rainbow light spot) calmly onto it with prop #1 — IT WORKS! Monarch, Blue Morpho, and sunny yellow butterflies of prop #3 swoop down out of the gust and orbit the glowing sheltered pinwheel calmly!"
+      }
+    ]
+  },
+  {
+    "scene_id": "009-010",
+    "job_name": "ep36_vid_009-010",
+    "expected_filename": "009-010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0068–0081 | kb location: env_18_sunbeam_flower_terrace cell 5",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @009:start @010 @char_fin @char_alex @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-4s): Reciprocal Medium Two-Shot from Gazebo, Eye Level (cell 5) | Shot 2 (4-8s): Master Wide Terrace Two-Shot, Eye Level (cell 1). Clip 009-010 (env_18_sunbeam_flower_terrace cell 5): purposeful energetic 3D cinema camera motion tracking Teamwork Begins: Alex Grabs the Watering Can!; straight hard cuts only. Shot 1 (0s-4s) (matching @009): Reciprocal Medium Two-Shot from Gazebo, Eye Level (cell 5): Peering past the curved stone archway toward the front driveway where the other 4 butterflies are drifting close to the white picket fence, Fin realizes he cannot guard these 3 AND rescue 4 more alone — holding prop #1 (mirror) in his left hand, he waves urgently for Alex to help! Shot 2 (4s-8s) (matching @010): Master Wide Terrace Two-Shot, Eye Level (cell 1): Spotting the 3 butterflies hovering safely by prop #8 (pinwheel), Alex scoops up prop #4 (pastel mint-teal daisy watering can) in his right hand, adjusts his canvas backpack, and signals Fin to lead the rescue charge out to the front driveway! Lighting: Clip 009-010: crisp ~5500K neutral sunlit botanical daylight across cell 5, cell 1, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Alex! Help! Four flew to the driveway!\" | Alex (4.2s–6.5s): \"I got you! Let's go!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.5s then closes lips cleanly while Alex keeps lips closed in silent reaction. Shot 2: Alex speaks clearly from t=4.2s to t=6.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 009: urgent quick sneakers jogging up, breezy garden ambienc. Scene 010: snappy metal handle clink, upbeat heroic teamwork rhythm. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Alex: lively medium-high US older-brother voice, supportive, energetic rescue teamwork enthusiasm with crisp A1-A2 pacing. End Frame: At 8s, cleanly completing production still 010.jpg (Teamwork Begins: Alex Grabs the Watering Can!) in env_18_sunbeam_flower_terrace cell 1 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "afd4ce6dfab1d3a5",
+    "dialogue": "Alex! Help! Four flew to the driveway! I got you! Let's go!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Reciprocal Medium Two-Shot from Gazebo, Eye Level (cell 5): Peering past the curved stone archway toward the front driveway where the other 4 butterflies are drifting close to the white picket fence, Fin realizes he cannot guard these 3 AND rescue 4 more alone — holding prop #1 (mirror) in his left hand, he waves urgently for Alex to help!"
+      },
+      {
+        "duration": "4s",
+        "description": "Master Wide Terrace Two-Shot, Eye Level (cell 1): Spotting the 3 butterflies hovering safely by prop #8 (pinwheel), Alex scoops up prop #4 (pastel mint-teal daisy watering can) in his right hand, adjusts his canvas backpack, and signals Fin to lead the rescue charge out to the front driveway!"
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep36_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0082–0088 | kb location: env_18_sunbeam_flower_terrace cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @011:start @char_alex @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Action Two-Shot Facing Glasshouse Doors, Eye Level (cell 2). Clip 011 (env_18_sunbeam_flower_terrace cell 2): purposeful energetic 3D cinema camera motion tracking Setback: Chime Ricochet Pulls the Three Along!; straight hard cuts only. Shot 1 (0s-6s): Medium Action Two-Shot Facing Glasshouse Doors, Eye Level (cell 2): SETBACK! As they dash toward the garden gate, a gust swings hanging prop #7 (bamboo wind chime) on the white pergola corner — CLINK-ZING! Reflected light bounces off the glossy tubes straight onto Alex's canvas backpack, pulling Monarch, Blue Morpho, and sunny yellow butterflies of prop #3 right off prop #8 pinwheel to trail closely behind Alex while Fin keeps prop #1 cleanly separated under his left arm away from prop #4 brass spout! Lighting: Clip 011: crisp ~5500K neutral sunlit botanical daylight across cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Uh-oh! It bounced off the chime!\" (Shot 1: Fin speaks clearly from t=0.4s to t=3.1s then closes lips cleanly while Alex keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 011: sharp bamboo chime clatter, zippy light bounce, swift triple-wing rush. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 6s, cleanly completing production still 011.jpg (Setback: Chime Ricochet Pulls the Three Along!) in env_18_sunbeam_flower_terrace cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e4324c48dd66541f",
+    "dialogue": "Uh-oh! It bounced off the chime!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Action Two-Shot Facing Glasshouse Doors, Eye Level (cell 2): SETBACK! As they dash toward the garden gate, a gust swings hanging prop #7 (bamboo wind chime) on the white pergola corner — CLINK-ZING! Reflected light bounces off the glossy tubes straight onto Alex's canvas backpack, pulling Monarch, Blue Morpho, and sunny yellow butterflies of prop #3 right off prop #8 pinwheel to trail closely behind Alex while Fin keeps prop #1 cleanly separated under his left arm away from prop #4 brass spout!"
+      }
+    ]
+  },
+  {
+    "scene_id": "012-013",
+    "job_name": "ep36_vid_012-013",
+    "expected_filename": "012-013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0089–0102 | kb location: env_03_garden_driveway sub_1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @012:start @013 @char_alex @char_fin @env_03_garden_driveway @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Wide Front Lawn & Driveway Two-Shot (sub_1), Eye Level (sub_1) | Shot 2 (5-10s): Diagonal Driveway Two-Shot toward White Fence (sub_2), Eye Level (sub_2). Clip 012-013 (env_03_garden_driveway sub_1): purposeful energetic 3D cinema camera motion tracking Obstacle #3: Too Short to Reach the High Fence!; straight hard cuts only. Shot 1 (0s-5s) (matching @012): Wide Front Lawn & Driveway Two-Shot (sub_1), Eye Level (sub_1): Out on the wide sunlit red-brick garden driveway, all 7 butterflies of prop #3 are now exposed outdoors: 3 trail right behind Alex's canvas backpack (as Alex holds prop #4 watering can), while the other 4 (magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) hover dangerously high near the white picket fence! Shot 2 (5s-10s) (matching @013): Diagonal Driveway Two-Shot toward White Fence (sub_2), Eye Level (sub_2): OBSTACLE #3: Stretching as high as his 85 cm frame allows on the flat grey-stone paving, Fin aims prop #1 (wooden acrylic mirror) upward — but the brisk lawn breeze pushes the 4 runaway butterflies of prop #3 even higher above the white picket fence where Fin's tiny ground-level prop #10 beam cannot reach! Lighting: Clip 012-013: crisp ~5500K neutral sunlit botanical daylight across sub_1, sub_2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Whoa! Four more by the white fence!\" | Fin (5.2s–8.4s): \"Too high! My rainbow cannot reach them!\" (Shot 1: Alex speaks clearly from t=0.3s to t=3.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=5.2s to t=8.4s then closes lips cleanly while Alex keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 012: breezy outdoor wind, urgent alarmed gasp. Scene 013: frustrated breeze gust, fluttering wings high in sky. Voice direction (3-Force): Alex: lively medium-high US older-brother voice, supportive, energetic rescue teamwork enthusiasm with crisp A1-A2 pacing. Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 013.jpg (Obstacle #3: Too Short to Reach the High Fence!) in env_03_garden_driveway sub_2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "c64b4965c73fba82",
+    "dialogue": "Whoa! Four more by the white fence! Too high! My rainbow cannot reach them!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Front Lawn & Driveway Two-Shot (sub_1), Eye Level (sub_1): Out on the wide sunlit red-brick garden driveway, all 7 butterflies of prop #3 are now exposed outdoors: 3 trail right behind Alex's canvas backpack (as Alex holds prop #4 watering can), while the other 4 (magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) hover dangerously high near the white picket fence!"
+      },
+      {
+        "duration": "5s",
+        "description": "Diagonal Driveway Two-Shot toward White Fence (sub_2), Eye Level (sub_2): OBSTACLE #3: Stretching as high as his 85 cm frame allows on the flat grey-stone paving, Fin aims prop #1 (wooden acrylic mirror) upward — but the brisk lawn breeze pushes the 4 runaway butterflies of prop #3 even higher above the white picket fence where Fin's tiny ground-level prop #10 beam cannot reach!"
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep36_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0103–0109 | kb location: env_03_garden_driveway sub_3",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @014:start @char_alex @char_fin @env_03_garden_driveway @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Faucet Wall Corner Two-Shot (sub_3), Eye Level (sub_3). Clip 014 (env_03_garden_driveway sub_3): purposeful energetic 3D cinema camera motion tracking Bold Teamwork Fix: Giant Water-Mist Rainbow!; straight hard cuts only. Shot 1 (0s-6s): Medium Faucet Wall Corner Two-Shot (sub_3), Eye Level (sub_3): BOLD SELF-SOLVE! Spotting the brass garden faucet on the red-brick wall, clever Fin hatches a giant teamwork plan: while Alex tops up prop #4 (pastel mint-teal daisy watering can) at the faucet, Fin positions prop #1 (acrylic mirror with prop #2 prism) ready to beam sunlight right into Alex's high water spray! Lighting: Clip 014: crisp ~5500K neutral sunlit botanical daylight across sub_3, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Alex! Spray water up! Make a giant rainbow!\" (Shot 1: Fin speaks clearly from t=0.4s to t=4.0s then closes lips cleanly while Alex keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 014: rushing brass faucet water splash, bright eureka chim. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 6s, cleanly completing production still 014.jpg (Bold Teamwork Fix: Giant Water-Mist Rainbow!) in env_03_garden_driveway sub_3 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5ef2c19ca4140a29",
+    "dialogue": "Alex! Spray water up! Make a giant rainbow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Faucet Wall Corner Two-Shot (sub_3), Eye Level (sub_3): BOLD SELF-SOLVE! Spotting the brass garden faucet on the red-brick wall, clever Fin hatches a giant teamwork plan: while Alex tops up prop #4 (pastel mint-teal daisy watering can) at the faucet, Fin positions prop #1 (acrylic mirror with prop #2 prism) ready to beam sunlight right into Alex's high water spray!"
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "job_name": "ep36_vid_015-016",
+    "expected_filename": "015-016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0110–0123 | kb location: env_03_garden_driveway sub_2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @015:start @016 @char_alex @char_fin @env_03_garden_driveway @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Diagonal Wide Lawn Payoff Shot (sub_2), Eye Level (sub_2) | Shot 2 (5-10s): Reverse Driveway Two-Shot toward Lawn (sub_4), Eye Level (sub_4). Clip 015-016 (env_03_garden_driveway sub_2): purposeful energetic 3D cinema camera motion tracking All Seven Reunited on the Driveway!; straight hard cuts only. Shot 1 (0s-5s) (matching @015): Diagonal Wide Lawn Payoff Shot (sub_2), Eye Level (sub_2): TEAMWORK PAYOFF! Alex lifts prop #4 (mint watering can) spraying a sparkling upward arc of fine water mist while Fin aims prop #1 (acrylic mirror) steadily into the droplets — WHOOSH! A huge shimmering prop #10 rainbow blossoms high above the sunlit lawn, instantly catching the eyes of all 4 runaway butterflies (prop #3) by the white fence! Shot 2 (5s-10s) (matching @016): Reverse Driveway Two-Shot toward Lawn (sub_4), Eye Level (sub_4): All 4 runaway butterflies (magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) swoop cleanly down from the fence to reunite with the 3 hovering beside Alex — ALL 7 vivid hero butterflies of prop #3 are back together around Fin's prop #10 rainbow spot as Fin urges Alex back toward the terrace gate! Lighting: Clip 015-016: crisp ~5500K neutral sunlit botanical daylight across sub_2, sub_4, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Awesome! Look! They are following the rainbow!\" | Fin (5.2s–8.4s): \"All seven together! Hurry, lead them back!\" (Shot 1: Alex speaks clearly from t=0.3s to t=3.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=5.2s to t=8.4s then closes lips cleanly while Alex keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 015: sparkling water-spray shimmer, soaring magical harp chor. Scene 016: joyous 7-wing chorus, quick energetic footsteps. Voice direction (3-Force): Alex: lively medium-high US older-brother voice, supportive, energetic rescue teamwork enthusiasm with crisp A1-A2 pacing. Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 016.jpg (All Seven Reunited on the Driveway!) in env_03_garden_driveway sub_4 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "0ff7d9f517204119",
+    "dialogue": "Awesome! Look! They are following the rainbow! All seven together! Hurry, lead them back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Diagonal Wide Lawn Payoff Shot (sub_2), Eye Level (sub_2): TEAMWORK PAYOFF! Alex lifts prop #4 (mint watering can) spraying a sparkling upward arc of fine water mist while Fin aims prop #1 (acrylic mirror) steadily into the droplets — WHOOSH! A huge shimmering prop #10 rainbow blossoms high above the sunlit lawn, instantly catching the eyes of all 4 runaway butterflies (prop #3) by the white fence!"
+      },
+      {
+        "duration": "5s",
+        "description": "Reverse Driveway Two-Shot toward Lawn (sub_4), Eye Level (sub_4): All 4 runaway butterflies (magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) swoop cleanly down from the fence to reunite with the 3 hovering beside Alex — ALL 7 vivid hero butterflies of prop #3 are back together around Fin's prop #10 rainbow spot as Fin urges Alex back toward the terrace gate!"
+      }
+    ]
+  },
+  {
+    "scene_id": "017-018",
+    "job_name": "ep36_vid_017-018",
+    "expected_filename": "017-018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0124–0137 | kb location: env_03_garden_driveway sub_1",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @017:start @018 @char_emma @char_fin @env_03_garden_driveway @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-4s): Wide Front Porch & Driveway Two-Shot (sub_1), Eye Level (sub_1) | Shot 2 (4-8s): Reverse Driveway Medium Two-Shot (sub_4), Eye Level (sub_4). Clip 017-018 (env_03_garden_driveway sub_1): purposeful energetic 3D cinema camera motion tracking Honest Accountability: Fin Owns His Mistake!; straight hard cuts only. Shot 1 (0s-4s) (matching @017): Wide Front Porch & Driveway Two-Shot (sub_1), Eye Level (sub_1): NEW OBSTACLE! Just as Fin leads all 7 vivid butterflies of prop #3 toward the terrace gate, Mom Emma steps out carrying open prop #9 (woven honey-wicker picnic basket) brimming with sweet bright berries — immediately tempting the hungry butterflies to veer away from Fin's prop #1 mirror! Shot 2 (4s-8s) (matching @018): Reverse Driveway Medium Two-Shot (sub_4), Eye Level (sub_4): Instead of hiding or making excuses, brave Fin plants both feet flat on the grey paving stones holding prop #1 (wooden acrylic mirror) steady to keep all 7 butterflies (prop #3) hovering, admits he opened the glass door, and asks Mom Emma to close the lid of prop #9 (picnic basket) fast! Lighting: Clip 017-018: crisp ~5500K neutral sunlit botanical daylight across sub_1, sub_4, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.3s–3.6s): \"Fin! Why are all seven butterflies out here?!\" | Fin (4.2s–6.5s): \"My fault! Close the basket!\" (Shot 1: Emma speaks clearly from t=0.3s to t=3.6s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=4.2s to t=6.5s then closes lips cleanly while Emma keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 017: sudden dramatic stop chord, fluttering wings darting toward berries. Scene 018: earnest clear toddler voice, gentle supportive breez. Voice direction (3-Force): Emma: warm medium-register US mom voice, caring, calm, appreciative warmth praising honesty with crisp A1-A2 enunciation. Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 018.jpg (Honest Accountability: Fin Owns His Mistake!) in env_03_garden_driveway sub_4 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "ac491b391d800bcc",
+    "dialogue": "Fin! Why are all seven butterflies out here?! My fault! Close the basket!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Wide Front Porch & Driveway Two-Shot (sub_1), Eye Level (sub_1): NEW OBSTACLE! Just as Fin leads all 7 vivid butterflies of prop #3 toward the terrace gate, Mom Emma steps out carrying open prop #9 (woven honey-wicker picnic basket) brimming with sweet bright berries — immediately tempting the hungry butterflies to veer away from Fin's prop #1 mirror!"
+      },
+      {
+        "duration": "4s",
+        "description": "Reverse Driveway Medium Two-Shot (sub_4), Eye Level (sub_4): Instead of hiding or making excuses, brave Fin plants both feet flat on the grey paving stones holding prop #1 (wooden acrylic mirror) steady to keep all 7 butterflies (prop #3) hovering, admits he opened the glass door, and asks Mom Emma to close the lid of prop #9 (picnic basket) fast!"
+      }
+    ]
+  },
+  {
+    "scene_id": "019-020",
+    "job_name": "ep36_vid_019-020",
+    "expected_filename": "019-020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0138–0153 | kb location: env_18_sunbeam_flower_terrace cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @019:start @020 @char_emma @char_fin @char_ruby @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Master Wide Terrace Two-Shot, Eye Level (cell 1) | Shot 2 (5-10s): Medium Two-Shot Facing Glasshouse Doors, Eye Level (cell 2). Clip 019-020 (env_18_sunbeam_flower_terrace cell 1): purposeful energetic 3D cinema camera motion tracking Ruby Clears the Chime & Opens the Lane!; straight hard cuts only. Shot 1 (0s-5s) (matching @019): Master Wide Terrace Two-Shot, Eye Level (cell 1): Back onto the sunlit flower terrace, Mom Emma snaps the double wooden lid of prop #9 (woven picnic basket) firmly shut and sets it aside on the lawn edge, nodding warmly at Fin's honesty while pointing him briskly toward the open glasshouse doors as all 7 butterflies (prop #3) lock back onto prop #10! Shot 2 (5s-10s) (matching @020): Medium Two-Shot Facing Glasshouse Doors, Eye Level (cell 2): Showing smart teamwork, Ruby rushes onto the terrace flagstones holding prop #7 (bamboo wind chime) tucked safely down against her pink pinafore so it will not reflect stray light again, gesturing clearly toward the open white glasshouse doors as Fin steers prop #1 (acrylic mirror) and all 7 vivid butterflies (prop #3)! Lighting: Clip 019-020: crisp ~5500K neutral sunlit botanical daylight across cell 1, cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.3s–3.0s): \"Good honesty! Guide them gently inside!\" | Ruby (5.2s–8.5s): \"Path is clear! Point it at the doorway!\" (Shot 1: Emma speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Ruby speaks clearly from t=5.2s to t=8.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 019: crisp wicker lid click, warm encouraging mom tone, rising afternoon breez. Scene 020: cheerful energetic sister encouragement, steady fluttering wings. Voice direction (3-Force): Emma: warm medium-register US mom voice, caring, calm, appreciative warmth praising honesty with crisp A1-A2 enunciation. Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 10s, cleanly completing production still 020.jpg (Ruby Clears the Chime & Opens the Lane!) in env_18_sunbeam_flower_terrace cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "f45973437e11341d",
+    "dialogue": "Good honesty! Guide them gently inside! Path is clear! Point it at the doorway!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Master Wide Terrace Two-Shot, Eye Level (cell 1): Back onto the sunlit flower terrace, Mom Emma snaps the double wooden lid of prop #9 (woven picnic basket) firmly shut and sets it aside on the lawn edge, nodding warmly at Fin's honesty while pointing him briskly toward the open glasshouse doors as all 7 butterflies (prop #3) lock back onto prop #10!"
+      },
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot Facing Glasshouse Doors, Eye Level (cell 2): Showing smart teamwork, Ruby rushes onto the terrace flagstones holding prop #7 (bamboo wind chime) tucked safely down against her pink pinafore so it will not reflect stray light again, gesturing clearly toward the open white glasshouse doors as Fin steers prop #1 (acrylic mirror) and all 7 vivid butterflies (prop #3)!"
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep36_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0156–0162 | kb location: env_18_sunbeam_flower_terrace cell 7",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @021:start @char_ruby @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): High Overhead 60-Degree Action Shot (cell 7). Clip 021 (env_18_sunbeam_flower_terrace cell 7): purposeful energetic 3D cinema camera motion tracking High-Stakes Wind Gust Ambush on the Terrace!; straight hard cuts only. Shot 1 (0s-8s): High Overhead 60-Degree Action Shot (cell 7): HIGH-STAKES WIND GUST! Halfway across the cream flagstone terrace, a strong gust whips rose petals sideways and pushes all 7 vivid hero butterflies of prop #3 dangerously toward the stone archway! Fin sprints sideways angling prop #1 (wooden acrylic mirror) hard to keep prop #10 shining right in front of them while Ruby steps up as a brave wind-shield! Lighting: Clip 021: crisp ~5500K neutral sunlit botanical daylight across cell 7, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Wind! Hold on, butterflies! Follow my mirror!\" (Shot 1: Fin speaks clearly from t=0.4s to t=3.6s then closes lips cleanly while Ruby keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 021: rushing wind whoosh, rapid sneaker & toddler steps, determined heroic wing chorus. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 021.jpg (High-Stakes Wind Gust Ambush on the Terrace!) in env_18_sunbeam_flower_terrace cell 7 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "abc5cfe44601b4d8",
+    "dialogue": "Wind! Hold on, butterflies! Follow my mirror!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "High Overhead 60-Degree Action Shot (cell 7): HIGH-STAKES WIND GUST! Halfway across the cream flagstone terrace, a strong gust whips rose petals sideways and pushes all 7 vivid hero butterflies of prop #3 dangerously toward the stone archway! Fin sprints sideways angling prop #1 (wooden acrylic mirror) hard to keep prop #10 shining right in front of them while Ruby steps up as a brave wind-shield!"
+      }
+    ]
+  },
+  {
+    "scene_id": "022-023",
+    "job_name": "ep36_vid_022-023",
+    "expected_filename": "022-023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0163–0176 | kb location: env_18_sunbeam_flower_terrace cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @022:start @023 @char_ruby @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Diagonal Action Two-Shot Facing White Gazebo, Eye Level (cell 4) | Shot 2 (5-10s): Reciprocal Doorway Action Shot, Eye Level (cell 3). Clip 022-023 (env_18_sunbeam_flower_terrace cell 4): purposeful energetic 3D cinema camera motion tracking Charging Back Through the Open Glass Doors!; straight hard cuts only. Shot 1 (0s-5s) (matching @022): Diagonal Action Two-Shot Facing White Gazebo, Eye Level (cell 4): Planting both feet flat on the open unobstructed cream flagstones, Fin pulls prop #1 (acrylic mirror) in a smooth determined arc — prop #10 (rainbow light spot) hooks all 7 vivid hero butterflies (prop #3) cleanly out of the wind gust right past the continuous white wooden pergola rail! Shot 2 (5s-10s) (matching @023): Reciprocal Doorway Action Shot, Eye Level (cell 3): Pushing cleanly through the last breeze on the cream flagstones, Fin steps back through the wide-open white glasshouse doors guiding prop #10 (rainbow light spot) with prop #1 (acrylic mirror) as all 7 vivid hero butterflies (prop #3) sweep safely indoors right behind him! Lighting: Clip 022-023: crisp ~5500K neutral sunlit botanical daylight across cell 4, cell 3, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.3s–3.0s): \"Got them! Keep moving inside, Fin!\" | Fin (5.4s–8.1s): \"Almost home! Inside the warm dome!\" (Shot 1: Ruby speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=5.4s to t=8.1s then closes lips naturally in expressive silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 022: triumphant light-sweep shimmer, swirling 7-butterfly ascen. Scene 023: sweeping 7-wing indoor rush, fading outdoor win. Voice direction (3-Force): Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 023.jpg (Charging Back Through the Open Glass Doors!) in env_18_sunbeam_flower_terrace cell 3 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "c51e5b32590fbed0",
+    "dialogue": "Got them! Keep moving inside, Fin! Almost home! Inside the warm dome!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Diagonal Action Two-Shot Facing White Gazebo, Eye Level (cell 4): Planting both feet flat on the open unobstructed cream flagstones, Fin pulls prop #1 (acrylic mirror) in a smooth determined arc — prop #10 (rainbow light spot) hooks all 7 vivid hero butterflies (prop #3) cleanly out of the wind gust right past the continuous white wooden pergola rail!"
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Doorway Action Shot, Eye Level (cell 3): Pushing cleanly through the last breeze on the cream flagstones, Fin steps back through the wide-open white glasshouse doors guiding prop #10 (rainbow light spot) with prop #1 (acrylic mirror) as all 7 vivid hero butterflies (prop #3) sweep safely indoors right behind him!"
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep36_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0177–0183 | kb location: env_17_butterfly_glasshouse cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @024:start @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Wide Conservatory Entry Two-Shot, Eye Level (cell 1). Clip 024 (env_17_butterfly_glasshouse cell 1): purposeful energetic 3D cinema camera motion tracking Final Obstacle: Collision With Dad Ben at the Door!; straight hard cuts only. Shot 1 (0s-6s): Wide Conservatory Entry Two-Shot, Eye Level (cell 1): FINAL OBSTACLE! Bursting back inside expecting a clear path to prop #6, Fin skids right in front of tall Dad Ben (180 cm, securing the white glass doors against the wind) — Fin's prop #1 mirror tilts sharply upward and flashes prop #10 (rainbow light spot) dead-center onto the woven crown of Dad Ben's wide-brim straw hat (prop #5)! Lighting: Clip 024: crisp ~5500K neutral sunlit botanical daylight across cell 1, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"Whoa! Fin! Why is my hat glowing?!\" (Shot 1: Ben speaks clearly from t=0.4s to t=3.6s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 024: comical sneaker skid, bright zing onto straw hat crown, swirling wings overh. Voice direction (3-Force): Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 6s, cleanly completing production still 024.jpg (Final Obstacle: Collision With Dad Ben at the Door!) in env_17_butterfly_glasshouse cell 1 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "212cb8852a3f4731",
+    "dialogue": "Whoa! Fin! Why is my hat glowing?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Conservatory Entry Two-Shot, Eye Level (cell 1): FINAL OBSTACLE! Bursting back inside expecting a clear path to prop #6, Fin skids right in front of tall Dad Ben (180 cm, securing the white glass doors against the wind) — Fin's prop #1 mirror tilts sharply upward and flashes prop #10 (rainbow light spot) dead-center onto the woven crown of Dad Ben's wide-brim straw hat (prop #5)!"
+      }
+    ]
+  },
+  {
+    "scene_id": "025-026",
+    "job_name": "ep36_vid_025-026",
+    "expected_filename": "025-026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0184–0197 | kb location: env_17_butterfly_glasshouse cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @025:start @026 @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-4s): Center Hero Straight-On Two-Shot, Slight Low Angle for Majestic Comedy (cell 2) | Shot 2 (4-8s): Reciprocal Medium Comedy Two-Shot, Eye Level (cell 3). Clip 025-026 (env_17_butterfly_glasshouse cell 2): purposeful energetic 3D cinema camera motion tracking Door Locked Safe; straight hard cuts only. Shot 1 (0s-4s) (matching @025): Center Hero Straight-On Two-Shot, Slight Low Angle for Majestic Comedy (cell 2): HERO THUMBNAIL CLIMAX: Exhausted from the wind, all 7 large vivid ~12 cm hero butterflies from prop #3 (Monarch orange, Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) spiral down together and perch tightly around Dad Ben's wide-brim straw hat (prop #5) bathed in prop #10 rainbow light! Shot 2 (4s-8s) (matching @026): Reciprocal Medium Comedy Two-Shot, Eye Level (cell 3): Dad Ben clicks the white glasshouse door latch firmly shut behind him (blocking the wind outside for good!), accidentally tipping prop #5 (straw hat crowned with all 7 vivid butterflies prop #3) slightly forward over his round black glasses so he cannot see a thing! Lighting: Clip 025-026: crisp ~5500K neutral sunlit botanical daylight across cell 2, cell 3, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Whoa! You're the Butterfly King, Daddy!\" | Ben (4.2s–6.5s): \"Door locked! I cannot see!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Ben speaks clearly from t=4.2s to t=6.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 025: triumphant royal chime chord, shimmering 7-wing flutter. Scene 026: solid door latch click, comical brim-drop slide whistle, gentle butterfly rustl. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 8s, cleanly completing production still 026.jpg (Door Locked Safe) in env_17_butterfly_glasshouse cell 3 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "e76cf42869ce0b11",
+    "dialogue": "Whoa! You're the Butterfly King, Daddy! Door locked! I cannot see!",
+    "multi_shot_sequence": [
+      {
+        "duration": "4s",
+        "description": "Center Hero Straight-On Two-Shot, Slight Low Angle for Majestic Comedy (cell 2): HERO THUMBNAIL CLIMAX: Exhausted from the wind, all 7 large vivid ~12 cm hero butterflies from prop #3 (Monarch orange, Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) spiral down together and perch tightly around Dad Ben's wide-brim straw hat (prop #5) bathed in prop #10 rainbow light!"
+      },
+      {
+        "duration": "4s",
+        "description": "Reciprocal Medium Comedy Two-Shot, Eye Level (cell 3): Dad Ben clicks the white glasshouse door latch firmly shut behind him (blocking the wind outside for good!), accidentally tipping prop #5 (straw hat crowned with all 7 vivid butterflies prop #3) slightly forward over his round black glasses so he cannot see a thing!"
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep36_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0198–0204 | kb location: env_17_butterfly_glasshouse cell 4",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @027:start @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): 45-Degree Diagonal Comedy Action Shot, Eye Level (cell 4). Clip 027 (env_17_butterfly_glasshouse cell 4): purposeful energetic 3D cinema camera motion tracking Blindfolded Penguin Wobble Near the Planter!; straight hard cuts only. Shot 1 (0s-6s): 45-Degree Diagonal Comedy Action Shot, Eye Level (cell 4): Trying not to shake off or spook a single resting butterfly perched on prop #5 (straw hat with all 7 vivid butterflies prop #3), blindfolded Dad Ben wobbles forward perilously close to the low pink hibiscus stone planter while Fin steps boldly ahead gripping prop #1! Lighting: Clip 027: crisp ~5500K neutral sunlit botanical daylight across cell 4, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.1s): \"Fin! Guide me! Don't spook them!\" (Shot 1: Ben speaks clearly from t=0.4s to t=3.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 027: goofy wobbly pizzicato bass, cautious sneaker shuffle near stone edg. Voice direction (3-Force): Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 6s, cleanly completing production still 027.jpg (Blindfolded Penguin Wobble Near the Planter!) in env_17_butterfly_glasshouse cell 4 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "068b0cf71c073d72",
+    "dialogue": "Fin! Guide me! Don't spook them!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "45-Degree Diagonal Comedy Action Shot, Eye Level (cell 4): Trying not to shake off or spook a single resting butterfly perched on prop #5 (straw hat with all 7 vivid butterflies prop #3), blindfolded Dad Ben wobbles forward perilously close to the low pink hibiscus stone planter while Fin steps boldly ahead gripping prop #1!"
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep36_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0205–0211 | kb location: env_17_butterfly_glasshouse cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @028:start @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Center Hero Rescue Two-Shot, Toddler Eye Level (cell 2). Clip 028 (env_17_butterfly_glasshouse cell 2): purposeful energetic 3D cinema camera motion tracking True Leader: Mission Commander Fin Steps Up!; straight hard cuts only. Shot 1 (0s-8s): Center Hero Rescue Two-Shot, Toddler Eye Level (cell 2): Stepping bravely right in front of wobbling Dad Ben with one hand raised in a calm stop signal and the other holding prop #1 (wooden acrylic mirror with prop #2 prism), Fin halts Dad safely inches before the stone planter while all 7 vivid hero butterflies (prop #3) sparkle atop Dad's prop #5 straw hat! Lighting: Clip 028: crisp ~5500K neutral sunlit botanical daylight across cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Freeze, Daddy! Look! They are following your hat!\" (Shot 1: Fin speaks clearly from t=0.4s to t=4.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 028: crisp calm chime halt, steady confident toddler cadenc. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 028.jpg (True Leader: Mission Commander Fin Steps Up!) in env_17_butterfly_glasshouse cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "992d9c42aede849d",
+    "dialogue": "Freeze, Daddy! Look! They are following your hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Center Hero Rescue Two-Shot, Toddler Eye Level (cell 2): Stepping bravely right in front of wobbling Dad Ben with one hand raised in a calm stop signal and the other holding prop #1 (wooden acrylic mirror with prop #2 prism), Fin halts Dad safely inches before the stone planter while all 7 vivid hero butterflies (prop #3) sparkle atop Dad's prop #5 straw hat!"
+      }
+    ]
+  },
+  {
+    "scene_id": "029-030",
+    "job_name": "ep36_vid_029-030",
+    "expected_filename": "029-030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0212–0225 | kb location: env_17_butterfly_glasshouse cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @029:start @030 @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Toddler Eye-Level Two-Shot (~65 cm) (cell 6) | Shot 2 (5-10s): Reciprocal Diagonal Action Two-Shot, Eye Level (cell 5). Clip 029-030 (env_17_butterfly_glasshouse cell 6): purposeful energetic 3D cinema camera motion tracking First Three Butterflies Lift Off Gently!; straight hard cuts only. Shot 1 (0s-5s) (matching @029): Low Toddler Eye-Level Two-Shot (~65 cm) (cell 6): Planting both feet firmly on the cream limestone floor, Fin lifts prop #1 (acrylic mirror) gently in both hands so prop #10 (luminous rainbow light spot) hovers cleanly inches ahead of Dad Ben's prop #5 straw brim aimed toward the tall 120 cm 3-tier nectar stand (prop #6) across the circle as all 7 butterflies (prop #3) flutter alertly! Shot 2 (5s-10s) (matching @030): Reciprocal Diagonal Action Two-Shot, Eye Level (cell 5): Taking a calm slow breath, Fin steps smoothly backward holding prop #1 (acrylic mirror) steady in both hands; Monarch orange, Blue Morpho, and coral-rose butterflies of prop #3 lift peacefully off Dad Ben's prop #5 straw hat to hover right over prop #10 (rainbow light spot) while 4 remain on Dad's brim! Lighting: Clip 029-030: crisp ~5500K neutral sunlit botanical daylight across cell 6, cell 5, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.3s–3.9s): \"Gentle hands, Fin! One wiggle tickles my nose!\" | Fin (5.4s–7.7s): \"Three up! Smooth and gentle!\" (Shot 1: Ben speaks clearly from t=0.3s to t=3.9s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=5.4s to t=7.7s then closes lips cleanly while Ben keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 029: delicate suspense shimmer, gentle fluttering wings on straw. Scene 030: uplifting harp glissando, airy triple-wing flutter. Voice direction (3-Force): Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 030.jpg (First Three Butterflies Lift Off Gently!) in env_17_butterfly_glasshouse cell 5 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "fba0e27eca75fa42",
+    "dialogue": "Gentle hands, Fin! One wiggle tickles my nose! Three up! Smooth and gentle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level Two-Shot (~65 cm) (cell 6): Planting both feet firmly on the cream limestone floor, Fin lifts prop #1 (acrylic mirror) gently in both hands so prop #10 (luminous rainbow light spot) hovers cleanly inches ahead of Dad Ben's prop #5 straw brim aimed toward the tall 120 cm 3-tier nectar stand (prop #6) across the circle as all 7 butterflies (prop #3) flutter alertly!"
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Diagonal Action Two-Shot, Eye Level (cell 5): Taking a calm slow breath, Fin steps smoothly backward holding prop #1 (acrylic mirror) steady in both hands; Monarch orange, Blue Morpho, and coral-rose butterflies of prop #3 lift peacefully off Dad Ben's prop #5 straw hat to hover right over prop #10 (rainbow light spot) while 4 remain on Dad's brim!"
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep36_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0226–0232 | kb location: env_17_butterfly_glasshouse cell 7",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @031:start @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): High Overhead 60-Degree Tracking Shot (cell 7). Clip 031 (env_17_butterfly_glasshouse cell 7): purposeful energetic 3D cinema camera motion tracking Slow-Motion Rescue Parade Around the Circle!; straight hard cuts only. Shot 1 (0s-8s): High Overhead 60-Degree Tracking Shot (cell 7): Across the concentric cream limestone circle, Fin glides backward steering prop #10 (rainbow light spot) smoothly with prop #1 (acrylic mirror) while Monarch, Blue Morpho, and coral-rose hover ahead and blindfolded Dad Ben tiptoes in careful slow-motion keeping the remaining 4 butterflies balanced calmly atop prop #5! Lighting: Clip 031: crisp ~5500K neutral sunlit botanical daylight across cell 7, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.1s): \"Steady, Captain! Almost to the stand!\" (Shot 1: Ben speaks clearly from t=0.4s to t=3.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 031: gentle tiptoe pizzicato rhythm, soft limestone steps, shimmering light hum. Voice direction (3-Force): Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 8s, cleanly completing production still 031.jpg (Slow-Motion Rescue Parade Around the Circle!) in env_17_butterfly_glasshouse cell 7 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "c24017bb22a3bdd1",
+    "dialogue": "Steady, Captain! Almost to the stand!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "High Overhead 60-Degree Tracking Shot (cell 7): Across the concentric cream limestone circle, Fin glides backward steering prop #10 (rainbow light spot) smoothly with prop #1 (acrylic mirror) while Monarch, Blue Morpho, and coral-rose hover ahead and blindfolded Dad Ben tiptoes in careful slow-motion keeping the remaining 4 butterflies balanced calmly atop prop #5!"
+      }
+    ]
+  },
+  {
+    "scene_id": "032-033",
+    "job_name": "ep36_vid_032-033",
+    "expected_filename": "032-033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0233–0246 | kb location: env_17_butterfly_glasshouse cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @032:start @033 @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Medium Trellis Corner Reaction Shot, Eye Level (cell 8) | Shot 2 (5-10s): Center Medium-Close Comedy Two-Shot, Eye Level (cell 2). Clip 032-033 (env_17_butterfly_glasshouse cell 8): purposeful energetic 3D cinema camera motion tracking Holding Back a Mega-Sneeze!; straight hard cuts only. Shot 1 (0s-5s) (matching @032): Medium Trellis Corner Reaction Shot, Eye Level (cell 8): FINAL TEST! Stepping backward over a raised stone seam by the wooden trellis, Fin wobbles just one tiny notch — jiggling prop #1 (wooden acrylic mirror) so prop #10 (rainbow light spot) bounces sharply straight onto the center bridge of Dad Ben's round black glasses as the sunny yellow butterfly of prop #3 darts eagerly toward the sparkle! Shot 2 (5s-10s) (matching @033): Center Medium-Close Comedy Two-Shot, Eye Level (cell 2): The sunny lemon-yellow hero butterfly from prop #3 perches lightly right on the bridge of Dad Ben's round black glasses bathed in prop #10 soft rainbow glow while the other 6 vivid butterflies remain perched on prop #5 (straw hat); Dad Ben scrunches his face hilariously fighting a huge sneeze so he will not scare them! Lighting: Clip 032-033: crisp ~5500K neutral sunlit botanical daylight across cell 8, cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.6s): \"Oops! Wobbly mirror! It bounced!\" | Fin (5.4s–7.7s): \"Hehe! Hold that sneeze, Daddy!\" (Shot 1: Fin speaks clearly from t=0.3s to t=2.6s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=5.4s to t=7.7s then closes lips cleanly while Ben keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 032: comical cartoon wobble-twang, bright sparkle boing onto glasses. Scene 033: delicate wing tickle sound, stifled comical Dad sniffle, bright toddler giggl. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 033.jpg (Holding Back a Mega-Sneeze!) in env_17_butterfly_glasshouse cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "d78ea512ebd90705",
+    "dialogue": "Oops! Wobbly mirror! It bounced! Hehe! Hold that sneeze, Daddy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Trellis Corner Reaction Shot, Eye Level (cell 8): FINAL TEST! Stepping backward over a raised stone seam by the wooden trellis, Fin wobbles just one tiny notch — jiggling prop #1 (wooden acrylic mirror) so prop #10 (rainbow light spot) bounces sharply straight onto the center bridge of Dad Ben's round black glasses as the sunny yellow butterfly of prop #3 darts eagerly toward the sparkle!"
+      },
+      {
+        "duration": "5s",
+        "description": "Center Medium-Close Comedy Two-Shot, Eye Level (cell 2): The sunny lemon-yellow hero butterfly from prop #3 perches lightly right on the bridge of Dad Ben's round black glasses bathed in prop #10 soft rainbow glow while the other 6 vivid butterflies remain perched on prop #5 (straw hat); Dad Ben scrunches his face hilariously fighting a huge sneeze so he will not scare them!"
+      }
+    ]
+  },
+  {
+    "scene_id": "034-035",
+    "job_name": "ep36_vid_034-035",
+    "expected_filename": "034-035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0247–0260 | kb location: env_17_butterfly_glasshouse cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @034:start @035 @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Reciprocal Medium Shot, Toddler Eye Level (cell 3) | Shot 2 (5-10s): 45-Degree Diagonal Two-Shot, Eye Level (cell 4). Clip 034-035 (env_17_butterfly_glasshouse cell 3): purposeful energetic 3D cinema camera motion tracking Silky Smooth Glide; straight hard cuts only. Shot 1 (0s-5s) (matching @034): Reciprocal Medium Shot, Toddler Eye Level (cell 3): Instead of panicking or giving up, clever Fin solves the wobble himself: he plants his feet wide on the limestone tiles and tucks both small elbows tightly against his ribs, locking prop #1 (wooden acrylic mirror) completely rock-steady in both hands with zero shake! Shot 2 (5s-10s) (matching @035): 45-Degree Diagonal Two-Shot, Eye Level (cell 4): With Fin's braced elbow-lock holding prop #1 rock-steady, prop #10 (rainbow light spot) glides like silk off Dad Ben's round black glasses with zero bounce, lifting the sunny yellow butterfly (prop #3) cleanly back into the sunlit air as Ben smiles wide! Lighting: Clip 034-035: crisp ~5500K neutral sunlit botanical daylight across cell 3, cell 4, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Wait! Elbows in! Lock the mirror!\" | Ben (5.4s–7.7s): \"Smart trick, Fin! Zero wiggle!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Ben speaks clearly from t=5.4s to t=7.7s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 034: crisp mechanical lock-click chime, determined bright toddler ton. Scene 035: silky gliding harp chime, warm impressed dad voic. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 10s, cleanly completing production still 035.jpg (Silky Smooth Glide) in env_17_butterfly_glasshouse cell 4 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "737234ee2eb8d9b2",
+    "dialogue": "Wait! Elbows in! Lock the mirror! Smart trick, Fin! Zero wiggle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal Medium Shot, Toddler Eye Level (cell 3): Instead of panicking or giving up, clever Fin solves the wobble himself: he plants his feet wide on the limestone tiles and tucks both small elbows tightly against his ribs, locking prop #1 (wooden acrylic mirror) completely rock-steady in both hands with zero shake!"
+      },
+      {
+        "duration": "5s",
+        "description": "45-Degree Diagonal Two-Shot, Eye Level (cell 4): With Fin's braced elbow-lock holding prop #1 rock-steady, prop #10 (rainbow light spot) glides like silk off Dad Ben's round black glasses with zero bounce, lifting the sunny yellow butterfly (prop #3) cleanly back into the sunlit air as Ben smiles wide!"
+      }
+    ]
+  },
+  {
+    "scene_id": "036-037",
+    "job_name": "ep36_vid_036-037",
+    "expected_filename": "036-037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0261–0274 | kb location: env_17_butterfly_glasshouse cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @036:start @037 @char_ben @char_fin @char_ruby @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Sweeping Reciprocal Diagonal Medium-Wide, Eye Level (cell 5) | Shot 2 (5-10s): Wide Conservatory Entry Two-Shot, Eye Level (cell 1). Clip 036-037 (env_17_butterfly_glasshouse cell 5): purposeful energetic 3D cinema camera motion tracking Ruby Cheers From Inside the Closed Doors!; straight hard cuts only. Shot 1 (0s-5s) (matching @036): Sweeping Reciprocal Diagonal Medium-Wide, Eye Level (cell 5): All 7 large vivid hero butterflies from prop #3 lift smoothly off Dad Ben's wide-brim straw hat (prop #5) at once — completely freeing Dad's view! — and glide together in a serene colorful ribbon right behind prop #10 (rainbow light spot) cast steadily by prop #1 toward the 120 cm giant nectar stand (prop #6)! Shot 2 (5s-10s) (matching @037): Wide Conservatory Entry Two-Shot, Eye Level (cell 1): Safely inside the closed glasshouse doors, Ruby beams wide-eyed as Fin arrives beside prop #6 (120 cm 3-tier carved wooden nectar flower stand) keeping his elbows locked tightly around prop #1 (acrylic mirror) with all 7 vivid butterflies (prop #3) circling right beside the glowing blooms! Lighting: Clip 036-037: crisp ~5500K neutral sunlit botanical daylight across cell 5, cell 1, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Look! They are following the beam!\" | Ruby (5.4s–8.1s): \"Whoa! Point it at the bottom!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Ruby speaks clearly from t=5.4s to t=8.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 036: lush soaring 7-wing chorus, joyful ascending strings. Scene 037: joyful sister cheer, shimmering rainbow chim. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 10s, cleanly completing production still 037.jpg (Ruby Cheers From Inside the Closed Doors!) in env_17_butterfly_glasshouse cell 1 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "1258a7e67e8e5355",
+    "dialogue": "Look! They are following the beam! Whoa! Point it at the bottom!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Sweeping Reciprocal Diagonal Medium-Wide, Eye Level (cell 5): All 7 large vivid hero butterflies from prop #3 lift smoothly off Dad Ben's wide-brim straw hat (prop #5) at once — completely freeing Dad's view! — and glide together in a serene colorful ribbon right behind prop #10 (rainbow light spot) cast steadily by prop #1 toward the 120 cm giant nectar stand (prop #6)!"
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Conservatory Entry Two-Shot, Eye Level (cell 1): Safely inside the closed glasshouse doors, Ruby beams wide-eyed as Fin arrives beside prop #6 (120 cm 3-tier carved wooden nectar flower stand) keeping his elbows locked tightly around prop #1 (acrylic mirror) with all 7 vivid butterflies (prop #3) circling right beside the glowing blooms!"
+      }
+    ]
+  },
+  {
+    "scene_id": "038-039",
+    "job_name": "ep36_vid_038-039",
+    "expected_filename": "038-039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0275–0290 | kb location: env_17_butterfly_glasshouse cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @038:start @039 @char_ben @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Center Medium Two-Shot beside Giant Nectar Stand, Eye Level (cell 2) | Shot 2 (5-10s): Close Medium Two-Shot on Nectar Stand Tier 1, Eye Level (cell 8). Clip 038-039 (env_17_butterfly_glasshouse cell 2): purposeful energetic 3D cinema camera motion tracking First Two Settle Peacefully on Tier One; straight hard cuts only. Shot 1 (0s-5s) (matching @038): Center Medium Two-Shot beside Giant Nectar Stand, Eye Level (cell 2): Keeping both elbows locked rock-steady, Fin aims prop #1 (acrylic mirror) so prop #10 (rainbow light spot) shines gently across the orange hibiscus blooms and pastel nectar cups of prop #6 Tier 1 (~45 cm) while all 7 vivid hero butterflies (prop #3) circle eagerly down! Shot 2 (5s-10s) (matching @039): Close Medium Two-Shot on Nectar Stand Tier 1, Eye Level (cell 8): Guided smoothly by prop #10 (rainbow light spot) from prop #1 (acrylic mirror), the Monarch orange and coral-rose butterflies of prop #3 fold their bright wings and settle peacefully onto Tier 1 (~45 cm) hibiscus blooms and nectar cups of prop #6 while the other 5 vivid butterflies hover gently above! Lighting: Clip 038-039: crisp ~5500K neutral sunlit botanical daylight across cell 2, cell 8, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Tier one! Rest right here, friends!\" | Ben (5.4s–8.1s): \"Two safe! Now guide them higher!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Ben speaks clearly from t=5.4s to t=8.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 038: soft shimmering chime, warm fluttering chorus. Scene 039: soft landing sparkle chimes, warm proud dad encouragemen. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 10s, cleanly completing production still 039.jpg (First Two Settle Peacefully on Tier One) in env_17_butterfly_glasshouse cell 8 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "ac3e68c35511730b",
+    "dialogue": "Tier one! Rest right here, friends! Two safe! Now guide them higher!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Center Medium Two-Shot beside Giant Nectar Stand, Eye Level (cell 2): Keeping both elbows locked rock-steady, Fin aims prop #1 (acrylic mirror) so prop #10 (rainbow light spot) shines gently across the orange hibiscus blooms and pastel nectar cups of prop #6 Tier 1 (~45 cm) while all 7 vivid hero butterflies (prop #3) circle eagerly down!"
+      },
+      {
+        "duration": "5s",
+        "description": "Close Medium Two-Shot on Nectar Stand Tier 1, Eye Level (cell 8): Guided smoothly by prop #10 (rainbow light spot) from prop #1 (acrylic mirror), the Monarch orange and coral-rose butterflies of prop #3 fold their bright wings and settle peacefully onto Tier 1 (~45 cm) hibiscus blooms and nectar cups of prop #6 while the other 5 vivid butterflies hover gently above!"
+      }
+    ]
+  },
+  {
+    "scene_id": "040-041",
+    "job_name": "ep36_vid_040-041",
+    "expected_filename": "040-041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0293–0306 | kb location: env_17_butterfly_glasshouse cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @040:start @041 @char_ben @char_fin @char_ruby @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): 45-Degree Diagonal Medium Two-Shot, Eye Level (cell 4) | Shot 2 (5-10s): Reciprocal Diagonal Two-Shot Linking Doorway and Stand, Eye Level (cell 5). Clip 040-041 (env_17_butterfly_glasshouse cell 4): purposeful energetic 3D cinema camera motion tracking Ruby Cheers the 120 cm Top Tier!; straight hard cuts only. Shot 1 (0s-5s) (matching @040): 45-Degree Diagonal Medium Two-Shot, Eye Level (cell 4): Without one single wobble, Fin tilts prop #1 (acrylic mirror) upward so prop #10 (rainbow light spot) glides cleanly onto Tier 2 (~85 cm, Fin's crown height) of prop #6 (120 cm giant nectar stand); three more vivid butterflies from prop #3 (emerald-teal, magenta-pink, sunny yellow) flutter softly onto the middle blooms! Shot 2 (5s-10s) (matching @041): Reciprocal Diagonal Two-Shot Linking Doorway and Stand, Eye Level (cell 5): Ruby cheers enthusiastically beside the closed conservatory doorway as Fin lifts prop #1 (acrylic mirror) smoothly so prop #10 (luminous rainbow spot) crowns the 120 cm top Tier 3 of prop #6 (35 cm above Fin's head), drawing the final 2 blue butterflies (Blue Morpho and sky-blue swallowtail of prop #3) upward in a graceful arc! Lighting: Clip 040-041: crisp ~5500K neutral sunlit botanical daylight across cell 4, cell 5, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Five safe! Two more to go!\" | Ruby (5.4s–8.1s): \"Point it at the top, Fin!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Ruby speaks clearly from t=5.4s to t=8.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 040: ascending gentle bell notes, happy fluttering wings. Scene 041: joyful big-sister cheer, soaring chime sparkl. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 10s, cleanly completing production still 041.jpg (Ruby Cheers the 120 cm Top Tier!) in env_17_butterfly_glasshouse cell 5 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "4a4a22e5fa5e67ac",
+    "dialogue": "Five safe! Two more to go! Point it at the top, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "45-Degree Diagonal Medium Two-Shot, Eye Level (cell 4): Without one single wobble, Fin tilts prop #1 (acrylic mirror) upward so prop #10 (rainbow light spot) glides cleanly onto Tier 2 (~85 cm, Fin's crown height) of prop #6 (120 cm giant nectar stand); three more vivid butterflies from prop #3 (emerald-teal, magenta-pink, sunny yellow) flutter softly onto the middle blooms!"
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Diagonal Two-Shot Linking Doorway and Stand, Eye Level (cell 5): Ruby cheers enthusiastically beside the closed conservatory doorway as Fin lifts prop #1 (acrylic mirror) smoothly so prop #10 (luminous rainbow spot) crowns the 120 cm top Tier 3 of prop #6 (35 cm above Fin's head), drawing the final 2 blue butterflies (Blue Morpho and sky-blue swallowtail of prop #3) upward in a graceful arc!"
+      }
+    ]
+  },
+  {
+    "scene_id": "042-043",
+    "job_name": "ep36_vid_042-043",
+    "expected_filename": "042-043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0307–0320 | kb location: env_17_butterfly_glasshouse cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @042:start @043 @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Center Full-Height Hero Shot Showing 85 cm Fin beside 120 cm Stand, Eye Level (cell 2) | Shot 2 (5-10s): High Overhead 60-Degree Payoff Shot (cell 7). Clip 042-043 (env_17_butterfly_glasshouse cell 2): purposeful energetic 3D cinema camera motion tracking Mirror Down; straight hard cuts only. Shot 1 (0s-5s) (matching @042): Center Full-Height Hero Shot Showing 85 cm Fin beside 120 cm Stand, Eye Level (cell 2): The electric Blue Morpho and sky-blue swallowtail from prop #3 glide softly onto the 120 cm top flower crown of prop #6 (giant 3-tier wooden nectar stand) — ALL 7 vivid hero butterflies are now safely back home inside the closed glasshouse while Fin beams proudly holding prop #1! Shot 2 (5s-10s) (matching @043): High Overhead 60-Degree Payoff Shot (cell 7): Fin smoothly lowers prop #1 (wooden acrylic mirror) face-down in both hands so prop #10 fades completely away; all 7 vivid hero butterflies (prop #3) stay calmly perched across all 3 flower tiers of prop #6 sipping sweet nectar in crisp sunlit stillness! Lighting: Clip 042-043: crisp ~5500K neutral sunlit botanical daylight across cell 2, cell 7, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"All seven safe! We did it!\" | Fin (5.4s–7.7s): \"Not one single wing moved!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips naturally in expressive silent reaction. Shot 2: Fin speaks clearly from t=5.4s to t=7.7s then closes lips naturally in expressive silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 042: bright victorious glockenspiel fanfare, peaceful flutter. Scene 043: warm serene botanical ambience, gentle triumphant harp chor. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 043.jpg (Mirror Down) in env_17_butterfly_glasshouse cell 7 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "18338aca3877a6a6",
+    "dialogue": "All seven safe! We did it! Not one single wing moved!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Center Full-Height Hero Shot Showing 85 cm Fin beside 120 cm Stand, Eye Level (cell 2): The electric Blue Morpho and sky-blue swallowtail from prop #3 glide softly onto the 120 cm top flower crown of prop #6 (giant 3-tier wooden nectar stand) — ALL 7 vivid hero butterflies are now safely back home inside the closed glasshouse while Fin beams proudly holding prop #1!"
+      },
+      {
+        "duration": "5s",
+        "description": "High Overhead 60-Degree Payoff Shot (cell 7): Fin smoothly lowers prop #1 (wooden acrylic mirror) face-down in both hands so prop #10 fades completely away; all 7 vivid hero butterflies (prop #3) stay calmly perched across all 3 flower tiers of prop #6 sipping sweet nectar in crisp sunlit stillness!"
+      }
+    ]
+  },
+  {
+    "scene_id": "044-045",
+    "job_name": "ep36_vid_044-045",
+    "expected_filename": "044-045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0321–0334 | kb location: env_17_butterfly_glasshouse cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @044:start @045 @char_ben @char_fin @char_ruby @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Wide Celebratory Two-Shot, Eye Level (cell 1) | Shot 2 (5-10s): Reciprocal Doorway Two-Shot, Eye Level (cell 3). Clip 044-045 (env_17_butterfly_glasshouse cell 1): purposeful energetic 3D cinema camera motion tracking Returning Ruby's Mirror; straight hard cuts only. Shot 1 (0s-5s) (matching @044): Wide Celebratory Two-Shot, Eye Level (cell 1): Having set prop #1 safely on the stone planter edge, Fin jumps happily meeting both of Dad Ben's open palms in an energetic double high-five while Dad Ben laughs warmly wearing prop #5 (wide-brim straw hat) beside the glowing 120 cm butterfly tower (prop #6)! Shot 2 (5s-10s) (matching @045): Reciprocal Doorway Two-Shot, Eye Level (cell 3): Picking up prop #1 (wooden-framed shatterproof acrylic mirror with prop #2 crystal prism), Fin hands it cleanly back to Ruby with both hands and a sincere proud grin beside the securely latched conservatory doors! Lighting: Clip 044-045: crisp ~5500K neutral sunlit botanical daylight across cell 1, cell 3, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.3s–3.5s): \"You fixed your mistake! Brave team leader!\" | Fin (5.2s–8.5s): \"Here, Ruby! Next time I close the door!\" (Shot 1: Ben speaks clearly from t=0.3s to t=3.5s then closes lips cleanly while Fin keeps lips closed in silent reaction. Shot 2: Fin speaks clearly from t=5.2s to t=8.5s then closes lips cleanly while Ruby keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 044: crisp friendly double high-five clap, warm shared laughter. Scene 045: light wooden handle click, warm sisterly smil. Voice direction (3-Force): Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 10s, cleanly completing production still 045.jpg (Returning Ruby's Mirror) in env_17_butterfly_glasshouse cell 3 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "af8e890fcf118df3",
+    "dialogue": "You fixed your mistake! Brave team leader! Here, Ruby! Next time I close the door!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Celebratory Two-Shot, Eye Level (cell 1): Having set prop #1 safely on the stone planter edge, Fin jumps happily meeting both of Dad Ben's open palms in an energetic double high-five while Dad Ben laughs warmly wearing prop #5 (wide-brim straw hat) beside the glowing 120 cm butterfly tower (prop #6)!"
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Doorway Two-Shot, Eye Level (cell 3): Picking up prop #1 (wooden-framed shatterproof acrylic mirror with prop #2 crystal prism), Fin hands it cleanly back to Ruby with both hands and a sincere proud grin beside the securely latched conservatory doors!"
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep36_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0335–0341 | kb location: env_17_butterfly_glasshouse cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @046:start @char_emma @char_fin @env_17_butterfly_glasshouse @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Center Warm Two-Shot beside Giant Butterfly Tower, Eye Level (cell 2). Clip 046 (env_17_butterfly_glasshouse cell 2): purposeful energetic 3D cinema camera motion tracking Mom Emma's Proud Hug Beside the Tower!; straight hard cuts only. Shot 1 (0s-6s): Center Warm Two-Shot beside Giant Butterfly Tower, Eye Level (cell 2): Kneeling beside prop #6 (120 cm 3-tier carved wooden nectar stand sparkling with all 7 peaceful vivid hero butterflies prop #3), Mom Emma gives Fin a huge warm hug celebrating how Fin owned his mistake, teamed up with everyone, and rescued every single butterfly! Lighting: Clip 046: crisp ~5500K neutral sunlit botanical daylight across cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–3.6s): \"I am so proud of you, Fin!\" (Shot 1: Emma speaks clearly from t=0.4s to t=3.6s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 046: heartwarming orchestral swell, gentle peaceful flutter. Voice direction (3-Force): Emma: warm medium-register US mom voice, caring, calm, appreciative warmth praising honesty with crisp A1-A2 enunciation. End Frame: At 6s, cleanly completing production still 046.jpg (Mom Emma's Proud Hug Beside the Tower!) in env_17_butterfly_glasshouse cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "086873473052bdc4",
+    "dialogue": "I am so proud of you, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Center Warm Two-Shot beside Giant Butterfly Tower, Eye Level (cell 2): Kneeling beside prop #6 (120 cm 3-tier carved wooden nectar stand sparkling with all 7 peaceful vivid hero butterflies prop #3), Mom Emma gives Fin a huge warm hug celebrating how Fin owned his mistake, teamed up with everyone, and rescued every single butterfly!"
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep36_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0342–0348 | kb location: env_18_sunbeam_flower_terrace cell 9",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @047:start @char_ruby @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Gazebo Pillar & Rail Two-Shot, Eye Level (cell 9). Clip 047 (env_18_sunbeam_flower_terrace cell 9): purposeful energetic 3D cinema camera motion tracking Callback Setup: Hanging the Crystal Prism Outside!; straight hard cuts only. Shot 1 (0s-6s): Medium Gazebo Pillar & Rail Two-Shot, Eye Level (cell 9): Outside by the continuous white wooden pergola rail (with the glasshouse doors securely shut behind them), Ruby tucks prop #1 (acrylic mirror) safely under her left arm, detaches prop #2 (faceted crystal rainbow prism), and ties its lavender cord neatly onto the white railing so it dangles safely in the sunny afternoon breeze! Lighting: Clip 047: crisp ~5500K neutral sunlit botanical daylight across cell 9, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–3.1s): \"Let's hang the prism safely outside!\" (Shot 1: Ruby speaks clearly from t=0.4s to t=3.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 047: delicate crystal clink, pleasant outdoor birdsong. Voice direction (3-Force): Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 6s, cleanly completing production still 047.jpg (Callback Setup: Hanging the Crystal Prism Outside!) in env_18_sunbeam_flower_terrace cell 9 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2532c3c2ce244e5a",
+    "dialogue": "Let's hang the prism safely outside!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Gazebo Pillar & Rail Two-Shot, Eye Level (cell 9): Outside by the continuous white wooden pergola rail (with the glasshouse doors securely shut behind them), Ruby tucks prop #1 (acrylic mirror) safely under her left arm, detaches prop #2 (faceted crystal rainbow prism), and ties its lavender cord neatly onto the white railing so it dangles safely in the sunny afternoon breeze!"
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep36_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0349–0355 | kb location: env_18_sunbeam_flower_terrace cell 8",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @048:start @char_emma @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Close Bench Two-Shot, Eye Level (cell 8). Clip 048 (env_18_sunbeam_flower_terrace cell 8): purposeful energetic 3D cinema camera motion tracking Earned Picnic Reward: Fresh Berries!; straight hard cuts only. Shot 1 (0s-6s): Medium Close Bench Two-Shot, Eye Level (cell 8): Opening prop #9 (woven honey-wicker picnic basket with pastel gingham cloth corner) on the slatted wooden terrace bench, Mom Emma hands Fin a well-earned pastel cup brimming with fresh colorful berries with a warm loving smile! Lighting: Clip 048: crisp ~5500K neutral sunlit botanical daylight across cell 8, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–3.6s): \"Fresh berries for our gentle rescue hero!\" (Shot 1: Emma speaks clearly from t=0.4s to t=3.6s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 048: gentle wicker lid rustle, warm loving mom cadenc. Voice direction (3-Force): Emma: warm medium-register US mom voice, caring, calm, appreciative warmth praising honesty with crisp A1-A2 enunciation. End Frame: At 6s, cleanly completing production still 048.jpg (Earned Picnic Reward: Fresh Berries!) in env_18_sunbeam_flower_terrace cell 8 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1ae0d1ccedd1a11d",
+    "dialogue": "Fresh berries for our gentle rescue hero!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close Bench Two-Shot, Eye Level (cell 8): Opening prop #9 (woven honey-wicker picnic basket with pastel gingham cloth corner) on the slatted wooden terrace bench, Mom Emma hands Fin a well-earned pastel cup brimming with fresh colorful berries with a warm loving smile!"
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep36_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0356–0362 | kb location: env_18_sunbeam_flower_terrace cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @049:start @char_alex @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Master Wide Terrace Two-Shot, Eye Level (cell 1). Clip 049 (env_18_sunbeam_flower_terrace cell 1): purposeful energetic 3D cinema camera motion tracking Alex's Mist-Rainbow Teamwork Fist-Bump!; straight hard cuts only. Shot 1 (0s-6s): Master Wide Terrace Two-Shot, Eye Level (cell 1): Leaning playfully over the wooden bench beside open prop #9 (wicker picnic basket), Alex grins proudly recalling their driveway water-mist rainbow and gives Fin an enthusiastic big-brother fist-bump with his right fist! Lighting: Clip 049: crisp ~5500K neutral sunlit botanical daylight across cell 1, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.1s): \"Best mist-rainbow rescue team ever, Fin!\" (Shot 1: Alex speaks clearly from t=0.4s to t=3.1s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 049: crisp friendly fist-bump pop, bright brotherly laughter. Voice direction (3-Force): Alex: lively medium-high US older-brother voice, supportive, energetic rescue teamwork enthusiasm with crisp A1-A2 pacing. End Frame: At 6s, cleanly completing production still 049.jpg (Alex's Mist-Rainbow Teamwork Fist-Bump!) in env_18_sunbeam_flower_terrace cell 1 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6c4a74f829580c0b",
+    "dialogue": "Best mist-rainbow rescue team ever, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Master Wide Terrace Two-Shot, Eye Level (cell 1): Leaning playfully over the wooden bench beside open prop #9 (wicker picnic basket), Alex grins proudly recalling their driveway water-mist rainbow and gives Fin an enthusiastic big-brother fist-bump with his right fist!"
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep36_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0363–0369 | kb location: env_18_sunbeam_flower_terrace cell 4",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @050:start @char_ruby @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Diagonal Medium Two-Shot Facing White Gazebo, Eye Level (cell 4). Clip 050 (env_18_sunbeam_flower_terrace cell 4): purposeful energetic 3D cinema camera motion tracking Safe Stationary Rainbow on the Roses; straight hard cuts only. Shot 1 (0s-8s): Diagonal Medium Two-Shot Facing White Gazebo, Eye Level (cell 4): Hanging calmly on the continuous white pergola rail behind the low stone planter, prop #2 (crystal rainbow prism) catches the sunlight and casts a soft stationary prop #10 (rainbow light spot) across the blooming pink roses while Ruby and Fin smile side by side! Lighting: Clip 050: crisp ~5500K neutral sunlit botanical daylight across cell 4, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–4.0s): \"Now the rainbow stays right on the flowers!\" (Shot 1: Ruby speaks clearly from t=0.4s to t=4.0s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 050: gentle crystal shimmer, serene breez. Voice direction (3-Force): Ruby: clear medium-high US young girl voice, urgent caring concern shifting into warm cheering big-sister energy with crisp A1-A2 cadence. End Frame: At 8s, cleanly completing production still 050.jpg (Safe Stationary Rainbow on the Roses) in env_18_sunbeam_flower_terrace cell 4 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "880795facacadccd",
+    "dialogue": "Now the rainbow stays right on the flowers!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Diagonal Medium Two-Shot Facing White Gazebo, Eye Level (cell 4): Hanging calmly on the continuous white pergola rail behind the low stone planter, prop #2 (crystal rainbow prism) catches the sunlight and casts a soft stationary prop #10 (rainbow light spot) across the blooming pink roses while Ruby and Fin smile side by side!"
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep36_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0370–0376 | kb location: env_18_sunbeam_flower_terrace cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @051:start @char_ben @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Reciprocal Bench Medium Shot from Gazebo, Eye Level (cell 5). Clip 051 (env_18_sunbeam_flower_terrace cell 5): purposeful energetic 3D cinema camera motion tracking Callback Beat 1: Finally, Zero Butterflies on Me!; straight hard cuts only. Shot 1 (0s-6s): Reciprocal Bench Medium Shot from Gazebo, Eye Level (cell 5): Dad Ben lifts prop #5 (wide-brim straw garden hat with sage-green ribbon) off his head with both hands, sets it neatly beside him on the wooden bench, leans back bareheaded with eyes half-closed in total satisfaction, and lets out a huge relieved sigh! Lighting: Clip 051: crisp ~5500K neutral sunlit botanical daylight across cell 5, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.1s): \"Phew! Finally, zero butterflies on me!\" (Shot 1: Ben speaks clearly from t=0.4s to t=3.1s then closes lips naturally in expressive silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 051: warm contented sigh, faint playful flute trill. Voice direction (3-Force): Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 6s, cleanly completing production still 051.jpg (Callback Beat 1: Finally, Zero Butterflies on Me!) in env_18_sunbeam_flower_terrace cell 5 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5c64051d88efc203",
+    "dialogue": "Phew! Finally, zero butterflies on me!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal Bench Medium Shot from Gazebo, Eye Level (cell 5): Dad Ben lifts prop #5 (wide-brim straw garden hat with sage-green ribbon) off his head with both hands, sets it neatly beside him on the wooden bench, leans back bareheaded with eyes half-closed in total satisfaction, and lets out a huge relieved sigh!"
+      }
+    ]
+  },
+  {
+    "scene_id": "052-053",
+    "job_name": "ep36_vid_052-053",
+    "expected_filename": "052-053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0377–0390 | kb location: env_18_sunbeam_flower_terrace cell 9",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @052:start @053 @char_ben @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Medium Gazebo Rail & Bench Two-Shot, Eye Level (cell 9) | Shot 2 (5-10s): Medium-Close Gazebo Rail & Bench Two-Shot, Eye Level (cell 9). Clip 052-053 (env_18_sunbeam_flower_terrace cell 9): purposeful energetic 3D cinema camera motion tracking Callback Payoff: Blue Morpho Lands on Dad's Nose!; straight hard cuts only. Shot 1 (0s-5s) (matching @052): Medium Gazebo Rail & Bench Two-Shot, Eye Level (cell 9): CALLBACK SPARK: A cheeky garden breeze spins the hanging prop #2 (crystal rainbow prism) on the continuous white pergola rail — ZING! A tiny stray rainbow sparkle (prop #10) bounces straight off the rim of Dad Ben's round black glasses as Fin points giggling! Shot 2 (5s-10s) (matching @053): Medium-Close Gazebo Rail & Bench Two-Shot, Eye Level (cell 9): CALLBACK PAYOFF: Fluttering playfully over the rose hedge toward the sparkle on Ben's glasses, one electric-blue Morpho butterfly from prop #3 lands delicately right on the tip of bareheaded Dad Ben's nose while prop #5 straw hat sits on the bench beside him! Lighting: Clip 052-053: crisp ~5500K neutral sunlit botanical daylight across cell 9, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.0s): \"Uh-oh! Daddy, your glasses are glowing!\" | Ben (5.4s–7.2s): \"Oops! Spoke too soon!\" (Shot 1: Fin speaks clearly from t=0.3s to t=3.0s then closes lips cleanly while Ben keeps lips closed in silent reaction. Shot 2: Ben speaks clearly from t=5.4s to t=7.2s then closes lips cleanly while Fin keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 052: twinkling crystal sparkle zing, playful suspense chim. Scene 053: soft comic boop-chime, tiny delicate wing flutter, bright dad-and-son laugh. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. Ben: warm resonant US dad baritone, playful good-humored surprise shifting to proud loving encouragement. End Frame: At 10s, cleanly completing production still 053.jpg (Callback Payoff: Blue Morpho Lands on Dad's Nose!) in env_18_sunbeam_flower_terrace cell 9 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "25260a16eb319bfd",
+    "dialogue": "Uh-oh! Daddy, your glasses are glowing! Oops! Spoke too soon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Gazebo Rail & Bench Two-Shot, Eye Level (cell 9): CALLBACK SPARK: A cheeky garden breeze spins the hanging prop #2 (crystal rainbow prism) on the continuous white pergola rail — ZING! A tiny stray rainbow sparkle (prop #10) bounces straight off the rim of Dad Ben's round black glasses as Fin points giggling!"
+      },
+      {
+        "duration": "5s",
+        "description": "Medium-Close Gazebo Rail & Bench Two-Shot, Eye Level (cell 9): CALLBACK PAYOFF: Fluttering playfully over the rose hedge toward the sparkle on Ben's glasses, one electric-blue Morpho butterfly from prop #3 lands delicately right on the tip of bareheaded Dad Ben's nose while prop #5 straw hat sits on the bench beside him!"
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep36_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_36.md lines 0391–0396 | kb location: env_18_sunbeam_flower_terrace cell 2",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @054:start @char_ben @char_fin @env_18_sunbeam_flower_terrace @props_ep36_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Medium-Wide Closing Two-Shot Facing Sunlit Glasshouse Doors, Eye Level (cell 2). Clip 054 (env_18_sunbeam_flower_terrace cell 2): purposeful energetic 3D cinema camera motion tracking Butterfly King Forever!; straight hard cuts only. Shot 1 (0s-8s): Medium-Wide Closing Two-Shot Facing Sunlit Glasshouse Doors, Eye Level (cell 2): Dad Ben crosses his eyes with a big heartwarming laugh while keeping his head extra gentle so the electric-blue Morpho butterfly from prop #3 stays perched happily on his nose tip beside prop #5 straw hat resting on the bench; Fin giggles beside him and waves his right hand brightly toward the sunlit butterfly glasshouse! Lighting: Clip 054: crisp ~5500K neutral sunlit botanical daylight across cell 2, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Hehe! Butterfly King forever, Daddy!\" (Shot 1: Fin speaks clearly from t=0.4s to t=2.7s then closes lips cleanly while Ben keeps lips closed in silent reaction. Clean >=1.5s silent visual tail margin before clip end.) Audio & Voice: Scene 054: warm joyful dad-and-son laughter, gentle uplifting acoustic outro chor. Voice direction (3-Force): Fin: bright high-register US toddler boy voice, earnest, energetic, expressive emotional arc from mischievous to determined hero with crisp A1-A2 articulation. End Frame: At 8s, cleanly completing production still 054.jpg (Butterfly King Forever!) in env_18_sunbeam_flower_terrace cell 2 under crisp ~5500K daylight with stable prop and character locks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "c7ef0743d26f3456",
+    "dialogue": "Hehe! Butterfly King forever, Daddy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium-Wide Closing Two-Shot Facing Sunlit Glasshouse Doors, Eye Level (cell 2): Dad Ben crosses his eyes with a big heartwarming laugh while keeping his head extra gentle so the electric-blue Morpho butterfly from prop #3 stays perched happily on his nose tip beside prop #5 straw hat resting on the bench; Fin giggles beside him and waves his right hand brightly toward the sunlit butterfly glasshouse!"
+      }
+    ]
+  }
+]

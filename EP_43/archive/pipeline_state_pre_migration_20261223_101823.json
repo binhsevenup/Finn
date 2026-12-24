@@ -1,0 +1,151 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_43",
+  "episode_dir": "E:\\Finn\\EP_43",
+  "scene_count": 58,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin Pulled the BOTTOM Watermelon! It Rolled Through the ENTIRE Supermarket!",
+  "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": false,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "files": {
+    "tag_registry": "tag_registry_43.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_43.md",
+    "idea": "idea_43.md",
+    "ref_prompts": "ref_prompts_43.md",
+    "kb": "kb_43.md",
+    "image": "image_43.md",
+    "video": "video_43.md",
+    "thoai": "thoai_43.md",
+    "direct_video": "direct_video_43.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_43.md",
+    "storyboard_video": "storyboard_video_43.md",
+    "continuity_ledger": "continuity_ledger_43.md",
+    "decisions": "decisions_43.md",
+    "lessons": "lessons_43.md",
+    "qc_notes": "qc_notes_43.md",
+    "overview_report": "overview_43.html",
+    "video_seedance": "video_prompts_seedance_43.md",
+    "youtube_pack": "youtube_pack_43.md"
+  },
+  "batches": {
+    "kb_batches_done": [],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Gate 0 errors = text structure only. Only a human check of every rendered frame/video changes this.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-23T09:32:34+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31",
+      "EP_32",
+      "EP_33",
+      "EP_34",
+      "EP_35",
+      "EP_36",
+      "EP_37",
+      "EP_38",
+      "EP_39",
+      "EP_40",
+      "EP_41",
+      "EP_42"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_41",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_41\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_43\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_41",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_41\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_43\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_41",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_41\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_43\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_41",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_41\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_43\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_41",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_41\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_43\\refs\\char_ruby.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_31",
+      "env_31_supermarket_produce",
+      "env_32",
+      "env_32_supermarket_aisles",
+      "props_ep43_grid",
+      "props_scale_ep43"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-23T09:36:58+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-23T09:36:59+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-23T09:36:59+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-23T09:36:59+07:00"
+}

@@ -1,0 +1,1386 @@
+{
+  "episode_id": "EP_41",
+  "generated_at": "2026-12-23T10:40:00+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_40]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_40]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_40]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_40]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_40]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_28_pizzeria_prep_patio",
+        "tool_tag": "@env_28_pizzeria_prep_patio",
+        "plain_name": "the prep patio",
+        "source": "[NEW: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\env_28_pizzeria_prep_patio.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep41_grid",
+        "tool_tag": "@props_ep41_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\props_ep41_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben_dough_hat_ep41",
+        "tool_tag": "@char_ben_dough_hat_ep41",
+        "plain_name": "Dad Ben wearing the giant dough hat",
+        "source": "[NEW: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\char_ben_dough_hat_ep41.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_27_courtyard_pizzeria",
+        "tool_tag": "@env_27_courtyard_pizzeria",
+        "plain_name": "the courtyard pizzeria",
+        "source": "[NEW: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\env_27_courtyard_pizzeria.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_27_courtyard_giant_dough_ep41",
+        "tool_tag": "@env_27_courtyard_giant_dough_ep41",
+        "plain_name": "the stretched-dough courtyard anchor",
+        "source": "[NEW: EP_41]",
+        "local_ref_path": "E:\\Finn\\EP_41\\refs\\env_27_courtyard_giant_dough_ep41.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "010",
+        "051"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_emma",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "017",
+        "028"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_27_courtyard_giant_dough_ep41",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "016"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_27_courtyard_giant_dough_ep41",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "035"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "041"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_giant_dough_ep41",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "025"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "scene_ids": [
+        "030"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "011",
+        "012",
+        "013",
+        "014",
+        "015"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "018",
+        "019",
+        "020",
+        "021",
+        "022"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "023",
+        "024",
+        "026",
+        "027",
+        "029"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "031",
+        "032",
+        "033",
+        "034",
+        "036"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "037",
+        "038",
+        "039",
+        "040",
+        "042"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "043",
+        "044",
+        "045",
+        "046",
+        "047"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "048",
+        "049",
+        "050",
+        "052",
+        "053"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "054",
+        "055",
+        "056",
+        "057",
+        "058"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep41_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2027,
+      "prompt_sha256": "e79c5c3afde9831b",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center standing safely on the 25 cm wooden step stool so his chest clears the 85 cm white-veined marble prep table, wearing the pleated white chef hat prop #8 tilted cheerfully back over his golden curls and kelly-green frog romper). Action: HOOK BEAT 1 (0.0s Physical Comedy): Determined to bake the biggest pizza in the world, Fin tips the oversized sky-blue wheat-icon flour-dough sack (prop #1) straight upside down over the sunny-yellow mixing bowl (prop #2), dumping the entire bag of rising dough mix in one joyful fluffy white puff (VC-02, VC-01). **Environment:** @env_28_pizzeria_prep_patio cell 1 (row 1, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #1 empty sack (both hands), prop #2 yellow bowl (counter), prop #8 chef hat (head). **Lighting:** crisp ~5500K-6000K bright outdoor morning daylight under shaded vine patio, soft neutral shadows, zero yellow cast. **Camera:** Medium Front Prep Table Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep41_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 2040,
+      "prompt_sha256": "983af4b525fb7abd",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left standing on the 25 cm wooden step stool beside the 85 cm marble counter, leaning slightly back with huge sparkling dark-brown eyes and jaw-dropped cartoon wonder). Action: HOOK BEAT 2: With a bouncy cartoon POOF-SWELL!, the 20 cm starter dough ball (prop #3) puffs up six times larger into a colossal glossy 120 cm elastic cream dough mound (prop #4) overflowing sunny-yellow bowl (prop #2) and rising taller than Fin's tilted chef hat (prop #8) (VC-02). **Environment:** @env_28_pizzeria_prep_patio cell 2 (row 1, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @001 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #4 120 cm giant dough overflowing prop #2 bowl, prop #1 empty sack beside bowl, prop #8 chef hat (head). **Lighting:** crisp ~5500K-6000K bright daylight across white-veined marble prep table, soft neutral shadows, zero yellow cast. **Camera:** Closer Medium Counter Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep41_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 1934,
+      "prompt_sha256": "6ba96ac0367b360a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center on the 25 cm wooden step stool throwing both small flour-dusted arms skyward with a proud fearless toddler chef grin under chef hat prop #8). Action: Inspired like a master pizza chef, Fin scoops under the bouncy 120 cm elastic cream dough mound (prop #4) and tosses it playfully WHOOSH! straight up into the bright patio air where it spins flat like a giant floppy white frisbee. **Environment:** @env_28_pizzeria_prep_patio cell 3 (row 1, column 3, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @001 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #4 airborne 120 cm dough disc overhead, prop #2 empty yellow bowl on marble counter. **Lighting:** crisp ~5500K-6000K bright sunlit patio sky above white lattice vine fence, soft neutral shadows, zero yellow cast. **Camera:** Low Upward Dynamic Shot, 28mm — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep41_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_ben_dough_hat_ep41",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2235,
+      "prompt_sha256": "121b03876b663a3e",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben_dough_hat_ep41 and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Right stepping cheerfully through the sunlit stone archway as the giant 120 cm floppy cream dough slab settles softly atop his wavy brown hair like an oversized floppy chef hat — face, round black glasses, trimmed beard, and neck 100% uncovered) and Fin (85 cm, Screen-Left on the 25 cm stool freezing with both hands over his grinning mouth). Action: HOOK BEAT 3 (LOCK-THE-EXIT): Right as Dad Ben walks in through the stone archway, the airborne giant elastic dough lands with a soft comedic SPLAT-FLOP! squarely atop Ben's hair like a huge drooping white chef hat, dusting light flour smudges onto his sage polo shoulders while wide-eyed Ben blinks in hilarious surprise. **Environment:** @env_28_pizzeria_prep_patio cell 4 (row 2, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant 120 cm floppy dough hat balanced on Ben head, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright daylight streaming through sunlit stone archway, soft neutral shadows, zero yellow cast. **Camera:** Medium Archway Doorway Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ben face/glasses/beard/neck 100% uncovered beneath dough brim; Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep41_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_ben_dough_hat_ep41",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 2047,
+      "prompt_sha256": "a61371a7e95f7b3b",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben_dough_hat_ep41 and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Right leaning gently forward peering cheerfully under the wide drooping cream dough brim resting above his round black glasses) and Fin (85 cm, Screen-Left standing on the 25 cm stool giggling with rosy cheeks). Action: Ben reaches up with one cautious finger to tap the wobbling white dough brim perched above his forehead, chuckling warmly instead of scolding as Fin covers a tiny sheepish giggle (VC-02). **Environment:** @env_28_pizzeria_prep_patio cell 2 (row 1, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @004 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant dough hat on Ben head, prop #2 yellow bowl and prop #1 empty sack on table. **Lighting:** crisp ~5500K-6000K bright daylight across prep patio, soft neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot across marble prep table, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ben face/glasses/beard/neck 100% uncovered beneath dough brim; Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep41_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben_dough_hat_ep41",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 2061,
+      "prompt_sha256": "1f729d5df9ba3c8f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben_dough_hat_ep41; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left on the 25 cm stool gripping one drooping edge of the giant white dough with both small hands and leaning gently back) and Ben (180 cm, Screen-Right holding still with an amused eyebrow raise, face and glasses 100% uncovered). Action: Trying to help lift the dough off Dad's hair, Fin tugs the floppy white edge sideways — instead of lifting cleanly, the glossy elastic dough clings tightly to his fingers and stretches into a smooth thick taffy band (GR-01, VC-04). **Environment:** @env_28_pizzeria_prep_patio cell 3 (row 1, column 3, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @004 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant dough hat stretched sideways in Fin's hands. **Lighting:** crisp ~5500K-6000K bright outdoor patio daylight, clean neutral shadows, zero yellow cast. **Camera:** Close-Medium Side Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ben face/glasses/beard/neck 100% uncovered beneath dough brim; Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep41_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "001"
+      ],
+      "char_length": 1974,
+      "prompt_sha256": "cf1a031f565c4c16",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center on the 25 cm wooden step stool pointing proudly yet sheepishly at the crumpled empty sky-blue flour sack beside the yellow bowl, big sparkling eyes under chef hat prop #8). Action: Fin releases a little sticky strand back onto the counter and points proudly to the completely empty wheat-icon paper flour sack (prop #1) next to the sunny-yellow mixing bowl (prop #2), confessing his grand pizza ambition (VC-01, VC-02). **Environment:** @env_28_pizzeria_prep_patio cell 5 (row 2, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @001 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #1 empty sack, prop #2 yellow bowl on marble counter, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright morning daylight on white-veined marble counter, clean neutral shadows, zero yellow cast. **Camera:** Low Child-Eye Table Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep41_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 2030,
+      "prompt_sha256": "c661f0b92dc40ff6",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm, Screen-Right stepping into the stone archway in his blue denim jacket over green dino tee, catching the long drooping white dough tail with both hands and leaning carefully back) and Fin (85 cm, Screen-Left climbing safely down off the stool onto the patio tiles watching wide-eyed). Action: A long glossy loop of elastic cream dough drifts right through the sunlit stone archway; Alex catches it cleanly before it touches the ground and leans back steadily like a tug-of-war coach (GR-02, VC-03). **Environment:** @env_28_pizzeria_prep_patio cell 4 (row 2, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @004 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — long elastic white dough tail held by Alex. **Lighting:** crisp ~5500K-6000K bright daylight streaming through sunlit stone archway, clean neutral shadows, zero yellow cast. **Camera:** Medium Archway Shot looking west, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep41_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_ben_dough_hat_ep41",
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 2093,
+      "prompt_sha256": "73ce87ae1f531c2d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben_dough_hat_ep41 and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Left emerging from the sunlit east stone archway still wearing the giant floppy cream dough hat with face, glasses, and smile 100% uncovered) and Alex (130 cm, Screen-Right backing carefully toward the first honey-oak picnic table holding the stretched white band). Action: Ben follows the pull out into the sunny courtyard pizzeria while the elastic cream dough connects Ben's floppy hat straight across to Alex's hands like a giant glossy white jump-rope (GR-01, VC-03). **Environment:** @env_27_courtyard_pizzeria cell 1 (row 1, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @004 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant dough stretched between Ben head and Alex hands. **Lighting:** crisp ~5500K-6000K vibrant sunny courtyard daylight under pastel-bunting timber pergola, soft neutral shadows, zero yellow cast. **Camera:** Wide Courtyard Entry Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ben face/glasses/beard/neck 100% uncovered beneath dough brim; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep41_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1890,
+      "prompt_sha256": "c396a9bd8d031773",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left beside the first honey-oak picnic table gently guiding the sagging white dough middle down onto the tabletop) and Ben (180 cm, Screen-Right straightening up bareheaded with wavy brown hair newly free and a huge relieved grin). Action: With one soft elastic rebound, the giant 120 cm cream dough mound (prop #4) slides smoothly off Ben's wavy brown hair and lands PLOP! right in the middle of the first honey-oak picnic table; Ben pats his free hair with joyful relief. **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #4 giant 120 cm dough mound on oak table 1. **Lighting:** crisp ~5500K-6000K bright outdoor courtyard daylight, clean neutral shadows, zero yellow cast. **Camera:** Medium Side Oak Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep41_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 1925,
+      "prompt_sha256": "170b51ecf82ce27b",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center standing on the honey-oak picnic bench so his arms reach comfortably over the 75 cm tabletop, gripping both red handles of the wooden rolling pin with determined toddler focus). Action: Fin tries to roll the giant 120 cm cream dough flat using the red-handled wooden rolling pin (prop #5) — the plump elastic dough wraps gently around the wooden barrel and grips it tightly stuck in the middle (VC-04, VC-05). **Environment:** @env_27_courtyard_pizzeria cell 3 (row 1, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @010 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #4 giant dough mound on table 1 swallowing red-handled rolling pin prop #5. **Lighting:** crisp ~5500K-6000K bright sunlit courtyard daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Bench Angle Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep41_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 2019,
+      "prompt_sha256": "2f56015f82e9f0cc",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Right walking in through the sunny wrought-iron garden gate with hands on her pink daisy pinafore hips and her pastel pink hair bow on her anatomical left, staring wide-eyed) and Fin (85 cm, Screen-Left standing on the oak bench beside the giant dough mound). Action: Ruby steps into the courtyard and stops short in comedic amazement at the colossal cream dough mound (prop #4) overflowing oak table 1 with the red-handled rolling pin (prop #5) sticking out of its center (VC-02). **Environment:** @env_27_courtyard_pizzeria cell 4 (row 2, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @010 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #4 giant dough on table 1 with stuck rolling pin prop #5. **Lighting:** crisp ~5500K-6000K crisp sunny courtyard daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Reverse Gate Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep41_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 2011,
+      "prompt_sha256": "b64e5e7b5afc67bb",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Right planting her pink-white sneakers firmly on the stone pavers gripping the east dough edge) and Fin (85 cm, Screen-Left stepping onto the stone pavers gripping the west dough edge under his white chef hat). Action: Trying to pull the giant elastic dough free from the stuck rolling pin (prop #5), Ruby and Fin brace their heels and pull gently in opposite directions — stretching the glossy cream dough wider across the gap (GR-02). **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @010 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant dough stretching outward from table 1, rolling pin #5 still in middle. **Lighting:** crisp ~5500K-6000K bright courtyard daylight under timber pergola, soft neutral shadows, zero yellow cast. **Camera:** Medium Opposing Side Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep41_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 1940,
+      "prompt_sha256": "25d156b6a0c546f9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left leaning playfully back holding the stretched west corner with wide amazed eyes) and Ruby (115 cm, Screen-Right leaning back beside the second honey-oak picnic table as the dough bridges between both tables). Action: Like a giant glossy rubber band, the elastic cream dough pulls 220 cm wide right across the sunny walkway from the first honey-oak picnic table all the way onto the second table (GR-01). **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @010 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant 220 cm elastic dough bridging table 1 and table 2. **Lighting:** crisp ~5500K-6000K bright outdoor courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Low Dramatic Stretch Angle Two-Shot, 28mm — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep41_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "010"
+      ],
+      "char_length": 1940,
+      "prompt_sha256": "ca849781d41346bb",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm, Center carrying the round oak wooden pizza board prop #6 high in both hands as he steps briskly past the stretched dough edge, blinking upward in comical surprise). Action: Hurrying over with the round oak peel board (prop #6) to help support the dough, Alex accidentally catches a floppy elastic loop on the board's edge and lifts it straight onto a 240 cm timber pergola post where it hooks securely overhead! **Environment:** @env_27_courtyard_pizzeria cell 6 (row 2, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @010 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 round oak peel in Alex hands, elastic dough ribbon hooked high on pergola post. **Lighting:** crisp ~5500K-6000K bright sunlit pergola daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Pergola Corner Shot, tilting slightly upward — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep41_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_27_courtyard_giant_dough_ep41",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1944,
+      "prompt_sha256": "861bc0c4cab95301",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left standing on the oak picnic bench gazing upward in awe under chef hat prop #8) and Alex (130 cm, Screen-Right holding round oak board prop #6 lowered at his side staring up in disbelief). Action: Wide architectural reveal matching the stretched-dough courtyard anchor: the giant glossy elastic cream dough now drapes dramatically across both honey-oak picnic tables and arches high up to the timber pergola post like a colossal white trampoline bed! **Environment:** @env_27_courtyard_giant_dough_ep41 single (single uninterrupted 16:9 full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, and the colossal 120 cm elastic cream pizza dough canopy draped tautly across both honey-oak picnic tables and arched high up to the 240 cm timber pergola post under pastel bunting (ZERO ovens or flames). Single uninterrupted 16:9 frame. **Props:** @props_ep41_grid — giant stretched dough canopy locked across both tables & pergola post, prop #6 in Alex hand. **Lighting:** crisp ~5500K-6000K vibrant sunny courtyard daylight with pastel bunting overhead, soft neutral shadows, zero yellow cast. **Camera:** Wide Courtyard Establishing Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep41_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1859,
+      "prompt_sha256": "ea6599569c4f9a3c",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Center walking into the prep patio wearing her lavender top under cream cardigan and round glasses, holding the cold red tomato sauce topping bowl prop #7 and smiling curiously toward the sunlit stone archway). Action: NEAR-MISS CAMEO: Mom Emma enters the prep patio carrying the cold red tomato sauce topping bowl (prop #7), spots the empty flour sack (prop #1) and fluffy flour dust on the marble counter, and calls warmly toward the courtyard archway. **Environment:** @env_28_pizzeria_prep_patio cell 1 (row 1, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #7 cold tomato sauce bowl in Emma hands, prop #1 empty sack & prop #2 yellow bowl on counter. **Lighting:** crisp ~5500K-6000K bright shaded patio daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Front Prep Patio Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep41_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1962,
+      "prompt_sha256": "8c7d60eb085c6833",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center standing on flat stone pavers right beside the sunlit stone archway under his tall white chef hat prop #8, holding a small stretchy dough edge behind his back with a bright innocent toothy grin). Action: Hearing Mom's voice from the prep patio, Fin freezes upright beside the stone archway, casually tucks one drooping white elastic edge behind his back, and calls cheerfully back toward Mom with big sparkling eyes (VC-01). **Environment:** @env_27_courtyard_pizzeria cell 7 (row 3, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant stretched dough canopy spanning courtyard behind Fin, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright courtyard sunlight framing stone archway, soft neutral shadows, zero yellow cast. **Camera:** Medium Archway-Facing Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep41_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1936,
+      "prompt_sha256": "9ef7df21b20fd509",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Right leaning slightly under the sagging elastic white dough edge pointing toward the sunlit stone archway with wide worried eyes) and Fin (85 cm, Screen-Left bouncing eagerly on flat pavers under his tall chef hat). Action: Ruby whispers urgently listening for Mom's footsteps from the prep patio while the massive glossy cream dough canopy sways gently like a hammock above both honey-oak tables. **Environment:** @env_27_courtyard_pizzeria cell 4 (row 2, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant stretched dough canopy swaying overhead across courtyard. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, clean neutral shadows, zero yellow cast. **Camera:** Medium Courtyard Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep41_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1935,
+      "prompt_sha256": "b4f4af120482a1c9",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Left lifting a round wooden board gently against the sagging dough belly with focused dad humor) and Alex (130 cm, Screen-Right bracing a second wooden board prop #6 from the opposite side). Action: Trying to keep the sagging center from touching the stone pavers, Ben and Alex push upward with wooden peel boards (prop #6) — accidentally stretching the glossy white canopy even wider over both picnic tables (GR-02). **Environment:** @env_27_courtyard_pizzeria cell 8 (row 3, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant dough canopy pushed upward by round oak boards prop #6. **Lighting:** crisp ~5500K-6000K bright overhead sunny courtyard daylight, soft neutral shadows, zero yellow cast. **Camera:** High 3/4 Courtyard Overview Two-Shot — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep41_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1911,
+      "prompt_sha256": "9c8003934ab3b211",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center standing flat on the stone pavers beneath the curving white dough hammock, reaching up with one tiny index finger and giggling brightly under chef hat prop #8). Action: Fin cautiously pokes the smooth plump underside of the taut elastic dough canopy with one finger; it rebounds BOING! BOING! like a giant soft marshmallow trampoline and gently taps the top of his pleated white chef hat (prop #8). **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant dough canopy overhead, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright sunlit courtyard daylight bouncing softly off white dough underside, zero yellow cast. **Camera:** Low Angle Under Canopy Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep41_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1923,
+      "prompt_sha256": "f6133fe9b50e38ae",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Right kneeling on one knee beside the oak bench to straighten Fin's tilted white chef hat warmly) and Fin (85 cm, Screen-Left smiling up with a tiny white flour dot on his rosy nose). Action: As Ben kneels to straighten Fin's pleated white chef hat (prop #8), a playful drooping ribbon loop from the canopy settles lightly across Ben's sage polo shoulder and sticks cleanly (GR-01, VC-04). **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — drooping white dough ribbon resting on Ben shoulder, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright outdoor courtyard daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Close-Up Two-Shot by bench, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep41_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1996,
+      "prompt_sha256": "dc80b70f86f7ae63",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Left waving the red-white checkered cloth towel prop #8 briskly like a fan beside the drooping dough edge) and Alex (130 cm, Screen-Right holding up the freshly freed red-handled wooden rolling pin prop #5 in triumph). Action: Ruby fans the wobbling dough edge with the red-white checkered cloth towel (prop #8) while Alex twists and pops the trapped red-handled wooden rolling pin (prop #5) cleanly free with a victory grin! **Environment:** @env_27_courtyard_pizzeria cell 3 (row 1, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #8 checkered towel in Ruby hand, prop #5 red-handled rolling pin freed in Alex hand. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Opposite Oak Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep41_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "016"
+      ],
+      "char_length": 1870,
+      "prompt_sha256": "e8b61f4dc95b93bb",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center standing beside the sunlit oak table corner under chef hat prop #8, tapping one small flour-specked finger against his rosy chin with a hilarious lightbulb grin). Action: Gazing up at the colossal white elastic canopy spanning the courtyard, Fin snaps his eyes wide with a bold cartoon toddler brainstorm — if it is too puffy, they just need to squish it flat! **Environment:** @env_27_courtyard_pizzeria cell 9 (row 3, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @016 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #8 chef hat on Fin, edge of giant dough canopy overhead. **Lighting:** crisp ~5500K-6000K bright warm-neutral sunny courtyard corner light, soft shadows, zero yellow cast. **Camera:** Tight Sunny Table Corner Close-Up, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep41_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_giant_dough_ep41",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1972,
+      "prompt_sha256": "9e0ef602e3645dfa",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left standing on the stone pavers with both small arms thrown wide in amazed glee under chef hat prop #8) and Ruby (115 cm, Screen-Right clapping both hands to her freckled cheeks in jaw-dropped comedy wonder). Action: THUMBNAIL CLIMAX: Full panoramic reveal matching the stretched-dough courtyard anchor — the colossal cream pizza dough now bridges both honey-oak picnic tables and arches high between the timber pergola posts across the entire courtyard pizzeria (VC-02, VC-03)! **Environment:** @env_27_courtyard_giant_dough_ep41 single (single uninterrupted 16:9 full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, and the colossal 120 cm elastic cream pizza dough canopy draped tautly across both honey-oak picnic tables and arched high up to the 240 cm timber pergola post under pastel bunting (ZERO ovens or flames). Single uninterrupted 16:9 frame. **Props:** @props_ep41_grid — colossal stretched dough canopy across entire courtyard, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K brilliant sunny courtyard daylight with pastel bunting, clean crisp shadows, zero yellow cast. **Camera:** Wide Hero Establishing Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep41_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "025"
+      ],
+      "char_length": 1823,
+      "prompt_sha256": "ec58d6eac3bda037",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Center standing near the sunlit stone archway raising both flour-dusted palms in good-humored amazement, gazing up behind his round black glasses). Action: Having neatly peeled the stray ribbon off his shoulder, Ben stares up at the massive swaying cream dough canopy spanning the whole courtyard and bursts into an amazed hearty dad laugh (VC-01). **Environment:** @env_27_courtyard_pizzeria cell 4 (row 2, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @025 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — giant stretched dough canopy curving overhead. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, clean neutral shadows, zero yellow cast. **Camera:** Medium Archway Upward-Tilted Solo Shot — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep41_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "025"
+      ],
+      "char_length": 1886,
+      "prompt_sha256": "d32ec1a2eddfc074",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm, Center beside the sunlit terracotta herb planters holding a small ceramic bowl of shredded white mozzarella cheese up toward the enormous overhead canopy with funny disbelief). Action: Alex lifts the tiny cold mozzarella cheese topping bowl (prop #7) toward the gigantic courtyard-wide dough canopy and shakes his head with dry big-brother comedy. **Environment:** @env_27_courtyard_pizzeria cell 6 (row 2, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @025 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #7 tiny mozzarella bowl in Alex hands, giant dough canopy visible overhead. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight beside herb planters, clean neutral shadows, zero yellow cast. **Camera:** Medium Herb-Planter Edge Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep41_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1757,
+      "prompt_sha256": "4eaf2c524f424161",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Center beside the wiped white-veined marble prep counter holding a folded checkered towel and smiling warmly toward the sunlit stone archway). Action: Having neatly cleared the loose flour dust off the marble counter with a folded checkered towel (prop #8), Mom Emma calls cheerfully toward the sunny garden archway (VC-02, VC-05). **Environment:** @env_28_pizzeria_prep_patio cell 4 (row 2, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #8 folded checkered towel in Emma hand, prop #7 topping bowls neatly lined on marble counter. **Lighting:** crisp ~5500K-6000K bright morning daylight across clean prep patio, soft neutral shadows, zero yellow cast. **Camera:** Medium Prep Patio Archway Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep41_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "025"
+      ],
+      "char_length": 2004,
+      "prompt_sha256": "2add5b93c1d58e02",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left leaning in whispering excitedly while pointing toward the round oak wooden pizza board prop #6 resting by the oak bench) and Ruby (115 cm, Screen-Right nodding eagerly with a playful partner-in-comedy grin). Action: Hearing Mom's call, Fin whispers his speedy flatten-it plan pointing straight at the sturdy round oak peel board (prop #6) next to a thick white dough lobe draped low onto the stone terrace floor; Ruby grins eagerly and agrees! **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @025 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 round oak peel board beside low dough lobe on stone terrace. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Two-Shot beside low dough overhang, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep41_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1892,
+      "prompt_sha256": "924753ab068565a7",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left crouching flat on the sunlit stone pavers steadying one wooden edge) and Ruby (115 cm, Screen-Right lowering the round oak board squarely onto the plump white dough lobe at floor level). Action: Safe ground-level staging: working together right at stone floor level (never on any high table), Fin and Ruby set the round oak peel board (prop #6) squarely on top of the thick elastic cream dough cushion draped over the terrace stones. **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 round oak board resting flat on low terrace dough lobe. **Lighting:** crisp ~5500K-6000K crisp sunlit courtyard stone pavers, soft neutral shadows, zero yellow cast. **Camera:** Low Terrace Edge Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep41_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 1962,
+      "prompt_sha256": "d7352bba154fbdba",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left holding Ruby's hand at ground level bending his knees for a playful tiny hop under chef hat prop #8) and Ruby (115 cm, Screen-Right holding Fin's hand smiling excitedly beside the flat round oak board). Action: WRONG-CHOICE DEAD-END 1/4: Holding hands playfully right at stone-paver floor level beside the round oak board (prop #6), Fin and Ruby bend their knees to hop gently onto the board and squish the puffy dough flat. **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @030 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 round oak board flat on low terrace dough lobe. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft neutral shadows, zero yellow cast. **Camera:** Medium Courtyard Floor Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep41_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 2001,
+      "prompt_sha256": "19c7f680952623ca",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left mid-hop 15 cm above the low wooden board with laughing wide eyes and bouncing white chef hat) and Ruby (115 cm, Screen-Right mid-hop 15 cm above the board holding Fin's hand in joyful surprise). Action: WRONG-CHOICE DEAD-END 2/4: The moment both kids hop softly onto the round oak board (prop #6), the plump elastic cream dough springs right back like a soft pillow trampoline — BOING! BOING! — lifting both kids gently 15 cm into the air in laughing surprise! **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @030 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 round oak board rebounding on plump terrace dough lobe. **Lighting:** crisp ~5500K-6000K bright sunlit courtyard daylight, clean crisp shadows, zero yellow cast. **Camera:** Low Bouncy Action Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep41_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 2049,
+      "prompt_sha256": "7454e5d63572471c",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Right balancing gently as she lifts one pink-white sneaker trailing stretchy glossy white dough strings) and Fin (85 cm, Screen-Left landing safely on the stone pavers giggling as a stretchy white dough ribbon clings comically to his heel). Action: WRONG-CHOICE DEAD-END 3/4: Landing safely right beside the round oak board (prop #6), Ruby lifts one sneaker and Fin lifts one foot — long glossy white elastic dough strands stretch comically from the terrace dough straight up to their soles (GR-01, VC-04)! **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @030 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 oak board beside terrace dough trailing sticky white strands onto shoes. **Lighting:** crisp ~5500K-6000K bright sunlit stone pavers, soft clean shadows, zero yellow cast. **Camera:** Close Low Terrace Floor Two-Shot — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep41_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "030"
+      ],
+      "char_length": 2045,
+      "prompt_sha256": "1a4bd1083d6d986a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left seated safely on the honey-oak picnic bench wiping his forehead with a funny sheepish laugh under chef hat prop #8) and Ruby (115 cm, Screen-Right seated beside him gently tugging a stretchy white dough strand off her pink-white sneaker). Action: WRONG-CHOICE DEAD-END 4/4: Seated safely on the oak bench peeling gentle elastic strands off their soles while the giant dough canopy still stretches intact overhead, Fin laughs admitting their bouncy plan hit a hilarious dead end (GR-02). **Environment:** @env_27_courtyard_pizzeria cell 9 (row 3, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @030 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — stretchy white dough strands on soles, giant dough canopy still overhead. **Lighting:** crisp ~5500K-6000K bright sunlit courtyard table corner, clean neutral shadows, zero yellow cast. **Camera:** Medium Bench Corner Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep41_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_27_courtyard_giant_dough_ep41",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1936,
+      "prompt_sha256": "7971b4c28675852c",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right stepping calmly through the sunlit stone archway holding the pastel-blue dry flour shaker prop #9 and bursting into a warm delighted mom smile) and Fin (85 cm, Screen-Left looking up from the bench with huge hopeful sparkling eyes). Action: Mom Emma steps into the sunlit courtyard carrying the pastel-blue dry flour shaker (prop #9), sees the colossal elastic pizza dough canopy spanning both oak tables and pergola post, and greets it with warm playful good humor instead of anger! **Environment:** @env_27_courtyard_giant_dough_ep41 single (single uninterrupted 16:9 full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, and the colossal 120 cm elastic cream pizza dough canopy draped tautly across both honey-oak picnic tables and arched high up to the 240 cm timber pergola post under pastel bunting (ZERO ovens or flames). Single uninterrupted 16:9 frame. **Props:** @props_ep41_grid — prop #9 pastel-blue flour shaker in Emma hand, giant stretched dough canopy overhead. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Wide Courtyard Entry Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep41_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "035"
+      ],
+      "char_length": 2031,
+      "prompt_sha256": "a31362d603b71df7",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right kneeling gracefully beside the bench shaking a light puff of dry white flour from pastel-blue shaker prop #9) and Ruby (115 cm, Screen-Left seated on the bench watching in amazed delight as the sticky white strands drop cleanly off her sneaker). Action: Mom Emma shakes a gentle snow-like dusting of dry white flour from the pastel-blue shaker (prop #9) onto Ruby's sticky dough strands and taps lightly — the flour instantly breaks the stickiness and Ruby's pink-white sneakers pop 100% clean (VC-02, VC-04)! **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @035 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #9 pastel-blue flour shaker in Emma hand. **Lighting:** crisp ~5500K-6000K crisp sunlit stone pavers, soft neutral shadows, zero yellow cast. **Camera:** Low Bench Cleanup Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep41_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "035"
+      ],
+      "char_length": 1930,
+      "prompt_sha256": "ea11a988a56012ac",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right shaking a sparkling puff of dry flour from pastel-blue shaker prop #9 over the sagging oak-table dough corner) and Ben (180 cm, Screen-Left sliding both hands smoothly free with wide delighted dad wonder). Action: Emma dusts a soft cloud of dry white flour from shaker (prop #9) across Ben's fingers and the sticky dough corner; Ben slides his hands effortlessly free with a delighted grin! **Environment:** @env_27_courtyard_pizzeria cell 4 (row 2, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @035 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #9 pastel-blue flour shaker in Emma hand, flour-dusted dough corner on table. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Oak Table Edge Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep41_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "035"
+      ],
+      "char_length": 1943,
+      "prompt_sha256": "fe3b7c7ee9b0acfa",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right holding pastel-blue flour shaker prop #9 and guiding calmly) and Alex (130 cm, Screen-Left reaching up smoothly to unhook the dry flour-dusted white dough loop off the timber pergola post with steady hands). Action: After a quick dusting of dry flour (prop #9), Emma coaches Alex to lift the stretched white dough loop smoothly off the timber pergola post without snagging (GR-02, VC-03). **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @035 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #9 flour shaker in Emma hand, flour-dusted dough unhooked from post. **Lighting:** crisp ~5500K-6000K bright sunlit courtyard daylight under pergola, soft neutral shadows, zero yellow cast. **Camera:** Medium Pergola Post Release Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep41_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "035"
+      ],
+      "char_length": 1887,
+      "prompt_sha256": "fc6a6b0dee221d39",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Left folding the west side of the flour-dusted cream dough smoothly inward across oak table 1) and Alex (130 cm, Screen-Right folding the east side smoothly inward in teamwork rhythm). Action: Now coated in non-stick dry flour, the colossal cream dough folds neatly like a soft fluffy quilt back across both honey-oak tables into one manageable plump round bundle (GR-02). **Environment:** @env_27_courtyard_pizzeria cell 8 (row 3, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @035 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — flour-dusted dough folded into one neat plump bundle on oak table 1. **Lighting:** crisp ~5500K-6000K crisp sunny overhead courtyard daylight, clean neutral shadows, zero yellow cast. **Camera:** High 3/4 Overview Two-Shot — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep41_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "035"
+      ],
+      "char_length": 2056,
+      "prompt_sha256": "f469580b2fbf1a1d",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left walking proudly beside Mom hugging one non-stick flour-coated edge with clean soles and chef hat prop #8) and Emma (167 cm, Screen-Right carrying the neat folded dough bundle steadily on round oak board prop #6 toward the stone archway). Action: With the sunny courtyard tables completely clear again, Emma carries the neat flour-dusted dough bundle on the round oak peel board (prop #6) through the stone archway while Fin pats the smooth non-stick side beaming proudly (GR-01, VC-04). **Environment:** @env_27_courtyard_pizzeria cell 7 (row 3, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @035 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #6 oak board holding folded flour-dusted dough bundle, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight framing sunlit stone archway, soft neutral shadows, zero yellow cast. **Camera:** Medium Archway-Facing Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep41_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1917,
+      "prompt_sha256": "14627cc15f76f5c8",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right behind the spotless 85 cm marble prep table setting the neat flour-dusted dough bundle cleanly in the center) and Fin (85 cm, Screen-Left standing on his 25 cm wooden step stool bouncing eagerly under chef hat prop #8). Action: Back at the bright clean prep patio, Emma centers the flour-dusted dough bundle on the white-veined marble counter and flashes five outstretched fingers with a warm encouraging smile (VC-01, VC-02). **Environment:** @env_28_pizzeria_prep_patio cell 1 (row 1, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — tidy flour-dusted dough bundle centered on marble table, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright morning daylight under shaded vine patio, soft neutral shadows, zero yellow cast. **Camera:** Medium Front Prep Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep41_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 2062,
+      "prompt_sha256": "24cf267d26947c64",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Right beside the 85 cm marble counter gently pressing the blunt rounded mint-blue silicone spatula prop #5 through the soft dough, zero knives) and Fin (85 cm, Screen-Left on the 25 cm stool counting happily on his small fingers). Action: Using only the child-safe blunt rounded mint silicone spatula (prop #5 — zero sharp knives!), Ruby helps Fin divide the big dough bundle into five neat equal round mini dough balls arranged neatly cleanly across the marble counter. **Environment:** @env_28_pizzeria_prep_patio cell 2 (row 1, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — blunt mint silicone spatula prop #5 in Ruby hand, 5 equal mini dough balls on marble counter. **Lighting:** crisp ~5500K-6000K bright daylight on marble counter, soft clean shadows, zero yellow cast. **Camera:** Straight-On Prep Counter Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep41_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 1955,
+      "prompt_sha256": "47ebb36a5067a5a7",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_emma; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left on the 25 cm stool rolling the red-handled wooden rolling pin prop #5 smoothly back and forth with joyful focus) and Emma (167 cm, Screen-Right smiling warmly with a proud nod). Action: This time on flour-dusted marble, Fin rolls his mini dough ball smoothly back and forth with the red-handled wooden rolling pin (prop #5) — zero sticking, pure smooth golden-chef pride (VC-05)! **Environment:** @env_28_pizzeria_prep_patio cell 3 (row 1, column 3, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — red-handled wooden rolling pin prop #5 in Fin hands, smooth flat mini dough circle on counter. **Lighting:** crisp ~5500K-6000K crisp daylight across marble prep counter, soft neutral shadows, zero yellow cast. **Camera:** Medium Counter Side Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep41_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 1899,
+      "prompt_sha256": "e0c30d1798a58b1f",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Center behind the marble counter with her pastel pink hair bow on her anatomical left, beaming proudly as she gently pinches two cute dough ears onto her round mini pizza base). Action: Ruby carefully pinches and shapes two adorable long bunny ears onto the top of her smooth round mini dough base beside the natural-wood rolling pin (prop #5), smiling proudly (VC-01). **Environment:** @env_28_pizzeria_prep_patio cell 5 (row 2, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — bunny-shaped mini dough base on marble counter, natural-wood rolling pin prop #5 beside it. **Lighting:** crisp ~5500K-6000K bright outdoor patio daylight on marble counter, soft neutral shadows, zero yellow cast. **Camera:** Low Child-Eye Shaping Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep41_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 1839,
+      "prompt_sha256": "6909d5db6c9f1648",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm, Center beside the marble prep counter in his blue denim jacket over green dino tee, proudly smoothing the five crisp points of his star-shaped mini pizza dough base). Action: Alex neatly pinches five symmetrical star points around his rolled mini dough base beside the wooden rolling pin (prop #5) and grins with big-brother pride (VC-01). **Environment:** @env_28_pizzeria_prep_patio cell 6 (row 2, column 3, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — five-point star mini dough base on marble counter, wooden rolling pin prop #5. **Lighting:** crisp ~5500K-6000K bright outdoor patio daylight across marble counter, soft clean shadows, zero yellow cast. **Camera:** Medium Topping Counter Side Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep41_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 1929,
+      "prompt_sha256": "98111dcda81119e3",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Right beside the marble counter pressing two cute round teddy-bear ears onto his mini dough base with a warm beaming dad smile) and Fin (85 cm, Screen-Left on his 25 cm stool holding up his neat round smiley base proudly). Action: Ben adds two cute round teddy-bear ears to his mini dough while Fin proudly tilts his neat round mini pizza base toward Dad in warm father-son teamwork (VC-01). **Environment:** @env_28_pizzeria_prep_patio cell 2 (row 1, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — Teddy Bear mini dough base (Ben) and round mini dough base (Fin) on counter. **Lighting:** crisp ~5500K-6000K bright daylight on marble counter, soft clean shadows, zero yellow cast. **Camera:** Medium Counter Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep41_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 2012,
+      "prompt_sha256": "5df4d0585b22a2ae",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right holding the bright cold red tomato sauce bowl prop #7 steady beside the shaped dough bases) and Fin (85 cm, Screen-Left on the 25 cm stool carefully swirling one neat wooden spoonful of red sauce onto the heart and smiley bases). Action: Emma holds the cold tomato sauce bowl (prop #7) steady as Fin carefully swirls one cheerful spoonful of bright red sauce onto the Heart and Smiley Face mini dough bases without spilling a single drop! **Environment:** @env_28_pizzeria_prep_patio cell 3 (row 1, column 3, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #7 cold tomato sauce bowl, wooden spoon in Fin hand, heart & smiley dough bases. **Lighting:** crisp ~5500K-6000K bright daylight on white-veined marble counter, soft clean shadows, zero yellow cast. **Camera:** Medium Sauce Station Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep41_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 2089,
+      "prompt_sha256": "2e82c823730e622c",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left on the 25 cm stool gently placing a curved yellow bell pepper smile onto his Smiley Face mini pizza) and Ruby (115 cm, Screen-Right sprinkling shredded white mozzarella cheese and bright green basil leaves from bowls prop #7). Action: Working side by side with the three colorful cold topping bowls (prop #7), Fin and Ruby top all five shaped mini pizzas (Bear, Bunny, Star, Heart, Smiling Face) with snowy mozzarella, sweet red/yellow bell peppers, and fresh green basil leaves! **Environment:** @env_28_pizzeria_prep_patio cell 7 (row 3, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #7 three cold topping bowls, 5 topped animal/shape mini pizzas on marble counter. **Lighting:** crisp ~5500K-6000K bright sunlit archway light across marble counter, clean neutral shadows, zero yellow cast. **Camera:** Medium Archway-Side Counter Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep41_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ben",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 1960,
+      "prompt_sha256": "39bfc8adfcc3eb08",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm, Screen-Left brushing the last loose dry flour off the gleaming marble counter using the red-white checkered cloth towel prop #8) and Ben (180 cm, Screen-Right neatly arranging the five cute shaped mini pizzas on the wooden serving board prop #10). Action: Alex sweeps the marble prep counter sparkling clean with the red-white checkered towel (prop #8) while Ben lines up all five cute shaped mini pizzas neatly on the wooden serving board (prop #10). **Environment:** @env_28_pizzeria_prep_patio cell 8 (row 3, column 2, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #8 checkered towel in Alex hand, prop #10 five shaped mini pizzas on wooden board. **Lighting:** crisp ~5500K-6000K bright high-angle morning daylight across clean prep patio, soft clean shadows, zero yellow cast. **Camera:** High 3/4 Tidy Prep Two-Shot — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep41_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_28_pizzeria_prep_patio",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "041"
+      ],
+      "char_length": 2123,
+      "prompt_sha256": "4f396d7334824da4",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right walking cheerfully through the sunlit stone archway carrying the wooden serving board prop #10 loaded with five ready golden animal-and-shape mini pizzas) and Fin (85 cm, Screen-Left marching excitedly beside her under chef hat prop #8). Action: Sunny time-skip transition (zero hot ovens or flames shown): Mom Emma carries the wooden serving board (prop #10) brimming with five ready golden-baked animal and shape mini pizzas out through the stone archway while Fin marches happily beside her (VC-01). **Environment:** @env_28_pizzeria_prep_patio cell 4 (row 2, column 1, single full-frame view): shaded outdoor cold dough and topping prep patio with white-veined marble and oak 85 cm prep table, two 25 cm wooden step stools, sage-green tiled cold-water sink backsplash, white lattice vine fence, and sunlit stone archway leading west to the courtyard (ZERO ovens or flames). @041 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #10 wooden serving board with 5 ready mini pizzas (Bear, Bunny, Star, Heart, Smiley), prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright golden-white midday sunlight through sunlit stone archway, soft clean shadows, zero yellow cast. **Camera:** Medium Archway Exit Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Fin on 25 cm wooden stool beside 85 cm marble table; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep41_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1911,
+      "prompt_sha256": "f0fd5c74eaade24c",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Right lowering the wooden serving board prop #10 cleanly onto the center of the spotless honey-oak picnic table) and Fin (85 cm, Screen-Left seated happily on the oak bench clapping both small hands under chef hat prop #8). Action: Back in the completely spotless sunlit courtyard, Ben centers the wooden serving board (prop #10) displaying all five adorable mini pizzas — Teddy Bear, Bunny, Star, Heart, and Smiling Face (VC-01)! **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #10 wooden serving board with 5 ready mini pizzas centered on oak table 1. **Lighting:** crisp ~5500K-6000K vibrant sunny courtyard daylight under pastel-bunting pergola, soft clean shadows, zero yellow cast. **Camera:** Medium Oak Table Centerpiece Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep41_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 1922,
+      "prompt_sha256": "35759f5b810949a0",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm, Screen-Left seated on the sunny oak bench pointing joyfully at her adorable Bunny mini pizza) and Alex (130 cm, Screen-Right holding up his crisp five-point Star mini pizza with a huge grin). Action: Ruby beams admiring her cute Bunny mini pizza on the serving board (prop #10) while Alex proudly raises his crisp Star mini pizza in a cheerful picnic toast (VC-01). **Environment:** @env_27_courtyard_pizzeria cell 3 (row 1, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #10 serving board with Bunny, Star, and sibling mini pizzas on oak table 1. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Joyful Sibling Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); Ruby left-side pink bow; ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep41_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 1933,
+      "prompt_sha256": "00f66b9b3047e206",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm, Screen-Right leaning affectionately beside the oak bench dabbing the tiny white flour dot off Fin's rosy nose with the checkered cloth towel prop #8) and Fin (85 cm, Screen-Left grinning brightly under chef hat prop #8). Action: Mom Emma tenderly dabs away the last tiny white flour dot on Fin's rosy nose using the red-white checkered cloth towel (prop #8), delivering the warm heart of the episode while Fin grins proudly (VC-01). **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #8 checkered towel in Emma hand, prop #10 board on table edge. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Warm Eye-Level Family Two-Shot — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep41_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 1851,
+      "prompt_sha256": "ff3faf1ac819d90e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center peeking sideways over the honey-oak tabletop edge with sparkling mischievous toddler eyes under chef hat prop #8). Action: Admiring his Smiley Face mini pizza on board (prop #10), Fin spots one tiny 8 cm leftover raw cream dough ball resting neatly in a small corner saucer — and flashes an adorable mischievous grin! **Environment:** @env_27_courtyard_pizzeria cell 9 (row 3, column 3, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — tiny 8 cm leftover raw dough ball in small ceramic saucer, prop #10 board beside. **Lighting:** crisp ~5500K-6000K crisp sunny courtyard table corner light, clean neutral shadows, zero yellow cast. **Camera:** Close Playful Table Corner Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep41_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 1879,
+      "prompt_sha256": "55a3a2d1181d7247",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Center standing cheerfully on the honey-oak bench stretching the tiny cream dough piece between both small hands into a cute floppy mini disc under his white chef hat prop #8). Action: BUTTON GAG CALLBACK 1/4 (Mini callback to Scene 014): Fin playfully stretches the tiny leftover raw cream dough ball between his small hands into an adorable 15 cm floppy mini chef-hat disc (VC-03)! **Environment:** @env_27_courtyard_pizzeria cell 5 (row 2, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — tiny 15 cm stretched cream dough disc in Fin hands, prop #8 chef hat on Fin. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Bench Solo Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep41_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 2026,
+      "prompt_sha256": "aebecdba614019a5",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left standing on the oak bench leaning gently over with a dazzling playful grin) and Ben (180 cm, Screen-Right seated happily holding his Teddy Bear mini pizza as Fin sets the tiny floppy cream dough disc right atop Ben's wavy brown hair). Action: BUTTON GAG CALLBACK 2/4 (Mini callback to Scene 004): While Ben smiles holding his Teddy Bear mini pizza from board (prop #10), Fin tiptoes on the bench and gently sets the tiny 15 cm floppy cream dough cap right atop Dad's wavy brown hair! **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — tiny 15 cm dough cap on Ben hair, Teddy Bear mini pizza in Ben hand, prop #10 board on table. **Lighting:** crisp ~5500K-6000K vibrant sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Oak Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep41_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 1982,
+      "prompt_sha256": "4917d908a939db81",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm, Screen-Right pausing in hilarious mock surprise tapping the tiny floppy dough cap atop his wavy brown hair before wrapping Fin in a warm hug) and Fin (85 cm, Screen-Left laughing brightly in Dad's hug under chef hat prop #8). Action: BUTTON GAG CALLBACK 3/4: Ben freezes in playful mock surprise tapping the silly tiny dough cap perched on his head, then bursts into a warm belly laugh and pulls Fin into a big loving father-son hug beside the five mini pizzas (VC-01). **Environment:** @env_27_courtyard_pizzeria cell 2 (row 1, column 2, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — tiny 15 cm dough cap on Ben head, prop #10 board of 5 mini pizzas on table. **Lighting:** crisp ~5500K-6000K bright sunny courtyard daylight, soft clean shadows, zero yellow cast. **Camera:** Medium Oak Table Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep41_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_27_courtyard_pizzeria",
+        "props_ep41_grid"
+      ],
+      "prior_scene_refs": [
+        "051"
+      ],
+      "char_length": 2150,
+      "prompt_sha256": "e5f3ab0b5f08a93f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm, Screen-Left standing happily on the oak bench wearing his tall pleated white chef hat prop #8 waving both small hands straight at camera) and Ben (180 cm, Screen-Right standing smiling warmly beside him still wearing the silly tiny 15 cm dough cap on his hair, waving one hand straight at camera). Action: BUTTON GAG CALLBACK 4/4 (CLEAN 1-VOICE FINALE): Behind the spotless honey-oak picnic table displaying wooden serving board (prop #10) with all five cute shaped mini pizzas, Fin and Ben wave straight at the viewer with huge joyful smiles — clean single-voice sendoff (VC-01). **Environment:** @env_27_courtyard_pizzeria cell 1 (row 1, column 1, single full-frame view): sunny outdoor courtyard pizzeria with white stucco cafe facade, green shutters, green-and-white striped awning, two honey-oak picnic tables under pastel-bunting timber pergola (240 cm), wooden pizza-box shelf on west wall, sunlit stone archway on east wall, and wrought-iron garden gate south (ZERO ovens or flames). @051 continuity-only reference keeping exact courtyard/patio layout and dough state. Single full frame from this cell, no 3x3 grid. **Props:** @props_ep41_grid — prop #10 board with 5 mini pizzas on table 1, prop #8 chef hat on Fin, tiny 15 cm dough cap on Ben. **Lighting:** crisp ~5500K-6000K brilliant sunlit courtyard daylight under pastel-bunting pergola, soft clean shadows, zero yellow cast. **Camera:** Wide Establishing Two-Shot, Eye Level — full 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant family palette, single uninterrupted 16:9 frame. **Consistency Lock:** exact height ratio (Fin 85 cm, Ruby 115 cm, Alex 130 cm, Emma 167 cm, Ben 180 cm); ZERO ovens/flames/knives. **Negative Prompt:** photorealistic live-action human, 2D flat anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, duplicated characters, hot ovens, flames, sharp knives, text overlays, subtitles, captions, watermark."
+    }
+  ]
+}

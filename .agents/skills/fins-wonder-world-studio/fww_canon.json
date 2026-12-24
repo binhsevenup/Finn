@@ -4,6 +4,34 @@
   "channel_reference": "https://www.youtube.com/@FinsWonderWorld8888",
   "skill_version": "7.8",
   "frozen_episodes": [],
+  "closed_legacy_episodes": [
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+  ],
+  "closed_legacy_decision": {
+    "confirmed_by": "user",
+    "confirmed_at": "2026-12-23",
+    "scope": "EP_26..EP_40",
+    "policy": "Completed legacy episodes (read-only for lessons learned; excluded from active queue, Auto-QC, master, and publish recommendations)."
+  },
+  "wip_limits": {
+    "max_kb_prompt_episodes": 1,
+    "max_render_episodes": 1,
+    "note": "At most 1 episode in KB/prompt phase and 1 episode in render phase at a time unless overridden in decisions."
+  },
   "v7_from_episode": "01",
   "v7_note": "All new episodes (starting EP_26+, with EP_00_MASTER_REFS as the master family reference vault) run the v7.8-FWW Production-Still + Video pipeline: script-audited 16:9 turnaround/environment/prop references, Reverse Visual Truth Sync, Pre-Prompt Continuity & Bridge Gate, Step 3 Trio Lock (kb + continuity_ledger + edit_plan), and Default Step 4 Single-Frame 16:9 Production Images (image_XX.md -> EP_XX/image/001..NNN) + Synchronized 1080p Production Videos (video_XX.md + video_prompts_seedance_XX.md -> EP_XX/video/001..NNN or merged 002-003). Optional Mode 4C Storyboard Sheets remain supported on demand.",
   "strict_code_tag_lock": true,
@@ -329,6 +357,36 @@
     "policy_allowlist": [
       "gunmetal",
       "shooting star"
+    ],
+    "secret_leak_patterns": [
+      {
+        "name": "OPENAI_ANTHROPIC_KEY",
+        "regex": "\\bsk-(?:ant-api\\d{2}-|proj-|live-|test-)[A-Za-z0-9_\\-]{20,}\\b|\\bsk-[A-Za-z0-9]{32,}\\b"
+      },
+      {
+        "name": "GOOGLE_API_KEY",
+        "regex": "\\bAIza[0-9A-Za-z_\\-]{35}\\b"
+      },
+      {
+        "name": "TELEGRAM_BOT_TOKEN",
+        "regex": "\\b\\d{8,11}:AA[A-Za-z0-9_\\-]{33,36}\\b"
+      },
+      {
+        "name": "GITHUB_OR_HF_TOKEN",
+        "regex": "\\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{36,}\\b|\\bgithub_pat_[A-Za-z0-9_]{40,}\\b|\\bhf_[A-Za-z0-9]{30,}\\b"
+      },
+      {
+        "name": "AWS_OR_SLACK_KEY",
+        "regex": "\\b(?:AKIA|ASIA)[0-9A-Z]{16}\\b|\\bxox[baprs]-[0-9A-Za-z\\-]{20,}\\b"
+      },
+      {
+        "name": "MUSE_HATCH_SESS_COOKIE",
+        "regex": "\\bhatch_sess\\s*[:=]\\s*[\"']?[A-Za-z0-9._\\-/%+=]{16,}"
+      },
+      {
+        "name": "BEARER_JWT_OR_PRIVATE_KEY",
+        "regex": "\\b[Bb]earer\\s+eyJ[A-Za-z0-9_\\-]{15,}\\.eyJ[A-Za-z0-9_\\-]{15,}\\.[A-Za-z0-9_\\-]{15,}|-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----"
+      }
     ]
   },
   "video_craft": {
@@ -999,6 +1057,89 @@
       "start_end track"
     ],
     "qc_focus": "start_end clips: check mid-clip crossfade/morph and identity drift around 40-60% of duration; start_frame clips: clones after hard cuts and tail hallucination"
+  },
+  "muse2_production": {
+    "source": "E:\\muse-knowledge (thu_hoach_muse_ai_2026-12-17.md, muse-2.pdf, reports/bao_cao_muse_ai_2026-12-17_1300.md, reports/bao_cao_muse_ai_2026-12-18_0828.md)",
+    "playbook": "references/muse2_production_agent.md",
+    "models": {
+      "image": {
+        "model_id": "muse-image-2.0",
+        "native_resolution": "1080p (~4.6MP max)",
+        "max_refs_official_api": 10,
+        "max_refs_local_muse2api": 9,
+        "api_cost_usd": 0.01,
+        "zdr_supported": true,
+        "watermark": "Content Seal",
+        "best_for": [
+          "upstream clean first frames",
+          "character/prop sheets",
+          "accurate English text & infographic frames ([TEACH], [QUIZ_BOARD], [VOCAB_CARD])",
+          "conversational localized image edits"
+        ]
+      },
+      "video": {
+        "model_id": "muse-video-2.0",
+        "native_resolution": "720p",
+        "fps": 24,
+        "container": "MP4 (H.264 + AAC)",
+        "duration_range_s": [
+          4,
+          30
+        ],
+        "fww_sweet_spot_s": {
+          "draft_test": [
+            4,
+            6
+          ],
+          "production_clip": [
+            8,
+            10
+          ]
+        },
+        "aspect_ratios": [
+          "16:9",
+          "9:16",
+          "21:9",
+          "4:3",
+          "3:4",
+          "1:1"
+        ],
+        "max_refs_official_api": {
+          "images": 20,
+          "videos": 5,
+          "audios": 5
+        },
+        "max_refs_local_muse2api": {
+          "images": 9,
+          "videos": 3,
+          "audios": 3
+        },
+        "api_cost_usd_per_second": 0.08,
+        "api_billing_warning": "Input/reference video duration is ALSO billed at $0.08/s on Meta Model API.",
+        "zdr_supported": false,
+        "watermark": "Content Seal"
+      }
+    },
+    "hard_rules": {
+      "upstream_clean_first_frame": true,
+      "no_collage_or_grid_sheets_in_video": false,
+      "required_ref_folder_for_video": "EP_XX/refs/",
+      "single_camera_move_per_shot": true,
+      "explicit_camera_required_anti_drift": true,
+      "explicit_physical_lighting_5500k": true,
+      "end_action_stop_keyword": "STOP.",
+      "silent_scene_guard": "No dialogue.",
+      "voice_lock_via_reference_audio": true,
+      "continue_uses_delta_prompt_only": true,
+      "scoped_edit_max_changes_per_turn": 2,
+      "mandatory_post_upscale_from_720p": true,
+      "local_gateway": {
+        "base_url": "http://127.0.0.1:8090",
+        "mcp_url": "http://127.0.0.1:8090/v1/muse/mcp",
+        "chain_by_asset_id": true,
+        "never_blind_retry_on_timeout": true
+      }
+    }
   },
   "seedance_compiler": {
     "style_prefix": "high-end",

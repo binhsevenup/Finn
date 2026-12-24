@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep44_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0009–0014 | kb location: env_33_sunny_farm_barn cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_emma @char_fin @env_33_sunny_farm_barn @creature_piggy_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Establishing Two-Shot, Eye Level, 35mm lens. Locked eye-level wide framing holding clean courtyard sightlines with zero drifting zoom Shot 1 (0s-8s): Wide Establishing Two-Shot, Eye Level, 35mm: Anchored on 001.jpg: Mom Emma lifts her wristwatch with a brisk anticipation glance while Fin bounces eagerly on his toes beside the low white piggy pen rail. Emma double-taps her watch and gestures warmly toward the spotless rosy-pink baby piggy sitting on clean straw as she delivers her 5-minute challenge in clear real-time speech while Fin nods so hard his golden curls bounce. The clean baby piggy perks both floppy ears and lets out a cheerful little oink as Fin grips the white rail beaming eagerly into the expressive end hold. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.3s–6.5s): \"Five minutes until our family farm photo. Keep the baby piggy clean!\" (Emma speaks clearly from t=0.3s to t=6.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=1.5s tail margin).) Audio & Voice: bright sunny bird chirps, happy soft piggy oink, gentle wrist-tap.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, clear slow A1-A2 enunciation); natural sunlit countryside ambience, no background music. End Frame: At 8s, characters hold their clear expressive end pose matching clean rosy-pink baby piggy inside closed white wooden pen · spotless courtyard with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "ac893918a6f77165",
+    "dialogue": "Five minutes until our family farm photo. Keep the baby piggy clean!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Wide Establishing Two-Shot, Eye Level, 35mm: Anchored on 001.jpg: Mom Emma lifts her wristwatch with a brisk anticipation glance while Fin bounces eagerly on his toes beside the low white piggy pen rail. Emma double-taps her watch and gestures warmly toward the spotless rosy-pink baby piggy sitting on clean straw as she delivers her 5-minute challenge in clear real-time speech while Fin nods so hard his golden curls bounce. The clean baby piggy perks both floppy ears and lets out a cheerful little oink as Fin grips the white rail beaming eagerly into the expressive end hold. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep44_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0016–0021 | kb location: env_33_sunny_farm_barn cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_emma @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot at piggy pen front, 35mm lens. Gentle push-in from medium two-shot at pen front as Emma pivots toward the archway, zero drifting zoom Shot 1 (0s-8s): Medium Two-Shot at piggy pen front, 35mm: Anchored on 002.jpg: Emma turns briskly toward the sunny white meadow archway while pointing back once at the closed rounded wooden pen latch. Alex puffs his chest out and snaps a crisp comic thumbs-up salute promising to guard the gate as Emma steps cheerfully out of the barn yard while the clean piggy peeks between white slats. Alex shifts into proud heroic guard posture beside the closed pen as the piggy twitches its pink snout curiously through the fence slats, settling cleanly. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–6.1s): \"You got it, Mom! I will guard the gate with Fin!\" (Alex speaks clearly from t=0.3s to t=6.1s while Emma keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=1.9s tail margin).) Audio & Voice: brisk sneakers on packed dirt, cheerful playful salute.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 8s, characters hold their clear expressive end pose matching pen latch closed · clean piggy inside pen · Emma walking toward meadow gate with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "ba5b31e594cff729",
+    "dialogue": "You got it, Mom! I will guard the gate with Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Medium Two-Shot at piggy pen front, 35mm: Anchored on 002.jpg: Emma turns briskly toward the sunny white meadow archway while pointing back once at the closed rounded wooden pen latch. Alex puffs his chest out and snaps a crisp comic thumbs-up salute promising to guard the gate as Emma steps cheerfully out of the barn yard while the clean piggy peeks between white slats. Alex shifts into proud heroic guard posture beside the closed pen as the piggy twitches its pink snout curiously through the fence slats, settling cleanly. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep44_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0023–0028 | kb location: env_33_sunny_farm_barn cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Two-Shot, 35mm lens. Low toddler-eye medium close-up holding steady on the wooden latch with crisp depth focus Shot 1 (0s-6s): Low Toddler-Eye Two-Shot, 35mm: Anchored on 003.jpg: The split-second Mom clears the archway, Fin grins mischievously, tiptoes up, and curls his right fingers around the rounded wooden pen latch. Fin flips the wooden latch skyward with a snappy click while speaking softly to the piggy—instantly the excited clean rosy piggy pops its snout straight through the swinging gate with sparkling eyes! The piggy's curly pink tail vibrates like a spring and its tiny hooves patter forward in a comic burst of energy while Alex lunges slightly behind Fin, holding the suspenseful end pose. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.9s): \"Just one tiny pat, piggy!\" (Fin speaks clearly from t=0.3s to t=2.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: crisp wooden latch click, excited piggy squeal, happy trotters.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching wooden pen latch lifted open · joyful clean piggy bursting forward with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d3bc0f8abf42031d",
+    "dialogue": "Just one tiny pat, piggy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Two-Shot, 35mm: Anchored on 003.jpg: The split-second Mom clears the archway, Fin grins mischievously, tiptoes up, and curls his right fingers around the rounded wooden pen latch. Fin flips the wooden latch skyward with a snappy click while speaking softly to the piggy—instantly the excited clean rosy piggy pops its snout straight through the swinging gate with sparkling eyes! The piggy's curly pink tail vibrates like a spring and its tiny hooves patter forward in a comic burst of energy while Alex lunges slightly behind Fin, holding the suspenseful end pose. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep44_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0030–0035 | kb location: env_34_farm_mud_meadow cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Meadow Two-Shot, Eye Level, 35mm lens. Low puddle-level lateral tracking pan following the piggy's cannonball arc into the mud, crisp focus Shot 1 (0s-6s): Wide Meadow Two-Shot, Eye Level, 35mm: Anchored on 004.jpg: Squash-and-stretch launch! The joyful baby piggy coils on the green meadow grass and springs high toward the shallow glossy chocolate-brown mud puddle. BOING-SPLASH! The piggy belly-flops dead center into the glossy mud puddle erupting a crisp crown of chocolate droplets into ~5500K sunlight as Fin yells mid-skid beside Alex! Fin and Alex skid to an abrupt jaw-dropped halt as one tiny harmless chocolate mud dot plops right onto Fin's rosy nose tip while the muddy piggy grins proudly. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Whoa! Stop, piggy! Not the mud!\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: comic juicy mud SPLASH!, joyful piggy squeal, frantic sneaker skid.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy dives straight into glossy brown mud puddle · muddy state #2 · tiny drops on Fin with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "525bedbeb4ca470f",
+    "dialogue": "Whoa! Stop, piggy! Not the mud!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Meadow Two-Shot, Eye Level, 35mm: Anchored on 004.jpg: Squash-and-stretch launch! The joyful baby piggy coils on the green meadow grass and springs high toward the shallow glossy chocolate-brown mud puddle. BOING-SPLASH! The piggy belly-flops dead center into the glossy mud puddle erupting a crisp crown of chocolate droplets into ~5500K sunlight as Fin yells mid-skid beside Alex! Fin and Alex skid to an abrupt jaw-dropped halt as one tiny harmless chocolate mud dot plops right onto Fin's rosy nose tip while the muddy piggy grins proudly. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep44_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0037–0042 | kb location: env_34_farm_mud_meadow cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Puddle Two-Shot, 35mm lens. Low puddle-level medium two-shot with subtle energetic framing settle, zero drifting zoom Shot 1 (0s-6s): Medium Puddle Two-Shot, 35mm: Anchored on 005.jpg: Fin freezes wide-eyed at the puddle border while the glossy muddy piggy rolls happily on its back kicking tiny hooves in the shallow chocolate mud. Fin points dramatically with both hands calling out the muddy mess as Alex dashes into frame hoisting the round pastel-blue wash tub (35 cm rim height) ready for rescue. The glossy muddy piggy pops upright, flops one muddy ear over its sparkling eye, and lets out a proud cheeky snout-wiggle snort into the clean end hold. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–4.5s): \"Oh no, the piggy is in the mud!\" (Fin speaks clearly from t=0.3s to t=4.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=1.5s tail margin).) Audio & Voice: bubbly mud squelch, happy piggy snort, plastic tub lift.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy cheerfully coated in glossy brown mud · Alex lifting pastel-blue wash tub prop #4 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f4f1940af862c1c4",
+    "dialogue": "Oh no, the piggy is in the mud!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Puddle Two-Shot, 35mm: Anchored on 005.jpg: Fin freezes wide-eyed at the puddle border while the glossy muddy piggy rolls happily on its back kicking tiny hooves in the shallow chocolate mud. Fin points dramatically with both hands calling out the muddy mess as Alex dashes into frame hoisting the round pastel-blue wash tub (35 cm rim height) ready for rescue. The glossy muddy piggy pops upright, flops one muddy ear over its sparkling eye, and lets out a proud cheeky snout-wiggle snort into the clean end hold. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep44_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0044–0049 | kb location: env_33_sunny_farm_barn cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Wash-Deck Two-Shot, 35mm lens. Gentle push-in onto the sunny wooden wash deck framing the foaming tub cleanly, zero drifting zoom Shot 1 (0s-6s): Medium Wash-Deck Two-Shot, 35mm: Anchored on 006.jpg: Back on the sunlit wooden wash deck, Alex cranks the silver spigot sending a swirling mound of shimmering white soap bubbles rising in the pastel-blue tub. Alex calls out to wash with bubbles while Fin scrubs the giggly muddy piggy briskly with the bright yellow soft sponge, sending playful white foam puffs bouncing skyward! A fluffy tuft of white soap suds pops playfully off the piggy's pink snout onto Fin's chin as both brothers and the soapy piggy burst into bright giggles. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–4.0s): \"Quick! Let us wash it with bubbles!\" (Alex speaks clearly from t=0.3s to t=4.0s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.0s tail margin).) Audio & Voice: gentle bubbly water splash, squeaky sponge scrub, happy piggy giggles.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy inside foamy pastel-blue wash tub · Fin scrubbing with yellow sponge prop #5 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "510f13980b385133",
+    "dialogue": "Quick! Let us wash it with bubbles!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Wash-Deck Two-Shot, 35mm: Anchored on 006.jpg: Back on the sunlit wooden wash deck, Alex cranks the silver spigot sending a swirling mound of shimmering white soap bubbles rising in the pastel-blue tub. Alex calls out to wash with bubbles while Fin scrubs the giggly muddy piggy briskly with the bright yellow soft sponge, sending playful white foam puffs bouncing skyward! A fluffy tuft of white soap suds pops playfully off the piggy's pink snout onto Fin's chin as both brothers and the soapy piggy burst into bright giggles. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep44_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0051–0056 | kb location: env_33_sunny_farm_barn cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Courtyard Two-Shot, 35mm lens. High 3/4 courtyard framing holding crisp sunlit clarity across the wash deck, zero drifting zoom Shot 1 (0s-6s): High 3/4 Courtyard Two-Shot, 35mm: Anchored on 007.jpg: Lifting the sparkling clean rosy-pink piggy from the foamy tub, Fin wraps it snugly in the fluffy pastel-mint cotton towel. Fin gently taps the spotless piggy's pink snout pleading softly for it to stay clean while Alex beams proudly beside the bubbling pastel-blue tub. A single iridescent soap bubble drifts right onto the spotless piggy's nose tip—its eyes cross comically and its cheeks puff up in hilarious sneeze anticipation. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–1.9s): \"Stay clean, please!\" (Fin speaks clearly from t=0.3s to t=1.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=4.1s tail margin).) Audio & Voice: soft terry towel pat, tiny sparkle chime, contented piggy oink.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy sparkling clean rosy-pink · wrapped snugly in pastel-mint towel prop #6 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7afe138541c8acab",
+    "dialogue": "Stay clean, please!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Courtyard Two-Shot, 35mm: Anchored on 007.jpg: Lifting the sparkling clean rosy-pink piggy from the foamy tub, Fin wraps it snugly in the fluffy pastel-mint cotton towel. Fin gently taps the spotless piggy's pink snout pleading softly for it to stay clean while Alex beams proudly beside the bubbling pastel-blue tub. A single iridescent soap bubble drifts right onto the spotless piggy's nose tip—its eyes cross comically and its cheeks puff up in hilarious sneeze anticipation. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep44_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0058–0063 | kb location: env_33_sunny_farm_barn cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Reciprocal Courtyard Two-Shot, 35mm lens. Brisk lateral barnyard tracking pan following the sneezing piggy's sideways dash, zero drifting zoom Shot 1 (0s-6s): 180-Degree Reciprocal Courtyard Two-Shot, 35mm: Anchored on 008.jpg: Just as Fin sets his woven golden straw hat onto the white fence post, the clean rosy piggy inhales huge with puffed cheeks. ACHOO! The piggy sneezes a shimmering bubble with a comic POP, springs cleanly out of the mint towel, and zooms sideways toward the golden haystack as Alex shouts for Fin to catch it! The clean piggy kicks up a tiny puff of sunlit dirt banking hard toward the haystack while Fin and Alex scramble mid-stride with outstretched hands. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.4s): \"Uh-oh! Catch it, Fin!\" (Alex speaks clearly from t=0.3s to t=2.4s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: cute piggy sneeze POP!, rapid tiny hooves pattering on dirt.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching clean piggy sneezes one soap bubble and bolts right toward golden haystack with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "801f52ff373c3d33",
+    "dialogue": "Uh-oh! Catch it, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Reciprocal Courtyard Two-Shot, 35mm: Anchored on 008.jpg: Just as Fin sets his woven golden straw hat onto the white fence post, the clean rosy piggy inhales huge with puffed cheeks. ACHOO! The piggy sneezes a shimmering bubble with a comic POP, springs cleanly out of the mint towel, and zooms sideways toward the golden haystack as Alex shouts for Fin to catch it! The clean piggy kicks up a tiny puff of sunlit dirt banking hard toward the haystack while Fin and Alex scramble mid-stride with outstretched hands. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep44_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0065–0070 | kb location: env_33_sunny_farm_barn cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Diagonal Haystack Shot, 35mm lens. Brisk diagonal tracking pan toward the tall golden haystack under the barn overhang Shot 1 (0s-6s): 180-Degree Diagonal Haystack Shot, 35mm: Anchored on 009.jpg: The joyful pink piggy takes a springy running leap straight toward the towering golden haystack as Fin and Alex skid behind it. POOF! The piggy dives nose-first into the golden haystack and pops straight back up like a hilarious straw porcupine coated in fluffy golden wisps as Fin shouts in surprise! Fluffy golden straw wisps stick out from both floppy ears and its curly tail as the straw-covered piggy grins proudly in a shower of drifting sunlit hay. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Hey! Not the hay!\" (Fin speaks clearly from t=0.3s to t=2.4s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: soft puffy straw POOF!, rustling dry hay, cheerful piggy oink.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy pops out of golden haystack covered in fluffy straw wisps with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a7490b217393fdd9",
+    "dialogue": "Hey! Not the hay!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Diagonal Haystack Shot, 35mm: Anchored on 009.jpg: The joyful pink piggy takes a springy running leap straight toward the towering golden haystack as Fin and Alex skid behind it. POOF! The piggy dives nose-first into the golden haystack and pops straight back up like a hilarious straw porcupine coated in fluffy golden wisps as Fin shouts in surprise! Fluffy golden straw wisps stick out from both floppy ears and its curly tail as the straw-covered piggy grins proudly in a shower of drifting sunlit hay. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep44_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0072–0077 | kb location: env_33_sunny_farm_barn cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_fin @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Solo Shot, 35mm lens. Gentle push-in medium close-up isolating Fin's hilarious cartoon reaction, zero drifting zoom Shot 1 (0s-6s): Medium Close-Up Solo Shot, 35mm: Anchored on 010.jpg: Two loose golden hay wisps spiral gently down through the crisp ~5500K air toward Fin's fluffy golden curls. Fin presses both small hands to his rosy cheeks blinking in exaggerated cartoon disbelief as he delivers his comedic groan while the wisps land squarely on his head! Beside Fin's knees, the straw-covered baby piggy shakes its ears proudly like a golden crown and gives a cheeky little wink-oink into the end hold. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Oh no, it is messy again!\" (Fin speaks clearly from t=0.3s to t=3.5s; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: gentle hay rustle, comic descending slide whistle, joyful piggy snort.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching golden hay wisps gently tumbling onto Fin's frog romper · straw-covered piggy grinning with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a8835ce3d55d6ecf",
+    "dialogue": "Oh no, it is messy again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Solo Shot, 35mm: Anchored on 010.jpg: Two loose golden hay wisps spiral gently down through the crisp ~5500K air toward Fin's fluffy golden curls. Fin presses both small hands to his rosy cheeks blinking in exaggerated cartoon disbelief as he delivers his comedic groan while the wisps land squarely on his head! Beside Fin's knees, the straw-covered baby piggy shakes its ears proudly like a golden crown and gives a cheeky little wink-oink into the end hold. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep44_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0079–0084 | kb location: env_33_sunny_farm_barn cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Gate-Path Two-Shot, 35mm lens. Crisp medium two-shot at the sunny gate path with steady rhythmic framing, zero drifting zoom Shot 1 (0s-6s): Medium Gate-Path Two-Shot, 35mm: Anchored on 011.jpg: Alex drops smoothly to one knee raising the wooden-handle farm brush with pastel-blue bristles while Fin holds the folded mint towel ready. Swish-swish-swish! Alex combs fluffy golden straw wisps briskly off the wiggling piggy in three snappy strokes counting aloud while Fin cheers happily beside him. The final straw wisp flicks neatly off the piggy's curly tail, revealing gleaming rosy-pink skin with a crisp cartoon sparkle glint. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.9s): \"Almost clean... one, two, three!\" (Alex speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: brisk rhythmic soft bristle swish, light hay flutter, giggly piggy wiggles.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex brushing golden straw off wiggling piggy with pastel-blue brush prop #5 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ee4040ea585ee111",
+    "dialogue": "Almost clean... one, two, three!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Gate-Path Two-Shot, 35mm: Anchored on 011.jpg: Alex drops smoothly to one knee raising the wooden-handle farm brush with pastel-blue bristles while Fin holds the folded mint towel ready. Swish-swish-swish! Alex combs fluffy golden straw wisps briskly off the wiggling piggy in three snappy strokes counting aloud while Fin cheers happily beside him. The final straw wisp flicks neatly off the piggy's curly tail, revealing gleaming rosy-pink skin with a crisp cartoon sparkle glint. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep44_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0086–0091 | kb location: env_33_sunny_farm_barn cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Close Two-Shot, 35mm lens. Low toddler-eye close two-shot locking warm intimacy with crisp background depth Shot 1 (0s-6s): Low Toddler-Eye Close Two-Shot, 35mm: Anchored on 012.jpg: Spotless rosy-pink again, Fin kneels eye-to-eye with the clean baby piggy, raising one gentle finger in earnest toddler focus. Fin whispers kindly telling the piggy to stay still right as Mom Emma's warm voice calls from off-screen across the sunny meadow reminding them photo time is near! Alex snaps his head up wide-eyed toward the meadow archway and both brothers freeze in comic alertness while the clean piggy blinks innocently. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Stay still, please! Almost photo time!\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: gentle whisper, distant warm mom call off-screen, alert brother gasp.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy clean again · Fin kneeling close · Mom Emma calls off-screen with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "33220d33cba5da8e",
+    "dialogue": "Stay still, please! Almost photo time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Close Two-Shot, 35mm: Anchored on 012.jpg: Spotless rosy-pink again, Fin kneels eye-to-eye with the clean baby piggy, raising one gentle finger in earnest toddler focus. Fin whispers kindly telling the piggy to stay still right as Mom Emma's warm voice calls from off-screen across the sunny meadow reminding them photo time is near! Alex snaps his head up wide-eyed toward the meadow archway and both brothers freeze in comic alertness while the clean piggy blinks innocently. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep44_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0093–0098 | kb location: env_33_sunny_farm_barn cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_ruby @char_fin @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Courtyard Two-Shot, 35mm lens. Wide sunny courtyard framing holding crisp two-shot balance as Ruby skips in, zero drifting zoom Shot 1 (0s-6s): Wide Courtyard Two-Shot, 35mm: Anchored on 013.jpg: Big sister Ruby skips brightly through the sunny barn courtyard scanning playfully around for the baby piggy. Ruby calls out cheerfully asking if the cute piggy is ready while Fin freezes stiff as a cartoon statue hiding the spotless piggy peeking right behind his knees! Behind Fin's kelly-green frog romper, the spotless piggy peeks one floppy ear out, spots Ruby, and ducks swiftly back behind Fin's sneakers with a cheeky grin. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.3s–4.5s): \"Hi, Fin! Is our cute piggy ready yet?\" (Ruby speaks clearly from t=0.3s to t=4.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=1.5s tail margin).) Audio & Voice: lively sneaker skips on dirt, bright cheerful sister voice, startled toddler blink.; Ruby speaks in a clear medium-high US 7yo girl voice (warm, patient, encouraging big-sister tone, cheerful natural inflection); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Ruby enters courtyard unexpectedly · Fin freezes holding towel with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "55896dd357d546cc",
+    "dialogue": "Hi, Fin! Is our cute piggy ready yet?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Courtyard Two-Shot, 35mm: Anchored on 013.jpg: Big sister Ruby skips brightly through the sunny barn courtyard scanning playfully around for the baby piggy. Ruby calls out cheerfully asking if the cute piggy is ready while Fin freezes stiff as a cartoon statue hiding the spotless piggy peeking right behind his knees! Behind Fin's kelly-green frog romper, the spotless piggy peeks one floppy ear out, spots Ruby, and ducks swiftly back behind Fin's sneakers with a cheeky grin. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep44_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0100–0105 | kb location: env_33_sunny_farm_barn cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_ruby @char_alex @env_33_sunny_farm_barn @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Wash-Deck Two-Shot, 35mm lens. Crisp medium wash-deck two-shot holding deadpan comic composition, zero drifting zoom Shot 1 (0s-6s): Medium Wash-Deck Two-Shot, 35mm: Anchored on 014.jpg: Thinking fast, Alex sidesteps smoothly backward right in front of the foamy pastel-blue wash tub and yellow sponge. Alex spreads his blue denim jacket wide like a curtain to conceal the bubbly tub, flashing Ruby an overly huge innocent grin as he insists everything is super clean! One rogue shimmering soap bubble floats right past Alex's ear—Alex swiftly pokes it POP behind his shoulder without dropping his huge frozen grin. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–4.0s): \"Hi, Ruby! Yes, everything is super clean!\" (Alex speaks clearly from t=0.3s to t=4.0s while Ruby keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.0s tail margin).) Audio & Voice: tiny comical bubble pop, upbeat nervous brother chuckle.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex stretches denim jacket wide hiding foamy pastel-blue tub behind him with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "80937237de05f7bc",
+    "dialogue": "Hi, Ruby! Yes, everything is super clean!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Wash-Deck Two-Shot, 35mm: Anchored on 014.jpg: Thinking fast, Alex sidesteps smoothly backward right in front of the foamy pastel-blue wash tub and yellow sponge. Alex spreads his blue denim jacket wide like a curtain to conceal the bubbly tub, flashing Ruby an overly huge innocent grin as he insists everything is super clean! One rogue shimmering soap bubble floats right past Alex's ear—Alex swiftly pokes it POP behind his shoulder without dropping his huge frozen grin. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep44_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0107–0112 | kb location: env_33_sunny_farm_barn cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_ruby @char_fin @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Courtyard Exit Two-Shot, 35mm lens. Reciprocal courtyard exit framing tracking Ruby's cheerful wave toward the archway Shot 1 (0s-6s): 180-Degree Courtyard Exit Two-Shot, 35mm: Anchored on 015.jpg: Fin hugs the mint-towel-wrapped spotless baby piggy snugly against his chest flashing his biggest angelic toddler smile. Delighted by the spotless sight, Ruby waves brightly and skips happily back out through the white archway inviting them to the sunny grass! The instant Ruby clears the archway, the brothers slump in huge relief—just as the mint towel in Fin's arms begins bouncing comically up and down. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.3s–4.0s): \"Great! Meet us on the sunny grass!\" (Ruby speaks clearly from t=0.3s to t=4.0s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.0s tail margin).) Audio & Voice: cheerful departing footsteps, muffled happy piggy wiggle.; Ruby speaks in a clear medium-high US 7yo girl voice (warm, patient, encouraging big-sister tone, cheerful natural inflection); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin hugs towel-wrapped clean piggy · Ruby waves and exits toward meadow with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d3baeeea004315ed",
+    "dialogue": "Great! Meet us on the sunny grass!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Courtyard Exit Two-Shot, 35mm: Anchored on 015.jpg: Fin hugs the mint-towel-wrapped spotless baby piggy snugly against his chest flashing his biggest angelic toddler smile. Delighted by the spotless sight, Ruby waves brightly and skips happily back out through the white archway inviting them to the sunny grass! The instant Ruby clears the archway, the brothers slump in huge relief—just as the mint towel in Fin's arms begins bouncing comically up and down. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep44_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0114–0119 | kb location: env_33_sunny_farm_barn cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Diagonal Yard Shot, 35mm lens. Brisk diagonal courtyard pan following the clean piggy's cheeky bolt toward the coop Shot 1 (0s-6s): 180-Degree Diagonal Yard Shot, 35mm: Anchored on 016.jpg: Fin and Alex exhale a huge synchronized sigh of relief—until the mint towel pops open like a spring! BOING! The wiggly clean piggy hops neatly out of the towel and trots giggling straight toward the white wooden chicken coop corner while Fin spins empty-handed asking where it went! Fin holds up the completely empty mint towel blinking in comic shock while Alex points urgently toward the chicken coop corner ahead. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Phew! Wait... where did it go?\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: big synchronized sigh, swift joyful tiny hooves pattering left.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin & Alex exhale in relief · clean piggy hops free toward white chicken coop corner with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9f458e830950544b",
+    "dialogue": "Phew! Wait... where did it go?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Diagonal Yard Shot, 35mm: Anchored on 016.jpg: Fin and Alex exhale a huge synchronized sigh of relief—until the mint towel pops open like a spring! BOING! The wiggly clean piggy hops neatly out of the towel and trots giggling straight toward the white wooden chicken coop corner while Fin spins empty-handed asking where it went! Fin holds up the completely empty mint towel blinking in comic shock while Alex points urgently toward the chicken coop corner ahead. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep44_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0121–0126 | kb location: env_33_sunny_farm_barn cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_fin @char_alex @env_33_sunny_farm_barn @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Chicken-Coop Two-Shot, 35mm lens. Brisk medium chicken-coop tracking framing catching the swirling feather puff Shot 1 (0s-6s): Medium Chicken-Coop Two-Shot, 35mm: Anchored on 017.jpg: The joyful pink piggy takes a bouncy springy hop straight toward the round woven wicker basket brimming with fluffy white chicken feathers. FLUTTER-POOF! The piggy lands square in the basket launching a swirling snowstorm of soft white feathers into ~5500K sunlight as Alex gasps aloud! As the white feather cloud settles like snow, the rosy piggy steps out completely puffed up in fluffy white feathers flapping its ears like tiny wings. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.9s): \"Oh no! The feather basket!\" (Alex speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: soft puffy feather burst POOF!, gentle flutter whoosh, happy piggy squeal.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy bounces straight into woven wicker basket of fluffy white feathers prop #7 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "eaac8a4cc1ad00c9",
+    "dialogue": "Oh no! The feather basket!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Chicken-Coop Two-Shot, 35mm: Anchored on 017.jpg: The joyful pink piggy takes a bouncy springy hop straight toward the round woven wicker basket brimming with fluffy white chicken feathers. FLUTTER-POOF! The piggy lands square in the basket launching a swirling snowstorm of soft white feathers into ~5500K sunlight as Alex gasps aloud! As the white feather cloud settles like snow, the rosy piggy steps out completely puffed up in fluffy white feathers flapping its ears like tiny wings. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep44_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0128–0133 | kb location: env_33_sunny_farm_barn cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_fin @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Solo Shot, 35mm lens. Gentle push-in medium close-up capturing Fin's bubbly giggles and drifting feathers Shot 1 (0s-6s): Medium Close-Up Solo Shot, 35mm: Anchored on 018.jpg: Two soft white feathers drift gently down through the bright midday sunlight onto Fin's fluffy golden curls. Fin bursts into delighted giggles pointing at the feather-puffed baby piggy strutting proudly beside his knees like a rosy marshmallow bird! The feathery piggy struts two proud little steps, puffs its feathery chest, and wiggles its fluffy tail feathers right at the lens. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"It looks like a pink chicken!\" (Fin speaks clearly from t=0.3s to t=3.5s; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: soft feather tickle, cute giggling toddler voice, proud piggy oink.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy hilariously puffed up in fluffy white feathers · two feathers on Fin's curls with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8309eb1c7dcb1c49",
+    "dialogue": "It looks like a pink chicken!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Solo Shot, 35mm: Anchored on 018.jpg: Two soft white feathers drift gently down through the bright midday sunlight onto Fin's fluffy golden curls. Fin bursts into delighted giggles pointing at the feather-puffed baby piggy strutting proudly beside his knees like a rosy marshmallow bird! The feathery piggy struts two proud little steps, puffs its feathery chest, and wiggles its fluffy tail feathers right at the lens. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep44_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0135–0140 | kb location: env_33_sunny_farm_barn cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Wash-Deck Two-Shot, 35mm lens. Brisk medium wash-deck framing tracking Alex's cheerful rescue hustle Shot 1 (0s-6s): Medium Wash-Deck Two-Shot, 35mm: Anchored on 019.jpg: Laughing warmly at the feathery sight, Alex bends down and scoops the fluffy feather-covered piggy gently into both arms. Alex hustles briskly back to the pastel-blue wash tub on the sunlit wooden deck chuckling aloud that it is messy again! Alex sets the puffy feathery piggy gently into the bubbly tub as a ring of fluffy white feathers floats up like mini sailboats on the sparkling suds. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Oh no, it is messy again!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: warm brother laugh, soft feather rustle, gentle water slosh.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex scoops feathered piggy gently toward the pastel-blue bubble tub with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c0651ae8cf7cae20",
+    "dialogue": "Oh no, it is messy again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Wash-Deck Two-Shot, 35mm: Anchored on 019.jpg: Laughing warmly at the feathery sight, Alex bends down and scoops the fluffy feather-covered piggy gently into both arms. Alex hustles briskly back to the pastel-blue wash tub on the sunlit wooden deck chuckling aloud that it is messy again! Alex sets the puffy feathery piggy gently into the bubbly tub as a ring of fluffy white feathers floats up like mini sailboats on the sparkling suds. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep44_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0142–0147 | kb location: env_33_sunny_farm_barn cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Courtyard Two-Shot, 35mm lens. High 3/4 sunlit courtyard framing holding crisp mist-spray clarity, zero drifting zoom Shot 1 (0s-6s): High 3/4 Courtyard Two-Shot, 35mm: Anchored on 020.jpg: Alex raises the green garden hose with its yellow spray nozzle aimed smoothly above the foamy pastel-blue tub. A gentle sparkling mist floats every fluffy white feather cleanly off the giggling rosy piggy while Fin claps and cheers happily! Spotless rosy-pink again, the baby piggy gives one joyful head-to-tail shake tossing shimmering water sparkles into the crisp midday sun. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Wash, wash, bye-bye feathers!\" (Fin speaks clearly from t=0.3s to t=2.4s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: gentle fizzy mist spray, sparkling bubble pops, delighted toddler laugh.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex sprays gentle mist from green garden hose prop #9 · feathers float cleanly off piggy with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "308b1bccedafcb59",
+    "dialogue": "Wash, wash, bye-bye feathers!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Courtyard Two-Shot, 35mm: Anchored on 020.jpg: Alex raises the green garden hose with its yellow spray nozzle aimed smoothly above the foamy pastel-blue tub. A gentle sparkling mist floats every fluffy white feather cleanly off the giggling rosy piggy while Fin claps and cheers happily! Spotless rosy-pink again, the baby piggy gives one joyful head-to-tail shake tossing shimmering water sparkles into the crisp midday sun. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep44_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0151–0156 | kb location: env_33_sunny_farm_barn cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Courtyard Two-Shot, 35mm lens. Wide sunny courtyard two-shot holding celebratory composition, zero drifting zoom Shot 1 (0s-6s): Wide Courtyard Two-Shot, 35mm: Anchored on 021.jpg: Squeaky clean #2! Alex gives the gleaming rosy-pink baby piggy one last brisk cozy fluff with the pastel-mint towel. Alex beams announcing it is shiny and clean again while Fin pumps both tiny fists proudly toward the sunny meadow archway! The gleaming rosy-pink piggy shines 100% spotless in ~5500K midday sun, prancing eagerly on its tiny clean hooves ready for the photo meadow. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.9s): \"All shiny and clean again!\" (Alex speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: bright sparkle chime, soft towel fluff, proud brother cheer.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy spotless rosy-pink again · Alex pats dry with mint towel · Fin gives double thumbs-up with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e6ff43758a096a83",
+    "dialogue": "All shiny and clean again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Courtyard Two-Shot, 35mm: Anchored on 021.jpg: Squeaky clean #2! Alex gives the gleaming rosy-pink baby piggy one last brisk cozy fluff with the pastel-mint towel. Alex beams announcing it is shiny and clean again while Fin pumps both tiny fists proudly toward the sunny meadow archway! The gleaming rosy-pink piggy shines 100% spotless in ~5500K midday sun, prancing eagerly on its tiny clean hooves ready for the photo meadow. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep44_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0158–0163 | kb location: env_34_farm_mud_meadow cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Meadow-Border Two-Shot, 35mm lens. Brisk lateral meadow-border tracking shot gliding alongside Fin's careful guidance Shot 1 (0s-6s): Medium Meadow-Border Two-Shot, 35mm: Anchored on 022.jpg: Walking carefully backward past the rustic meadow fence, Fin guides the spotless pink piggy with earnest focus. Fin whispers firmly for the piggy to look straight ahead—right as a bright cheerful yellow butterfly flutters playfully across the piggy's eyeline! The piggy's huge dark-brown eyes lock onto the yellow butterfly hovering over the glossy mud puddle as its hindquarters crouch in coiled cartoon anticipation. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Stay clean, please! Look straight ahead!\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: gentle summer breeze, soft butterfly wing flutter, focused toddler whisper.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching boys walking clean piggy along meadow border · bright yellow butterfly flutters over puddle with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "effb53cdc3da82b0",
+    "dialogue": "Stay clean, please! Look straight ahead!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Meadow-Border Two-Shot, 35mm: Anchored on 022.jpg: Walking carefully backward past the rustic meadow fence, Fin guides the spotless pink piggy with earnest focus. Fin whispers firmly for the piggy to look straight ahead—right as a bright cheerful yellow butterfly flutters playfully across the piggy's eyeline! The piggy's huge dark-brown eyes lock onto the yellow butterfly hovering over the glossy mud puddle as its hindquarters crouch in coiled cartoon anticipation. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep44_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0165–0170 | kb location: env_34_farm_mud_meadow cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Meadow Two-Shot, 35mm lens. Wide meadow dynamic action framing tracking the piggy's high bouncy arc into the puddle Shot 1 (0s-6s): Wide Meadow Two-Shot, 35mm: Anchored on 023.jpg: Coiled like a pink spring, the joyful piggy launches skyward chasing the fluttering yellow butterfly straight over the mud puddle! BIGGEST SPLASH! The piggy belly-flops dead center into the shallow glossy brown mud puddle sending a shimmering crown of chocolate droplets upward as Alex lunges shouting! The muddy piggy resurfaces grinning ear-to-ear beneath the fluttering yellow butterfly while glossy chocolate droplets rain softly back into the puddle. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"No, no, no! Not the puddle!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: huge comical watery mud SPLASH!, joyful piggy squeal, frantic brother groan.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching piggy leaps after butterfly and lands tummy-first in mud puddle · peak cartoon splash with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5ed4c265ad93e0b2",
+    "dialogue": "No, no, no! Not the puddle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Meadow Two-Shot, 35mm: Anchored on 023.jpg: Coiled like a pink spring, the joyful piggy launches skyward chasing the fluttering yellow butterfly straight over the mud puddle! BIGGEST SPLASH! The piggy belly-flops dead center into the shallow glossy brown mud puddle sending a shimmering crown of chocolate droplets upward as Alex lunges shouting! The muddy piggy resurfaces grinning ear-to-ear beneath the fluttering yellow butterfly while glossy chocolate droplets rain softly back into the puddle. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep44_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0172–0177 | kb location: env_34_farm_mud_meadow cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Hero Shot, 35mm lens. Low toddler-eye hero framing holding deadpan thumbnail-worthy comedy composition Shot 1 (0s-6s): Low Toddler-Eye Hero Shot, 35mm: Anchored on 024.jpg: HERO THUMBNAIL MOMENT! Fin freezes clutching the spotless pastel-mint towel as the final mud splash settles. Fin stares in wide-eyed cartoon disbelief muttering about the big splash while the gloriously glossy chocolate-muddy piggy sits grinning proudly in the puddle beside him! Coated head-to-hoof in glossy chocolate mud, the baby piggy gives one slow cheeky wink-oink as a single mud drop plops off its floppy ear tip. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–1.9s): \"Big splash!\" (Fin speaks clearly from t=0.3s to t=1.9s; all characters hold silent expressive faces through end of clip (>=4.1s tail margin).) Audio & Voice: slow comical mud drip-plop, hilarious piggy wink-oink, bright comedic pause.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching low toddler-eye hero shot · Fin clutching clean mint towel · grinning muddy piggy in puddle with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9ed8697e4a091a41",
+    "dialogue": "Big splash!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Hero Shot, 35mm: Anchored on 024.jpg: HERO THUMBNAIL MOMENT! Fin freezes clutching the spotless pastel-mint towel as the final mud splash settles. Fin stares in wide-eyed cartoon disbelief muttering about the big splash while the gloriously glossy chocolate-muddy piggy sits grinning proudly in the puddle beside him! Coated head-to-hoof in glossy chocolate mud, the baby piggy gives one slow cheeky wink-oink as a single mud drop plops off its floppy ear tip. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep44_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0179–0184 | kb location: env_34_farm_mud_meadow cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Meadow Shot from Fence, 35mm lens. Reciprocal meadow framing from the rustic fence with subtle push-in on the muddy spin Shot 1 (0s-6s): 180-Degree Meadow Shot from Fence, 35mm: Anchored on 025.jpg: Trotting cheerfully onto the green grass border, the glossy muddy piggy plants all four hooves and puffs its cheeks. The muddy piggy breaks into a joyful dizzy full-body wiggle flicking tiny harmless droplets onto the clover as Fin groans comically! Fin wipes one tiny speck off his cheek while the muddy piggy finishes its happy spin with a proud snort and trots cheerfully toward the clover. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Oh no, it is muddy again!\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: playful mud-splatter wiggle, humorous toddler groan.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching muddy piggy spins joyfully on grass border · Fin groans playfully hands on hips with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e0d431563262e674",
+    "dialogue": "Oh no, it is muddy again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Meadow Shot from Fence, 35mm: Anchored on 025.jpg: Trotting cheerfully onto the green grass border, the glossy muddy piggy plants all four hooves and puffs its cheeks. The muddy piggy breaks into a joyful dizzy full-body wiggle flicking tiny harmless droplets onto the clover as Fin groans comically! Fin wipes one tiny speck off his cheek while the muddy piggy finishes its happy spin with a proud snort and trots cheerfully toward the clover. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep44_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0186–0191 | kb location: env_34_farm_mud_meadow cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_ben @char_ruby @env_34_farm_mud_meadow; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Clean Photo-Grass Two-Shot, 35mm lens. Medium-wide sunlit wildflower photo-grass framing holding serene contrast, zero drifting zoom Shot 1 (0s-6s): Medium-Wide Clean Photo-Grass Two-Shot, 35mm: Anchored on 026.jpg: Far across the wide clean meadow away from the puddle, Dad Ben lifts his wrist checking the time with a warm sunny smile. Ben calls out cheerfully that three minutes remain while Ruby bounces happily pointing at the brightest wildflower spot for their family photo! Ben raises his camera briefly to test the sunlit framing while Ruby waves both hands happily across the spotless daisy-and-buttercup patch. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.3s–4.0s): \"Three minutes left! I love this farm!\" (Ben speaks clearly from t=0.3s to t=4.0s while Ruby keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.0s tail margin).) Audio & Voice: soft breeze in wildflowers, gentle camera strap click, warm dad voice.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching spotless wildflower photo grass · Ben checking camera strap & watch · Ruby waving with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b40e4083ffa613f3",
+    "dialogue": "Three minutes left! I love this farm!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium-Wide Clean Photo-Grass Two-Shot, 35mm: Anchored on 026.jpg: Far across the wide clean meadow away from the puddle, Dad Ben lifts his wrist checking the time with a warm sunny smile. Ben calls out cheerfully that three minutes remain while Ruby bounces happily pointing at the brightest wildflower spot for their family photo! Ben raises his camera briefly to test the sunlit framing while Ruby waves both hands happily across the spotless daisy-and-buttercup patch. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep44_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0193–0198 | kb location: env_34_farm_mud_meadow cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Reciprocal Meadow Shot, 35mm lens. Reciprocal meadow two-shot holding sharp foreground-to-horizon sightlines Shot 1 (0s-6s): 180-Degree Reciprocal Meadow Shot, 35mm: Anchored on 027.jpg: Spotting Dad Ben's silhouette waving in the bright sunlit distance, Fin's huge dark-brown eyes snap wide open. Fin tugs urgently on Alex's denim sleeve urging him to hurry because Dad is ready while the muddy piggy sniffs clover blissfully right beside them! Both brothers snap their heads down toward the muddy piggy, which looks up from the clover with a tiny white daisy perched innocently on its muddy snout. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.9s): \"Hurry, Alex! Dad is ready!\" (Fin speaks clearly from t=0.3s to t=2.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: eager sleeve tug, determined toddler whisper, distant gentle breeze.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin tugs Alex's denim sleeve peeking toward distant sunny photo grass with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9f8c0ebdf8c94f5e",
+    "dialogue": "Hurry, Alex! Dad is ready!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Reciprocal Meadow Shot, 35mm: Anchored on 027.jpg: Spotting Dad Ben's silhouette waving in the bright sunlit distance, Fin's huge dark-brown eyes snap wide open. Fin tugs urgently on Alex's denim sleeve urging him to hurry because Dad is ready while the muddy piggy sniffs clover blissfully right beside them! Both brothers snap their heads down toward the muddy piggy, which looks up from the clover with a tiny white daisy perched innocently on its muddy snout. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep44_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0200–0205 | kb location: env_34_farm_mud_meadow cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Hay-Bale Fence Two-Shot, 35mm lens. Medium hay-bale fence two-shot with crisp snap-focus on Fin's lightbulb grin Shot 1 (0s-6s): Medium Hay-Bale Fence Two-Shot, 35mm: Anchored on 028.jpg: Lightbulb moment! Fin freezes mid-thought, eyes sparkling wide as he spots the neat stack of soft golden rectangular hay bales (40 cm tall). Fin leaps up pointing heroically at the golden hay stack announcing his grand plan to build a soft hay wall while Alex nods eagerly! Beside them, the muddy baby piggy tilts one floppy ear curiously, eyeing the golden hay bales with an amused little smirk. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Aha! Build a soft hay wall!\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: bright comic lightbulb ding!, crisp straw rustle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin spots neat stack of soft golden rectangular hay bales along rustic wooden fence with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b41957713793586f",
+    "dialogue": "Aha! Build a soft hay wall!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Hay-Bale Fence Two-Shot, 35mm: Anchored on 028.jpg: Lightbulb moment! Fin freezes mid-thought, eyes sparkling wide as he spots the neat stack of soft golden rectangular hay bales (40 cm tall). Fin leaps up pointing heroically at the golden hay stack announcing his grand plan to build a soft hay wall while Alex nods eagerly! Beside them, the muddy baby piggy tilts one floppy ear curiously, eyeing the golden hay bales with an amused little smirk. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep44_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0207–0212 | kb location: env_34_farm_mud_meadow cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Meadow Overview Two-Shot, 35mm lens. High 3/4 meadow overview framing capturing brisk sibling teamwork geometry Shot 1 (0s-6s): High 3/4 Meadow Overview Two-Shot, 35mm: Anchored on 029.jpg: Teamwork hustle! Fin plants both tiny hands against a waist-low golden hay bale while Alex grips two bales along the fence. Fin pushes with all his toddler might while Alex slides two bales briskly into a cozy curved ring around the amused muddy piggy sitting calmly in the center! Two golden bales bump together with a soft straw puff while inside the ring, the piggy glances down at a fluffy little gap right underneath a loose bale. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.9s): \"Push gently! Almost a circle!\" (Alex speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: soft swish of hay sliding over grass, cheerful brother teamwork.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin & Alex sliding soft golden hay bales into a circle around muddy piggy with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5396242e30025113",
+    "dialogue": "Push gently! Almost a circle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Meadow Overview Two-Shot, 35mm: Anchored on 029.jpg: Teamwork hustle! Fin plants both tiny hands against a waist-low golden hay bale while Alex grips two bales along the fence. Fin pushes with all his toddler might while Alex slides two bales briskly into a cozy curved ring around the amused muddy piggy sitting calmly in the center! Two golden bales bump together with a soft straw puff while inside the ring, the piggy glances down at a fluffy little gap right underneath a loose bale. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep44_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0214–0219 | kb location: env_34_farm_mud_meadow cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Ground-Level Close Two-Shot, 35mm lens. Crisp ground-level two-shot framing the closed hay ring and celebratory high-five Shot 1 (0s-6s): Ground-Level Close Two-Shot, 35mm: Anchored on 030.jpg: Sliding the final golden hay bale cleanly into place, Fin and Alex step back admiring their cozy circular hay fortress. Fin pops his woven golden straw hat proudly onto his curls and snaps a crisp victory high-five with Alex declaring the piggy cannot run! Behind their proud hands-on-hips hero pose, the muddy piggy's pink snout pokes mischievously toward the loose straw gap under the hay wall. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.9s): \"Perfect! Now it cannot run!\" (Fin speaks clearly from t=0.3s to t=2.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: crisp cheerful palm high-five, triumphant toddler giggle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching hay-bale ring closed · Fin puts straw hat prop #8 on curls & high-fives Alex with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8a3f8f96a627d3f3",
+    "dialogue": "Perfect! Now it cannot run!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Ground-Level Close Two-Shot, 35mm: Anchored on 030.jpg: Sliding the final golden hay bale cleanly into place, Fin and Alex step back admiring their cozy circular hay fortress. Fin pops his woven golden straw hat proudly onto his curls and snaps a crisp victory high-five with Alex declaring the piggy cannot run! Behind their proud hands-on-hips hero pose, the muddy piggy's pink snout pokes mischievously toward the loose straw gap under the hay wall. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep44_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0221–0226 | kb location: env_34_farm_mud_meadow cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Meadow Two-Shot, 35mm lens. Wide sunlit meadow two-shot holding clear foreground ring and cheeky piggy detail Shot 1 (0s-6s): Wide Meadow Two-Shot, 35mm: Anchored on 031.jpg: WRONG-CHOICE DEAD-END (031–034)! Fin leans proudly over the low golden hay-bale wall wagging a gentle playful finger. Fin beams proudly telling the seated muddy piggy to stay still because the hay wall wins, completely certain their soft fortress is unbreakable! The clever muddy piggy tilts its floppy ears, nudges the fluffy gap under the loose hay bale with its snout, and starts wiggling joyfully underneath. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Stay still, please! Hay wall wins!\" (Fin speaks clearly from t=0.3s to t=3.5s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: proud playful toddler tone, mischievous little piggy snort.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching WRONG-CHOICE BRANCH 031-034 START · Fin leans proudly over hay ring wagging finger with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "623d92c56cd1668f",
+    "dialogue": "Stay still, please! Hay wall wins!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Meadow Two-Shot, 35mm: Anchored on 031.jpg: WRONG-CHOICE DEAD-END (031–034)! Fin leans proudly over the low golden hay-bale wall wagging a gentle playful finger. Fin beams proudly telling the seated muddy piggy to stay still because the hay wall wins, completely certain their soft fortress is unbreakable! The clever muddy piggy tilts its floppy ears, nudges the fluffy gap under the loose hay bale with its snout, and starts wiggling joyfully underneath. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep44_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0228–0233 | kb location: env_34_farm_mud_meadow cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Inside-Ring Two-Shot, 35mm lens. Medium inside-ring two-shot pivoting smoothly over the empty grass patch Shot 1 (0s-6s): Medium Inside-Ring Two-Shot, 35mm: Anchored on 032.jpg: The muddy piggy's curly tail wiggles once and vanishes cleanly underneath the loose golden hay bale! Alex and Fin lean eagerly over the hay ring—and blink in total cartoon shock asking where the piggy went as they stare at completely empty green grass! Right beneath Fin's sneakers, the outer hay bale wobbles comically as a tiny pink snout pokes out the far side like a golden submarine periscope. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.9s): \"Wait... where is the piggy?\" (Alex speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: muffled rustling tunnel wiggle, comical hollow boing, puzzled brother voice.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching muddy piggy sniffs bottom gap and tunnels playfully right underneath loose hay bale with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "18a57f15db3c30a8",
+    "dialogue": "Wait... where is the piggy?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Inside-Ring Two-Shot, 35mm: Anchored on 032.jpg: The muddy piggy's curly tail wiggles once and vanishes cleanly underneath the loose golden hay bale! Alex and Fin lean eagerly over the hay ring—and blink in total cartoon shock asking where the piggy went as they stare at completely empty green grass! Right beneath Fin's sneakers, the outer hay bale wobbles comically as a tiny pink snout pokes out the far side like a golden submarine periscope. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep44_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0235–0240 | kb location: env_34_farm_mud_meadow cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Tumble Two-Shot, 35mm lens. Dynamic medium tumble two-shot tracking the soft hay-pile flop and hat flip Shot 1 (0s-6s): Medium Tumble Two-Shot, 35mm: Anchored on 033.jpg: Leaning one inch too far over the wobbly loose hay bales to peek underneath, Fin and Alex lose their balance together! WHOOMPH! Both brothers tip softly into a fluffy cushion of golden straw as Fin's straw hat flips through the air—and the muddy piggy pops up right behind them wearing Fin's hat crookedly while Fin shouts! Wearing Fin's golden straw hat with kelly-green ribbon tilted jauntily over one floppy ear, the muddy piggy strikes a hilarious proud strut-pose. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.9s): \"Hey! That is my hat!\" (Fin speaks clearly from t=0.3s to t=2.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: soft puffy hay WHOOMPH!, comic slide-pop, proud piggy oink.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin & Alex tumble softly into loose golden hay · piggy pops out behind wearing Fin's straw hat prop #8 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a52c12f91ee0d911",
+    "dialogue": "Hey! That is my hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Tumble Two-Shot, 35mm: Anchored on 033.jpg: Leaning one inch too far over the wobbly loose hay bales to peek underneath, Fin and Alex lose their balance together! WHOOMPH! Both brothers tip softly into a fluffy cushion of golden straw as Fin's straw hat flips through the air—and the muddy piggy pops up right behind them wearing Fin's hat crookedly while Fin shouts! Wearing Fin's golden straw hat with kelly-green ribbon tilted jauntily over one floppy ear, the muddy piggy strikes a hilarious proud strut-pose. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep44_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0242–0247 | kb location: env_34_farm_mud_meadow cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Meadow Reaction Shot, 35mm lens. Reciprocal meadow reaction framing holding warm comedic resolution, zero drifting zoom Shot 1 (0s-6s): 180-Degree Meadow Reaction Shot, 35mm: Anchored on 034.jpg: WRONG-CHOICE DEAD-END RESOLVED! Sitting softly in fluffy golden straw wisps, Fin and Alex blink at each other and burst into giggles. Alex laughs brushing golden straw off his denim jacket admitting hay walls do not work while Fin wipes a straw wisp off his rosy nose! The hat-wearing muddy piggy trots happily in a tiny proud circle beside the hay pile as both brothers share a good-natured laugh. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Oops! Hay walls do not work!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: warm sibling giggles, gentle hay rustle, happy piggy snort.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching WRONG-CHOICE BRANCH END · boys laughing in fluffy hay · hat-wearing piggy grinning with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6b804bda080c36b6",
+    "dialogue": "Oops! Hay walls do not work!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Meadow Reaction Shot, 35mm: Anchored on 034.jpg: WRONG-CHOICE DEAD-END RESOLVED! Sitting softly in fluffy golden straw wisps, Fin and Alex blink at each other and burst into giggles. Alex laughs brushing golden straw off his denim jacket admitting hay walls do not work while Fin wipes a straw wisp off his rosy nose! The hat-wearing muddy piggy trots happily in a tiny proud circle beside the hay pile as both brothers share a good-natured laugh. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep44_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0249–0254 | kb location: env_34_farm_mud_meadow cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_fin @env_34_farm_mud_meadow @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Hero Shot, 35mm lens. Low toddler-eye hero push-in focusing on Fin's sparkling breakthrough idea Shot 1 (0s-6s): Low Toddler-Eye Hero Shot, 35mm: Anchored on 035.jpg: Glancing past the hay pile, Fin spots a rustic wicker picnic basket resting beside the wooden post-and-rail fence. Fin's eyes light up with pure toddler brilliance as he lifts out one plump glossy bright red farm apple with a green leaf remembering that piggies love apples! Midday sunlight flashes a bright cartoon sparkle off the shiny red apple in Fin's tiny palms as he beams triumphantly. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Wait... piggies love apples!\" (Fin speaks clearly from t=0.3s to t=2.4s; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: crisp apple lift, warm magical sparkle chime, excited toddler gasp.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin lifts glossy bright red farm apple prop #10 from picnic basket by fence post with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6773e890124b5d59",
+    "dialogue": "Wait... piggies love apples!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Hero Shot, 35mm: Anchored on 035.jpg: Glancing past the hay pile, Fin spots a rustic wicker picnic basket resting beside the wooden post-and-rail fence. Fin's eyes light up with pure toddler brilliance as he lifts out one plump glossy bright red farm apple with a green leaf remembering that piggies love apples! Midday sunlight flashes a bright cartoon sparkle off the shiny red apple in Fin's tiny palms as he beams triumphantly. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep44_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0256–0261 | kb location: env_34_farm_mud_meadow cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Meadow Close Shot, 35mm lens. Medium meadow close shot locking tight on the piggy's instant ear-perk reaction Shot 1 (0s-6s): Medium Meadow Close Shot, 35mm: Anchored on 036.jpg: Wearing Fin's golden straw hat crookedly, the muddy baby piggy freezes mid-trot the instant it catches the sweet apple scent. EAR PERK! The piggy snaps both floppy ears straight up, twitches its pink snout twice, and stares with huge starry eyes as Fin coaxes it gently with the yummy red apple! Huge glittering stars reflect inside the muddy piggy's dark-brown eyes beneath Fin's straw hat brim as it lets out a delighted happy oink. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Yummy red apple, piggy!\" (Fin speaks clearly from t=0.3s to t=2.4s; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: cute double piggy sniff-sniff, gentle musical chime, coaxing toddler voice.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching hat-wearing muddy piggy freezes mid-trot sniffing eagerly toward red apple prop #10 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "eef346bc5a0f614a",
+    "dialogue": "Yummy red apple, piggy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Meadow Close Shot, 35mm: Anchored on 036.jpg: Wearing Fin's golden straw hat crookedly, the muddy baby piggy freezes mid-trot the instant it catches the sweet apple scent. EAR PERK! The piggy snaps both floppy ears straight up, twitches its pink snout twice, and stares with huge starry eyes as Fin coaxes it gently with the yummy red apple! Huge glittering stars reflect inside the muddy piggy's dark-brown eyes beneath Fin's straw hat brim as it lets out a delighted happy oink. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep44_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0263–0268 | kb location: env_34_farm_mud_meadow cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Meadow Two-Shot, 35mm lens. Crisp medium meadow two-shot holding rhythmic left-right comedy symmetry Shot 1 (0s-6s): Medium Meadow Two-Shot, 35mm: Anchored on 037.jpg: Fin holds the glossy bright red apple high in both small hands and begins swaying it smoothly left, then right. Wearing Fin's straw hat, the muddy piggy tilts its head left-right-left in exact hilarious cartoon rhythm while Alex laughs in sheer amazement! Left—right—left! The piggy's straw hat bobs comically side-to-side in perfect musical beat with the swaying red apple. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.9s): \"Whoa! It follows the apple!\" (Alex speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: rhythmic playful sway chime, delighted brother laugh, eager piggy oink.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin waves red apple gently left and right · piggy nods left and right in sync with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "20be47e7b8d9a45a",
+    "dialogue": "Whoa! It follows the apple!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Meadow Two-Shot, 35mm: Anchored on 037.jpg: Fin holds the glossy bright red apple high in both small hands and begins swaying it smoothly left, then right. Wearing Fin's straw hat, the muddy piggy tilts its head left-right-left in exact hilarious cartoon rhythm while Alex laughs in sheer amazement! Left—right—left! The piggy's straw hat bobs comically side-to-side in perfect musical beat with the swaying red apple. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep44_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0270–0275 | kb location: env_34_farm_mud_meadow cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Meadow Two-Shot, 35mm lens. Wide meadow lateral tracking pan gliding smoothly alongside Fin's apple parade Shot 1 (0s-6s): Wide Meadow Two-Shot, 35mm: Anchored on 038.jpg: Leading with pure kindness, Fin takes one smooth backward step holding the shiny red apple steady at piggy eye level. Fin walks briskly backward calling for the little piggy to follow—and the hat-wearing muddy piggy trots cheerfully step-for-step straight away from the mud puddle toward the barn! Alex pumps his fist cheering from the meadow border as Fin leads the joyful piggy cleanly past the puddle without a single stray glance. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Follow me, little piggy!\" (Fin speaks clearly from t=0.3s to t=2.4s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: cheerful rhythmic footsteps and happy tiny hooves trotting cleanly over grass.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin walks backward holding apple #10 · muddy piggy trots happily away from mud puddle with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0b74170ef876e2fd",
+    "dialogue": "Follow me, little piggy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Meadow Two-Shot, 35mm: Anchored on 038.jpg: Leading with pure kindness, Fin takes one smooth backward step holding the shiny red apple steady at piggy eye level. Fin walks briskly backward calling for the little piggy to follow—and the hat-wearing muddy piggy trots cheerfully step-for-step straight away from the mud puddle toward the barn! Alex pumps his fist cheering from the meadow border as Fin leads the joyful piggy cleanly past the puddle without a single stray glance. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep44_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0277–0282 | kb location: env_33_sunny_farm_barn cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Courtyard Two-Shot, 35mm lens. Wide sunny barn courtyard two-shot holding warm reunion framing, zero drifting zoom Shot 1 (0s-6s): Wide Courtyard Two-Shot, 35mm: Anchored on 039.jpg: Arriving happily back in the sunny barn courtyard, the muddy piggy sits politely beneath Fin's crooked golden straw hat. Fin gently lifts his woven golden straw hat off the smiling piggy, gives it two brisk dusting pats, and pops it squarely back onto his curls thanking the piggy! Fin adjusts the kelly-green hat ribbon with a proud grin while the muddy piggy gazes eagerly up at the shiny red apple in Alex's hand. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.9s): \"Thank you for my hat!\" (Fin speaks clearly from t=0.3s to t=2.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: soft straw pat, friendly piggy oink, cheerful toddler giggle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching arriving at clean barn yard · Fin gently lifts straw hat prop #8 back off piggy ear with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "561435efdb7116bd",
+    "dialogue": "Thank you for my hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Courtyard Two-Shot, 35mm: Anchored on 039.jpg: Arriving happily back in the sunny barn courtyard, the muddy piggy sits politely beneath Fin's crooked golden straw hat. Fin gently lifts his woven golden straw hat off the smiling piggy, gives it two brisk dusting pats, and pops it squarely back onto his curls thanking the piggy! Fin adjusts the kelly-green hat ribbon with a proud grin while the muddy piggy gazes eagerly up at the shiny red apple in Alex's hand. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep44_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0286–0291 | kb location: env_33_sunny_farm_barn cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Wash-Deck Two-Shot, 35mm lens. Medium wash-deck two-shot tracking the piggy's joyful willing hop into the tub Shot 1 (0s-6s): Medium Wash-Deck Two-Shot, 35mm: Anchored on 040.jpg: Zero chasing needed! Alex holds the shiny red apple smoothly just above the shimmering white bubbles of the pastel-blue tub. Alex invites the piggy right in—and the muddy piggy trots joyfully up the low wooden mini ramp and hops straight into the warm foamy bubble tub all by itself! A fluffy dome of white soap suds bounces playfully upward as the piggy splashes its clean little front hooves in pure bath-time joy. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Step right into the bubble tub!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: light wooden ramp patter, cozy bubbly water plop, happy piggy squeal.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex holds red apple #10 over warm foamy blue tub · piggy walks happily up wooden ramp with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a43a5c602abe674b",
+    "dialogue": "Step right into the bubble tub!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Wash-Deck Two-Shot, 35mm: Anchored on 040.jpg: Zero chasing needed! Alex holds the shiny red apple smoothly just above the shimmering white bubbles of the pastel-blue tub. Alex invites the piggy right in—and the muddy piggy trots joyfully up the low wooden mini ramp and hops straight into the warm foamy bubble tub all by itself! A fluffy dome of white soap suds bounces playfully upward as the piggy splashes its clean little front hooves in pure bath-time joy. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep44_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0293–0298 | kb location: env_33_sunny_farm_barn cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Courtyard Two-Shot, 35mm lens. High 3/4 courtyard framing capturing the towering bubble-wig comedy beat Shot 1 (0s-6s): High 3/4 Courtyard Two-Shot, 35mm: Anchored on 041.jpg: Inside the foaming pastel-blue tub, Fin scoops up two huge handfuls of shimmering white soap suds with a mischievous grin. Fin perches a towering fluffy crown of white soap bubbles right atop the smiling piggy's head giggling about its big bubble hat while Alex gently washes away every last streak of mud! Wearing its towering white bubble wig like a fancy royal crown, the rosy piggy gives one hilarious dignified snort as a tiny bubble pops on top. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Big fluffy bubble hat!\" (Fin speaks clearly from t=0.3s to t=2.4s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: bubbly foam squish, gentle sponge scrub, joyful sibling laughter.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching towering white soap bubbles crown smiling piggy · Fin & Alex gently scrub ears & hooves with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "24318d972558b5d0",
+    "dialogue": "Big fluffy bubble hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Courtyard Two-Shot, 35mm: Anchored on 041.jpg: Inside the foaming pastel-blue tub, Fin scoops up two huge handfuls of shimmering white soap suds with a mischievous grin. Fin perches a towering fluffy crown of white soap bubbles right atop the smiling piggy's head giggling about its big bubble hat while Alex gently washes away every last streak of mud! Wearing its towering white bubble wig like a fancy royal crown, the rosy piggy gives one hilarious dignified snort as a tiny bubble pops on top. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep44_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0300–0305 | kb location: env_33_sunny_farm_barn cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Close Two-Shot, 35mm lens. Low toddler-eye close two-shot with crisp sparkle detail on the rinse mist Shot 1 (0s-6s): Low Toddler-Eye Close Two-Shot, 35mm: Anchored on 042.jpg: Alex aims the coiled green garden hose with its yellow spray nozzle cleanly over the soapy pastel-blue tub. A gentle sparkling mist rinses away every last soap bubble until the baby piggy gleams 100% spotless rosy-pink from snout tip to curly tail as Alex cheers! The spotless rosy-pink baby piggy shakes out one shimmering halo of tiny water droplets in ~5500K sunlight while both brothers beam in triumph. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Sparkling clean from nose to tail!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: soft water spray shimmer, bright sparkle chime, happy piggy shake.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching soft warm mist from green hose prop #9 rinses bubbles away · piggy spotless rosy-pink with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bf4ff84bbb76903d",
+    "dialogue": "Sparkling clean from nose to tail!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Close Two-Shot, 35mm: Anchored on 042.jpg: Alex aims the coiled green garden hose with its yellow spray nozzle cleanly over the soapy pastel-blue tub. A gentle sparkling mist rinses away every last soap bubble until the baby piggy gleams 100% spotless rosy-pink from snout tip to curly tail as Alex cheers! The spotless rosy-pink baby piggy shakes out one shimmering halo of tiny water droplets in ~5500K sunlight while both brothers beam in triumph. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep44_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0307–0312 | kb location: env_33_sunny_farm_barn cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Courtyard Two-Shot, 35mm lens. Medium courtyard two-shot holding cozy sunlit towel-dry warmth, zero drifting zoom Shot 1 (0s-6s): Medium Courtyard Two-Shot, 35mm: Anchored on 043.jpg: Lifting the gleaming rosy-pink piggy gently onto the sunny wooden deck, Alex unfolds the fluffy pastel-mint cotton towel. Alex wraps the spotless piggy snugly and gives it a brisk cozy rub-down declaring it dry and cozy while the piggy wiggles happily! Snuggled inside the mint towel, the clean rosy piggy pokes its gleaming pink snout out and wiggles its curly pink tail in happy rhythm. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–1.9s): \"Dry and cozy!\" (Alex speaks clearly from t=0.3s to t=1.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=4.1s tail margin).) Audio & Voice: soft cozy terry-cloth pat, happy little piggy wiggle-oink.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex pats spotless rosy piggy dry in fluffy mint towel prop #6 with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2d65737e9970c111",
+    "dialogue": "Dry and cozy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Courtyard Two-Shot, 35mm: Anchored on 043.jpg: Lifting the gleaming rosy-pink piggy gently onto the sunny wooden deck, Alex unfolds the fluffy pastel-mint cotton towel. Alex wraps the spotless piggy snugly and gives it a brisk cozy rub-down declaring it dry and cozy while the piggy wiggles happily! Snuggled inside the mint towel, the clean rosy piggy pokes its gleaming pink snout out and wiggles its curly pink tail in happy rhythm. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep44_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0314–0319 | kb location: env_33_sunny_farm_barn cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Two-Shot, 35mm lens. Warm medium close-up two-shot with gentle affectionate push-in, zero drifting zoom Shot 1 (0s-6s): Medium Close-Up Two-Shot, 35mm: Anchored on 044.jpg: Fin brushes the last tiny golden hay wisp off his kelly-green frog romper grinning proudly at his spotless piggy. Alex leans down and affectionately dabs two tiny mud flecks completely off Fin's rosy cheeks with the clean corner of the mint towel telling him he is clean too! Gleaming 100% spotless, Fin grins ear-to-ear as the clean rosy piggy bumps its pink snout affectionately against Fin's knee. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"You are all clean too, Fin!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: gentle affectionate towel dab, bright happy toddler giggle.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex gently dabs the last tiny mud flecks off Fin's rosy cheek with clean towel corner with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3899642907b6db80",
+    "dialogue": "You are all clean too, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Two-Shot, 35mm: Anchored on 044.jpg: Fin brushes the last tiny golden hay wisp off his kelly-green frog romper grinning proudly at his spotless piggy. Alex leans down and affectionately dabs two tiny mud flecks completely off Fin's rosy cheeks with the clean corner of the mint towel telling him he is clean too! Gleaming 100% spotless, Fin grins ear-to-ear as the clean rosy piggy bumps its pink snout affectionately against Fin's knee. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep44_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0321–0326 | kb location: env_33_sunny_farm_barn cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Diagonal Yard Shot, 35mm lens. Brisk diagonal courtyard framing capturing rapid sibling cleanup rhythm Shot 1 (0s-6s): 180-Degree Diagonal Yard Shot, 35mm: Anchored on 045.jpg: Fast teamwork cleanup! Fin grabs the bright yellow sponge and pastel-blue brush while Alex lifts the green garden hose. Fin lines up the sponge and brush neatly on the wooden bench with crisp taps while Alex coils the hose smoothly beside the red barn wall as Fin cheers for their clean barn! The spotless baby piggy sits proudly beside the tidy bench nodding like a tiny barn inspector surveying the spotless sunlit courtyard. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Clean barn, happy farm!\" (Fin speaks clearly from t=0.3s to t=2.4s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: crisp neat placement taps, cheerful rubber hose coil, sunny bird song.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin sets yellow sponge & brush on bench · Alex coils hose neatly · barn spotless with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5dd28908f3d30e0a",
+    "dialogue": "Clean barn, happy farm!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Diagonal Yard Shot, 35mm: Anchored on 045.jpg: Fast teamwork cleanup! Fin grabs the bright yellow sponge and pastel-blue brush while Alex lifts the green garden hose. Fin lines up the sponge and brush neatly on the wooden bench with crisp taps while Alex coils the hose smoothly beside the red barn wall as Fin cheers for their clean barn! The spotless baby piggy sits proudly beside the tidy bench nodding like a tiny barn inspector surveying the spotless sunlit courtyard. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep44_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0328–0333 | kb location: env_33_sunny_farm_barn cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_fin @char_alex @env_33_sunny_farm_barn @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Courtyard Exit Shot, 35mm lens. Reciprocal courtyard exit tracking shot marching proudly through the white archway Shot 1 (0s-6s): 180-Degree Courtyard Exit Shot, 35mm: Anchored on 046.jpg: Holding the shiny red apple smoothly ahead, Fin checks the gleaming spotless piggy walking neatly beside his sneakers. Fin marches proudly through the white wooden archway calling out that it is photo time while the sparkling rosy-pink piggy trots happily at his heel! Alex follows right behind flashing a proud thumbs-up as Fin and the spotless piggy step out into the bright sunlit wildflower meadow. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.9s): \"Stay clean, please! Photo time!\" (Fin speaks clearly from t=0.3s to t=2.9s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: upbeat confident footsteps, happy tiny hooves, warm sunny breeze.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin leads spotless rosy-pink piggy through white meadow gate using shiny red apple with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3273faae187262cc",
+    "dialogue": "Stay clean, please! Photo time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Courtyard Exit Shot, 35mm: Anchored on 046.jpg: Holding the shiny red apple smoothly ahead, Fin checks the gleaming spotless piggy walking neatly beside his sneakers. Fin marches proudly through the white wooden archway calling out that it is photo time while the sparkling rosy-pink piggy trots happily at his heel! Alex follows right behind flashing a proud thumbs-up as Fin and the spotless piggy step out into the bright sunlit wildflower meadow. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep44_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0335–0340 | kb location: env_34_farm_mud_meadow cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_emma @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Photo-Grass Two-Shot, 35mm lens. Medium-wide wildflower photo-grass two-shot capturing Mom's delighted surprise Shot 1 (0s-6s): Medium-Wide Photo-Grass Two-Shot, 35mm: Anchored on 047.jpg: Stepping onto the spotless daisy-and-buttercup grass, Fin presents the gleaming rosy-pink baby piggy sitting proudly beside him. Mom Emma clasps both hands joyfully in delighted amazement praising how clean the baby piggy looks! Fin puffs his little chest proudly under his straw hat while the spotless rosy piggy sits tall with big sparkling eyes gleaming in midday sunlight. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.3s–4.0s): \"Wow! The baby piggy is so clean!\" (Emma speaks clearly from t=0.3s to t=4.0s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.0s tail margin).) Audio & Voice: warm delighted mom gasp, gentle meadow breeze, proud piggy oink.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, clear slow A1-A2 enunciation); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching spotless wildflower photo grass · Mom Emma clasps hands in joyful amazement at clean piggy with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bc8a734e7d4c3949",
+    "dialogue": "Wow! The baby piggy is so clean!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium-Wide Photo-Grass Two-Shot, 35mm: Anchored on 047.jpg: Stepping onto the spotless daisy-and-buttercup grass, Fin presents the gleaming rosy-pink baby piggy sitting proudly beside him. Mom Emma clasps both hands joyfully in delighted amazement praising how clean the baby piggy looks! Fin puffs his little chest proudly under his straw hat while the spotless rosy piggy sits tall with big sparkling eyes gleaming in midday sunlight. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep44_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0342–0347 | kb location: env_34_farm_mud_meadow cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_emma @char_alex @env_34_farm_mud_meadow @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Meadow Two-Shot, 35mm lens. Crisp medium meadow two-shot holding warm sibling-and-mom comedic timing Shot 1 (0s-6s): Medium Meadow Two-Shot, 35mm: Anchored on 048.jpg: Alex steps beside Emma rubbing the back of his tousled brown hair with a sheepish, proud big-brother smile. Alex holds up three fingers confessing playfully that they only washed the piggy three times while Mom Emma bursts into a warm affectionate laugh! Emma shakes her head smiling tenderly through her round glasses, utterly charmed by the brothers' epic clean-up teamwork. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"We only washed it... three times!\" (Alex speaks clearly from t=0.3s to t=3.5s while Emma keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: warm affectionate mom laugh, playful brother chuckle.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Alex rubs back of neck grinning · Mom Emma shares warm amused laugh with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0e49e3a2a614a0e1",
+    "dialogue": "We only washed it... three times!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Meadow Two-Shot, 35mm: Anchored on 048.jpg: Alex steps beside Emma rubbing the back of his tousled brown hair with a sheepish, proud big-brother smile. Alex holds up three fingers confessing playfully that they only washed the piggy three times while Mom Emma bursts into a warm affectionate laugh! Emma shakes her head smiling tenderly through her round glasses, utterly charmed by the brothers' epic clean-up teamwork. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep44_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0349–0354 | kb location: env_34_farm_mud_meadow cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_ben @char_ruby @env_34_farm_mud_meadow; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Meadow Two-Shot, 35mm lens. High 3/4 sunny meadow two-shot framing Dad's camera setup and Ruby's wave Shot 1 (0s-6s): High 3/4 Meadow Two-Shot, 35mm: Anchored on 049.jpg: Dad Ben kneels smoothly on the sunlit wildflower grass adjusting his camera focus toward the brightest daisy patch. Ruby bounces eagerly waving both arms to call Fin, Alex, and the spotless piggy into the great midday photo light! Ben taps the camera shutter once to test focus, flashing a big encouraging dad grin across the spotless wildflower grass. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.3s–2.9s): \"Come sit here! Great light!\" (Ruby speaks clearly from t=0.3s to t=2.9s while Ben keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: crisp camera focus beep, joyful sister wave, bright birdsong.; Ruby speaks in a clear medium-high US 7yo girl voice (warm, patient, encouraging big-sister tone, cheerful natural inflection); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Ben kneels adjusting camera near yellow buttercups · Ruby waves warmly with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c2dccbce6474f4e0",
+    "dialogue": "Come sit here! Great light!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Meadow Two-Shot, 35mm: Anchored on 049.jpg: Dad Ben kneels smoothly on the sunlit wildflower grass adjusting his camera focus toward the brightest daisy patch. Ruby bounces eagerly waving both arms to call Fin, Alex, and the spotless piggy into the great midday photo light! Ben taps the camera shutter once to test focus, flashing a big encouraging dad grin across the spotless wildflower grass. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep44_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0356–0361 | kb location: env_34_farm_mud_meadow cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_emma @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Meadow Close Two-Shot, 35mm lens. Reciprocal meadow close two-shot locking warm focus on the apple crunch reward Shot 1 (0s-6s): 180-Degree Meadow Close Two-Shot, 35mm: Anchored on 050.jpg: Sitting proudly beside Fin's straw hat on the spotless daisy grass, the clean piggy gazes lovingly at the shiny red apple. Fin proudly offers the crunchy red apple calling it a good piggy—and the piggy leans forward taking one huge delighted crunchy nibble as Emma beams warmly! Cheeks puffed happily with crunchy apple, the spotless rosy piggy wiggles both floppy ears in pure bliss while Fin giggles warmly beside it. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–2.4s): \"Good piggy! Yummy apple!\" (Fin speaks clearly from t=0.3s to t=2.4s while Emma keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: crisp happy apple CRUNCH!, delighted piggy oink, tender mom smile.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin offers crunchy red apple prop #10 to spotless piggy · Emma smiles warmly with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8b00280f9a6b20a6",
+    "dialogue": "Good piggy! Yummy apple!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Meadow Close Two-Shot, 35mm: Anchored on 050.jpg: Sitting proudly beside Fin's straw hat on the spotless daisy grass, the clean piggy gazes lovingly at the shiny red apple. Fin proudly offers the crunchy red apple calling it a good piggy—and the piggy leans forward taking one huge delighted crunchy nibble as Emma beams warmly! Cheeks puffed happily with crunchy apple, the spotless rosy piggy wiggles both floppy ears in pure bliss while Fin giggles warmly beside it. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep44_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0363–0368 | kb location: env_34_farm_mud_meadow cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_ben @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Photo-Grass Two-Shot, 35mm lens. Medium-wide wildflower photo-grass two-shot holding crisp family-portrait framing Shot 1 (0s-6s): Medium-Wide Photo-Grass Two-Shot, 35mm: Anchored on 051.jpg: PHOTO PAIR 1! Dad Ben crouches warmly beside Fin on the spotless wildflower grass with the gleaming rosy piggy centered between them. Ben beams cheerfully telling Fin to give a big smile and say farm right as the bright camera shutter clicks! Fin flashes a huge toothy grin and the spotless piggy tilts its pink snout up cheerfully holding the picture-perfect portrait pose. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.3s–2.9s): \"Big smile, Fin! Say farm!\" (Ben speaks clearly from t=0.3s to t=2.9s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: warm dad cheer, cheerful camera shutter CLICK!; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Dad Ben crouches beside Fin with spotless pink piggy sitting between them with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "eaaab22c76b9fa72",
+    "dialogue": "Big smile, Fin! Say farm!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium-Wide Photo-Grass Two-Shot, 35mm: Anchored on 051.jpg: PHOTO PAIR 1! Dad Ben crouches warmly beside Fin on the spotless wildflower grass with the gleaming rosy piggy centered between them. Ben beams cheerfully telling Fin to give a big smile and say farm right as the bright camera shutter clicks! Fin flashes a huge toothy grin and the spotless piggy tilts its pink snout up cheerfully holding the picture-perfect portrait pose. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep44_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0370–0375 | kb location: env_34_farm_mud_meadow cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_emma @char_alex @env_34_farm_mud_meadow; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Meadow Two-Shot, 35mm lens. Warm medium meadow two-shot framing Mom and Alex's proud celebratory hug Shot 1 (0s-6s): Medium Meadow Two-Shot, 35mm: Anchored on 052.jpg: PHOTO PAIR 2! Mom Emma wraps Alex in a warm proud side hug on the sunlit wildflower grass. Emma smiles brightly calling them the best piggy helpers ever while Alex beams a victorious double thumbs-up straight toward the lens! Alex puffs his chest proudly beaming at Mom right on the crisp camera shutter click as daisies sway gently in midday sun. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.3s–2.4s): \"Best piggy helpers ever!\" (Emma speaks clearly from t=0.3s to t=2.4s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: affectionate laugh, crisp camera shutter CLICK!; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, clear slow A1-A2 enunciation); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Mom Emma gives Alex affectionate side hug · Alex beams proud thumbs-up with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "088c0be35e9a445a",
+    "dialogue": "Best piggy helpers ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Meadow Two-Shot, 35mm: Anchored on 052.jpg: PHOTO PAIR 2! Mom Emma wraps Alex in a warm proud side hug on the sunlit wildflower grass. Emma smiles brightly calling them the best piggy helpers ever while Alex beams a victorious double thumbs-up straight toward the lens! Alex puffs his chest proudly beaming at Mom right on the crisp camera shutter click as daisies sway gently in midday sun. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep44_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0377–0382 | kb location: env_34_farm_mud_meadow cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_ruby @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: High 3/4 Photo-Grass Two-Shot, 35mm lens. High 3/4 photo-grass two-shot capturing Ruby, Fin, and the hero piggy portrait Shot 1 (0s-6s): High 3/4 Photo-Grass Two-Shot, 35mm: Anchored on 053.jpg: PHOTO PAIR 3! Ruby kneels warmly beside Fin on the wildflower grass with the spotless smiling rosy piggy posing proudly between them. Ruby cheers aloud right on the crisp camera shutter CLICK declaring it the perfect farm picture! Right between Fin and Ruby, the gleaming rosy piggy perks both floppy ears up high and flashes its brightest sparkling smile. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.3s–2.4s): \"Click! Perfect farm picture!\" (Ruby speaks clearly from t=0.3s to t=2.4s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: bright camera shutter CLICK!, joyful sibling cheer, happy piggy oink.; Ruby speaks in a clear medium-high US 7yo girl voice (warm, patient, encouraging big-sister tone, cheerful natural inflection); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Ruby kneels beside Fin holding spotless pink piggy between them · CLICK! with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "42cc10178f679b7f",
+    "dialogue": "Click! Perfect farm picture!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 3/4 Photo-Grass Two-Shot, 35mm: Anchored on 053.jpg: PHOTO PAIR 3! Ruby kneels warmly beside Fin on the wildflower grass with the spotless smiling rosy piggy posing proudly between them. Ruby cheers aloud right on the crisp camera shutter CLICK declaring it the perfect farm picture! Right between Fin and Ruby, the gleaming rosy piggy perks both floppy ears up high and flashes its brightest sparkling smile. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep44_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0384–0389 | kb location: env_34_farm_mud_meadow cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_ben @char_emma @env_34_farm_mud_meadow; keep exact character faces, proportions, outfits, and room geometry. Camera: Ground-Level Meadow Close Two-Shot, 35mm lens. Ground-level meadow close two-shot holding tender parent celebration warmth Shot 1 (0s-6s): Ground-Level Meadow Close Two-Shot, 35mm: Anchored on 054.jpg: Dad Ben lowers the camera and tilts its preview screen smoothly toward Mom Emma on the sunlit wildflower grass. Both parents share a tender, joyful laugh admiring the crisp spotless family farm pictures as Ben calls it their best family farm day! Emma rests her hand warmly on Ben's shoulder as both smile fondly toward the kids across the bright daisy meadow. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.3s–2.9s): \"Our best family farm day!\" (Ben speaks clearly from t=0.3s to t=2.9s while Emma keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.1s tail margin).) Audio & Voice: warm parental laugh, soft summer breeze through daisies.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Ben tilts camera screen softly toward Mom Emma · warm joyful laugh with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f996bf39b8535f9c",
+    "dialogue": "Our best family farm day!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Ground-Level Meadow Close Two-Shot, 35mm: Anchored on 054.jpg: Dad Ben lowers the camera and tilts its preview screen smoothly toward Mom Emma on the sunlit wildflower grass. Both parents share a tender, joyful laugh admiring the crisp spotless family farm pictures as Ben calls it their best family farm day! Emma rests her hand warmly on Ben's shoulder as both smile fondly toward the kids across the bright daisy meadow. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep44_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0391–0396 | kb location: env_34_farm_mud_meadow cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Meadow Two-Shot, 35mm lens. Wide sunlit meadow two-shot holding relaxed payoff before the cheeky twist Shot 1 (0s-6s): Wide Meadow Two-Shot, 35mm: Anchored on 055.jpg: BUTTON GAG SETUP! Relaxing proudly after the family photos, Fin pats the spotless rosy-pink baby piggy beside him. Fin beams proudly celebrating that they did it and kept it so clean—right as that exact same bright yellow butterfly flutters playfully back over the shallow glossy mud puddle! The yellow butterfly loops teasingly past the clean piggy's pink snout—instantly its big dark-brown eyes sparkle with cheeky mischief. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–4.0s): \"We did it! You are so clean!\" (Fin speaks clearly from t=0.3s to t=4.0s while Alex keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.0s tail margin).) Audio & Voice: relieved happy sigh, soft mischievous butterfly wing flutter.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin relaxes patting spotless piggy · yellow butterfly drifts back over distant mud puddle with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "75a4b8af8dea262b",
+    "dialogue": "We did it! You are so clean!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Meadow Two-Shot, 35mm: Anchored on 055.jpg: BUTTON GAG SETUP! Relaxing proudly after the family photos, Fin pats the spotless rosy-pink baby piggy beside him. Fin beams proudly celebrating that they did it and kept it so clean—right as that exact same bright yellow butterfly flutters playfully back over the shallow glossy mud puddle! The yellow butterfly loops teasingly past the clean piggy's pink snout—instantly its big dark-brown eyes sparkle with cheeky mischief. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep44_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0398–0403 | kb location: env_34_farm_mud_meadow cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Meadow Two-Shot, 35mm lens. Brisk lateral meadow tracking two-shot following the piggy's cheeky hat-scoop dash Shot 1 (0s-6s): Medium Meadow Two-Shot, 35mm: Anchored on 056.jpg: The sparkling pink piggy scoops Fin's floppy golden straw hat straight onto its ears with one joyful nose-flick! Both brothers whip their heads around in playful disbelief as Alex shouts for Fin to stop it while the hat-wearing piggy bounces three joyful steps toward the shimmering puddle edge! Beneath Fin's crooked straw hat, the joyful piggy pauses right at the glossy mud puddle edge, wiggles its curly tail, and glances back with a huge cheeky grin. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–2.4s): \"Uh-oh... Fin, stop it!\" (Alex speaks clearly from t=0.3s to t=2.4s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=3.6s tail margin).) Audio & Voice: comic bouncy pizzicato hops, playful alarmed brother voice.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching boys turn heads in playful disbelief · piggy scoops Fin's straw hat and bounces toward puddle with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "71235c1976689919",
+    "dialogue": "Uh-oh... Fin, stop it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Meadow Two-Shot, 35mm: Anchored on 056.jpg: The sparkling pink piggy scoops Fin's floppy golden straw hat straight onto its ears with one joyful nose-flick! Both brothers whip their heads around in playful disbelief as Alex shouts for Fin to stop it while the hat-wearing piggy bounces three joyful steps toward the shimmering puddle edge! Beneath Fin's crooked straw hat, the joyful piggy pauses right at the glossy mud puddle edge, wiggles its curly tail, and glances back with a huge cheeky grin. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep44_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0405–0410 | kb location: env_34_farm_mud_meadow cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_fin @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Hero Shot, 35mm lens. Low toddler-eye hero shot capturing the button-gag splash and cheeky wink Shot 1 (0s-6s): Low Toddler-Eye Hero Shot, 35mm: Anchored on 057.jpg: BUTTON GAG CALLBACK! Wearing Fin's golden straw hat crookedly, the joyful piggy bounces lightly onto the shallow glossy mud puddle edge. PLOP! The piggy kicks ONE tiny playful splash right onto Fin's rosy nose tip as Fin groans comically that it is muddy again! With one glossy mud freckle on its cheek beneath Fin's straw hat, the baby piggy flashes the camera a hilarious cheeky wink-oink while Fin giggles. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.3s–3.5s): \"Oh no, it is muddy again!\" (Fin speaks clearly from t=0.3s to t=3.5s; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: cute little mud PLOP!, comical boop on nose, cheeky piggy wink-oink, warm giggle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm, light breath, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching BUTTON GAG · piggy wears Fin's straw hat, hops into mud edge, kicks one tiny drop onto Fin's nose & winks! with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b7397a8e41199ba8",
+    "dialogue": "Oh no, it is muddy again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Hero Shot, 35mm: Anchored on 057.jpg: BUTTON GAG CALLBACK! Wearing Fin's golden straw hat crookedly, the joyful piggy bounces lightly onto the shallow glossy mud puddle edge. PLOP! The piggy kicks ONE tiny playful splash right onto Fin's rosy nose tip as Fin groans comically that it is muddy again! With one glossy mud freckle on its cheek beneath Fin's straw hat, the baby piggy flashes the camera a hilarious cheeky wink-oink while Fin giggles. Hold clean expressive final pose."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep44_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_44.md lines 0412–0417 | kb location: env_34_farm_mud_meadow cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin @char_alex @env_34_farm_mud_meadow @creature_piggy_ep44 @creature_piggy_states_ep44 @props_ep44_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: 180-Degree Sunny Meadow Outro Shot, 35mm lens. Reciprocal sunny meadow outro two-shot holding celebratory family-comedy energy Shot 1 (0s-6s): 180-Degree Sunny Meadow Outro Shot, 35mm: Anchored on 058.jpg: CHEERFUL OUTRO! Fin and Alex burst into warm sunny laughter raising the bright yellow sponge and fluffy pastel-mint towel high. Alex laughs announcing bath number four and waving bye right beside the grinning hat-wearing muddy piggy! Both brothers wave enthusiastically with huge joyful grins while the hat-wearing muddy piggy bounces happily once and flashes a bright final wink straight to camera. Hold clean expressive final pose. Lighting: Crisp ~5500K midday countryside sunlight with soft clean grounded shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.3s–3.5s): \"Time for bath number four! Bye!\" (Alex speaks clearly from t=0.3s to t=3.5s while Fin keep lips closed naturally; all characters hold silent expressive faces through end of clip (>=2.5s tail margin).) Audio & Voice: warm sibling laughter, happy piggy oink, cheerful sunny countryside ambience.; Alex speaks in a lively medium-high US 9yo boy voice (playful, energetic, supportive older-brother cadence, clear slow A1-A2 pacing); natural sunlit countryside ambience, no background music. End Frame: At 6s, characters hold their clear expressive end pose matching Fin & Alex burst into warm laughter holding sponge & mint towel beside hat-wearing muddy piggy, waving bye with zero stray motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "19efa0f390500786",
+    "dialogue": "Time for bath number four! Bye!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "180-Degree Sunny Meadow Outro Shot, 35mm: Anchored on 058.jpg: CHEERFUL OUTRO! Fin and Alex burst into warm sunny laughter raising the bright yellow sponge and fluffy pastel-mint towel high. Alex laughs announcing bath number four and waving bye right beside the grinning hat-wearing muddy piggy! Both brothers wave enthusiastically with huge joyful grins while the hat-wearing muddy piggy bounces happily once and flashes a bright final wink straight to camera. Hold clean expressive final pose."
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+# META MUSE VIDEO 2 (`muse-video-2.0`) — STANDALONE 26s MULTI-ANGLE BRANCH PROMPT (`EP_37` SCENES `031–034`)
+
+- **Target Engine:** Meta Muse Video 2 (`muse-video-2.0`, `720p @ 24fps` -> upscale `1080p/4K` in post)
+- **Duration:** `26 seconds` (8 distinct camera angles, `Hard cut` only, `STOP.` lock)
+- **Clean Single Reference Images (`EP_37/refs_single/` — NO collage/grid!):**
+  - `image_1`: `EP_37/image/031.jpg` (or `EP_37/refs_single/env_20_fossil_discovery_hall_cell_2.jpg` if generating direct from refs)
+  - `image_2`: `EP_37/refs_single/char_fin_front.png`
+  - `image_3`: `EP_37/refs_single/char_ruby_front.png`
+  - `image_4`: `EP_37/refs_single/env_20_fossil_discovery_hall_cell_9.jpg`
+  - `image_5`: `EP_37/refs_single/env_20_fossil_discovery_hall_cell_8.jpg`
+
+---
+
+## COPY-PASTE PROMPT (26s · 8 CAMERA ANGLES · NATIVE ENGLISH AUDIO)
+
+3D stylized Pixar/DreamWorks family animated feature film sequence, 16:9 widescreen, bright crisp ~5500K natural morning sunlight streaming through tall arched museum windows with soft neutral shadows and zero yellow tint. Characters stay strictly locked to their reference identities and proportions: Fin (85 cm toddler boy, golden curly hair, huge dark-brown eyes, rosy cheeks, kelly-green frog-print one-piece romper, no shoes or socks, both feet flat on wood floor) and Ruby (115 cm 7yo big sister, wavy chestnut hair with pastel pink hair bow strictly on her anatomical LEFT temple — viewer-right when facing camera — white puff-sleeve blouse, pastel-pink corduroy daisy pinafore, white frilly socks, pink-white sneakers). Setting: sunlit Fossil Discovery Hall with warm herringbone parquet wood floor, recessed beige 3-toe dinosaur footprint floor tiles, wooden-framed glass display cases holding giant spiral ammonites and golden amber specimens, and a pale sky-blue reading bench.
+
+Shot 1 (0.0-3.2s) — Reciprocal fossil hall wide two-shot on a locked static tripod, 28mm lens (matching image_1): Ruby on frame-left points earnestly down the recessed floor footprint aisle with a puzzled smile while Fin on frame-right holds a 28 cm colorful tri-fold museum map completely upside-down in both small hands, puffing out his cheeks like a stubborn chief detective.
+
+Shot 2 (3.2-6.2s) — Hard cut to a low toddler-height tracking close-up (65 cm) on a smooth lateral glide, 50mm lens: Framing Fin's determined sparkling dark-brown eyes peering over the upside-down map as he marches confidently the wrong direction toward the sunlit glass ammonite corner while Ruby shrugs playfully and follows behind.
+
+Shot 3 (6.2-9.5s) — Hard cut to a close-medium two-shot beside the sunlit wooden-framed glass fossil display cases on a locked static tripod, 35mm lens (matching image_4): Standing cleanly with both feet flat on the warm wood floor outside the glass (never touching or leaning on the case), Fin peers eagerly through his 22 cm teal magnifying glass in his right hand while his 24 cm green plush mini Triceratops sits upright on the floor before the glass as dino bait.
+
+Shot 4 (9.5-12.5s) — Hard cut to an over-the-shoulder (OTS) angle past Fin's oversized teal magnifying glass lens on a locked static tripod, 50mm lens: Looking straight through the crystal-clear sunlit glass case at the giant totally frozen spiral ammonite and golden amber specimens—completely motionless in awkward museum silence.
+
+Shot 5 (12.5-15.2s) — Hard cut to a deadpan reaction close-up on Ruby on frame-left on a locked static tripod, 50mm lens: Holding the folded colorful museum map in both hands beneath her left-temple pastel pink bow, Ruby glances from the motionless fossil down to hopeful Fin with an amused skeptical brow as faint distant footsteps fade completely away.
+
+Shot 6 (15.2-18.5s) — Hard cut to a medium two-shot beside the sunlit glass ammonite cases on a locked static tripod, 35mm lens: Ruby gently rotates the 28 cm colorful tri-fold museum map 180 degrees right-side-up in both hands and taps the dinosaur footprint trail icon with a playful 'uh-oh' smile.
+
+Shot 7 (18.5-22.2s) — Hard cut to a tight reaction close-up on Fin then a straight-on medium two-shot at the pale sky-blue reading bench on a locked static tripod, 35mm lens (matching image_5): Fin blinks wide-eyed lowering his magnifying glass, then plops sheepishly onto the pale sky-blue reading bench cushion beside his upright green plush Triceratops admitting their dead-end detour.
+
+Shot 8 (22.2-26.0s) — Hard cut to a dynamic low-angle encouraging pivot shot (65 cm) on a locked static tripod, 28mm lens: Holding the right-side-up museum map in her left hand, Ruby smiles warmly beneath her left-temple pastel pink bow and points back toward the recessed floor footprint aisle as Fin perks right back up gripping his teal magnifying glass with a determined detective grin. STOP.
+
+Audio (Native English A1-A2 Slow Dialogue + Diegetic Foley, no background music):
+- 0.4s-3.8s: Crisp folded paper map rustle and stubborn toddler steps; Fin speaks earnestly in a bright high-register toddler boy voice: "No! My map says check the snail rocks!"
+- 6.8s-10.3s: Quiet sunlit glass-hall room tone; Fin calls coaxingly toward the glass case: "Hello, snail dinosaur! Come out and play!"
+- 10.5s-15.0s: Long comedic awkward museum silence as faint distant hollow THUMP-THUMP footsteps fade completely away behind them.
+- 15.5s-19.0s: Crisp paper map flip and playful muted comedic beat; Ruby speaks warmly in a clear 7yo big-sister voice: "Uh-oh, Fin! Your map was upside down!"
+- 19.6s-23.2s: Soft blue bench cushion plop; Fin admits sheepishly then perks up brightly: "Oops! Dead end! Let us follow real footprints!"
+- 23.2s-26.0s: Bright silent visual tail margin as Fin nods eagerly and grips his magnifying glass ready to chase the real footprints.

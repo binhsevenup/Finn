@@ -1,0 +1,1303 @@
+{
+  "episode_id": "EP_37",
+  "generated_at": "2026-12-21T09:41:00+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_36]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "env_19_dino_museum_atrium",
+        "tool_tag": "@env_19_dino_museum_atrium",
+        "plain_name": "the dino museum atrium",
+        "source": "[NEW: EP_37]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\env_19_dino_museum_atrium.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep37_grid",
+        "tool_tag": "@props_ep37_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_37]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\props_ep37_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_20_fossil_discovery_hall",
+        "tool_tag": "@env_20_fossil_discovery_hall",
+        "plain_name": "the fossil discovery hall",
+        "source": "[NEW: EP_37]",
+        "local_ref_path": "E:\\Finn\\EP_37\\refs\\env_20_fossil_discovery_hall.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "027",
+        "028",
+        "029",
+        "030",
+        "031"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "032",
+        "033",
+        "034",
+        "035",
+        "039"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "006",
+        "007",
+        "008",
+        "009",
+        "011"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "012",
+        "013"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "045",
+        "046",
+        "049",
+        "050",
+        "051"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "054"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "017",
+        "018",
+        "019",
+        "021",
+        "023"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "024"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "016",
+        "036",
+        "037",
+        "038"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "047",
+        "048",
+        "056",
+        "058"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "053"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "020",
+        "022",
+        "026"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "015",
+        "052"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_ben",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "043",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_alex",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "014"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_ben",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "scene_ids": [
+        "010"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "(attach scene_id ingredients + completed prior_scene_refs)"
+      ],
+      "scene_ids": [
+        "005",
+        "025",
+        "055",
+        "057"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep37_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2136,
+      "prompt_sha256": "1b67b4d74e76041a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: In-media-res comical disaster cleanly outside the 60 cm crimson velvet rope: sitting flat on his bottom on Screen-Left amid the fresh spill, Fin claps both hands to his rosy cheeks in wide-eyed 'uh-oh' panic staring straight up at the untouched 250 cm Triceratops skeleton as the crimson rope sways and a booming rumble shakes the dome overhead. **Environment:** @env_19_dino_museum_atrium cell 6 (row 2, col 3, single full-frame view: low 65 cm toddler eye-level angle outside 60 cm red velvet rope and brass stanchions looking up at towering 250 cm Triceratops skeleton beneath glass dome). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier wooden book cart bumped crooked against an outer stanchion with 5–6 colorful dino books scattered on parquet floor; prop #10 wooden 'LOOK WITH YOUR EYES' sign tipped crooked sideways; prop #1 popped-open yellow 'Fin's' lunchbox with prop #2 whole yellow banana peeking out; prop #3 teal magnifying glass resting by Fin's feet. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm, #10=32 cm] **Lighting:** crisp ~5500K early-morning skylight through arched glass dome, soft neutral shadows, zero yellow cast. **Camera:** Low Toddler Eye-Level (65 cm) Heroic Up-Angle, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin cleanly outside 60 cm velvet rope vs untouched 250 cm skeleton (zero crossing rope, zero broken bones); hands on cheeks; zero text overlays. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep37_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2307,
+      "prompt_sha256": "ee954e7a7e8c9950",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Scrambling upright onto both feet at Center-Left cleanly outside the 60 cm crimson velvet rope amid the spilled mess, Fin clutches prop #3 (teal magnifying glass) low in his right hand and presses his left index finger frantically to his rosy lips to shush the towering 250 cm Triceratops skeleton as prop #10 (wooden 'LOOK WITH YOUR EYES' sign, still tipped sideways on the floor) rattles from a second booming rumble beside the bumped prop #5 (rolling wooden book cart) and scattered books. **Environment:** @env_19_dino_museum_atrium cell 2 (row 1, col 2, single full-frame view: front view of 250 cm Triceratops skeleton behind 60 cm red velvet rope, arched windows centered behind, ammonite relief, cream bench and archway right, blue dino poster left). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier rolling wooden book cart pushed slightly crooked on Screen-Left with 4–5 colorful books scattered on the parquet floor; prop #10 wooden 'LOOK WITH YOUR EYES' rule sign tipped crooked on its side shivering on floor; prop #3 teal magnifying glass held in Fin's right hand; prop #1 popped-open yellow 'Fin's' lunchbox with prop #2 whole yellow banana peeking out beside his feet outside the red rope. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm, #10=32 cm] **Lighting:** crisp ~5500K morning skylight, clean neutral highlights, zero yellow cast. **Camera:** Front Straight-On Medium-Wide Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin cleanly outside 60 cm velvet rope; exact prop #10 wood sign wording; both feet flat on floor; untouched skeleton. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep37_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2183,
+      "prompt_sha256": "eff1bffa9cc86c1a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Trying frantically to hide the noisy evidence away from the rumbling dinosaur, Fin stands at Center-Left facing forward toward the wide cream-stone archway and shoves prop #5 (two-tier rolling wooden book cart hastily reloaded with crooked messy stacks of colorful books) with both small hands — pushing slightly too hard so the cart begins rolling briskly through the sunlit archway into the fossil discovery hall on its own! Behind him on the outer floor edge stands prop #10 (wooden 'LOOK WITH YOUR EYES' rule sign) hastily set back upright slightly crooked. **Environment:** @env_19_dino_museum_atrium cell 9 (row 3, col 3, single full-frame view: looking forward through wide cream-stone archway framed by green potted plants into sunlit fossil discovery hall ahead). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier light-wood rolling book cart reloaded with slightly messy crooked stacks of 'Dinosaurs of the World', 'Fossils', and 'Museum Guide' books rolling straight toward the sunlit archway; prop #10 wooden 'LOOK WITH YOUR EYES' sign set upright slightly crooked at left edge outside the rope. [prop scale: #10=32 cm] **Lighting:** crisp ~5500K radiant morning sun pouring through wide cream-stone archway, zero yellow cast. **Camera:** Archway Portal Medium-Wide Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin solo pushing #5 cart away toward fossil hall archway; both feet flat on wood floor; clear archway path. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep37_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2070,
+      "prompt_sha256": "15d6230bd4299d82",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: With the runaway book cart gone down the archway and another rumble echoing overhead, Fin crouches hurriedly at Center cleanly outside the 60 cm crimson velvet rope beside the settled brass stanchion, clutching prop #1 (popped-open yellow 'Fin's' lunchbox) with his left hand and eagerly grasping prop #2 (whole bright yellow banana resting inside) with his right hand as a sudden determined bribe idea sparkles in his wide dark-brown eyes. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #1 popped-open yellow plastic 'Fin's' lunchbox with sky-blue latch flipped up showing prop #2 whole bright yellow banana inside; prop #3 teal magnifying glass resting cleanly on floor beside prop #1 outside the rope (book cart #5 no longer in frame). [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K bright morning light across warm herringbone wood floor, zero yellow cast. **Camera:** Floor-Level Close-Up along Velvet Rope, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin crouching cleanly outside 60 cm red rope; book cart #5 cleared; whole banana #2 in open #1; zero text overlays. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep37_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [
+        "004"
+      ],
+      "char_length": 1875,
+      "prompt_sha256": "d924f5e8ef6c76ba",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Crouching cleanly outside the 60 cm crimson velvet rope beside his open yellow lunchbox, Fin lifts prop #2 (whole unpeeled bright yellow banana) upward with both small hands and admires the shiny curved snack proudly with rosy cheeks and sparkling dark-brown eyes. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). @004 continuity-only reference keeping exact prop alignment; Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 whole unpeeled bright yellow banana lifted in both small hands; prop #1 open yellow 'Fin's' lunchbox and prop #3 teal magnifying glass resting beside Fin on parquet floor outside the red rope. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K morning daylight illuminating clean bright primary colors, zero yellow cast. **Camera:** Floor-Level Medium Close-Up, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin outside red rope; prop #2 whole unpeeled banana (not peeled yet); consistent lunchbox position. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep37_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1835,
+      "prompt_sha256": "8fa0d57fc15d3f1d",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing with both feet squarely flat on the wood floor cleanly outside the 60 cm crimson velvet rope on Screen-Left, Fin faces Screen-Right toward the towering 250 cm cream Triceratops skeleton and lifts prop #2 (whole unpeeled yellow banana) high with both hands in a friendly polite museum offering. **Environment:** @env_19_dino_museum_atrium cell 4 (row 2, col 1, single full-frame view: 45-deg left-front angle framing Triceratops horned skull behind 60 cm red velvet rope foreground and wide cream-stone archway on Screen-Right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 whole unpeeled bright yellow banana raised high with both hands toward the skeleton; prop #1 open yellow lunchbox resting on parquet floor beside Fin's feet outside the red rope. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K bright skylight from glass dome, soft clean neutral shadows, zero yellow cast. **Camera:** 45-Degree Two-Plane Medium Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin cleanly outside 60 cm red rope vs 250 cm skeleton; whole unpeeled banana; both feet flat on floor. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep37_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1921,
+      "prompt_sha256": "7d263f83409b7b78",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: The towering 250 cm Triceratops skeleton stands completely motionless on its oval wooden pedestal; standing cleanly on Screen-Left outside the 60 cm crimson velvet rope, Fin raises prop #3 (teal magnifying glass) in his right hand to examine its bone front legs while holding prop #2 (whole yellow banana) in his left hand and nodding with a sudden clever grin. **Environment:** @env_19_dino_museum_atrium cell 6 (row 2, col 3, single full-frame view: low 65 cm toddler eye-level angle outside 60 cm red velvet rope and brass stanchions looking up at towering 250 cm Triceratops skeleton beneath glass dome). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass raised in Fin's right hand; prop #2 whole unpeeled bright yellow banana held in Fin's left hand; prop #1 yellow lunchbox resting on parquet floor beside his feet outside the red rope. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K morning skylight, neutral bright highlights, zero yellow cast. **Camera:** Low-Angle Medium Shot (65 cm), 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin outside 60 cm red rope; right hand holds #3, left hand holds whole #2 banana; skeleton still. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep37_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1891,
+      "prompt_sha256": "e6dfc5604aa5c7e7",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Crouching neatly at Center cleanly outside the 60 cm crimson velvet rope beside prop #1 (yellow lunchbox) with prop #3 (teal magnifying glass) resting beside it, Fin uses both small hands with focused gentle care to peel back three curled yellow flaps on prop #2 (half-peeled bright yellow banana revealing its creamy white tip). **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 half-peeled bright yellow banana with three curved yellow peel flaps exposing creamy white banana fruit; prop #1 closed/resting yellow 'Fin's' lunchbox and prop #3 teal magnifying glass resting beside it outside the red rope. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K bright daylight across warm parquet floor, zero yellow cast. **Camera:** Floor-Level Close-Up, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin outside red rope; exact 3-flap half-peeled banana state #2; magnifying glass resting by lunchbox. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep37_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1972,
+      "prompt_sha256": "ce8364d37dc9aba7",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Glancing respectfully toward prop #10 (wooden 'LOOK WITH YOUR EYES' sign), Fin refuses to cross the 60 cm crimson velvet rope; instead he snaps closed prop #1 (yellow lunchbox), balances prop #2 (half-peeled yellow banana) neatly atop the yellow lid cleanly outside the rope, and tiptoes backward toward the cream bench on Center-Left. **Environment:** @env_19_dino_museum_atrium cell 5 (row 2, col 2, single full-frame view: behind-bench reciprocal view past cream cushioned bench across atrium toward 250 cm Triceratops skeleton, red velvet rope, tall arched windows, and stone archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #1 closed yellow 'Fin's' lunchbox resting cleanly outside the 60 cm red rope with prop #2 half-peeled yellow banana balanced upright atop its lid; prop #10 wooden 'LOOK WITH YOUR EYES' sign standing cleanly beside the rope; prop #3 magnifying glass resting cleanly beside Fin. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm, #10=32 cm] **Lighting:** crisp ~5500K sunlit atrium, clean bright palette, zero yellow cast. **Camera:** Behind-Bench Medium-Wide Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** half-peeled banana #2 balanced atop closed #1 outside 60 cm red rope; Fin tiptoeing backward politely. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep37_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1815,
+      "prompt_sha256": "5abbc3567d5936d0",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers). Action: Alone inside the bright sunlit fossil hall near the open stone archway wearing prop #4 (volunteer lanyard) while straightening museum brochures beside a wooden display case, Ben pauses in comical amusement as his own stomach lets out a loud resonant rumble, chuckling sheepishly and rubbing his sage-olive polo tummy with his right hand. **Environment:** @env_20_fossil_discovery_hall cell 1 (row 1, col 1, single full-frame view: master wide fossil hall from atrium arch showing 3-toe dinosaur footprint floor tiles, wooden glass fossil cases under arched windows, sky-blue bench right, Triceratops glimpse left arch). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #4 royal-blue 'NATURAL HISTORY MUSEUM VOLUNTEER' lanyard hanging cleanly around Ben's neck; neat museum brochures along the wooden display ledge. **Lighting:** crisp ~5500K morning sunlight streaming through tall arched windows, zero yellow cast. **Camera:** Master Wide Shot of Fossil Discovery Hall, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben solo (zero Fin in room); exact volunteer badge #4; bright ~5500K sunlight. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep37_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1853,
+      "prompt_sha256": "7459bc141c9cc1a0",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Crouching excitedly beside the cream three-seater cushioned bench near the green potted plant as the booming echo rolls across the atrium roof, Fin hugs prop #6 (rounded green plush mini Triceratops) snugly under his left arm and lifts prop #3 (teal magnifying glass) in his right hand, beaming with total proud cartoon-logic delight. **Environment:** @env_19_dino_museum_atrium cell 8 (row 3, col 2, single full-frame view: straight-on view of cream 3-seater bench against cream limestone wall flanked by two potted green plants under circular ammonite relief medallion). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 soft green plush mini Triceratops with cream horns hugged in Fin's left arm; prop #3 teal magnifying glass raised cheerfully in Fin's right hand. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright sunlit limestone wall behind cream bench, soft neutral shadows, zero yellow cast. **Camera:** Straight-On Medium Shot of Cream Bench, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin beside cream bench; #6 green plush in left arm, #3 magnifying glass in right hand; clean romper. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep37_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2010,
+      "prompt_sha256": "0fb9faa6c4e2d17b",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Peeking out around the cream cushioned bench edge on Screen-Left while hugging prop #6 (green plush mini Triceratops) snugly under his left arm, Fin gazes thoughtfully across the wide sunlit atrium: prop #2 (half-peeled yellow banana) still sits completely untouched atop closed prop #1 (yellow lunchbox) outside the crimson velvet rope below the motionless 250 cm Triceratops skeleton. **Environment:** @env_19_dino_museum_atrium cell 1 (row 1, col 1, single full-frame view: master wide sunlit museum atrium on warm wood floor framing centered 250 cm cream Triceratops skeleton on wood pedestal behind 60 cm red velvet rope, arched glass skylight, cream bench and right archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 green plush mini Triceratops cradled cleanly in Fin's left arm; across floor outside red rope, prop #2 half-peeled yellow banana sits untouched atop closed prop #1 yellow lunchbox beside prop #10 sign. [prop scale: #1=22 cm, #2=18 cm, #6=24 cm, #10=32 cm] **Lighting:** crisp ~5500K bright skylight across wide atrium, clean neutral contrast, zero yellow cast. **Camera:** Wide Atrium Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin on Screen-Left peeking by bench; untouched banana #2 on #1 outside rope; motionless 250 cm skeleton. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep37_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1816,
+      "prompt_sha256": "cd7ed1a9aa5fb71b",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing at Screen-Left foreground looking straight toward the wide cream-stone archway leading into the bright fossil hall, Fin pivots sharply toward the sound of heavy rhythmic thumps ahead, gripping prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush mini Triceratops) in his left arm while locking eyes on the recessed footprint tiles ahead. **Environment:** @env_19_dino_museum_atrium cell 9 (row 3, col 3, single full-frame view: looking forward through wide cream-stone archway framed by green potted plants into sunlit fossil discovery hall ahead). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass gripped forward in Fin's right hand; prop #6 green plush mini Triceratops held snugly in Fin's left arm. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K radiant morning sun pouring through wide cream-stone archway, zero yellow cast. **Camera:** Archway Portal Medium-Wide Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin cleanly on wood floor facing stone archway; footprint tiles visible ahead through arch. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep37_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1972,
+      "prompt_sha256": "0432753c07e4755a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers). Action: Alone along the sunlit fossil glass cases aisle striding steadily toward the archway after catching the runaway cart, Alex pushes prop #5 (two-tier light-wood rolling book cart piled with slightly crooked messy stacks of colorful dinosaur and fossil guidebooks) with both hands, raising one amused eyebrow as its dark-grey rubber caster wheels bounce comically over a recessed floor tile seam. **Environment:** @env_20_fossil_discovery_hall cell 4 (row 2, col 1, single full-frame view: aisle along wooden glass ammonite and amber cases left and 3-toe footprint floor tiles right facing wide sunlit atrium archway ahead). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier light-wood rolling book cart with silver-mounted dark-grey rubber caster wheels loaded with slightly crooked messy stacks of 'Dinosaurs of the World', 'Fossils', and 'Museum Guide' books. **Lighting:** crisp ~5500K bright morning sunlight through tall arched windows with clean reflections on fossil glass cases, zero yellow cast. **Camera:** Aisle Tracking Medium-Wide Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 130 cm Alex solo (zero Fin); exact open blue denim jacket over dark-green T-Rex tee; prop #5 rolling cart with crooked book stacks. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep37_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2006,
+      "prompt_sha256": "c8053552d8e230cc",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @char_alex; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks); Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers). Action: On Screen-Left foreground, Fin peeks cautiously past the cream bench armrest hugging prop #6 (green plush mini Triceratops) with both arms and widens his eyes in amazement as through the distant Screen-Right stone archway opening, Alex rolls the upper wooden shelf of prop #5 (book cart stacked with colorful books) briskly past behind the arch. **Environment:** @env_19_dino_museum_atrium cell 2 (row 1, col 2, single full-frame view: front view of 250 cm Triceratops skeleton behind 60 cm red velvet rope, arched windows centered behind, ammonite relief, cream bench and archway right, blue dino poster left). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 green plush mini Triceratops hugged in Fin's arms; upper tier of prop #5 light-wood rolling book cart loaded with colorful museum books visible moving past the distant archway. [prop scale: #6=24 cm] **Lighting:** crisp ~5500K sunlit atrium, crisp clean colors, zero yellow cast. **Camera:** Front Medium-Wide Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin foreground Screen-Left vs distant 130 cm Alex passing Screen-Right arch; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep37_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1959,
+      "prompt_sha256": "610f0c2cd9ccdd8a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_alex and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Looking back toward the sunlit cream-stone archway, Alex pauses on Screen-Left beside parked prop #5 (wooden book cart) and waves prop #7 (colorful tri-fold museum map) cheerfully in his right hand; on Screen-Right, Fin peeks playfully around the stone arch pillar wearing a cool secret-agent grin and waves his right hand back calmly. **Environment:** @env_20_fossil_discovery_hall cell 2 (row 1, col 2, single full-frame view: reciprocal view toward wide stone archway Screen-Right showing Triceratops atrium beyond, sky-blue bench left, glass fossil cases center, footprint tiles foreground). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier wooden book cart loaded with museum books parked beside Alex; prop #7 colorful tri-fold museum map waved in Alex's right hand. **Lighting:** crisp ~5500K bright sunlit hall looking back toward the stone archway, zero yellow cast. **Camera:** Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 130 cm Alex vs 85 cm Fin; exact denim jacket over T-Rex tee on Alex; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep37_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1862,
+      "prompt_sha256": "5e4941d2aa208536",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: With the hall clear ahead, Detective Fin marches briskly on Screen-Left through the sunlit stone archway into the fossil discovery hall, holding prop #3 (teal magnifying glass) forward in his right hand and cradling prop #6 (green plush mini Triceratops) securely under his left arm while locking eyes on the trail of recessed footprint tiles. **Environment:** @env_20_fossil_discovery_hall cell 1 (row 1, col 1, single full-frame view: master wide fossil hall from atrium arch showing 3-toe dinosaur footprint floor tiles, wooden glass fossil cases under arched windows, sky-blue bench right, Triceratops glimpse left arch). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass held boldly ahead in Fin's right hand; prop #6 green plush mini Triceratops cradled cleanly in Fin's left arm. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright sunlit hall through skylights and tall arched windows, zero yellow cast. **Camera:** Wide Entrance Tracking Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin solo entering fossil hall; both feet flat on wood floor; clear footprint trail ahead. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep37_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1895,
+      "prompt_sha256": "c488b2feb9a2ca6a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Crouching close to the herringbone wood floor at Center, Fin leans eagerly over a recessed beige 3-toe dinosaur footprint floor tile and nearby prop #8 (thick light-grey EVA foam 3-toe dinosaur footprint mat), sweeping prop #3 (teal magnifying glass) in his right hand across the huge toe marks with amazed wide dark-brown eyes. **Environment:** @env_20_fossil_discovery_hall cell 6 (row 2, col 3, single full-frame view: low 65 cm floor close-up centered on recessed beige square 3-toe dinosaur footprint tile in warm herringbone floor with glass fossil cases behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass swept in Fin's right hand above the recessed floor tile; prop #8 thick light-grey EVA foam rounded 3-toe dinosaur footprint mat resting neatly beside the recessed beige tile on the wood floor. [prop scale: #3=22 cm] **Lighting:** crisp ~5500K morning sunbeams across polished parquet planks and recessed tile, zero yellow cast. **Camera:** Low Floor Footprint Close-Up (65 cm), 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin crouching cleanly on floor; exact #8 grey foam footprint mat and recessed tile textures. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep37_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1857,
+      "prompt_sha256": "a9bec016a5bd76a6",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Kneeling at Center beside the curving trail of floor footprints from a high overhead angle, Fin sets prop #6 (cute green plush mini Triceratops) upright right beside prop #8 (large light-grey EVA foam 3-toe footprint mat) to compare their comic sizes, then lifts both small hands to his rosy cheeks in playful cartoon-logic awe. **Environment:** @env_20_fossil_discovery_hall cell 7 (row 3, col 1, single full-frame view: high 60-deg overhead view of curving 3-toe footprint floor tile trail on herringbone floor, sky-blue bench right, glass fossil cases along top). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 small green plush mini Triceratops sitting upright on the wood floor right next to prop #8 large light-grey EVA foam 3-toe dinosaur footprint mat along the footprint tile trail. [prop scale: #6=24 cm] **Lighting:** crisp ~5500K bright overhead skylight illuminating the footprint trail evenly, zero yellow cast. **Camera:** High 60-Degree Overhead Medium Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin kneeling on wood floor; clear size contrast between tiny #6 plush and big #8 foam footprint. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep37_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2003,
+      "prompt_sha256": "963a9025bdd8a6cf",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers). Action: Kneeling playfully at Center-Right behind a wooden-framed glass ammonite display case out of sight of the main aisle, Ruby switches on prop #9 (cream-ivory portable three-legged LED spotlight) with her right hand and lifts prop #7 (colorful folded museum map) in her left hand toward the warm glowing beam, smiling excitedly at the shadow shapes it projects. **Environment:** @env_20_fossil_discovery_hall cell 5 (row 2, col 2, single full-frame view: corner angle behind wooden glass ammonite display case looking diagonally across sunlit herringbone floor toward sky-blue bench and arched left windows). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 cream-ivory portable three-legged LED spotlight glowing brightly on the wood floor with grey rubber foot pads; prop #7 colorful tri-fold museum map held up in Ruby's left hand. [prop scale: #9=20 cm] **Lighting:** crisp ~5500K morning sunbeams blended with warm glowing beam from portable three-legged LED spotlight, zero yellow cast. **Camera:** Medium Shot Behind Glass Case, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby solo (zero Fin); pastel pink bow clip on her anatomical LEFT temple; cream 3-legged spotlight #9. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep37_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1952,
+      "prompt_sha256": "173cf599622f5cd1",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing on Screen-Right foreground with both feet flat on the warm wood floor facing the broad sunlit cream limestone wall on Screen-Left, Fin grips prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush mini Triceratops) in his left arm while gasping at a giant playful bobbing dinosaur silhouette cast across the bright sunlit wall. **Environment:** @env_20_fossil_discovery_hall cell 3 (row 1, col 3, single full-frame view: broad cream limestone shadow wall on left-center bathed in diagonal morning sunlight beams from arched right window, sky-blue bench at right corner). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass in Fin's right hand; prop #6 green plush mini Triceratops hugged in Fin's left arm; crisp playful dark dinosaur-shaped shadow silhouette projected onto the sunlit Screen-Left wall. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright diagonal morning sunlight across cream limestone wall with clean playful silhouette, zero horror darkness. **Camera:** Medium-Wide Wall Reaction Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin solo on Screen-Right; both feet flat on floor; bright sunlit wall with playful silhouette only. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep37_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1958,
+      "prompt_sha256": "0b6bdee81141b15f",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers). Action: Laughing happily to herself while kneeling at Center behind the wooden glass fossil case, Ruby rests her folded museum map cleanly beside glowing prop #9 (cream three-legged portable LED spotlight) and cups both hands together right in front of the warm beam, opening and closing her fingers in a silly chomping dinosaur jaw shadow puppet. **Environment:** @env_20_fossil_discovery_hall cell 5 (row 2, col 2, single full-frame view: corner angle behind wooden glass ammonite display case looking diagonally across sunlit herringbone floor toward sky-blue bench and arched left windows). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 glowing cream-ivory three-legged portable LED spotlight standing on parquet floor; prop #7 folded colorful museum map resting neatly beside the lamp base. [prop scale: #9=20 cm] **Lighting:** crisp ~5500K bright sunlit hall with warm glowing spotlight beam across Ruby's cupped hands, zero yellow cast. **Camera:** Medium Close-Up Behind Glass Case, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby solo (zero Fin); pink bow clip on her anatomical LEFT temple (viewer-right); 3-legged spotlight #9. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep37_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1779,
+      "prompt_sha256": "d72736336be0d452",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Perched boldly at Center on the pale sky-blue cushioned reading bench instead of running away, Fin narrows his eyebrows with fearless cartoon-logic grit, looks down at prop #6 (green plush mini Triceratops) in his left arm and prop #3 (teal magnifying glass) in his right hand, and breaks into a clever mischievous grin. **Environment:** @env_20_fossil_discovery_hall cell 8 (row 3, col 2, single full-frame view: straight-on view of pale sky-blue cushioned reading bench against sunlit cream limestone wall on herringbone wood floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 green plush mini Triceratops cradled in Fin's left arm; prop #3 teal magnifying glass held upright in Fin's right hand. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright morning sunlight across pale sky-blue bench and cream limestone wall, zero yellow cast. **Camera:** Straight-On Medium Shot of Blue Bench, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin sitting cleanly on pale sky-blue bench; zero crying; mischievous confident grin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep37_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1887,
+      "prompt_sha256": "c61959fcb8997d0e",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Stepping boldly into the bright diagonal sunbeam at Center-Right facing the broad sunlit limestone wall on Screen-Left, clever Fin hoists prop #6 (green plush mini Triceratops) high in his left hand and holds prop #3 (teal magnifying glass) right in front of it with his right hand, lining up the beam to cast a colossal horned shadow. **Environment:** @env_20_fossil_discovery_hall cell 3 (row 1, col 3, single full-frame view: broad cream limestone shadow wall on left-center bathed in diagonal morning sunlight beams from arched right window, sky-blue bench at right corner). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 green plush mini Triceratops lifted high in Fin's left hand; prop #3 teal magnifying glass aimed before it in Fin's right hand; huge budding horned shadow forming on Screen-Left sunlit wall. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright diagonal sunlit beam crossing open cream limestone wall, zero yellow cast. **Camera:** Dynamic Low-Angle Medium Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin standing with both feet flat on wood floor; left hand holds #6 plush, right hand holds #3 lens. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep37_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [
+        "024"
+      ],
+      "char_length": 2008,
+      "prompt_sha256": "6b09211b2de208e1",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Waving prop #6 (green plush mini Triceratops) and prop #3 (teal magnifying glass) closer to the light beam from Screen-Right foreground, Fin projects an enormous towering three-horned Triceratops shadow silhouette across the Screen-Left sunlit limestone wall that completely dwarfs the smaller chomping hand shadow beside it while grinning triumphantly. **Environment:** @env_20_fossil_discovery_hall cell 3 (row 1, col 3, single full-frame view: broad cream limestone shadow wall on left-center bathed in diagonal morning sunlight beams from arched right window, sky-blue bench at right corner). @024 continuity-only reference keeping exact prop alignment; Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 green plush mini Triceratops raised in Fin's left hand; prop #3 teal magnifying glass in right hand; gigantic overlapping three-horned Triceratops shadow looming proudly beside smaller hand shadow on sunlit wall. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright sunlit wall displaying crisp playful overlapping shadows, zero horror darkness, zero yellow cast. **Camera:** Wide Wall Comedic Reveal Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 85 cm Fin on Screen-Right; gigantic horned shadow clearly larger than hand shadow on Screen-Left wall. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep37_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1996,
+      "prompt_sha256": "477939e6fdbd4747",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers). Action: Seeing an enormous three-horned Triceratops silhouette suddenly loom over the wall beside her beam, Ruby halts wide-eyed kneeling behind the wooden glass fossil case beside glowing prop #9 (cream three-legged portable LED spotlight) and folded map #7 on floor, jerking both hands backward in a hilarious startled cartoon hop. **Environment:** @env_20_fossil_discovery_hall cell 5 (row 2, col 2, single full-frame view: corner angle behind wooden glass ammonite display case looking diagonally across sunlit herringbone floor toward sky-blue bench and arched left windows). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 glowing cream-ivory three-legged portable LED spotlight on floor; prop #7 folded colorful museum map resting beside the spotlight; large horned dinosaur shadow silhouette grazing the distant sunlit wall. [prop scale: #9=20 cm] **Lighting:** crisp ~5500K bright sunlit fossil hall with warm three-legged LED spotlight glowing cleanly on floor, zero yellow cast. **Camera:** Medium Shot Behind Glass Case, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby solo (zero Fin); pastel pink bow clip on her anatomical LEFT temple; playful startled expression. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep37_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2175,
+      "prompt_sha256": "9d87642e3f4c451a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Ruby peeks cautiously around the corner of the wooden glass fossil case on Screen-Left beside glowing prop #9 (cream three-legged LED spotlight) and locks eyes straight onto Fin standing triumphantly on Screen-Right holding prop #6 (green plush mini Triceratops) raised in his left hand and prop #3 (teal magnifying glass) in his right hand — both grinning in hilarious realization. **Environment:** @env_20_fossil_discovery_hall cell 5 (row 2, col 2, single full-frame view: corner angle behind wooden glass ammonite display case looking diagonally across sunlit herringbone floor toward sky-blue bench and arched left windows). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 glowing cream-ivory three-legged portable LED spotlight on floor beside Ruby; prop #6 green plush mini Triceratops held in Fin's left hand; prop #3 teal magnifying glass in Fin's right hand. [prop scale: #3=22 cm, #6=24 cm, #9=20 cm] **Lighting:** crisp ~5500K bright morning sunlight across glass fossil cases and herringbone wood floor, zero yellow cast. **Camera:** Medium Two-Shot around Case Corner, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep37_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2136,
+      "prompt_sha256": "c31f98ff3406569f",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Kneeling joyfully on Screen-Left beside the pale sky-blue reading bench and glowing prop #9 (cream three-legged LED spotlight), Ruby bursts into bright laughter and wiggles both hands cheerfully in the warm beam so the silly shadow waves on the sunlit limestone wall while Fin giggles and claps happily on Screen-Right beside his resting plush and magnifying glass. **Environment:** @env_20_fossil_discovery_hall cell 8 (row 3, col 2, single full-frame view: straight-on view of pale sky-blue cushioned reading bench against sunlit cream limestone wall on herringbone wood floor). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 glowing cream-ivory three-legged portable LED spotlight on floor beside the blue bench; prop #6 green plush mini Triceratops and prop #3 teal magnifying glass resting neatly on the blue bench beside Fin. [prop scale: #3=22 cm, #6=24 cm, #9=20 cm] **Lighting:** crisp ~5500K bright sunlit hall near pale sky-blue reading bench, zero yellow cast. **Camera:** Straight-On Medium Two-Shot by Blue Bench, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple (viewer-right); max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep37_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2143,
+      "prompt_sha256": "6f9766cc73ffae5b",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Playing shadow puppets cheerfully together by the sunlit limestone wall, Ruby steadies prop #9 (three-legged portable LED spotlight) with her left hand on Screen-Left while Fin waves prop #6 (green plush mini Triceratops) in his right hand inside the light beam on Screen-Right — suddenly both halt mid-laugh and snap their heads sharply toward the fossil display cases. **Environment:** @env_20_fossil_discovery_hall cell 3 (row 1, col 3, single full-frame view: broad cream limestone shadow wall on left-center bathed in diagonal morning sunlight beams from arched right window, sky-blue bench at right corner). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 glowing cream-ivory three-legged portable LED spotlight held steady by Ruby's left hand; prop #6 green plush mini Triceratops held in Fin's right hand; prop #3 teal magnifying glass resting by Fin's feet. [prop scale: #3=22 cm, #6=24 cm, #9=20 cm] **Lighting:** crisp ~5500K bright sunlit limestone wall and herringbone wood floor, zero yellow cast. **Camera:** Medium-Wide Wall Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep37_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2089,
+      "prompt_sha256": "e6cdc094421c7059",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Kneeling at Fin's eye level on Screen-Left, Ruby switches off prop #9 (cream three-legged portable LED spotlight, lens unlit) with her left hand and playfully taps prop #3 (teal magnifying glass) held upright by Fin on Screen-Right with her right fingertips, teaming up eagerly as Museum Detectives. **Environment:** @env_20_fossil_discovery_hall cell 2 (row 1, col 2, single full-frame view: reciprocal view toward wide stone archway Screen-Right showing Triceratops atrium beyond, sky-blue bench left, glass fossil cases center, footprint tiles foreground). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 unlit switched-off cream three-legged portable LED spotlight beside Ruby's left hand; prop #3 teal magnifying glass held upright by Fin; prop #6 green plush tucked cleanly under Fin's left arm. [prop scale: #3=22 cm, #6=24 cm, #9=20 cm] **Lighting:** crisp ~5500K bright morning sunlight across fossil discovery hall, zero yellow cast. **Camera:** Reciprocal Medium Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; #9 spotlight switched OFF. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep37_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1872,
+      "prompt_sha256": "e056235f709b40c9",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing on the wood floor in the sunlit fossil hall, Ruby on Screen-Left points down the footprint aisle with a puzzled smile while Fin on Screen-Right holds prop #7 (tri-fold museum map) upside-down in both hands, puffing his cheeks as he marches the wrong way toward the quiet glass ammonite corner. **Environment:** @env_20_fossil_discovery_hall cell 2 (row 1, col 2, single full-frame view: reciprocal view toward wide stone archway Screen-Right, sky-blue bench left, glass fossil cases center, footprint tiles foreground). Single full frame, no 3x3 grid. **Props:** @props_ep37_grid — prop #7 museum map held upside-down in both of Fin's hands. [prop scale: #7=28 cm] **Lighting:** crisp ~5500K bright morning daylight through high arched windows, zero yellow cast. **Camera:** Reciprocal Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep37_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2063,
+      "prompt_sha256": "a9c6cc3b7c2b70e0",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Beside sunlit wooden-framed glass fossil cases holding giant spiral ammonites and amber, Fin on Screen-Right stands cleanly with both feet flat on the wood floor outside the glass (never touching the case), peering through prop #3 (teal magnifying glass) in his right hand while prop #6 (green plush Triceratops) sits upright on the floor as dino bait; Ruby on Screen-Left watches skeptically holding folded prop #7 (museum map) in both hands. **Environment:** @env_20_fossil_discovery_hall cell 9 (row 3, col 3, single full-frame view: wooden-framed glass fossil display cases holding spiral ammonites and golden amber beside sunlit arched windows). Single full frame, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 magnifying glass (Fin right hand); prop #6 green plush upright on floor; prop #7 folded map (Ruby). [prop scale: #3=22 cm, #6=24 cm, #7=28 cm] **Lighting:** crisp ~5500K morning sunbeams across wooden glass fossil cases, zero yellow cast. **Camera:** Fossil Cases Close-Medium Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep37_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2050,
+      "prompt_sha256": "a793aaef604d1c31",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Beside the quiet sunlit glass ammonite cases where the spiral fossil stays frozen, Ruby on Screen-Left flips prop #7 (tri-fold museum map) right-side-up in both hands and taps the footprint trail icon with an 'uh-oh' smile, while Fin on Screen-Right lowers prop #3 (teal magnifying glass) in his right hand and freezes wide-eyed in comical realization with prop #6 (green plush) upright on the wood floor by his feet. **Environment:** @env_20_fossil_discovery_hall cell 9 (row 3, col 3, single full-frame view: wooden-framed glass fossil display cases holding spiral ammonites and golden amber beside sunlit arched windows). Single full frame, no 3x3 grid. **Props:** @props_ep37_grid — prop #7 map right-side-up (Ruby); prop #3 magnifying glass (Fin right hand); prop #6 plush upright on floor. [prop scale: #3=22 cm, #6=24 cm, #7=28 cm] **Lighting:** crisp ~5500K bright morning daylight across glass fossil cases and parquet floor, zero yellow cast. **Camera:** Fossil Cases Medium Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep37_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2012,
+      "prompt_sha256": "81d5556f40c33c8d",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Sitting sheepishly on the pale sky-blue reading bench on Screen-Right with prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush Triceratops) resting upright beside him on the cushion, Fin grins sheepishly admitting their dead end while Ruby on Screen-Left holds right-side-up prop #7 (museum map) in her left hand and points warmly with her right hand back toward the real footprint tiles. **Environment:** @env_20_fossil_discovery_hall cell 8 (row 3, col 2, single full-frame view: straight-on pale sky-blue upholstered reading bench against sunlit cream limestone wall). Single full frame, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 magnifying glass (Fin right hand); prop #6 plush upright on bench; prop #7 map (Ruby left hand). [prop scale: #3=22 cm, #6=24 cm, #7=28 cm] **Lighting:** crisp ~5500K warm sunlit limestone wall behind pale sky-blue bench, zero yellow cast. **Camera:** Blue Bench Straight-On Medium Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep37_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2008,
+      "prompt_sha256": "8f5ac659e4bba398",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @char_ruby; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks); Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers). Action: Leading the detective trail briskly on tiptoe along the wooden ammonite glass cases on Screen-Right, Fin holds prop #3 (teal magnifying glass) forward in his right hand and presses his left index finger to his lips while Ruby tiptoes playfully right behind him on Screen-Left along the recessed footprint floor tiles. **Environment:** @env_20_fossil_discovery_hall cell 4 (row 2, col 1, single full-frame view: aisle along wooden glass ammonite and amber cases left and 3-toe footprint floor tiles right facing wide sunlit atrium archway ahead). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass held out in front by Fin's right hand; recessed 3-toe dinosaur footprint tiles stretching down the sunlit aisle. [prop scale: #3=22 cm] **Lighting:** crisp ~5500K sunlit fossil aisle with crisp clean glass reflections, zero yellow cast. **Camera:** Aisle Tracking Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; both feet on parquet floor. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep37_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1985,
+      "prompt_sha256": "50095816d088df88",
+      "prompt": "**Identity Anchor:** use attached refs for @char_alex and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Rounding the wooden fossil display case corner right on cue on Screen-Right, Fin pops out boldly aiming prop #3 (teal magnifying glass) in his right hand straight at Alex on Screen-Left, who halts mid-stride with both hands gripping prop #5 (two-tier rolling wooden book cart) right over a floor tile seam in hilarious surprise. **Environment:** @env_20_fossil_discovery_hall cell 4 (row 2, col 1, single full-frame view: aisle along wooden glass ammonite and amber cases left and 3-toe footprint floor tiles right facing wide sunlit atrium archway ahead). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass aimed forward in Fin's right hand; prop #5 two-tier light-wood rolling book cart packed with dinosaur and fossil guidebooks stopped over a floor tile seam. [prop scale: #3=22 cm] **Lighting:** crisp ~5500K bright morning daylight along fossil cases aisle, zero yellow cast. **Camera:** Aisle Reveal Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 130 cm Alex vs 85 cm Fin; max 2 humans (Ruby remains off-frame behind display case); open denim jacket. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep37_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1949,
+      "prompt_sha256": "5986148ed06b9552",
+      "prompt": "**Identity Anchor:** use attached refs for @char_alex and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Crouching cheerfully on Screen-Left beside parked prop #5 (two-tier rolling wooden book cart), Alex laughs warmly and taps one dark-grey rubber caster wheel right atop the recessed beige dinosaur footprint tile seam with his right hand while Fin leans in closely on Screen-Right giggling in bright delight. **Environment:** @env_20_fossil_discovery_hall cell 6 (row 2, col 3, single full-frame view: low 65 cm floor close-up centered on recessed beige square 3-toe dinosaur footprint tile in warm herringbone floor with glass fossil cases behind). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier wooden rolling book cart parked cleanly over the recessed beige 3-toe dinosaur footprint floor tile, showing silver-mounted dark-grey rubber caster wheel. **Lighting:** crisp ~5500K clean morning daylight across herringbone floor and rubber caster wheel, zero yellow cast. **Camera:** Low Floor-Level Medium Close-Up (65 cm), 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 130 cm Alex vs 85 cm Fin; clear caster wheel tap over floor tile seam; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep37_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1934,
+      "prompt_sha256": "7cc2bc6b19c8d8cf",
+      "prompt": "**Identity Anchor:** use attached refs for @char_alex and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: From a high overhead angle along the footprint trail, Alex kneels on Screen-Left lifting one rounded corner of prop #8 (thick light-grey EVA foam 3-toe dinosaur footprint mat) with his right hand while Fin kneels eagerly on Screen-Right squishing the soft spongy foam edge with both small hands and giggling happily. **Environment:** @env_20_fossil_discovery_hall cell 7 (row 3, col 1, single full-frame view: high 60-deg overhead view of curving 3-toe footprint floor tile trail on herringbone floor, sky-blue bench right, glass fossil cases along top). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #8 thick light-grey EVA foam 3-toe dinosaur footprint mat flexed gently between Alex's right hand and Fin's small squishing hands beside the footprint tile trail. **Lighting:** crisp ~5500K bright skylight illuminating the footprint trail evenly, zero yellow cast. **Camera:** High 60-Degree Overhead Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 130 cm Alex vs 85 cm Fin; soft grey EVA foam mat #8 visibly flexing softly; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep37_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_20_fossil_discovery_hall",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2274,
+      "prompt_sha256": "b82913b1c4a98792",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing in the sunlit fossil hall facing back toward the wide stone archway, Ruby on Screen-Left and Fin on Screen-Right (holding prop #3 teal magnifying glass alone in his left hand while prop #6 green plush mini Triceratops sits cleanly upright on the nearby wooden display ledge behind him) connect a cheerful right-hand high-five just as a booming rumble rolls from the atrium, snapping both heads toward the arch. **Environment:** @env_20_fossil_discovery_hall cell 2 (row 1, col 2, single full-frame view: reciprocal view toward wide stone archway Screen-Right showing Triceratops atrium beyond, sky-blue bench left, glass fossil cases center, footprint tiles foreground). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass held cleanly in Fin's left hand; prop #6 green plush mini Triceratops resting upright on the nearby wooden display ledge; distant 250 cm Triceratops skeleton visible through the right archway. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K sunlit hall looking straight toward open sunlit atrium archway, zero yellow cast. **Camera:** Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; one prop per hand (no double-carry); max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep37_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2136,
+      "prompt_sha256": "a03ccc0b46fc833c",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Peeking cautiously side-by-side through the wide cream-stone archway back toward the sunlit dino museum atrium, Ruby on Screen-Left holds prop #7 (colorful tri-fold museum map) in her left hand while pointing toward the distant velvet rope with her right hand, and Fin on Screen-Right peers eagerly beside her at untouched prop #2 (half-peeled banana) on closed prop #1 (yellow lunchbox). **Environment:** @env_19_dino_museum_atrium cell 9 (row 3, col 3, single full-frame view: looking forward through wide cream-stone archway framed by green potted plants into sunlit fossil discovery hall ahead). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #7 colorful tri-fold museum map in Ruby's left hand; across the sunlit atrium cleanly outside the 60 cm red rope, prop #2 half-peeled yellow banana still rests atop closed prop #1 yellow lunchbox. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K bright morning skylight flooding the wide museum atrium, zero yellow cast. **Camera:** Archway Portal Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; banana intact outside red rope. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep37_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2084,
+      "prompt_sha256": "b84fc7bb657b7388",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Crouching snugly behind the cream three-seater cushioned bench near the potted plant, Ruby on Screen-Left leans her head closely in to listen while Fin on Screen-Right hugs prop #6 (green plush mini Triceratops) under his left arm, holds prop #3 (teal magnifying glass) in his right hand, and whispers his clever Banana Trap plan with a mischievous cartoon-logic grin. **Environment:** @env_19_dino_museum_atrium cell 8 (row 3, col 2, single full-frame view: straight-on view of cream 3-seater bench against cream limestone wall flanked by two potted green plants under circular ammonite relief medallion). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #6 green plush mini Triceratops cradled cleanly in Fin's left arm; prop #3 teal magnifying glass held in Fin's right hand beside his cheek. [prop scale: #3=22 cm, #6=24 cm] **Lighting:** crisp ~5500K bright sunlit limestone wall by the cream three-seater bench, zero yellow cast. **Camera:** Straight-On Medium Two-Shot Behind Cream Bench, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep37_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2197,
+      "prompt_sha256": "b4ec4326896c9485",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Peeking cleanly behind the cream three-seater cushioned bench looking diagonally across the sunlit atrium, Ruby on Screen-Left grins and flashes an enthusiastic right thumbs-up while ducking low beside Fin on Screen-Right, who aims prop #3 (teal magnifying glass) in his right hand straight across the floor toward prop #1 (yellow lunchbox) and prop #2 (half-peeled banana) outside the 60 cm red rope. **Environment:** @env_19_dino_museum_atrium cell 5 (row 2, col 2, single full-frame view: behind-bench reciprocal view past cream cushioned bench across atrium toward 250 cm Triceratops skeleton, red velvet rope, tall arched windows, and stone archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass aimed over bench rim by Fin's right hand; prop #1 closed yellow lunchbox with prop #2 half-peeled yellow banana sitting visibly outside the 60 cm red rope across the floor. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K bright morning skylight across open museum atrium, zero yellow cast. **Camera:** Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin; Ruby's pink bow on anatomical LEFT temple; banana trap visible outside rope. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep37_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1931,
+      "prompt_sha256": "2cff1233e1c5c82a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers). Action: Walking slowly solo across the sunlit herringbone wood floor at Center wearing prop #4 (volunteer lanyard) and rubbing his hungry tummy with his right hand, Ben halts in comical amused surprise as he spots prop #2 (half-peeled yellow banana) sitting right atop closed prop #1 (yellow lunchbox) cleanly outside the 60 cm crimson velvet rope. **Environment:** @env_19_dino_museum_atrium cell 1 (row 1, col 1, single full-frame view: master wide sunlit museum atrium on warm wood floor framing centered 250 cm cream Triceratops skeleton on wood pedestal behind 60 cm red velvet rope, arched glass skylight, cream bench and right archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #4 royal-blue 'NATURAL HISTORY MUSEUM VOLUNTEER' lanyard on Ben's chest; prop #1 closed yellow sun-emblem lunchbox and prop #2 half-peeled yellow banana sitting outside the 60 cm crimson velvet rope. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K bright morning skylight through arched glass dome, clean neutral colors, zero yellow cast. **Camera:** Wide Atrium Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben solo (zero Fin/Ruby visible in frame); exact #4 lanyard; half-peeled banana on #1 outside rope. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep37_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1877,
+      "prompt_sha256": "21554242538f7e4f",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers). Action: Crouching cleanly outside the 60 cm crimson velvet rope at Center while wearing prop #4 (volunteer lanyard), Ben leans closely over prop #2 (half-peeled yellow banana) balanced atop closed prop #1 (yellow lunchbox) just as his own stomach unleashes a gigantic comical rumble — Ben winces playfully and laughs at himself with one hand near his midsection. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #4 royal-blue volunteer lanyard hanging cleanly forward; prop #2 half-peeled yellow banana resting atop closed prop #1 yellow sun-emblem lunchbox cleanly outside the 60 cm red rope. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K morning daylight along warm parquet floor and crimson velvet rope, zero yellow cast. **Camera:** Floor-Level Medium Close-Up along Velvet Rope, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben solo crouching cleanly outside 60 cm red rope; exact half-peeled banana #2 on #1. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep37_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2018,
+      "prompt_sha256": "4502df1416948bca",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Popping right out on the safe side of the 60 cm crimson velvet rope on Screen-Right, Detective Fin aims prop #3 (teal magnifying glass) in his right hand squarely at the sage-olive polo tummy of Ben on Screen-Left (wearing prop #4 volunteer lanyard); Ben widens his eyes behind his round black glasses in hilarious mock shock with a huge amused grin. **Environment:** @env_19_dino_museum_atrium cell 6 (row 2, col 3, single full-frame view: low 65 cm toddler eye-level angle outside 60 cm red velvet rope and brass stanchions looking up at towering 250 cm Triceratops skeleton beneath glass dome). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass aimed in Fin's right hand toward Ben's tummy; prop #4 royal-blue volunteer lanyard around Ben's neck; prop #1 lunchbox and prop #2 banana visible by feet. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K bright sunlit atrium, vivid cheerful colors, zero yellow cast. **Camera:** Low Toddler Eye-Level (65 cm) Two-Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin cleanly outside 60 cm red rope; max 2 humans; both feet flat on wood floor. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep37_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2007,
+      "prompt_sha256": "d846bdf07f735fb2",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Kneeling outside the 60 cm crimson velvet rope on Screen-Left wearing prop #4 (volunteer lanyard), Ben bursts into hearty laughter, throws his left hand up in playful surrender while patting his own rumbling tummy with his right hand, and Fin on Screen-Right holds his sides giggling uncontrollably beside the yellow lunchbox. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #4 royal-blue volunteer lanyard around Ben's neck; prop #1 closed yellow lunchbox with prop #2 half-peeled banana and prop #3 magnifying glass resting neatly beside them outside the red rope. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K bright morning skylight across warm herringbone parquet floor, zero yellow cast. **Camera:** Floor-Level Medium Two-Shot outside Velvet Rope, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin cleanly outside 60 cm red rope; max 2 humans; clean outfits. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep37_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2077,
+      "prompt_sha256": "8ed7832d61c3c32b",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Strolling warmly into the sunlit dino museum atrium on Screen-Left carrying prop #7 (colorful tri-fold museum map) in her left hand, Emma takes one delighted look at Detective Fin standing proudly on Screen-Right outside the 60 cm crimson velvet rope holding prop #3 (teal magnifying glass) in his right hand, and applauds warmly with a glowing proud smile. **Environment:** @env_19_dino_museum_atrium cell 2 (row 1, col 2, single full-frame view: front view of 250 cm Triceratops skeleton behind 60 cm red velvet rope, arched windows centered behind, ammonite relief, cream bench and archway right, blue dino poster left). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #7 colorful tri-fold museum map in Emma's left hand; prop #3 teal magnifying glass held proudly in Fin's right hand; prop #1 and prop #2 resting safely outside the red rope nearby. [prop scale: #1=22 cm, #2=18 cm, #3=22 cm] **Lighting:** crisp ~5500K bright morning daylight from glass skylight roof and tall arched windows, zero yellow cast. **Camera:** Front Straight-On Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 167 cm Emma vs 85 cm Fin outside 60 cm red rope; max 2 humans; exact lavender top and cream cardigan. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep37_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1945,
+      "prompt_sha256": "5aeff285e548bf51",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Kneeling warmly at Fin's eye level on Screen-Left outside the 60 cm crimson velvet rope, Emma touches gently near her round glasses with her right hand and gestures kindly toward prop #10 (wooden 'LOOK WITH YOUR EYES' standing sign) on the floor while Fin smiles brightly on Screen-Right with both feet flat on the wood floor. **Environment:** @env_19_dino_museum_atrium cell 6 (row 2, col 3, single full-frame view: low 65 cm toddler eye-level angle outside 60 cm red velvet rope and brass stanchions looking up at towering 250 cm Triceratops skeleton beneath glass dome). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #10 light-wood standing rule sign reading 'LOOK WITH YOUR EYES' above cute wide cartoon eyes resting outside the 60 cm red rope beside Emma and Fin. [prop scale: #1=22 cm, #10=32 cm] **Lighting:** crisp ~5500K crisp morning skylight, clean soft highlights, zero yellow cast. **Camera:** Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 167 cm Emma vs 85 cm Fin outside red rope; exact wooden sign #10 spelling; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep37_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1951,
+      "prompt_sha256": "d845bdf6c16975f4",
+      "prompt": "**Identity Anchor:** use attached refs for @char_fin and @char_ben; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks); Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers). Action: Standing tall and completely fearless on Screen-Left with both feet flat cleanly outside the 60 cm crimson velvet rope, Fin lifts prop #3 (teal magnifying glass) calmly in his right hand to admire the towering 250 cm cream Triceratops skeleton with bright joyful wonder while Ben kneels proudly beside him on Screen-Right wearing prop #4 (volunteer lanyard). **Environment:** @env_19_dino_museum_atrium cell 4 (row 2, col 1, single full-frame view: 45-deg left-front angle framing Triceratops horned skull behind 60 cm red velvet rope foreground and wide cream-stone archway on Screen-Right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass held calmly in Fin's right hand; prop #4 royal-blue volunteer lanyard around Ben's neck. [prop scale: #3=22 cm] **Lighting:** crisp ~5500K radiant morning skylight gleaming softly off the cream Triceratops skeleton, zero yellow cast. **Camera:** 45-Degree Medium-Wide Two-Shot, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin cleanly outside 60 cm red rope vs 250 cm skeleton; zero fear; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep37_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1927,
+      "prompt_sha256": "ca4008e806ea6152",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Lowering prop #3 (teal magnifying glass) in his right hand while standing tall at Center cleanly outside the 60 cm crimson velvet rope, Fin gestures proudly upward with his left hand toward the gleaming 250 cm cream Triceratops skeleton and beams with big-boy confidence while Ben kneels beaming warmly on Screen-Left. **Environment:** @env_19_dino_museum_atrium cell 2 (row 1, col 2, single full-frame view: front view of 250 cm Triceratops skeleton behind 60 cm red velvet rope, arched windows centered behind, ammonite relief, cream bench and archway right, blue dino poster left). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #3 teal magnifying glass lowered cleanly in Fin's right hand; prop #4 volunteer lanyard worn cleanly on Ben's polo chest. [prop scale: #3=22 cm] **Lighting:** crisp ~5500K bright morning skylight, sparkling cheerful tone, zero yellow cast. **Camera:** Front Straight-On Hero Medium Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin cleanly outside 60 cm red rope; both feet flat on floor; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep37_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1948,
+      "prompt_sha256": "af9415cd4d4bd47c",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Kneeling outside the 60 cm crimson velvet rope on Screen-Left wearing prop #4 (volunteer lanyard), Ben shares a crisp joyful right-handed high-five with Fin bouncing happily on Screen-Right while handing prop #7 (colorful folded museum map) forward with his left hand beside the yellow lunchbox. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #4 royal-blue volunteer lanyard around Ben's neck; prop #7 colorful tri-fold museum map held in Ben's left hand; prop #1 closed yellow lunchbox with prop #2 half-peeled banana resting nearby outside the rope. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K bright sunlit herringbone parquet floor, zero yellow cast. **Camera:** Floor-Level Medium Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin outside 60 cm red rope; crisp high-five hand contact; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep37_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1974,
+      "prompt_sha256": "c2ce4a720a80eda7",
+      "prompt": "**Identity Anchor:** use attached refs for @char_alex and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm boy, tousled brown hair, freckles, open blue denim jacket over dark-green T-Rex tee, khaki cargo shorts, blue-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing on Screen-Left beside prop #5 (two-tier wooden rolling book cart now neatly restacked and parked against the warm cream limestone wall), Alex straightens the last colorful dinosaur guidebook with a playful grin and flashes an enthusiastic big-brother right thumbs-up toward Fin smiling sheepishly and proudly on Screen-Right cleanly outside the 60 cm crimson velvet rope. **Environment:** @env_19_dino_museum_atrium cell 4 (row 2, col 1, single full-frame view: 45-deg left-front angle framing Triceratops horned skull behind 60 cm red velvet rope foreground and wide cream-stone archway on Screen-Right). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #5 two-tier rolling wooden book cart filled neatly with straightened museum books parked tidily against the cream limestone wall. **Lighting:** crisp ~5500K crisp morning skylight across atrium, zero yellow cast. **Camera:** 45-Degree Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 130 cm Alex vs 85 cm Fin outside 60 cm red rope; exact denim jacket over T-Rex tee; neatly restacked #5 cart; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep37_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2126,
+      "prompt_sha256": "ee23eadd98129704",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ruby and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm girl, freckles, wavy chestnut hair w/ pastel pink bow on her anatomical left temple (viewer-right facing camera), white puff-sleeve blouse, pink daisy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Holding switched-off unlit prop #9 (cream three-legged portable LED spotlight) neatly under her left arm on Screen-Left, Ruby laughs brightly and gives Fin a playful right-hand detective salute while Fin stands cleanly outside the 60 cm crimson velvet rope on Screen-Right waving prop #6 (green plush mini Triceratops) triumphantly in his right hand. **Environment:** @env_19_dino_museum_atrium cell 5 (row 2, col 2, single full-frame view: behind-bench reciprocal view past cream cushioned bench across atrium toward 250 cm Triceratops skeleton, red velvet rope, tall arched windows, and stone archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #9 switched-off unlit cream-ivory three-legged portable LED spotlight held cleanly in Ruby's left hand; prop #6 green plush mini Triceratops waved joyfully in Fin's right hand. [prop scale: #6=24 cm, #9=20 cm] **Lighting:** crisp ~5500K bright sunlit atrium across cream bench and limestone wall, zero yellow cast. **Camera:** Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 115 cm Ruby vs 85 cm Fin outside 60 cm red rope; Ruby's pink bow on anatomical LEFT temple; #9 lamp OFF. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep37_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2009,
+      "prompt_sha256": "daac221648d6dba3",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Lifting prop #2 (half-peeled yellow banana) off closed prop #1 (yellow lunchbox) cleanly outside the 60 cm crimson velvet rope on Screen-Right, generous Fin splits the banana neatly in half between both hands and extends the top half generously toward Ben kneeling warmly on Screen-Left wearing prop #4 (volunteer lanyard) with a cheeky grin. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 half-peeled yellow banana broken cleanly into two halves held by Fin; prop #1 closed yellow 'Fin's' lunchbox resting on parquet floor; prop #4 royal-blue volunteer lanyard on Ben's chest. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K bright morning daylight along warm parquet floor outside red rope, zero yellow cast. **Camera:** Floor-Level Medium Close-Up, 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin outside 60 cm red rope; banana #2 split into 2 neat halves; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep37_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [
+        "054"
+      ],
+      "char_length": 2020,
+      "prompt_sha256": "997bd8efa36b3f0a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_ben and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, black round glasses, sage-olive polo, beige chinos, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Holding his half of prop #2 (yellow banana) gratefully in his right hand on Screen-Left while wearing prop #4 (volunteer lanyard), Ben freezes in wide-eyed warm amusement as Fin on Screen-Right (holding the other banana half in his right hand outside the 60 cm red rope) pops his eyes wide in comical surprise at a cute tiny tummy squeak. **Environment:** @env_19_dino_museum_atrium cell 6 (row 2, col 3, single full-frame view: low 65 cm toddler eye-level angle outside 60 cm red velvet rope and brass stanchions looking up at towering 250 cm Triceratops skeleton beneath glass dome). @054 continuity-only reference keeping exact prop alignment; Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 split yellow banana halves held separately (one half in Ben's right hand, other half in Fin's right hand); prop #4 royal-blue volunteer lanyard around Ben's neck. [prop scale: #2=18 cm] **Lighting:** crisp ~5500K crisp morning skylight, clean cheerful mood, zero yellow cast. **Camera:** Low Eye-Level Medium Two-Shot (65 cm), 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 180 cm Ben vs 85 cm Fin outside 60 cm red rope; each holds 1 banana half; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep37_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1872,
+      "prompt_sha256": "ada4d74bf1a68a0d",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Holding his half of prop #2 (yellow banana) in his right hand cleanly outside the 60 cm crimson velvet rope on Screen-Right, Fin glances innocently up at the motionless 250 cm cream Triceratops skeleton and taps his own green frog-romper tummy gently with his left hand while Emma kneels on Screen-Left leaning in with a playful teasing smile. **Environment:** @env_19_dino_museum_atrium cell 6 (row 2, col 3, single full-frame view: low 65 cm toddler eye-level angle outside 60 cm red velvet rope and brass stanchions looking up at towering 250 cm Triceratops skeleton beneath glass dome). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 Fin's half of the peeled yellow banana held in his right hand. [prop scale: #2=18 cm] **Lighting:** crisp ~5500K bright sunlit atrium, warm joyful contrast, zero yellow cast. **Camera:** Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 167 cm Emma vs 85 cm Fin cleanly outside 60 cm red rope; max 2 humans; exact green frog romper. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep37_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [
+        "056"
+      ],
+      "char_length": 1965,
+      "prompt_sha256": "61c247702129837a",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: Standing proudly cleanly outside the 60 cm crimson velvet rope on Screen-Right, Fin takes a happy bite out of his half of prop #2 (yellow banana) in his right hand, pats his green frog-romper tummy cheerfully with his left hand, and flashes a cheeky wide grin while Emma laughs warmly beside him on Screen-Left. **Environment:** @env_19_dino_museum_atrium cell 7 (row 3, col 1, single full-frame view: floor-level close view along herringbone wood floor cleanly outside 60 cm red velvet rope and brass stanchions beside oval wooden pedestal edge). @056 continuity-only reference keeping exact prop alignment; Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #2 bitten yellow banana half held in Fin's right hand; prop #1 closed yellow lunchbox resting neatly by his feet outside the red rope. [prop scale: #1=22 cm, #2=18 cm] **Lighting:** crisp ~5500K bright morning daylight across warm herringbone wood floor, zero yellow cast. **Camera:** Floor-Level Medium Close-Up, 50mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 167 cm Emma vs 85 cm Fin outside 60 cm red rope; bitten banana half #2; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep37_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_19_dino_museum_atrium",
+        "props_ep37_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2225,
+      "prompt_sha256": "c1effeead0ee3879",
+      "prompt": "**Identity Anchor:** use attached refs for @char_emma and @char_fin; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top, cream cardigan, floral skirt, white sneakers); Fin (85 cm toddler boy, rosy cheeks, huge dark-brown eyes, golden curls, kelly-green frog-print one-piece romper, no shoes or socks). Action: In a bright joyful 2-character closing frame cleanly outside the 60 cm crimson velvet rope beside prop #10 (wooden rule sign), Emma kneels warmly on Screen-Left with one arm gently behind Fin on Screen-Right, who stands with both feet flat on the floor hugging prop #6 (green plush mini Triceratops) in his left arm and waving prop #3 (teal magnifying glass) brightly toward the viewer before the gleaming 250 cm Triceratops skeleton. **Environment:** @env_19_dino_museum_atrium cell 1 (row 1, col 1, single full-frame view: master wide sunlit museum atrium on warm wood floor framing centered 250 cm cream Triceratops skeleton on wood pedestal behind 60 cm red velvet rope, arched glass skylight, cream bench and right archway). Single full frame from this cell, no 3x3 grid. **Props:** @props_ep37_grid — prop #10 wooden 'LOOK WITH YOUR EYES' standing rule sign on parquet floor outside the red rope; prop #6 green plush mini Triceratops hugged in Fin's left arm; prop #3 teal magnifying glass waved cheerfully in Fin's right hand. [prop scale: #1=22 cm, #3=22 cm, #6=24 cm, #10=32 cm] **Lighting:** crisp ~5500K radiant early-morning skylight through arched glass dome, zero yellow cast. **Camera:** Master Wide Two-Shot, Eye Level, 28mm stylized lens, 16:9 cinema frame. **Style Quality:** high-end 3D stylized animated feature look, tactile cartoon shading, crisp textures, single 16:9 frame. **Consistency Lock:** 167 cm Emma vs 85 cm Fin cleanly outside 60 cm red rope vs 250 cm skeleton; exact prop #10 spelling; max 2 humans. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, lineup, reference-sheet pose, yellow tint, extra fingers, duplicated props, merged props, oversized handheld props, Fin carried or climbing rope, text overlays, subtitles, captions, watermark."
+    }
+  ]
+}

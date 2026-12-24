@@ -98,6 +98,10 @@ def is_frozen_episode(canon: dict, ep_id: str) -> bool:
     return f"{ep_num(ep_id):02d}" in {f"{ep_num(e):02d}" for e in canon.get("frozen_episodes", [])}
 
 
+def is_closed_legacy_episode(canon: dict, ep_id: str) -> bool:
+    return f"{ep_num(ep_id):02d}" in {f"{ep_num(e):02d}" for e in canon.get("closed_legacy_episodes", [])}
+
+
 def _ep_matches(item: dict, ep_id: str | None) -> bool:
     """A canon rule applies to `ep_id` when it has no 'episodes' list or lists that episode."""
     eps = item.get("episodes")
@@ -774,3 +778,36 @@ def extract_video_first_frame(video_path: Path, out_png: Path) -> bool:
         capture_output=True, text=True, encoding="utf-8", errors="replace",
     )
     return proc.returncode == 0 and out_png.exists() and out_png.stat().st_size > 0
+
+
+def _redact_secret(raw: str) -> str:
+    """Redact matched secret value so raw credentials never appear in gate stdout or JSON logs."""
+    s = raw.strip()
+    prefix = s[:6] if len(s) > 6 else s[:3]
+    return f"{prefix}...[REDACTED len={len(s)}]"
+
+
+def scan_secret_leaks(text: str, context_label: str, canon: dict, legacy: bool = False) -> list[str]:
+    """Zero-Trust L0 check: detect signature-prefixed API keys, bot tokens, cookies, and private keys."""
+    if legacy or not text:
+        return []
+    patterns = (canon.get("policy") or {}).get("secret_leak_patterns") or []
+    hits: list[str] = []
+    seen: set[tuple[str, int]] = set()
+    for entry in patterns:
+        if not isinstance(entry, dict) or not entry.get("regex"):
+            continue
+        name = str(entry.get("name", "SECRET"))
+        rx = re.compile(str(entry["regex"]))  # case-sensitive by design (avoids 'ASIA' prose false positives)
+        for m in rx.finditer(text):
+            key = (name, m.start())
+            if key in seen:
+                continue
+            seen.add(key)
+            redacted = _redact_secret(m.group(0))
+            hits.append(
+                f"[{context_label}] SECRET LEAK ({name}): {redacted} detected — "
+                f"remove raw secret immediately, rotate credential, and use .env / local Admin Console / credential_id."
+            )
+    return hits
+

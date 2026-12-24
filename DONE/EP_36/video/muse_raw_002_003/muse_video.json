@@ -1,0 +1,40 @@
+{
+  "jobid": "task_a342c8cdf1644b88944a",
+  "displayJobId": "j1797575517000-task_a342c8cdf1644b88944a-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-18T06:31:57Z",
+  "createdAtMs": 1797575517000,
+  "updatedAtMs": 1797575852000,
+  "prompt": "In exactly 16:9 aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animation starting from image_1 and progressing to image_2 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels).\nCharacters & Setting: Keep Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel pink bow clip on her anatomical left, white puff-sleeve blouse, pink daisy corduroy pinafore, pink-white sneakers) matching image_3 and Fin (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) matching image_4 inside the bright ~5500K sunlit white glasshouse interior with central flowering rose arch and empty 120 cm three-tier wooden nectar stand matching image_1, image_2, and image_5.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-3.5s) — Eye-level medium two-shot on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, hearing Fin shout outside, Ruby hurries into the central limestone plaza from behind the rose arch, skids to a stop, and claps both hands to her cheeks in shock seeing the completely empty glasshouse dome while Fin shrinks back clutching the wooden mirror.\nShot 2 (3.5-7.0s) — Hard cut to a reverse over-the-shoulder medium shot past Ruby toward the completely empty 120 cm wooden nectar stand on a slow gentle push-in, 50mm lens: Ruby steps closer pointing at the empty pastel nectar cups (strictly zero butterflies anywhere); Fin shuffles two tiny guilty steps forward looking up at the bare tiers as a faint rainbow flicker from his mirror trembles on the limestone floor.\nShot 3 (7.0-10.0s) — Hard cut to an intimate eye-level medium close-up of Fin beside the empty nectar stand on a locked static tripod, 50mm lens (matching image_2): Fin stands beside the empty nectar stand as his big dark-brown eyes glisten with genuine regret; he hugs the wooden mirror and dangling crystal prism against his frog romper, lowers his gaze, and bites his lip softly. STOP.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero text or subtitles.\nNative audio: Brisk sneaker footsteps hurrying on limestone, startled sister gasp, quiet echoing empty glasshouse room tone; Ruby speaks urgently in a clear 7yo big-sister voice (0.3s-3.9s): \"Fin! The glasshouse is empty! They flew away!\" Then Fin replies softly with shaky remorse (5.4s-8.1s): \"Oh no... I opened the doors!\" Quiet regretful sigh until 10s, no background music.",
+  "accountId": "d52da1346ee3",
+  "account": "parkerhenry604xb@monteam.net",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/9e15eda7099f4ed89beb8f45dfa5c30c.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/9e15eda7099f4ed89beb8f45dfa5c30c.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/9e15eda7099f4ed89beb8f45dfa5c30c.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/9e15eda7099f4ed89beb8f45dfa5c30c.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:9e15eda7099f4ed89beb8f45dfa5c30c.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 2447709,
+        "url": "http://127.0.0.1:8090/v1/media/9e15eda7099f4ed89beb8f45dfa5c30c.mp4"
+      }
+    ]
+  }
+}

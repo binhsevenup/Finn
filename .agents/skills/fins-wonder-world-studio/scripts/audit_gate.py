@@ -69,6 +69,7 @@ Frozen episodes (canon "frozen_episodes", e.g. EP_01) or --legacy-v53 run the un
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -80,7 +81,7 @@ from fww_common import (  # noqa: E402
     SKILL_VERSION, TAG_RE, Registry, iter_json_strings, json_blocks, parse_seconds, parse_song_sheet, parse_time_span,
     all_state_declarations, detect_ep_id, ep_label, idea_row_location,
     is_banned_vehicle_env, is_canonical_tag, is_frozen_episode, load_canon, parse_kb_cards, parse_registry_rows,
-    scan_banned_words as _scan_banned_words, scan_flow_avoid_words, split_units, _ep_matches, _parse_location, _scene_in_window,
+    scan_banned_words as _scan_banned_words, scan_flow_avoid_words, scan_secret_leaks, split_units, _ep_matches, _parse_location, _scene_in_window,
     SCENE_REF_RE, KEYFRAME_REF_RE, ID_HEADER_RE, CELL_RE, ep_num, norm_panel, panel_in, SHEET_REF_RE, END_REF_RE,
 )
 
@@ -2558,8 +2559,194 @@ def _resolve_sibling(path: Path, explicit: str | None, candidates: list[str], di
     return None
 
 
-def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> tuple[list[str], list[str]]:
+_QC_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+_QC_CODE_FILE_RE = re.compile(r"`([^`\n]+\.(?:json|md|jpg|jpeg|png))`", re.IGNORECASE)
+_QC_RANGE_RE = re.compile(r"^(.*?)(\d+)\.\.(\d+)(\.[a-z0-9]+)$", re.IGNORECASE)
+
+
+def _sha256_file(p: Path) -> str:
+    h = hashlib.sha256()
+    with p.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _resolve_qc_evidence_path(ep_dir: Path, ref: str) -> Path | None:
+    raw = ref.strip().strip("<>")
+    if raw.lower().startswith("file:///"):
+        cand = Path(raw[8:])
+        return cand if cand.exists() else None
+    if re.match(r"^https?://", raw, re.I):
+        return Path(".")  # external URL, skip local check
+    for base in (ep_dir, ep_dir / "qc_reports", ep_dir / "batches"):
+        cand = base / raw
+        if cand.exists():
+            return cand
+    return None
+
+
+def _extract_qc_evidence_refs(content: str) -> list[str]:
+    """Extract local evidence file references from qc_notes_XX.md (ignoring template placeholders & prose history)."""
+    refs: list[str] = []
+    # Skip historical disclaimer lines explicitly explaining old missing files
+    active_lines = [
+        ln for ln in content.splitlines()
+        if not re.search(r"không tồn tại|did not exist|bản ghi cũ|từng tuyên bố", ln, re.IGNORECASE)
+    ]
+    scan_txt = "\n".join(active_lines)
+    raw_hits = list(_QC_LINK_RE.findall(scan_txt)) + list(_QC_CODE_FILE_RE.findall(scan_txt))
+    seen: set[str] = set()
+    for item in raw_hits:
+        ref = item.strip()
+        if not ref or ref in seen:
+            continue
+        if re.search(r"(?:_XX|_NN|NNN|\*|\[|\])", ref):
+            continue
+        # Ignore episode script/prompt files that aren't QC evidence (unless linked explicitly)
+        low = ref.lower()
+        if low.startswith(("http://", "https://")):
+            continue
+        # Expand compact sheet range like ep40_vid_qc_1..3.jpg
+        rm = _QC_RANGE_RE.match(ref)
+        if rm:
+            pre, a, b, ext = rm.group(1), int(rm.group(2)), int(rm.group(3)), rm.group(4)
+            if 0 <= b - a <= 20:
+                for idx in range(a, b + 1):
+                    exp = f"{pre}{idx}{ext}"
+                    if exp not in seen:
+                        seen.add(exp)
+                        refs.append(exp)
+                continue
+        seen.add(ref)
+        refs.append(ref)
+    return refs
+
+
+def audit_qc_notes(content: str, path: Path, ep_id: str) -> tuple[list[str], list[str]]:
+    """Verify QC evidence chain: referenced files exist, clip sha256 matches auto_qc JSON, human approval is complete."""
     errors: list[str] = []
+    warnings: list[str] = []
+    ep_dir = path.parent
+
+    # 1. Every referenced evidence file must exist on disk
+    refs = _extract_qc_evidence_refs(content)
+    auto_qc_paths: list[Path] = []
+    for ref in refs:
+        resolved = _resolve_qc_evidence_path(ep_dir, ref)
+        if resolved is None:
+            errors.append(f"QC EVIDENCE MISSING: '{ref}' referenced in {path.name} does not exist on disk.")
+        elif resolved.suffix.lower() == ".json" and "auto_qc" in resolved.name.lower():
+            if resolved not in auto_qc_paths:
+                auto_qc_paths.append(resolved)
+
+    default_aqc = ep_dir / "qc_reports" / f"auto_qc_{ep_id}.json"
+    if default_aqc.exists() and default_aqc not in auto_qc_paths:
+        auto_qc_paths.append(default_aqc)
+
+    # 2. Check sha256 hash binding between current video clips and auto_qc JSON
+    claims_clean_or_approved = bool(re.search(r"USABLE_CLEAN|SIGN-OFF|100%|FINAL.*APPROVED", content, re.IGNORECASE))
+    aqc_hashes_by_name: dict[str, str] = {}
+    aqc_flagged_ids: set[str] = set()
+    for aqc_p in auto_qc_paths:
+        try:
+            data = json.loads(aqc_p.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError) as exc:
+            errors.append(f"QC EVIDENCE PARSE: failed to parse {aqc_p.name}: {exc}")
+            continue
+        for it in data.get("items") or []:
+            if not isinstance(it, dict):
+                continue
+            fn = Path(str(it.get("file") or "")).name
+            sha = str(it.get("sha256") or "").strip().lower()
+            if fn and sha:
+                aqc_hashes_by_name[fn] = sha
+            if str(it.get("verdict") or "").startswith("FLAGGED"):
+                aqc_flagged_ids.add(str(it.get("id") or fn))
+
+    # Determine current clips from render_manifest.json or video/
+    current_clips: list[tuple[str, Path]] = []
+    rm_p = ep_dir / "render_manifest.json"
+    if rm_p.exists():
+        try:
+            rm = json.loads(rm_p.read_text(encoding="utf-8"))
+            for c in rm.get("clips") or []:
+                fn = str(c.get("filename") or "")
+                vp = ep_dir / "video" / fn
+                if fn and vp.exists():
+                    current_clips.append((fn, vp))
+        except (json.JSONDecodeError, OSError):
+            pass
+    elif (ep_dir / "video").is_dir():
+        for vp in sorted((ep_dir / "video").glob("*.mp4")):
+            current_clips.append((vp.name, vp))
+
+    if current_clips and auto_qc_paths:
+        for fn, vp in current_clips:
+            cur_sha = _sha256_file(vp)
+            rec_sha = aqc_hashes_by_name.get(fn)
+            if rec_sha and rec_sha != cur_sha:
+                errors.append(
+                    f"QC EVIDENCE HASH MISMATCH: '{fn}' on disk ({cur_sha[:12]}) != auto_qc hash ({rec_sha[:12]}). Re-run Auto-QC."
+                )
+            elif claims_clean_or_approved and not rec_sha:
+                errors.append(
+                    f"QC EVIDENCE UNVERIFIED: '{fn}' is claimed clean/approved in {path.name} but has no matching sha256 in auto_qc JSON."
+                )
+    elif claims_clean_or_approved and current_clips and not auto_qc_paths:
+        errors.append(f"QC EVIDENCE MISSING: {path.name} claims clean/approved clips but no auto_qc_{ep_id}.json exists.")
+
+    # 3. Validate human approval metadata if pipeline_state.json marks qc_approved=True
+    st_p = ep_dir / "pipeline_state.json"
+    if st_p.exists():
+        try:
+            st = json.loads(st_p.read_text(encoding="utf-8"))
+            hc = st.get("human_checkpoints") or {}
+            if hc.get("qc_approved") is True:
+                rev_by = str(hc.get("qc_approved_by") or "").strip()
+                rev_at = str(hc.get("qc_approved_at") or "").strip()
+                reviewed = {str(x) for x in (hc.get("reviewed_ids") or [])}
+                if not rev_by or not rev_at:
+                    errors.append("QC APPROVAL INCOMPLETE: human_checkpoints.qc_approved=true requires qc_approved_by and qc_approved_at.")
+                missing_flagged = sorted(aqc_flagged_ids - reviewed)
+                if missing_flagged:
+                    errors.append(
+                        f"QC APPROVAL INCOMPLETE: FLAGGED item(s) not recorded in human_checkpoints.reviewed_ids: {missing_flagged[:10]}"
+                    )
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    return errors, warnings
+
+
+def check_visual_truth_phase2_gate(ep_dir: Path, ep_id: str) -> list[str]:
+    """Block Phase 2 (KB) if 00_visual_truth_XX.md is a DRAFT or Checkpoint 1 is not approved."""
+    errs: list[str] = []
+    vt_p = ep_dir / f"00_visual_truth_{ep_id}.md"
+    if vt_p.exists():
+        vt_txt = vt_p.read_text(encoding="utf-8", errors="replace")
+        if re.search(r"DRAFT\s*[—\-]+\s*NOT\s+APPROVED", vt_txt, re.IGNORECASE):
+            errs.append(
+                f"VISUAL TRUTH DRAFT: {vt_p.name} is marked DRAFT — NOT APPROVED; Checkpoint 1 approval required before Phase 2."
+            )
+    st_p = ep_dir / "pipeline_state.json"
+    if st_p.exists():
+        try:
+            st = json.loads(st_p.read_text(encoding="utf-8"))
+            hc = st.get("human_checkpoints")
+            if isinstance(hc, dict) and hc.get("idea_and_refs_approved") is False and vt_p.exists():
+                if not errs:
+                    errs.append(
+                        f"VISUAL TRUTH UNAPPROVED: official {vt_p.name} cannot be used while human_checkpoints.idea_and_refs_approved is false."
+                    )
+        except (json.JSONDecodeError, OSError):
+            pass
+    return errs
+
+
+def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> tuple[list[str], list[str]]:
+    secret_errs = scan_secret_leaks(content, path.name, CANON, legacy=POLICY_LEGACY)
+    errors: list[str] = list(secret_errs)
     warnings: list[str] = []
     registry = Registry.from_file(args.registry, CANON, ep_id)
     is_registry_file = args.mode == "registry" or path.name.startswith("tag_registry")
@@ -2581,24 +2768,31 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
         return errors, warnings
     if args.mode == "sync":
         if not args.against:
-            return ["SYNC: --mode sync needs --against <other export of the same prompts>."], []
-        return audit_sync(content, Path(args.against))
+            return secret_errs + ["SYNC: --mode sync needs --against <other export of the same prompts>."], []
+        e_sub, w_sub = audit_sync(content, Path(args.against))
+        return secret_errs + e_sub, w_sub
+    if args.mode == "qc_notes" or path.name.startswith("qc_notes"):
+        e_sub, w_sub = audit_qc_notes(content, path, ep_id)
+        return secret_errs + e_sub, w_sub
     if args.mode == "ledger" or path.name.startswith("continuity_ledger"):
         kb_cards = parse_kb_cards(Path(args.kb).read_text(encoding="utf-8")) if args.kb else None
-        return audit_ledger(content, kb_cards)
+        e_sub, w_sub = audit_ledger(content, kb_cards)
+        return secret_errs + e_sub, w_sub
     if args.mode == "edit_plan" or path.name.startswith("edit_plan"):
         kb_cards = parse_kb_cards(Path(args.kb).read_text(encoding="utf-8")) if args.kb else None
         ss_path = _resolve_sibling(path, getattr(args, "song_sheet", None), [f"song_sheet_{ep_id}.md"], no_cross)
         ss_text = ss_path.read_text(encoding="utf-8") if ss_path and ss_path.exists() else None
         bm_path = _resolve_sibling(path, None, [f"beat_map_{ep_id}.json"], no_cross)
         bm_data = json.loads(bm_path.read_text(encoding="utf-8")) if bm_path and bm_path.exists() else None
-        return audit_edit_plan(content, kb_cards, song_sheet_text=ss_text, beat_map_data=bm_data)
+        e_sub, w_sub = audit_edit_plan(content, kb_cards, song_sheet_text=ss_text, beat_map_data=bm_data)
+        return secret_errs + e_sub, w_sub
     if (
         args.mode == "non_storyboard"
         or "no_storyboard" in path.name
         or "Reference2Video cinema sequence generated directly from locked design references" in content
     ):
-        return audit_non_storyboard_seedance(content, path, registry, ep_id, edit_plan_data=edit_plan_data)
+        e_sub, w_sub = audit_non_storyboard_seedance(content, path, registry, ep_id, edit_plan_data=edit_plan_data)
+        return secret_errs + e_sub, w_sub
 
     units = split_units(content)
     kind = units[0].kind if units else "File"
@@ -2728,6 +2922,7 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
                     if sq:
                         warnings.append(f"{rlab} SQUARE SHEET RISK: '{sq}' on turnaround sheet causes anatomy distortion — use landscape (16:9 / 21:9).")
         if kind == "KBCard":
+            errors += check_visual_truth_phase2_gate(path.parent, ep_id)
             kb_scores = [(u.uid, float(_kb_action_words_and_silent(u.text)[0])) for u in units if u.kind == "KBCard"]
             warnings += _check_late_act_fatigue(kb_scores, "KB Script Action Density")
         print(f"Completed Policy-Safe & Brand IP scan on {path.name} ({len(units)} {kind} units).")
@@ -2737,7 +2932,7 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
 def main() -> int:
     global CANON
     parser = argparse.ArgumentParser(description=f"FWW v7.8 Deterministic Quality Gate Auditor ({SKILL_VERSION})")
-    parser.add_argument("--mode", choices=["image", "video", "direct_video", "non_storyboard", "registry", "edit_plan", "ledger", "sync", "all"], default="all",
+    parser.add_argument("--mode", choices=["image", "video", "direct_video", "non_storyboard", "registry", "edit_plan", "ledger", "sync", "qc_notes", "all"], default="all",
                         help="Audit mode ('direct_video' = Mode 4B/4C video JSON; 'non_storyboard' = Direct-from-Refs Seedance 2.0 video prompts; "
                              "'image' = Mode 4A / Storyboard Pha I; 'registry' = tag_registry_XX.md; 'edit_plan' = edit_plan.json; "
                              "'ledger' = continuity_ledger_XX.md; 'sync' = compare --file with --against)")

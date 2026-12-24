@@ -1,0 +1,380 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_44",
+  "episode_dir": "E:\\Finn\\EP_44",
+  "scene_count": 58,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin Had 5 Minutes to Keep the Baby Piggy Clean... It Jumped Straight Into the MUD!",
+  "current_phase": "PHASE_5_VIDEOS_RENDERED",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "files": {
+    "tag_registry": "tag_registry_44.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_44.md",
+    "idea": "idea_44.md",
+    "ref_prompts": "ref_prompts_44.md",
+    "kb": "kb_44.md",
+    "image": "image_44.md",
+    "video": "video_44.md",
+    "thoai": "thoai_44.md",
+    "direct_video": "direct_video_44.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_44.md",
+    "storyboard_video": "storyboard_video_44.md",
+    "continuity_ledger": "continuity_ledger_44.md",
+    "decisions": "decisions_44.md",
+    "lessons": "lessons_44.md",
+    "qc_notes": "qc_notes_44.md",
+    "overview_report": "overview_44.html",
+    "video_seedance": "video_prompts_seedance_44.md",
+    "youtube_pack": "youtube_pack_44.md"
+  },
+  "batches": {
+    "kb_batches_done": [],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Gate 0 errors = text structure only. Only a human check of every rendered frame/video changes this.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-23T09:32:52+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31",
+      "EP_32",
+      "EP_33",
+      "EP_34",
+      "EP_35",
+      "EP_36",
+      "EP_37",
+      "EP_38",
+      "EP_39",
+      "EP_40",
+      "EP_41",
+      "EP_42",
+      "EP_43"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_43",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_43\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_44\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_43",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_43\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_44\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_43",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_43\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_44\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_43",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_43\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_44\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_43",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_43\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_44\\refs\\char_ruby.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_33_sunny_farm_barn",
+      "env_34_farm_mud_meadow",
+      "props_ep44_grid",
+      "props_scale_ep44"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": [],
+    "scope_note": "Historical snapshot at inherit-refs time; current ref completeness source of truth is tag_registry_XX.md + disk_facts.phase1_readiness."
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-23T09:36:59+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-23T09:36:59+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-23T09:36:59+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-23T10:27:29+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-23T10:27:30+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-23T10:27:30+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-23T10:39:34+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-23T10:39:35+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-23T10:39:35+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-24T11:24:29+07:00",
+  "phase_entered_at": "2026-12-24T11:24:29+07:00",
+  "phase_entered_at_estimated": false,
+  "delivery_mode": "muse2_macro",
+  "expected_units": {
+    "source": "batches/muse2_full_20_30s_44.json",
+    "scenes": 58,
+    "clips": 15,
+    "provisional_macro_clips": null,
+    "clip_ids": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15"
+    ]
+  },
+  "disk_facts": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "effective_phase": "PHASE_5_VIDEOS_RENDERED",
+    "delivery_mode": "muse2_macro",
+    "expected_units": {
+      "source": "batches/muse2_full_20_30s_44.json",
+      "scenes": 58,
+      "clips": 15,
+      "provisional_macro_clips": null,
+      "clip_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    "phase1_readiness": {
+      "registry_codes_count": 11,
+      "refs_present_count": 11,
+      "refs_ready": true,
+      "missing_refs": [],
+      "review_only_refs": [
+        "props_ep44_grid",
+        "props_scale_ep44"
+      ],
+      "contact_sheet": "ok",
+      "contact_sheet_file": "refs_contact_sheet_44.jpg",
+      "visual_truth": "approved",
+      "checkpoint_1_status": "approved"
+    },
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true,
+      "render_manifest": false
+    },
+    "expected_scenes": 58,
+    "images_on_disk": 58,
+    "missing_images": [],
+    "expected_clips": 15,
+    "provisional_macro_clips": null,
+    "videos_on_disk": 15,
+    "canonical_videos_on_disk": 15,
+    "total_mp4_files_on_disk": 15,
+    "versioned_videos": [],
+    "unmatched_videos": [],
+    "missing_videos": [],
+    "qc_rows": 15,
+    "integrity_warnings": [],
+    "stale_warnings": [
+      "STALE_STATE: newest media 'video/M10_035-038_22s.mp4' is newer than last disk_sync"
+    ],
+    "newest_media": "video/M10_035-038_22s.mp4",
+    "owner": "user",
+    "blocker": "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)",
+    "next_action": "User reviews FLAGGED + sample AUTO_PASS clips and approves QC",
+    "synced_at": "2026-12-24T11:24:29+07:00"
+  },
+  "disk_sync": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "effective_phase": "PHASE_5_VIDEOS_RENDERED",
+    "delivery_mode": "muse2_macro",
+    "expected_units": {
+      "source": "batches/muse2_full_20_30s_44.json",
+      "scenes": 58,
+      "clips": 15,
+      "provisional_macro_clips": null,
+      "clip_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    "phase1_readiness": {
+      "registry_codes_count": 11,
+      "refs_present_count": 11,
+      "refs_ready": true,
+      "missing_refs": [],
+      "review_only_refs": [
+        "props_ep44_grid",
+        "props_scale_ep44"
+      ],
+      "contact_sheet": "ok",
+      "contact_sheet_file": "refs_contact_sheet_44.jpg",
+      "visual_truth": "approved",
+      "checkpoint_1_status": "approved"
+    },
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true,
+      "render_manifest": false
+    },
+    "expected_scenes": 58,
+    "images_on_disk": 58,
+    "missing_images": [],
+    "expected_clips": 15,
+    "provisional_macro_clips": null,
+    "videos_on_disk": 15,
+    "canonical_videos_on_disk": 15,
+    "total_mp4_files_on_disk": 15,
+    "versioned_videos": [],
+    "unmatched_videos": [],
+    "missing_videos": [],
+    "qc_rows": 15,
+    "integrity_warnings": [],
+    "stale_warnings": [
+      "STALE_STATE: newest media 'video/M10_035-038_22s.mp4' is newer than last disk_sync"
+    ],
+    "newest_media": "video/M10_035-038_22s.mp4",
+    "owner": "user",
+    "blocker": "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)",
+    "next_action": "User reviews FLAGGED + sample AUTO_PASS clips and approves QC",
+    "synced_at": "2026-12-24T11:24:29+07:00"
+  },
+  "human_checkpoints": {
+    "idea_and_refs_approved": true,
+    "kb_approved": false,
+    "prompts_approved": false,
+    "qc_approved": false,
+    "master_approved": false,
+    "publish_approved": false,
+    "qc_approved_by": null,
+    "qc_approved_at": null,
+    "reviewed_ids": []
+  },
+  "master": {
+    "ready": false,
+    "path": null,
+    "resolution": null,
+    "duration_seconds": null,
+    "sha256": null,
+    "updated_at": null
+  },
+  "publish": {
+    "published": false,
+    "platform": "youtube",
+    "url": null,
+    "published_at": null
+  },
+  "queue_status": "queued (waiting for EP_41)",
+  "owner": "user",
+  "blocker": "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)",
+  "next_action": "User reviews FLAGGED + sample AUTO_PASS clips and approves QC"
+}

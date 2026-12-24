@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep42_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0006–0012 | kb location: env_29_kite_festival_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low-Medium Action Hook, 35mm Eye Level, brisk push-in on hands and wicker handle. Subtle energetic forward push-in following Fin's busy little hands knotting the five fluttering cords Shot 1 (0s-6s): Low-Medium Action Hook, 35mm Eye Level, brisk push-in on hands and wicker handle: 0.0s IN-MEDIA-RES HOOK: Squash-and-stretch anticipation as 85 cm Fin bounces on his sneakers beside checkered picnic mat #8, tongue poking out in goofy focus while frantically knotting the fifth braided kite cord from the five billowing giant kites (#1) onto the arched woven handle of Mom's honey-tan wicker basket (#2, now bundled #3). He cinches the knot with a snappy double-tug, wipes both palms proudly, and rubs his tummy with a huge grin as all five taut strings hum overhead. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Tie all five strings! Now I can eat!\" (Fin speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: crisp outdoor breeze, wicker handle creak, taut braided cord pull.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin grins proudly with hands on his tummy beside the creaking basket #3 tied to all five taut kite strings. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c18294f9e48a77e0",
+    "dialogue": "Tie all five strings! Now I can eat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low-Medium Action Hook, 35mm Eye Level, brisk push-in on hands and wicker handle: 0.0s IN-MEDIA-RES HOOK: Squash-and-stretch anticipation as 85 cm Fin bounces on his sneakers beside checkered picnic mat #8, tongue poking out in goofy focus while frantically knotting the fifth braided kite cord from the five billowing giant kites (#1) onto the arched woven handle of Mom's honey-tan wicker basket (#2, now bundled #3). He cinches the knot with a snappy double-tug, wipes both palms proudly, and rubs his tummy with a huge grin as all five taut strings hum overhead."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep42_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0013–0019 | kb location: env_29_kite_festival_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Breeze Action Shot, 28mm Upward Angle, quick reactive upward tilt. Crisp upward optical tilt tracking the wicker basket popping 40 cm off the checkered mat Shot 1 (0s-6s): Low 65 cm Breeze Action Shot, 28mm Upward Angle, quick reactive upward tilt: WHOOSH! A brisk left-to-right midday gust whips the pastel fence bunting flat and blows Fin's golden curls comically sideways; all five kite cords snap drum-tight with a twang, yanking bundled wicker basket #3 40 cm straight off checkered mat #8! Fin ducks with a squash-and-stretch gasp, eyes wide as saucers, while five colorful wooden spools (#7) pop and bounce off the clover grass right past his nose. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Whoa! The wind is too strong!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: loud rushing wind WHOOSH!, taut cord twang, wicker lift creak.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin ducks wide-eyed watching basket #3 hover 40 cm above mat #8 with five spools bouncing in the grass. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "55ff35eab33bcc5d",
+    "dialogue": "Whoa! The wind is too strong!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low 65 cm Breeze Action Shot, 28mm Upward Angle, quick reactive upward tilt: WHOOSH! A brisk left-to-right midday gust whips the pastel fence bunting flat and blows Fin's golden curls comically sideways; all five kite cords snap drum-tight with a twang, yanking bundled wicker basket #3 40 cm straight off checkered mat #8! Fin ducks with a squash-and-stretch gasp, eyes wide as saucers, while five colorful wooden spools (#7) pop and bounce off the clover grass right past his nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep42_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0020–0026 | kb location: env_29_kite_festival_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Upward Skyward Reveal, 28mm Low Angle, sweeping vertical tilt skyward. Brisk low-angle skyward tilt following the soaring picnic basket up into the blue sky Shot 1 (0s-6s): Wide Upward Skyward Reveal, 28mm Low Angle, sweeping vertical tilt skyward: Anticipating the lift, Fin springs into a comical flat-footed double-hop waving both arms as honey-tan wicker basket #3 glides smoothly 2 m up into the crisp blue sky beneath the five billowing giant kites (#1)! Trailing five color-coded wooden spools (#7) clacking like wind chimes, the basket sails rightward while Fin points skyward, spinning in shocked cartoon awe. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Mommy's picnic basket can fly!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: billowing kite fabric flutter, cheerful wind whoosh, excited toddler gasp.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin points straight up in cartoon awe as basket #3 glides 2 m high beneath all five giant kites. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "39c7d7fd9f817dcd",
+    "dialogue": "Mommy's picnic basket can fly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Upward Skyward Reveal, 28mm Low Angle, sweeping vertical tilt skyward: Anticipating the lift, Fin springs into a comical flat-footed double-hop waving both arms as honey-tan wicker basket #3 glides smoothly 2 m up into the crisp blue sky beneath the five billowing giant kites (#1)! Trailing five color-coded wooden spools (#7) clacking like wind chimes, the basket sails rightward while Fin points skyward, spinning in shocked cartoon awe."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep42_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0027–0033 | kb location: env_29_kite_festival_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_emma @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Reciprocal Wide Two-Shot, 35mm Eye Level, brisk horizontal pan from bench to flying basket. Snappy horizontal pan catching Emma's startled double-take and the soaring basket past the bunting Shot 1 (0s-6s): Reciprocal Wide Two-Shot, 35mm Eye Level, brisk horizontal pan from bench to flying basket: Turning briskly from the carved cedar bench holding folded napkins, Emma freezes mid-step in a classic cartoon double-take—glasses sliding slightly down her nose as wicker basket #3 and five giant kites (#1) sail cleanly past the fluttering pastel fence bunting! A stray napkin flutters off her hand in the breeze while tiny 85 cm Fin zips forward pointing frantically rightward. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"Oh no! The wind is blowing it away!\" (Emma speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: fluttering bunting flags, crisp hilltop wind, surprised mom gasp.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Emma stares wide-eyed past the fluttering bunting as basket #3 drifts rightward above eager Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f96ab82a46500754",
+    "dialogue": "Oh no! The wind is blowing it away!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal Wide Two-Shot, 35mm Eye Level, brisk horizontal pan from bench to flying basket: Turning briskly from the carved cedar bench holding folded napkins, Emma freezes mid-step in a classic cartoon double-take—glasses sliding slightly down her nose as wicker basket #3 and five giant kites (#1) sail cleanly past the fluttering pastel fence bunting! A stray napkin flutters off her hand in the breeze while tiny 85 cm Fin zips forward pointing frantically rightward."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep42_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0034–0040 | kb location: env_29_kite_festival_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_emma @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot on Mat Edge, 35mm Eye Level, brisk push-in on empty checkered mat. Snappy energetic push-in from the fluttering empty picnic mat up to Emma's urgent pointing hand Shot 1 (0s-6s): Medium Two-Shot on Mat Edge, 35mm Eye Level, brisk push-in on empty checkered mat: Emma drops to one knee, patting the comically empty center of checkered picnic mat #8 as its corner flaps in the wind, then springs upright pointing briskly down the hillside trail toward the trailing spools. Fin salutes with an earnest bob of his golden curls before pivoting on his heels as Emma dashes along the upper park path to fetch Dad Ben. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–4.4s): \"All our lunch snacks are inside! I'll find Ben!\" (Emma speaks clearly from t=0.4s to t=4.4s (1.6s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: fluttering gingham mat corner, crisp breeze, brisk sneaker steps.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Emma hurries toward the upper path while Fin aims straight for the downhill trail. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7f2548e507566463",
+    "dialogue": "All our lunch snacks are inside! I'll find Ben!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot on Mat Edge, 35mm Eye Level, brisk push-in on empty checkered mat: Emma drops to one knee, patting the comically empty center of checkered picnic mat #8 as its corner flaps in the wind, then springs upright pointing briskly down the hillside trail toward the trailing spools. Fin salutes with an earnest bob of his golden curls before pivoting on his heels as Emma dashes along the upper park path to fetch Dad Ben."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep42_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0041–0047 | kb location: env_29_kite_festival_hill cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_fin @char_alex @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium-Wide Bench Pass Two-Shot, 35mm Eye Level, brisk lateral tracking past cedar bench. Lively lateral tracking shot following Fin zipping past the empty tether pegs to recruit Alex Shot 1 (0s-6s): Medium-Wide Bench Pass Two-Shot, 35mm Eye Level, brisk lateral tracking past cedar bench: Zooming past the carved cedar bench and the empty row of five painted wooden tether pegs, Fin skids to a bouncy sneaker-stop in front of 130 cm Alex, windmills both short arms skyward toward the five giant kites (#1) towing floating basket #3! Alex blinks in a crisp comedic double-take, squinting up at the airborne lunch before breaking into an excited grin. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Alex! Five giant kites took our basket!\" (Fin speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: quick grass footsteps, distant kite ripstop flutter.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex grins with wide eyes pointing uphill as Fin bounces impatiently beside him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7591ba944dd4b464",
+    "dialogue": "Alex! Five giant kites took our basket!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium-Wide Bench Pass Two-Shot, 35mm Eye Level, brisk lateral tracking past cedar bench: Zooming past the carved cedar bench and the empty row of five painted wooden tether pegs, Fin skids to a bouncy sneaker-stop in front of 130 cm Alex, windmills both short arms skyward toward the five giant kites (#1) towing floating basket #3! Alex blinks in a crisp comedic double-take, squinting up at the airborne lunch before breaking into an excited grin."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep42_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0048–0054 | kb location: env_29_kite_festival_hill cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_alex @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Trail Archway Transition Wide Shot, 28mm Eye Level, energetic push-through toward meadow vista. Dynamic forward optical glide through the painted-timber trail archway opening onto the breezy meadow Shot 1 (0s-6s): Trail Archway Transition Wide Shot, 28mm Eye Level, energetic push-through toward meadow vista: Skidding up to the blank painted-timber hilltop trail archway, Alex throws one dramatic pointing arm down the sunny green meadow slope where floating basket #3 and five giant kites (#1) bob merrily rightward above the winding dirt footpath. Fin mimics Alex's heroic pose one beat late, wobbling slightly before tumbling into a brisk downhill jog! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.1s): \"Chase those kite strings! Follow me!\" (Alex speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: brisk hilltop wind, sneakers hitting dirt trail.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex and Fin launch briskly through the trail archway chasing the airborne basket downhill. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "55adfa740b0f52e5",
+    "dialogue": "Chase those kite strings! Follow me!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Trail Archway Transition Wide Shot, 28mm Eye Level, energetic push-through toward meadow vista: Skidding up to the blank painted-timber hilltop trail archway, Alex throws one dramatic pointing arm down the sunny green meadow slope where floating basket #3 and five giant kites (#1) bob merrily rightward above the winding dirt footpath. Fin mimics Alex's heroic pose one beat late, wobbling slightly before tumbling into a brisk downhill jog!"
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep42_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0055–0061 | kb location: env_30_windy_meadow_slope cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Sweeping Master Wide Chase, 28mm Low-Medium Angle, brisk lateral meadow chase tracking. Energetic lateral tracking keeping pace with Fin and Alex bounding down the daisy-lined footpath Shot 1 (0s-6s): Sweeping Master Wide Chase, 28mm Low-Medium Angle, brisk lateral meadow chase tracking: ENTER windy meadow slope! Fin's short legs pump in rapid comedic cartoon strides behind 130 cm Alex down the curved packed-earth footpath bordered by swaying white daisies. Above them, all five colorful giant kites (#1) dance and bob while wicker basket #3 glides just out of reach at 2 m height as Fin waves both hands pleading with the runaway lunch! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Wait, basket! Stop flying away!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: breezy emerald grass swish, steady jogging footsteps, kite fabric rustle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin and Alex race rightward along the daisy-lined trail beneath the briskly drifting basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "418d4ace05f85559",
+    "dialogue": "Wait, basket! Stop flying away!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Sweeping Master Wide Chase, 28mm Low-Medium Angle, brisk lateral meadow chase tracking: ENTER windy meadow slope! Fin's short legs pump in rapid comedic cartoon strides behind 130 cm Alex down the curved packed-earth footpath bordered by swaying white daisies. Above them, all five colorful giant kites (#1) dance and bob while wicker basket #3 glides just out of reach at 2 m height as Fin waves both hands pleading with the runaway lunch!"
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep42_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0062–0068 | kb location: env_30_windy_meadow_slope cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_alex @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Medium Windsock Pass, 35mm Eye Level, brisk lateral tracking past snapping windsock. Snappy lateral tracking sliding past the rigid horizontal blue-and-white striped windsock Shot 1 (0s-6s): Close-Medium Windsock Pass, 35mm Eye Level, brisk lateral tracking past snapping windsock: Racing past the short wooden pole where the blue-and-white striped fabric windsock streams straight horizontal like a stiff flag, Alex catches a playful cheekful of breeze that ruffles his brown hair sideways! Grinning breathlessly, Alex points at the snapping windsock while Fin ducks comically under a swirling clover puff right behind him. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.6s): \"Whoa! The wind is really fast today!\" (Alex speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: snapping cloth windsock flutter, breezy meadow whoosh.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex and curly-ruffled Fin sprint rightward past the snapping horizontal windsock. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5d7a5798987cb013",
+    "dialogue": "Whoa! The wind is really fast today!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close-Medium Windsock Pass, 35mm Eye Level, brisk lateral tracking past snapping windsock: Racing past the short wooden pole where the blue-and-white striped fabric windsock streams straight horizontal like a stiff flag, Alex catches a playful cheekful of breeze that ruffles his brown hair sideways! Grinning breathlessly, Alex points at the snapping windsock while Fin ducks comically under a swirling clover puff right behind him."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep42_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0069–0075 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Diagonal Mid-Slope Tracking Shot, 35mm Low-Medium Angle, lively upward-angled tracking. Brisk diagonal tracking gliding alongside the boys as five wooden spools bounce just overhead Shot 1 (0s-6s): Diagonal Mid-Slope Tracking Shot, 35mm Low-Medium Angle, lively upward-angled tracking: Jogging cleanly down the sunlit grassy mid-slope, Fin spots the five color-coded wooden kite spools (#7) clacking and bobbing just above Alex's head against the bright blue sky! Fin leaps with an eager little bounce pointing straight up while Alex weaves playfully to dodge a swinging orange spool. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"The kite strings are right up there!\" (Fin speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: light wooden spool bobbing, grass rustle, airy kite hum.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin points skyward while Alex dodges the bobbing kite spools racing rightward down the meadow. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "20d30aad501cf454",
+    "dialogue": "The kite strings are right up there!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Diagonal Mid-Slope Tracking Shot, 35mm Low-Medium Angle, lively upward-angled tracking: Jogging cleanly down the sunlit grassy mid-slope, Fin spots the five color-coded wooden kite spools (#7) clacking and bobbing just above Alex's head against the bright blue sky! Fin leaps with an eager little bounce pointing straight up while Alex weaves playfully to dodge a swinging orange spool."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep42_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0076–0082 | kb location: env_30_windy_meadow_slope cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Upward POV, 28mm Child-Eye Angle, crisp horizontal pan rightward toward oak trees. Quick low-angle optical pan from Fin's wide eyes rightward to the dipping orange ribbon loop Shot 1 (0s-6s): Low 65 cm Upward POV, 28mm Child-Eye Angle, crisp horizontal pan rightward toward oak trees: Crouched low at 65 cm toddler eye level among swaying white daisies and yellow buttercups, Fin freezes with a sharp comic gasp as the dangling orange ribbon loop beneath floating wicker basket #3 swoops dramatically downward like a fishing hook straight toward the leafy oak-tree meadow edge! Fin cups both hands around his mouth hollering a warning rightward. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Uh-oh! Look out ahead, Daddy!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: breezy grass flutter, swooping kite string whirr, startled toddler call.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin watches wide-eyed from the daisies as the dangling ribbon loop swoops toward the oak-tree edge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c18f0afb7ba7dc06",
+    "dialogue": "Uh-oh! Look out ahead, Daddy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low 65 cm Upward POV, 28mm Child-Eye Angle, crisp horizontal pan rightward toward oak trees: Crouched low at 65 cm toddler eye level among swaying white daisies and yellow buttercups, Fin freezes with a sharp comic gasp as the dangling orange ribbon loop beneath floating wicker basket #3 swoops dramatically downward like a fishing hook straight toward the leafy oak-tree meadow edge! Fin cups both hands around his mouth hollering a warning rightward."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep42_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0083–0089 | kb location: env_30_windy_meadow_slope cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_ben @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Oak-Edge Establishing Shot, 35mm Eye Level, calm slow lateral glide contrasting swooping basket. Smooth unhurried lateral glide following oblivious Dad Ben as floating basket #3 sneaks up behind him Shot 1 (0s-6s): Wide Oak-Edge Establishing Shot, 35mm Eye Level, calm slow lateral glide contrasting swooping basket: SNAG #1 SETUP: Completely oblivious, tall 180 cm Dad Ben (sage-green polo, round black glasses, wide-brimmed golden straw sun hat #4 with navy band) strolls peacefully near the sunlit oak trees, taking a deep happy breath of hilltop air—while directly behind his back, airborne wicker basket #3 swoops cheekily down with its dangling ribbon loop aimed right at his hat brim! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"What a nice windy day for kites!\" (Ben speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: peaceful rustling oak leaves, gentle meadow breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, oblivious Ben smiles near the oaks while floating basket #3 swoops inches behind his straw hat #4. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "231b5fd8d24090ab",
+    "dialogue": "What a nice windy day for kites!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Oak-Edge Establishing Shot, 35mm Eye Level, calm slow lateral glide contrasting swooping basket: SNAG #1 SETUP: Completely oblivious, tall 180 cm Dad Ben (sage-green polo, round black glasses, wide-brimmed golden straw sun hat #4 with navy band) strolls peacefully near the sunlit oak trees, taking a deep happy breath of hilltop air—while directly behind his back, airborne wicker basket #3 swoops cheekily down with its dangling ribbon loop aimed right at his hat brim!"
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep42_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0090–0096 | kb location: env_30_windy_meadow_slope cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_ben @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Comedic Hat-Snag Two-Shot, 35mm Eye Level, crisp reactive upward tilt on hat snag. Snappy reactive upward tilt following Dad's golden straw hat popping cleanly off his head onto the basket Shot 1 (0s-6s): Comedic Hat-Snag Two-Shot, 35mm Eye Level, crisp reactive upward tilt on hat snag: SNAG #1 PAYOFF: SWOOSH! Gliding low past the oak edge, the floating basket's dangling loop hooks cleanly under the brim of Dad's golden straw hat (#4) and lifts it straight off his wavy chestnut hair with a snappy cartoon POP—plopping it crookedly onto the left basket handle! Ben's hand pats his bare head in a hilarious double-take while Fin skids to a wide-eyed halt on the clover grass. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"Hey! Where did my straw hat go?!\" (Ben speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: crisp cartoon SWOOSH!, light straw hat pop, surprised dad blink.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, hatless Ben pats his bare head in funny disbelief beside startled Fin on the clover grass. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d7ddd86d725516f0",
+    "dialogue": "Hey! Where did my straw hat go?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Comedic Hat-Snag Two-Shot, 35mm Eye Level, crisp reactive upward tilt on hat snag: SNAG #1 PAYOFF: SWOOSH! Gliding low past the oak edge, the floating basket's dangling loop hooks cleanly under the brim of Dad's golden straw hat (#4) and lifts it straight off his wavy chestnut hair with a snappy cartoon POP—plopping it crookedly onto the left basket handle! Ben's hand pats his bare head in a hilarious double-take while Fin skids to a wide-eyed halt on the clover grass."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep42_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0097–0103 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_ben @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Skyward Laugh Two-Shot, 35mm Low-Medium Angle, gentle upward tilt to pilot-hat basket. Playful upward optical tilt framing hatless Ben's helpless laugh and the crooked hat perched on basket #3 Shot 1 (0s-6s): Medium Skyward Laugh Two-Shot, 35mm Low-Medium Angle, gentle upward tilt to pilot-hat basket: Hatless Ben throws his head back in a hearty good-humored laugh, pointing straight up where his golden straw hat (#4) sits perched crookedly like a proud little pilot cap on the left handle of airborne wicker basket #3! Beside him, Fin giggles wildly, miming airplane wings with both short arms as the five giant kites (#1) tow the dressed-up basket rightward. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.0s): \"It is wearing my hat like a pilot!\" (Ben speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: warm dad chuckle, cheerful toddler giggle, steady wind hum.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, hatless Ben laughs beside giggling Fin beneath the hat-wearing airborne basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "21150430f09b83bc",
+    "dialogue": "It is wearing my hat like a pilot!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Skyward Laugh Two-Shot, 35mm Low-Medium Angle, gentle upward tilt to pilot-hat basket: Hatless Ben throws his head back in a hearty good-humored laugh, pointing straight up where his golden straw hat (#4) sits perched crookedly like a proud little pilot cap on the left handle of airborne wicker basket #3! Beside him, Fin giggles wildly, miming airplane wings with both short arms as the five giant kites (#1) tow the dressed-up basket rightward."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep42_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0104–0110 | kb location: env_30_windy_meadow_slope cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_alex @char_ben @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Action Spool-Grab Two-Shot, 35mm Eye Level, brisk dynamic push-in on tug-of-war. Energetic forward push-in capturing Alex scooping two spools and leaning back against the gust Shot 1 (0s-6s): Action Spool-Grab Two-Shot, 35mm Eye Level, brisk dynamic push-in on tug-of-war: Diving in with a snappy cartoon scoop, Alex snatches two dangling wooden spools (#7: red and orange) skimming the emerald grass—WHOOSH! A sudden rightward gust snaps both kite cords taut, pulling Alex into a funny leaned-back water-skier brace on his sneakers as hatless Ben hurries beside him steadying his shoulders! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–4.0s): \"I got two strings! Whoa, it pulls hard!\" (Alex speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Ben keeps lips closed listening naturally.) Audio & Voice: taut braided cord creak, crisp grass footsteps, gust whoosh.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex leans back braced on the grass with both spools while hatless Ben steadies him calmly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3f75733ad0cac3c2",
+    "dialogue": "I got two strings! Whoa, it pulls hard!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Action Spool-Grab Two-Shot, 35mm Eye Level, brisk dynamic push-in on tug-of-war: Diving in with a snappy cartoon scoop, Alex snatches two dangling wooden spools (#7: red and orange) skimming the emerald grass—WHOOSH! A sudden rightward gust snaps both kite cords taut, pulling Alex into a funny leaned-back water-skier brace on his sneakers as hatless Ben hurries beside him steadying his shoulders!"
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep42_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0111–0117 | kb location: env_30_windy_meadow_slope cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_ben @char_alex @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Reverse Uphill Bracing Two-Shot, 35mm Eye Level, steady protective framing with upward cord tilt. Clean optical tilt up the taut red and orange kite strings as they slide safely out of reach Shot 1 (0s-6s): Reverse Uphill Bracing Two-Shot, 35mm Eye Level, steady protective framing with upward cord tilt: Hatless Ben plants a calm, encouraging hand near Alex's shoulder as Alex's sneakers do a funny tiny grass-slide forward—Ben points firmly down at Alex's shoes reminding him to stay flat-footed! With a crisp wooden zip, the taut red and orange spools slip smoothly upward out of Alex's grip, carrying hat-wearing basket #3 onward toward the lower meadow. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.4s): \"Hold tight! Keep your feet flat on the grass!\" (Ben speaks clearly from t=0.4s to t=4.4s (1.6s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: smooth wooden spool zip, breezy grass rustle.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex and hatless Ben stand flat-footed watching the hat-wearing basket sail toward the lower meadow. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "796db7e463906125",
+    "dialogue": "Hold tight! Keep your feet flat on the grass!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reverse Uphill Bracing Two-Shot, 35mm Eye Level, steady protective framing with upward cord tilt: Hatless Ben plants a calm, encouraging hand near Alex's shoulder as Alex's sneakers do a funny tiny grass-slide forward—Ben points firmly down at Alex's shoes reminding him to stay flat-footed! With a crisp wooden zip, the taut red and orange spools slip smoothly upward out of Alex's grip, carrying hat-wearing basket #3 onward toward the lower meadow."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep42_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0118–0124 | kb location: env_30_windy_meadow_slope cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_ruby @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Sunny Lower-Bowl Establishing Shot, 35mm Eye Level, cheerful gentle push-in on Ruby. Smooth cheerful push-in framing Ruby waving happily under the colorful distant kites Shot 1 (0s-6s): Sunny Lower-Bowl Establishing Shot, 35mm Eye Level, cheerful gentle push-in on Ruby: SNAG #2 SETUP: Down in the broad sunlit lower meadow landing bowl, 115 cm Ruby (pastel-pink hair bow on her anatomical left / viewer-right, wearing her soft pastel-pink daisy breeze scarf #5 draped loosely over her shoulders) twirls joyfully clapping her hands at the five dazzling giant kites overhead—completely unaware that hat-wearing basket #3 is gliding straight toward her trailing scarf fringe! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–3.6s): \"Ooh! Look at all those giant kites!\" (Ruby speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: gentle breeze rustling scarf fringe, cheerful meadow ambience.; Ruby speaks in a clear medium-high US young girl voice (warm, patient, encouraging big-sister tone, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, smiling Ruby gazes upward while basket #3 swoops right behind her loose pastel-pink scarf #5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9c7d68158d374438",
+    "dialogue": "Ooh! Look at all those giant kites!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Sunny Lower-Bowl Establishing Shot, 35mm Eye Level, cheerful gentle push-in on Ruby: SNAG #2 SETUP: Down in the broad sunlit lower meadow landing bowl, 115 cm Ruby (pastel-pink hair bow on her anatomical left / viewer-right, wearing her soft pastel-pink daisy breeze scarf #5 draped loosely over her shoulders) twirls joyfully clapping her hands at the five dazzling giant kites overhead—completely unaware that hat-wearing basket #3 is gliding straight toward her trailing scarf fringe!"
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep42_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0125–0131 | kb location: env_30_windy_meadow_slope cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_ruby @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Comedic Scarf-Snag Two-Shot, 35mm Eye Level, snappy lateral pan following lifted scarf. Crisp lateral optical pan tracking the pastel-pink scarf lifting cleanly off Ruby's shoulders onto the basket Shot 1 (0s-6s): Comedic Scarf-Snag Two-Shot, 35mm Eye Level, snappy lateral pan following lifted scarf: SNAG #2 PAYOFF: Fin trots in waving wildly just as floating wicker basket #3 (wearing straw hat #4) glides low—SWISH! Its trailing yellow ribbon catches the outer cream fringe of Ruby's loose pastel-pink scarf (#5), lifting it effortlessly off her shoulders with zero neck contact and draping it neatly onto the right basket handle! Ruby spins in comical shock clutching empty air. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–2.7s): \"My pink scarf! Come back!\" (Ruby speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: breezy silk SWISH!, playful ribbon flutter, startled big-sister gasp.; Ruby speaks in a clear medium-high US young girl voice (warm, patient, encouraging big-sister tone, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, scarfless Ruby reaches toward the airborne basket #3 now sporting both hat #4 and pink scarf #5. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e49cf524f4e0edaf",
+    "dialogue": "My pink scarf! Come back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Comedic Scarf-Snag Two-Shot, 35mm Eye Level, snappy lateral pan following lifted scarf: SNAG #2 PAYOFF: Fin trots in waving wildly just as floating wicker basket #3 (wearing straw hat #4) glides low—SWISH! Its trailing yellow ribbon catches the outer cream fringe of Ruby's loose pastel-pink scarf (#5), lifting it effortlessly off her shoulders with zero neck contact and draping it neatly onto the right basket handle! Ruby spins in comical shock clutching empty air."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep42_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0132–0138 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_ruby @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Skyward Comedy Two-Shot, 50mm Medium-Tight Angle, playful upward tilt from Ruby to fancy basket. Snappy upward optical tilt connecting Ruby's hands-on-hips comedic stare to the dressed-up basket Shot 1 (0s-6s): Skyward Comedy Two-Shot, 50mm Medium-Tight Angle, playful upward tilt from Ruby to fancy basket: Planting both hands firmly on her hips with comical wide eyes and puffed cheeks, scarfless Ruby stares straight up where her pastel-pink daisy scarf (#5) streams like a glamorous silk banner right beside Ben's golden straw hat (#4) on flying wicker basket #3! Beside her, Fin giggles covering his mouth at the absurdly fashionable flying picnic. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–4.4s): \"Now the basket has a hat AND a scarf!\" (Ruby speaks clearly from t=0.4s to t=4.4s (1.6s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: fluttering scarf banner sound, steady breeze, amused sibling sigh.; Ruby speaks in a clear medium-high US young girl voice (warm, patient, encouraging big-sister tone, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, hands-on-hips Ruby and giggling Fin gaze up at the fully loaded hat-and-scarf picnic basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "99ef045c06b3a2ee",
+    "dialogue": "Now the basket has a hat AND a scarf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Skyward Comedy Two-Shot, 50mm Medium-Tight Angle, playful upward tilt from Ruby to fancy basket: Planting both hands firmly on her hips with comical wide eyes and puffed cheeks, scarfless Ruby stares straight up where her pastel-pink daisy scarf (#5) streams like a glamorous silk banner right beside Ben's golden straw hat (#4) on flying wicker basket #3! Beside her, Fin giggles covering his mouth at the absurdly fashionable flying picnic."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep42_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0139–0147 | kb location: env_30_windy_meadow_slope cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_alex @char_ruby @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Meadow Check-In Two-Shot, 35mm Eye Level, lively lateral tracking beside jogging Alex. Brisk lateral tracking catching Alex jogging up to Ruby while lightly gripping the sky-blue spool Shot 1 (0s-6s): Meadow Check-In Two-Shot, 35mm Eye Level, lively lateral tracking beside jogging Alex: Jogging up breathlessly beside scarfless Ruby, Alex lightly catches the trailing sky-blue wooden spool (#7) with one hand and points skyward shaking his head in amused disbelief at the super-fancy airborne picnic basket (#3 with hat #4 and scarf #5)! Ruby cracks an amused grin as the spool tugs playfully upward in Alex's grip. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.6s): \"Hold on! That basket is getting fancy!\" (Alex speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Ruby keeps lips closed listening naturally.) Audio & Voice: grass footsteps, light wooden spool rattle, breezy laughter.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex holds the sky-blue spool beside grinning Ruby beneath the fancy hovering basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f342b567c73bc47c",
+    "dialogue": "Hold on! That basket is getting fancy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Meadow Check-In Two-Shot, 35mm Eye Level, lively lateral tracking beside jogging Alex: Jogging up breathlessly beside scarfless Ruby, Alex lightly catches the trailing sky-blue wooden spool (#7) with one hand and points skyward shaking his head in amused disbelief at the super-fancy airborne picnic basket (#3 with hat #4 and scarf #5)! Ruby cracks an amused grin as the spool tugs playfully upward in Alex's grip."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep42_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0148–0154 | kb location: env_30_windy_meadow_slope cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Scale-Gag Shot, 28mm Upward Angle, comical vertical tilt emphasizing huge height gap. Exaggerated low-angle upward tilt highlighting the massive gap between 85 cm Fin and the 200 cm basket Shot 1 (0s-6s): Low 65 cm Scale-Gag Shot, 28mm Upward Angle, comical vertical tilt emphasizing huge height gap: COMEDY SCALE GAG: Standing flat on the clover grass directly beneath the 200 cm hovering loaded basket (#3 with hat #4 and scarf #5), 85 cm Fin rises onto his tippy-toes and stretches both stubby little arms straight up with a funny cartoon squeak—still over one full meter too short to touch the dangling tassel! Fin peeks sideways at his own short arms with a comical pout. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Too high! My arms are too short!\" (Fin speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: playful comedic stretch squeak, breezy sky ambience.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin stands pouting comically beneath the unreachable 200 cm hovering loaded basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "67d53ffbe76ff24c",
+    "dialogue": "Too high! My arms are too short!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low 65 cm Scale-Gag Shot, 28mm Upward Angle, comical vertical tilt emphasizing huge height gap: COMEDY SCALE GAG: Standing flat on the clover grass directly beneath the 200 cm hovering loaded basket (#3 with hat #4 and scarf #5), 85 cm Fin rises onto his tippy-toes and stretches both stubby little arms straight up with a funny cartoon squeak—still over one full meter too short to touch the dangling tassel! Fin peeks sideways at his own short arms with a comical pout."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep42_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0155–0161 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_alex @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Hop-Miss Comedy Two-Shot, 35mm Eye Level, brisk vertical bounce-follow on Alex's jump. Lively upward-and-down optical framing following Alex's springy cartoon hop and playful near-miss Shot 1 (0s-6s): Hop-Miss Comedy Two-Shot, 35mm Eye Level, brisk vertical bounce-follow on Alex's jump: Stepping confidently beside Fin, 130 cm Alex bends his knees in classic cartoon anticipation and launches a cheerful springy hop straight toward the trailing ribbon tassel—his outstretched fingertips miss by a hilarious tiny inch as a cheeky breeze bobs the basket just higher! Alex lands softly on the grass grinning sheepishly while Fin claps in impressed sympathy. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.6s): \"So close! Just one more tiny inch!\" (Alex speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: bouncy cartoon hop boing, soft grass landing, ribbon flutter.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex grins sheepishly beside Fin as the loaded basket #3 bobs cheekily just out of reach. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "066f6b5532d0c38e",
+    "dialogue": "So close! Just one more tiny inch!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Hop-Miss Comedy Two-Shot, 35mm Eye Level, brisk vertical bounce-follow on Alex's jump: Stepping confidently beside Fin, 130 cm Alex bends his knees in classic cartoon anticipation and launches a cheerful springy hop straight toward the trailing ribbon tassel—his outstretched fingertips miss by a hilarious tiny inch as a cheeky breeze bobs the basket just higher! Alex lands softly on the grass grinning sheepishly while Fin claps in impressed sympathy."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep42_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0162–0168 | kb location: env_30_windy_meadow_slope cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_alex @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Gust Escalation Two-Shot, 35mm Eye Level, brisk upward tilt from windsock to rising basket. Energetic upward pan tracking the loaded basket climbing to 2.3 m as the gust snaps the windsock Shot 1 (0s-6s): Gust Escalation Two-Shot, 35mm Eye Level, brisk upward tilt from windsock to rising basket: WHOOSH! Another brisk left-to-right gust snaps the striped windsock horizontal and hoists all five giant kites (#1) and loaded basket #3 (with hat #4 and scarf #5) even higher to 2.3 m! The slack sky-blue wooden spool (#7) zips cleanly out of Alex's fingers and bounces onto the clover grass while Fin throws both hands onto his curly head in cartoon panic. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"The wind is too strong! It flew higher!\" (Fin speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: brisk windsock snap, rising wind WHOOSH!, soft spool drop on clover.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin and Alex stare skyward at the 2.3 m hovering basket with the dropped spool resting on the grass. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1685c5f04cd7ffaf",
+    "dialogue": "The wind is too strong! It flew higher!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Gust Escalation Two-Shot, 35mm Eye Level, brisk upward tilt from windsock to rising basket: WHOOSH! Another brisk left-to-right gust snaps the striped windsock horizontal and hoists all five giant kites (#1) and loaded basket #3 (with hat #4 and scarf #5) even higher to 2.3 m! The slack sky-blue wooden spool (#7) zips cleanly out of Alex's fingers and bounces onto the clover grass while Fin throws both hands onto his curly head in cartoon panic."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep42_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0169–0175 | kb location: env_30_windy_meadow_slope cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_ruby @char_ben @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Reassuring Meadow Two-Shot, 35mm Eye Level, warm gentle push-in on Ben and Ruby. Calm reassuring push-in framing hatless Ben comforting scarfless Ruby as his eyes glint with a smart plan Shot 1 (0s-6s): Reassuring Meadow Two-Shot, 35mm Eye Level, warm gentle push-in on Ben and Ruby: Hatless Ben strides smoothly beside worried scarfless Ruby, resting a warm reassuring hand near her shoulder as he squints thoughtfully uphill toward the sunlit festival hilltop crest. A clever calm smile spreads beneath his beard while Ruby's worried frown melts into hopeful relief. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.0s): \"Don't worry, Ruby! We'll bring it down safely!\" (Ben speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Ruby keeps lips closed listening naturally.) Audio & Voice: gentle meadow breeze, warm comforting dad voice.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, hatless Ben smiles reassuringly beside hopeful scarfless Ruby looking toward the hilltop. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6ba8b70b88292d1d",
+    "dialogue": "Don't worry, Ruby! We'll bring it down safely!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reassuring Meadow Two-Shot, 35mm Eye Level, warm gentle push-in on Ben and Ruby: Hatless Ben strides smoothly beside worried scarfless Ruby, resting a warm reassuring hand near her shoulder as he squints thoughtfully uphill toward the sunlit festival hilltop crest. A clever calm smile spreads beneath his beard while Ruby's worried frown melts into hopeful relief."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep42_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0176–0182 | kb location: env_29_kite_festival_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_emma @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Uphill Near-Miss Check Shot, 35mm Eye Level, brisk push-in on Emma calling downhill. Lively forward push-in framing Emma beside the empty checkered mat cupping her hands to call downhill Shot 1 (0s-8s): Uphill Near-Miss Check Shot, 35mm Eye Level, brisk push-in on Emma calling downhill: MID-STORY NEAR-MISS CHECK: Standing beside the spotless empty red-and-cream checkered picnic mat #8 on the breezy sunlit hilltop, Emma leans forward cupping both hands around her mouth and calls cheerfully downhill toward the meadow! Her lavender top and pastel bunting flutter briskly rightward as she taps one sneaker playfully awaiting a reply. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"Hey kite team! Is my lunch still flying?!\" (Emma speaks clearly from t=0.4s to t=4.0s (4.0s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: hilltop breeze, fluttering pastel bunting, clear echoing mom call.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 8s, Emma waits playfully beside empty mat #8 listening for the family's reply from the meadow below. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "85b06f074a17c135",
+    "dialogue": "Hey kite team! Is my lunch still flying?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Uphill Near-Miss Check Shot, 35mm Eye Level, brisk push-in on Emma calling downhill: MID-STORY NEAR-MISS CHECK: Standing beside the spotless empty red-and-cream checkered picnic mat #8 on the breezy sunlit hilltop, Emma leans forward cupping both hands around her mouth and calls cheerfully downhill toward the meadow! Her lavender top and pastel bunting flutter briskly rightward as she taps one sneaker playfully awaiting a reply."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep42_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0183–0189 | kb location: env_30_windy_meadow_slope cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: High 60-Degree Meadow Overhead, 24mm Bird's-Eye Plan, crisp downward reveal of meadow slope. Crisp high-angle optical hold revealing tiny Fin pausing mid-meadow and snapping his head toward the pasture fence Shot 1 (0s-6s): High 60-Degree Meadow Overhead, 24mm Bird's-Eye Plan, crisp downward reveal of meadow slope: High 60-degree overhead plan of the wide sunlit meadow slope: hearing Mom's cheerful call echo downhill, tiny Fin freezes mid-step holding the dangling orange wooden spool (#7), perks up both ears like a startled squirrel, and whips his gaze sharply sideways toward the low rustic wooden pasture fence! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Uh-oh! Mommy is waiting for lunch!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: echoing mom voice fade, breezy grass waves, quick toddler turn.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin stares intensely toward the rustic wooden pasture fence with a mischievous spark of inspiration. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cb4a4ca4b403cfa5",
+    "dialogue": "Uh-oh! Mommy is waiting for lunch!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High 60-Degree Meadow Overhead, 24mm Bird's-Eye Plan, crisp downward reveal of meadow slope: High 60-degree overhead plan of the wide sunlit meadow slope: hearing Mom's cheerful call echo downhill, tiny Fin freezes mid-step holding the dangling orange wooden spool (#7), perks up both ears like a startled squirrel, and whips his gaze sharply sideways toward the low rustic wooden pasture fence!"
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep42_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0190–0196 | kb location: env_30_windy_meadow_slope cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Discovery Two-Shot by Fence, 35mm Eye Level, snappy push-in on giant 90 cm striped beach ball. Brisk comedic push-in from Fin's sparkling lightbulb eyes straight onto the oversized 90 cm glossy beach ball Shot 1 (0s-8s): Discovery Two-Shot by Fence, 35mm Eye Level, snappy push-in on giant 90 cm striped beach ball: DING! Fin's huge dark-brown eyes sparkle with 100% goofy toddler logic as he springs onto his toes pointing dramatically at an oversized lightweight 90 cm glossy vinyl beach ball (#6: coral-red, yellow, white, aqua-blue stripes with a clear tie tab) resting beside the rustic wooden pasture fence! Beside him, Alex squints skeptically tilting his head as Fin bounces in pure eureka glee. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.5s): \"Aha! A giant ball! That will pull it down!\" (Fin speaks clearly from t=0.4s to t=4.5s (3.5s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: cheerful lightbulb chime, breezy daisy meadow ambience.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 8s, beaming Fin points proudly at the 90 cm beach ball #6 beside skeptical Alex. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "6c2ff7aa0980223c",
+    "dialogue": "Aha! A giant ball! That will pull it down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Discovery Two-Shot by Fence, 35mm Eye Level, snappy push-in on giant 90 cm striped beach ball: DING! Fin's huge dark-brown eyes sparkle with 100% goofy toddler logic as he springs onto his toes pointing dramatically at an oversized lightweight 90 cm glossy vinyl beach ball (#6: coral-red, yellow, white, aqua-blue stripes with a clear tie tab) resting beside the rustic wooden pasture fence! Beside him, Alex squints skeptically tilting his head as Fin bounces in pure eureka glee."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep42_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0197–0203 | kb location: env_30_windy_meadow_slope cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Scale-Comedy Waddle Two-Shot, 35mm Eye Level, brisk lateral tracking with waddling Fin. Playful lateral tracking gliding alongside tiny 85 cm Fin comically engulfed by the 90 cm beach ball Shot 1 (0s-8s): Scale-Comedy Waddle Two-Shot, 35mm Eye Level, brisk lateral tracking with waddling Fin: 85 cm Fin wraps both short arms proudly around the puffy 90 cm glossy striped beach ball (#6)—its shiny top rises taller than his golden curls so only his bouncing romper legs and peeking eyes show as he waddles across the clover grass with exaggerated pretended effort! Behind him, Alex chuckles shaking his head at the feather-light ball. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Look! It is bigger than me! Super heavy!\" (Fin speaks clearly from t=0.4s to t=4.0s (4.0s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: squeaky glossy vinyl hug, happy toddler waddle footsteps, brother chuckle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 8s, Fin waddles proudly hugging the towering 90 cm beach ball #6 while Alex laughs behind him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "666b400bd50eb42c",
+    "dialogue": "Look! It is bigger than me! Super heavy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Scale-Comedy Waddle Two-Shot, 35mm Eye Level, brisk lateral tracking with waddling Fin: 85 cm Fin wraps both short arms proudly around the puffy 90 cm glossy striped beach ball (#6)—its shiny top rises taller than his golden curls so only his bouncing romper legs and peeking eyes show as he waddles across the clover grass with exaggerated pretended effort! Behind him, Alex chuckles shaking his head at the feather-light ball."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep42_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0204–0210 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_alex @char_fin @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Doubtful Tap Two-Shot, 50mm Medium Close-Up, crisp reactive framing on vinyl fingertip boop. Tight optical framing emphasizing Alex's single-finger BOOP and the ball's super-light hollow wobble Shot 1 (0s-6s): Doubtful Tap Two-Shot, 50mm Medium Close-Up, crisp reactive framing on vinyl fingertip boop: Leaning down with a friendly brotherly grin, Alex reaches out one single fingertip and gives the giant 90 cm striped beach ball (#6) a gentle BOOP—the huge ball immediately wobbles and bobs super airy and hollow in Fin's arms! Alex raises both eyebrows waving a gentle warning finger while Fin squints stubbornly refusing to believe it. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–4.0s): \"Wait, Fin! Beach balls are full of air!\" (Alex speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: hollow bouncy vinyl BOOP!, airy wobble sound.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex raises both brows warning Fin while the feather-light beach ball wobbles in Fin's stubborn hug. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a6e59748eea65144",
+    "dialogue": "Wait, Fin! Beach balls are full of air!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Doubtful Tap Two-Shot, 50mm Medium Close-Up, crisp reactive framing on vinyl fingertip boop: Leaning down with a friendly brotherly grin, Alex reaches out one single fingertip and gives the giant 90 cm striped beach ball (#6) a gentle BOOP—the huge ball immediately wobbles and bobs super airy and hollow in Fin's arms! Alex raises both eyebrows waving a gentle warning finger while Fin squints stubbornly refusing to believe it."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep42_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0211–0217 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Stubborn Setup Two-Shot, 35mm Eye Level, brisk low-angle push-in on tie tab alignment. Energetic push-in following Fin rolling the giant striped ball directly beneath the dangling yellow cord Shot 1 (0s-8s): Stubborn Setup Two-Shot, 35mm Eye Level, brisk low-angle push-in on tie tab alignment: With maximum proud toddler stubbornness, Fin nudges and rolls the giant 90 cm striped beach ball (#6) briskly over the white daisies right underneath the trailing yellow kite spool cord (#7)! He pats the ball's shiny top with comic confidence, holding up the clear fabric tie tab while Alex shrugs with an amused 'okay, let's see' expression. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Trust me! Big ball goes down, down, down!\" (Fin speaks clearly from t=0.4s to t=4.0s (4.0s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: light vinyl roll over clover grass, taut kite string hum.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 8s, confident Fin lines up the beach ball's tie tab under the yellow kite cord beside shrugging Alex. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "1d08a964c90fad19",
+    "dialogue": "Trust me! Big ball goes down, down, down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Stubborn Setup Two-Shot, 35mm Eye Level, brisk low-angle push-in on tie tab alignment: With maximum proud toddler stubbornness, Fin nudges and rolls the giant 90 cm striped beach ball (#6) briskly over the white daisies right underneath the trailing yellow kite spool cord (#7)! He pats the ball's shiny top with comic confidence, holding up the clear fabric tie tab while Alex shrugs with an amused 'okay, let's see' expression."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep42_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0218–0224 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wrong-Choice Tie Two-Shot, 35mm Eye Level, snappy push-in on knot cinch and dramatic step-back. Crisp forward push-in capturing the tidy knot cinch followed by Fin's dramatic proud step-back Shot 1 (0s-6s): Wrong-Choice Tie Two-Shot, 35mm Eye Level, snappy push-in on knot cinch and dramatic step-back: WRONG-CHOICE DEAD-END START: Fin and reluctant Alex loop the trailing yellow kite cord (#7) into a neat tidy knot on the clear fabric tie tab of giant striped beach ball #6. Fin gives the shiny vinyl two proud pats, marches two dramatic steps backward, and points skyward like a rocket-launch director—right as the grass bends under a fresh rising breeze! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Okay! Heavy ball plan, go!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: crisp knot cinch, hollow vinyl pat-pat, rising breeze whoosh.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, proud Fin poses beside the tethered 90 cm beach ball #6 just as the wind picks up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "767f784fbf716f95",
+    "dialogue": "Okay! Heavy ball plan, go!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wrong-Choice Tie Two-Shot, 35mm Eye Level, snappy push-in on knot cinch and dramatic step-back: WRONG-CHOICE DEAD-END START: Fin and reluctant Alex loop the trailing yellow kite cord (#7) into a neat tidy knot on the clear fabric tie tab of giant striped beach ball #6. Fin gives the shiny vinyl two proud pats, marches two dramatic steps backward, and points skyward like a rocket-launch director—right as the grass bends under a fresh rising breeze!"
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep42_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0225–0231 | kb location: env_30_windy_meadow_slope cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Backfire Lift-Off Wide Shot, 28mm Low Angle, fast sweeping vertical tilt skyward. Snappy low-angle skyward tilt chasing the giant striped beach ball zipping up like a colorful balloon Shot 1 (0s-8s): Backfire Lift-Off Wide Shot, 28mm Low Angle, fast sweeping vertical tilt skyward: BACKFIRE! WHOOSH! The brisk left-to-right breeze snatches the super-light 90 cm striped beach ball (#6) straight off the clover grass like a giant parade balloon—lifting it merrily skyward until it bobs cheekily RIGHT beside airborne loaded basket #3 (with hat #4 and scarf #5)! Alex claps both hands to his cheeks while Fin's jaw drops straight to his frog romper. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–4.0s): \"Uh-oh! The wind lifted the beach ball too!\" (Alex speaks clearly from t=0.4s to t=4.0s (4.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: comical balloon-lift WHOOSH!, fluttering kite tails, stunned kids gasp.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 8s, Fin and Alex stare skyward as the 90 cm beach ball floats cheekily beside loaded basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "40fe6315eba26802",
+    "dialogue": "Uh-oh! The wind lifted the beach ball too!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Backfire Lift-Off Wide Shot, 28mm Low Angle, fast sweeping vertical tilt skyward: BACKFIRE! WHOOSH! The brisk left-to-right breeze snatches the super-light 90 cm striped beach ball (#6) straight off the clover grass like a giant parade balloon—lifting it merrily skyward until it bobs cheekily RIGHT beside airborne loaded basket #3 (with hat #4 and scarf #5)! Alex claps both hands to his cheeks while Fin's jaw drops straight to his frog romper."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep42_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0232–0238 | kb location: env_30_windy_meadow_slope cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_ben @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Soft Cartoon Boing Payoff Shot, 35mm Eye Level, snappy lateral follow into comedic bounce. Crisp lateral tracking gliding with the drifting beach ball right into a harmless bouncy BOING off Dad's hair Shot 1 (0s-8s): Soft Cartoon Boing Payoff Shot, 35mm Eye Level, snappy lateral follow into comedic bounce: Drifting playfully sideways on a cheeky puff of breeze, the feather-light glossy vinyl beach ball (#6) swoops down and gives one super-soft, harmless, rubbery cartoon BOING straight off hatless Dad Ben's wavy chestnut hair! Ben's eyes pop wide behind his round glasses—zero pain, zero fall—bursting into a surprised laugh as the loose knot pops cleanly free and the ball arcs playfully upward! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.1s): \"Boing! Whoa! A flying beach ball?!\" (Ben speaks clearly from t=0.4s to t=3.1s (4.9s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: silly hollow rubbery BOING!, cheerful dad laugh, gentle breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 8s, amused Dad Ben laughs patting his wavy hair as the untethered beach ball bounces safely away. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "815d3d46965b77e1",
+    "dialogue": "Boing! Whoa! A flying beach ball?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Soft Cartoon Boing Payoff Shot, 35mm Eye Level, snappy lateral follow into comedic bounce: Drifting playfully sideways on a cheeky puff of breeze, the feather-light glossy vinyl beach ball (#6) swoops down and gives one super-soft, harmless, rubbery cartoon BOING straight off hatless Dad Ben's wavy chestnut hair! Ben's eyes pop wide behind his round glasses—zero pain, zero fall—bursting into a surprised laugh as the loose knot pops cleanly free and the ball arcs playfully upward!"
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep42_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0239–0245 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_fin @char_alex @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Dead-End Realization Two-Shot, 35mm Eye Level, playful pull-back as beach ball rolls past. Light comedic pull-back framing sheepish Fin as the striped beach ball rolls gently past his sneakers into the daisies Shot 1 (0s-6s): Dead-End Realization Two-Shot, 35mm Eye Level, playful pull-back as beach ball rolls past: As the lightweight striped beach ball (#6) rolls softly past Fin's sneakers into the white daisies with a gentle hush, Fin plants both tiny hands on his hips, tilts his curly head, and lets out a sheepish cartoon chuckle admitting his silly heavy-ball plan completely backfired! Beside him, Alex laughs warmly giving Fin's shoulder a friendly pat. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Oops! Dead end! Beach balls fly too!\" (Fin speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: soft rolling vinyl hush in grass, cheerful sibling chuckle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, sheepish Fin giggles beside supportive Alex with the beach ball settled harmlessly in the daisies. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9c3e1942c4d61c97",
+    "dialogue": "Oops! Dead end! Beach balls fly too!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Dead-End Realization Two-Shot, 35mm Eye Level, playful pull-back as beach ball rolls past: As the lightweight striped beach ball (#6) rolls softly past Fin's sneakers into the white daisies with a gentle hush, Fin plants both tiny hands on his hips, tilts his curly head, and lets out a sheepish cartoon chuckle admitting his silly heavy-ball plan completely backfired! Beside him, Alex laughs warmly giving Fin's shoulder a friendly pat."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep42_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0246–0252 | kb location: env_30_windy_meadow_slope cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_ben @char_fin @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Reset & Spool Gather Two-Shot, 35mm Eye Level, brisk purposeful push-in on Dad Ben. Clean confident push-in as Dad Ben parks the beach ball and neatly gathers all five kite spools Shot 1 (0s-6s): Reset & Spool Gather Two-Shot, 35mm Eye Level, brisk purposeful push-in on Dad Ben: Hatless Ben smoothly rolls the striped beach ball (#6) safely behind the rustic wooden pasture fence rail, then briskly gathers all five dangling color-coded wooden kite spools (#7) into his steady hands with a crisp wooden clack! Turning to Fin with an encouraging grin and sparkling eyes, Ben holds up one finger signaling it is time for real kite science. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.0s): \"Good try, team! Now let's use kite science!\" (Ben speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: soft wooden spool clack, calm meadow breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, smiling hatless Ben holds all five spools neatly while eager Fin leans in ready to learn. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f9b52f87372885f1",
+    "dialogue": "Good try, team! Now let's use kite science!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reset & Spool Gather Two-Shot, 35mm Eye Level, brisk purposeful push-in on Dad Ben: Hatless Ben smoothly rolls the striped beach ball (#6) safely behind the rustic wooden pasture fence rail, then briskly gathers all five dangling color-coded wooden kite spools (#7) into his steady hands with a crisp wooden clack! Turning to Fin with an encouraging grin and sparkling eyes, Ben holds up one finger signaling it is time for real kite science."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep42_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0253–0259 | kb location: env_30_windy_meadow_slope cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_ben @char_fin @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low 65 cm Teaching Two-Shot, 50mm Eye Level, tight clear focus on Dad's hand-over-hand spool demo. Steady intimate close-medium framing keeping Ben's smooth circular spool turns crystal clear beside Fin's wide eyes Shot 1 (0s-6s): Low 65 cm Teaching Two-Shot, 50mm Eye Level, tight clear focus on Dad's hand-over-hand spool demo: Crouching squarely down to Fin's 85 cm eye level among clover tufts, hatless Ben holds up the chunky rounded red wooden spool (#7) and demonstrates slow, rhythmic hand-over-hand winding turns—click, click, click! Fin mirrors the circular motion with his own empty little hands in adorable concentration as his golden curls bounce. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.4s): \"Not all five at once! One spool at a time!\" (Ben speaks clearly from t=0.4s to t=4.4s (1.6s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: smooth wooden spool turning click, calm encouraging dad tone.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, crouched Ben demonstrates smooth spool winding while Fin eagerly mimics the hand motion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5eb79e557e890b52",
+    "dialogue": "Not all five at once! One spool at a time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low 65 cm Teaching Two-Shot, 50mm Eye Level, tight clear focus on Dad's hand-over-hand spool demo: Crouching squarely down to Fin's 85 cm eye level among clover tufts, hatless Ben holds up the chunky rounded red wooden spool (#7) and demonstrates slow, rhythmic hand-over-hand winding turns—click, click, click! Fin mirrors the circular motion with his own empty little hands in adorable concentration as his golden curls bounce."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep42_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0260–0266 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_ben @char_fin @env_30_windy_meadow_slope @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Spool Handoff Two-Shot, 35mm Eye Level, gentle upward tilt from handoff to red diamond kite. Smooth optical tilt from Ben handing Fin the red spool up toward the bright red diamond kite Shot 1 (0s-6s): Spool Handoff Two-Shot, 35mm Eye Level, gentle upward tilt from handoff to red diamond kite: Placing the smooth rounded red wooden spool (#7) squarely into Fin's two eager small hands, hatless Ben gives an encouraging nod and points steadily upward toward the bright red diamond kite (#1) soaring high above the breezy meadow slope. Fin grips the chunky wooden handles with proud determination, planting both little sneakers wide and flat on the grass. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"Pull the string down, slow and steady!\" (Ben speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: gentle wooden handle grip, crisp sky breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin grips the red wooden spool #7 firmly with feet planted flat while Ben guides from beside him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "33b142d68b603b20",
+    "dialogue": "Pull the string down, slow and steady!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Spool Handoff Two-Shot, 35mm Eye Level, gentle upward tilt from handoff to red diamond kite: Placing the smooth rounded red wooden spool (#7) squarely into Fin's two eager small hands, hatless Ben gives an encouraging nod and points steadily upward toward the bright red diamond kite (#1) soaring high above the breezy meadow slope. Fin grips the chunky wooden handles with proud determination, planting both little sneakers wide and flat on the grass."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep42_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0267–0273 | kb location: env_30_windy_meadow_slope cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_fin @char_ben @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Action Reel-In #1 Two-Shot, 35mm Eye Level, dynamic vertical tilt showing basket lowering. Energetic tilt from Fin's rhythmic spool-winding up to the red kite dipping and basket settling lower Shot 1 (0s-6s): Action Reel-In #1 Two-Shot, 35mm Eye Level, dynamic vertical tilt showing basket lowering: Both sneakers planted flat on the clover grass, Fin leans into a rhythmic, snappy hand-over-hand wind of the chunky red wooden spool (#7) while hatless Ben lightly guides the taut cord! Overhead, the bright red diamond kite dips smoothly downward and loaded basket #3 settles visibly lower to 1.8 m as Fin beams with pure triumph! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Pull, pull, pull! It works, Daddy!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Ben keeps lips closed listening naturally.) Audio & Voice: rhythmic smooth wooden spool whirr, excited toddler cheer.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, triumphant Fin winds the red spool steadily while loaded basket #3 glides lower to 1.8 m. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cc148f95496a1881",
+    "dialogue": "Pull, pull, pull! It works, Daddy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Action Reel-In #1 Two-Shot, 35mm Eye Level, dynamic vertical tilt showing basket lowering: Both sneakers planted flat on the clover grass, Fin leans into a rhythmic, snappy hand-over-hand wind of the chunky red wooden spool (#7) while hatless Ben lightly guides the taut cord! Overhead, the bright red diamond kite dips smoothly downward and loaded basket #3 settles visibly lower to 1.8 m as Fin beams with pure triumph!"
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep42_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0274–0282 | kb location: env_30_windy_meadow_slope cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_ben @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Uphill Reel-In #2 Two-Shot, 35mm Eye Level, brisk uphill tracking along winding footpath. Lively uphill tracking walking alongside Fin winding the orange spool as the basket glides down to 1.5 m Shot 1 (0s-6s): Uphill Reel-In #2 Two-Shot, 35mm Eye Level, brisk uphill tracking along winding footpath: Marching briskly back up the sunlit winding dirt footpath toward the hilltop crest, Fin winds the sunny orange wooden spool (#7) with bouncy pride while airborne loaded basket #3 (with hat #4 and scarf #5) glides smoothly down to 1.5 m above the clover grass! Fin points up with one quick grin before returning both hands to the spool. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Look! The basket is coming down!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Ben keeps lips closed listening naturally.) Audio & Voice: steady trail footsteps, smooth spool winding, cheerful breeze.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin marches uphill winding the orange spool beneath the descending 1.5 m loaded basket #3. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d0ef56ee3c97dcad",
+    "dialogue": "Look! The basket is coming down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Uphill Reel-In #2 Two-Shot, 35mm Eye Level, brisk uphill tracking along winding footpath: Marching briskly back up the sunlit winding dirt footpath toward the hilltop crest, Fin winds the sunny orange wooden spool (#7) with bouncy pride while airborne loaded basket #3 (with hat #4 and scarf #5) glides smoothly down to 1.5 m above the clover grass! Fin points up with one quick grin before returning both hands to the spool."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep42_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0283–0289 | kb location: env_30_windy_meadow_slope cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_alex @char_fin @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Sibling Teamwork #3 Two-Shot, 35mm Eye Level, energetic lateral uphill tracking with Alex and Fin. Brisk uphill tracking framing Alex winding the sky-blue spool in snappy rhythm beside cheering Fin Shot 1 (0s-6s): Sibling Teamwork #3 Two-Shot, 35mm Eye Level, energetic lateral uphill tracking with Alex and Fin: Alex strides briskly uphill beside Fin gripping the sky-blue wooden spool (#7), cranking both smooth rounded handles in crisp rhythmic circles! Overhead, the sky-blue swallowtail kite swoops obediently lower, guiding loaded basket #3 steadily closer to the hilltop crest as Fin pumps a tiny encouraging fist beside his big brother. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.6s): \"Pull the basket down! Blue kite next!\" (Alex speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: crisp steady spool clicks, upbeat brother teamwork.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex winds the sky-blue spool uphill beside cheering Fin as loaded basket #3 nears the crest. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1d3b88db3a3968be",
+    "dialogue": "Pull the basket down! Blue kite next!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Sibling Teamwork #3 Two-Shot, 35mm Eye Level, energetic lateral uphill tracking with Alex and Fin: Alex strides briskly uphill beside Fin gripping the sky-blue wooden spool (#7), cranking both smooth rounded handles in crisp rhythmic circles! Overhead, the sky-blue swallowtail kite swoops obediently lower, guiding loaded basket #3 steadily closer to the hilltop crest as Fin pumps a tiny encouraging fist beside his big brother."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep42_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0290–0296 | kb location: env_30_windy_meadow_slope cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_alex @char_ben @env_30_windy_meadow_slope @props_ep42_grid @props_ep42_flying_basket_loaded; keep exact character faces, proportions, outfits, and room geometry. Camera: Return Through Trail Arch Wide Shot, 28mm Eye Level, sweeping push-through back onto hilltop. Triumphant wide optical glide following Ben and the team marching back through the timber archway Shot 1 (0s-6s): Return Through Trail Arch Wide Shot, 28mm Eye Level, sweeping push-through back onto hilltop: Marching smoothly uphill right back through the blank painted-timber trail archway onto the sunny kite festival hilltop, hatless Ben leads the rhythm while loaded floating basket #3 (still sporting straw hat #4 and pink scarf #5) glides calmly right at Ben's 150 cm shoulder height! Pastel bunting flutters merrily welcoming them back to the clearing. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.1s): \"Great teamwork! Almost at the top!\" (Ben speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: crisp footpath steps, gentle basket sway, hilltop breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, hatless Ben and Fin emerge onto the hilltop clearing with loaded basket #3 gliding right at shoulder height. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f60e612678bb1197",
+    "dialogue": "Great teamwork! Almost at the top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Return Through Trail Arch Wide Shot, 28mm Eye Level, sweeping push-through back onto hilltop: Marching smoothly uphill right back through the blank painted-timber trail archway onto the sunny kite festival hilltop, hatless Ben leads the rhythm while loaded floating basket #3 (still sporting straw hat #4 and pink scarf #5) glides calmly right at Ben's 150 cm shoulder height! Pastel bunting flutters merrily welcoming them back to the clearing."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep42_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0297–0303 | kb location: env_29_kite_festival_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_ben @char_alex @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Recover Dad's Hat Two-Shot, 35mm Eye Level, crisp push-in on smooth hat-snatch and wink. Snappy push-in catching Ben smoothly plucking his straw hat off the basket handle and popping it squarely onto his head Shot 1 (0s-6s): Recover Dad's Hat Two-Shot, 35mm Eye Level, crisp push-in on smooth hat-snatch and wink: HAT RECOVERED: Back on the sunlit hilltop clearing, Ben times it like a pro—reaching calmly sideways as floating basket #3 glides past his shoulder, plucking his golden straw sun hat (#4) cleanly off the left handle, and popping it squarely back onto his wavy hair with a crisp pat and a playful wink! Fin claps excitedly bouncing on his sneakers. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.1s): \"Aha! Welcome back, my favorite hat!\" (Ben speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: soft straw pat on head, relieved dad chuckle, hilltop breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Ben wears his golden straw hat #4 squarely again with a proud wink beside clapping Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b96cd324b51b7fa8",
+    "dialogue": "Aha! Welcome back, my favorite hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Recover Dad's Hat Two-Shot, 35mm Eye Level, crisp push-in on smooth hat-snatch and wink: HAT RECOVERED: Back on the sunlit hilltop clearing, Ben times it like a pro—reaching calmly sideways as floating basket #3 glides past his shoulder, plucking his golden straw sun hat (#4) cleanly off the left handle, and popping it squarely back onto his wavy hair with a crisp pat and a playful wink! Fin claps excitedly bouncing on his sneakers."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep42_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0304–0310 | kb location: env_29_kite_festival_hill cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_alex @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Peg Anchor Action Two-Shot, 35mm Eye Level, brisk low-angle tilt along three anchored wooden pegs. Crisp lateral glide showing Alex slipping the red, orange, and blue spools cleanly onto three tether pegs Shot 1 (0s-6s): Peg Anchor Action Two-Shot, 35mm Eye Level, brisk low-angle tilt along three anchored wooden pegs: Kneeling briskly beside the sturdy carved cedar park bench, Alex slips the neatly coiled red, orange, and sky-blue wooden spools (#7) cleanly onto the first three rounded painted wooden tether pegs—clunk, clunk, clunk! He pats the third peg with a crisp nod while Fin counts 'one, two, three' on his little fingers beside him. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Alex (0.4s–3.6s): \"Three spools safe on the wooden pegs!\" (Alex speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: three crisp wooden peg clunks, tidy coiled string rustle.; Alex speaks in a lively medium-high US boy voice (playful, energetic, supportive older-brother cadence, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Alex and Fin smile beside the three safely anchored wooden tether pegs on the clover grass. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ffedc8b72cea6612",
+    "dialogue": "Three spools safe on the wooden pegs!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Peg Anchor Action Two-Shot, 35mm Eye Level, brisk low-angle tilt along three anchored wooden pegs: Kneeling briskly beside the sturdy carved cedar park bench, Alex slips the neatly coiled red, orange, and sky-blue wooden spools (#7) cleanly onto the first three rounded painted wooden tether pegs—clunk, clunk, clunk! He pats the third peg with a crisp nod while Fin counts 'one, two, three' on his little fingers beside him."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep42_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0311–0317 | kb location: env_29_kite_festival_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_ruby @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Ruby Reel-In #4 Two-Shot, 35mm Eye Level, lively push-in on Ruby's smooth yellow spool wind. Energetic push-in framing scarfless Ruby stepping in briskly to wind the golden-yellow wooden spool Shot 1 (0s-6s): Ruby Reel-In #4 Two-Shot, 35mm Eye Level, lively push-in on Ruby's smooth yellow spool wind: Stepping briskly beside Fin on the breezy hilltop grass, scarfless Ruby (pink bow on anatomical left / viewer-right) takes the golden-yellow wooden spool (#7) with cheerful big-sister energy and winds both handles smoothly hand-over-hand! Overhead, the golden star-hexagon kite dips obediently down, guiding wicker basket #3 smoothly to 1.1 m height. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–3.6s): \"Let me help! Pull the string down!\" (Ruby speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: steady smooth spool turn, bright encouraging big-sister voice.; Ruby speaks in a clear medium-high US young girl voice (warm, patient, encouraging big-sister tone, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, scarfless Ruby winds the yellow spool smoothly beside Fin as basket #3 lowers to 1.1 m. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "675b357169740d1e",
+    "dialogue": "Let me help! Pull the string down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Ruby Reel-In #4 Two-Shot, 35mm Eye Level, lively push-in on Ruby's smooth yellow spool wind: Stepping briskly beside Fin on the breezy hilltop grass, scarfless Ruby (pink bow on anatomical left / viewer-right) takes the golden-yellow wooden spool (#7) with cheerful big-sister energy and winds both handles smoothly hand-over-hand! Overhead, the golden star-hexagon kite dips obediently down, guiding wicker basket #3 smoothly to 1.1 m height."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep42_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0318–0324 | kb location: env_29_kite_festival_hill cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_ruby @char_fin @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Recover Ruby's Scarf Two-Shot, 50mm Medium-Tight Angle, graceful push-in on scarf recovery. Smooth graceful push-in catching Ruby lifting her pastel-pink scarf off the basket handle with a twirl Shot 1 (0s-6s): Recover Ruby's Scarf Two-Shot, 50mm Medium-Tight Angle, graceful push-in on scarf recovery: SCARF RECOVERED: As floating wicker basket #3 glides smoothly down to 1.1 m chest-level beside the pastel-bunting cedar fence, Ruby reaches out gracefully, lifts her pastel-pink daisy scarf (#5) cleanly off the right handle with zero snags, and drapes it back across her shoulders with a happy little twirl! Fin beams giving her two enthusiastic thumbs-up. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–4.0s): \"My pink scarf is safe! Not one snag!\" (Ruby speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: soft fabric swish, fluttering bunting, joyful big-sister laugh.; Ruby speaks in a clear medium-high US young girl voice (warm, patient, encouraging big-sister tone, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Ruby smiles warmly wearing her spotless pink daisy scarf #5 again beside cheering Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9fe601e2bf6a0305",
+    "dialogue": "My pink scarf is safe! Not one snag!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Recover Ruby's Scarf Two-Shot, 50mm Medium-Tight Angle, graceful push-in on scarf recovery: SCARF RECOVERED: As floating wicker basket #3 glides smoothly down to 1.1 m chest-level beside the pastel-bunting cedar fence, Ruby reaches out gracefully, lifts her pastel-pink daisy scarf (#5) cleanly off the right handle with zero snags, and drapes it back across her shoulders with a happy little twirl! Fin beams giving her two enthusiastic thumbs-up."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep42_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0325–0331 | kb location: env_29_kite_festival_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_fin @char_ruby @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: One Kite Left Two-Shot, 35mm Eye Level, sweeping pan from four anchored kites to final purple kite. Crisp horizontal pan from the four safely resting kites back to basket #3 bobbing 50 cm above the mat Shot 1 (0s-6s): One Kite Left Two-Shot, 35mm Eye Level, sweeping pan from four anchored kites to final purple kite: Four giant colorful kites (#1) rest low and peacefully tethered behind the cedar bunting fence—only the shimmering violet-purple butterfly kite still dances above, holding clean woven wicker basket #3 bobbing gently just 50 cm above the center of checkered picnic mat #8! Fin hops eagerly holding up one single tiny index finger. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Only one last giant kite left!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Ruby keeps lips closed listening naturally.) Audio & Voice: gentle violet kite flutter, excited toddler bounce.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, excited Fin holds up one finger beneath basket #3 hovering 50 cm above checkered picnic mat #8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "57b8397c893353d8",
+    "dialogue": "Only one last giant kite left!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "One Kite Left Two-Shot, 35mm Eye Level, sweeping pan from four anchored kites to final purple kite: Four giant colorful kites (#1) rest low and peacefully tethered behind the cedar bunting fence—only the shimmering violet-purple butterfly kite still dances above, holding clean woven wicker basket #3 bobbing gently just 50 cm above the center of checkered picnic mat #8! Fin hops eagerly holding up one single tiny index finger."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep42_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0332–0338 | kb location: env_29_kite_festival_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_fin @char_ben @env_29_kite_festival_hill @props_ep42_grid @props_ep42_flying_basket_5kites; keep exact character faces, proportions, outfits, and room geometry. Camera: Final Spool Reel-In Two-Shot, 35mm Eye Level, focused push-in on Fin's steady final wind. Smooth deliberate push-in framing Fin's steady two-handed winding with proud hatted Dad Ben behind him Shot 1 (0s-6s): Final Spool Reel-In Two-Shot, 35mm Eye Level, focused push-in on Fin's steady final wind: Gripping the chunky violet wooden spool (#7) firmly with both small hands, Fin turns the smooth handles in calm, proud, steady circles—completely mastering Dad's kite science! Right behind the edge of checkered mat #8, Dad Ben (wearing golden straw hat #4!) watches with a huge proud smile and gentle thumbs-up as the basket descends inch by inch. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Steady pull! Down, down, down!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Ben keeps lips closed listening naturally.) Audio & Voice: calm rhythmic spool turns, proud soft dad chuckle.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, focused Fin finishes winding the violet spool under proud hatted Dad Ben's smiling gaze. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a0d7f00dc355a476",
+    "dialogue": "Steady pull! Down, down, down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Final Spool Reel-In Two-Shot, 35mm Eye Level, focused push-in on Fin's steady final wind: Gripping the chunky violet wooden spool (#7) firmly with both small hands, Fin turns the smooth handles in calm, proud, steady circles—completely mastering Dad's kite science! Right behind the edge of checkered mat #8, Dad Ben (wearing golden straw hat #4!) watches with a huge proud smile and gentle thumbs-up as the basket descends inch by inch."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep42_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0339–0345 | kb location: env_29_kite_festival_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_fin @char_ben @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Soft Landing Hero Shot, 28mm Low 65 cm Eye Level, celebratory gentle upward tilt on touchdown. Crisp low-angle framing catching the cushioned zero-spill touchdown and Fin's joyful arms-wide celebration Shot 1 (0s-6s): Soft Landing Hero Shot, 28mm Low 65 cm Eye Level, celebratory gentle upward tilt on touchdown: SOFT LANDING: Floating gently downward like a feather, honey-tan woven wicker picnic basket #2 touches down upright right in the dead center of red-and-cream checkered picnic mat #8 with a soft cushioned thump—zero tilt, zero spill! Fin springs into a triumphant star-pose with both arms flung wide and a beaming hero grin! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Ta-da! Soft landing on the mat!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Ben keeps lips closed listening naturally.) Audio & Voice: gentle cushioned wicker thump on cotton mat, joyful toddler cheer.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, triumphant Fin poses with arms wide beside the upright grounded wicker basket #2 on mat #8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7ad61adb4dea3d73",
+    "dialogue": "Ta-da! Soft landing on the mat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Soft Landing Hero Shot, 28mm Low 65 cm Eye Level, celebratory gentle upward tilt on touchdown: SOFT LANDING: Floating gently downward like a feather, honey-tan woven wicker picnic basket #2 touches down upright right in the dead center of red-and-cream checkered picnic mat #8 with a soft cushioned thump—zero tilt, zero spill! Fin springs into a triumphant star-pose with both arms flung wide and a beaming hero grin!"
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep42_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0346–0352 | kb location: env_29_kite_festival_hill cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_ben @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: All Five Pegged Two-Shot, 35mm Eye Level, brisk push-in on final peg click and applause. Snappy push-in catching Ben anchoring the fifth violet spool snugly onto the final wooden tether peg Shot 1 (0s-6s): All Five Pegged Two-Shot, 35mm Eye Level, brisk push-in on final peg click and applause: With a crisp decisive CLUNK, hatted Dad Ben slips the final violet wooden spool (#7) snugly onto the fifth rounded wooden tether peg beside the carved cedar bench! All five giant colorful kites (#1) rest neatly anchored along the grassy fence edge while Fin claps rapidly bouncing up and down in pure victory. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–3.6s): \"All five kites anchored tight and safe!\" (Ben speaks clearly from t=0.4s to t=3.6s (2.4s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: solid wooden peg click, happy toddler claps, breezy hilltop ambience.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Ben smiles proudly beside clapping Fin with all five kite spools securely anchored on the wooden pegs. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4de41e27f5ba9aec",
+    "dialogue": "All five kites anchored tight and safe!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "All Five Pegged Two-Shot, 35mm Eye Level, brisk push-in on final peg click and applause: With a crisp decisive CLUNK, hatted Dad Ben slips the final violet wooden spool (#7) snugly onto the fifth rounded wooden tether peg beside the carved cedar bench! All five giant colorful kites (#1) rest neatly anchored along the grassy fence edge while Fin claps rapidly bouncing up and down in pure victory."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep42_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0353–0359 | kb location: env_29_kite_festival_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_emma @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Basket Lid Reveal Two-Shot, 35mm Eye Level, delightful push-in into open picnic basket. Warm celebratory push-in revealing the completely intact picnic feast as Emma lifts the wicker lid Shot 1 (0s-6s): Basket Lid Reveal Two-Shot, 35mm Eye Level, delightful push-in into open picnic basket: Kneeling gently on checkered picnic mat #8, Emma unlatches and lifts the hinged wicker lid of grounded basket #2 with playful suspense—TA-DA! Inside sits prop #9 completely spotless and intact: neat triangle sandwiches, glossy crisp red apples, golden croissants, and colorful spill-proof juice cups! Emma beams in delighted relief while Fin peeks eagerly over the rim. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–2.7s): \"Not a single sandwich spilled!\" (Emma speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: wicker lid creak open, delighted mom laugh, crisp hilltop breeze.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, beaming Emma holds the open wicker lid revealing intact lunch #9 beside eager-eyed Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6837f9311d6e97f8",
+    "dialogue": "Not a single sandwich spilled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Basket Lid Reveal Two-Shot, 35mm Eye Level, delightful push-in into open picnic basket: Kneeling gently on checkered picnic mat #8, Emma unlatches and lifts the hinged wicker lid of grounded basket #2 with playful suspense—TA-DA! Inside sits prop #9 completely spotless and intact: neat triangle sandwiches, glossy crisp red apples, golden croissants, and colorful spill-proof juice cups! Emma beams in delighted relief while Fin peeks eagerly over the rim."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep42_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0360–0366 | kb location: env_29_kite_festival_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_fin @char_emma @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Honest Apology Two-Shot, 50mm Eye Level, tender gentle push-in on mom-and-toddler hug. Warm intimate optical push-in framing Fin's shy honest apology and Emma's loving shoulder hug Shot 1 (0s-6s): Honest Apology Two-Shot, 50mm Eye Level, tender gentle push-in on mom-and-toddler hug: Kneeling beside the open wicker picnic basket (#2) on checkered mat #8, Fin clasps his little hands behind his back, glances up with a sweet shy apologetic smile, and gives a cute earnest shrug. Emma immediately wraps one loving arm warmly around his shoulders, pulling him into a cozy side-hug with a proud gentle smile. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Sorry I tied the kites, Mommy!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); Emma keeps lips closed listening naturally.) Audio & Voice: gentle affectionate hug rustle, warm sunny hilltop ambience.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Emma hugs smiling Fin warmly beside the open picnic basket on checkered mat #8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "73e57e67045174cf",
+    "dialogue": "Sorry I tied the kites, Mommy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Honest Apology Two-Shot, 50mm Eye Level, tender gentle push-in on mom-and-toddler hug: Kneeling beside the open wicker picnic basket (#2) on checkered mat #8, Fin clasps his little hands behind his back, glances up with a sweet shy apologetic smile, and gives a cute earnest shrug. Emma immediately wraps one loving arm warmly around his shoulders, pulling him into a cozy side-hug with a proud gentle smile."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep42_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0367–0373 | kb location: env_29_kite_festival_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_emma @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Snack Reward Two-Shot, 35mm Eye Level, cheerful push-in on pastel plate handoff. Lively warm push-in following Emma handing Fin his crisp triangle sandwich and spill-proof juice cup Shot 1 (0s-6s): Snack Reward Two-Shot, 35mm Eye Level, cheerful push-in on pastel plate handoff: Emma hands Fin a bright pastel plastic plate holding a crisp triangle sandwich and a colorful spill-proof reusable juice cup (#9)! Fin's huge dark-brown eyes sparkle like stars as he holds the plate with both free hands at last, doing a happy little seated wiggle on the checkered mat while Emma laughs warmly. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"You fixed it like a team! Enjoy lunch!\" (Emma speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: light plastic plate clink, delighted toddler giggle.; Emma speaks in a warm medium-register US mom voice (affectionate, calm, reassuring melody, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, sparkling-eyed Fin holds his snack plate and juice cup #9 beside smiling Emma. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8998035586385745",
+    "dialogue": "You fixed it like a team! Enjoy lunch!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Snack Reward Two-Shot, 35mm Eye Level, cheerful push-in on pastel plate handoff: Emma hands Fin a bright pastel plastic plate holding a crisp triangle sandwich and a colorful spill-proof reusable juice cup (#9)! Fin's huge dark-brown eyes sparkle like stars as he holds the plate with both free hands at last, doing a happy little seated wiggle on the checkered mat while Emma laughs warmly."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep42_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0374–0380 | kb location: env_29_kite_festival_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_ruby @char_alex @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Sibling High-Five Two-Shot, 35mm Eye Level, snappy crisp framing on joyful palm high-five. Lively upbeat framing catching Ruby and Alex's crisp mid-air high-five beside the five anchored pegs Shot 1 (0s-6s): Sibling High-Five Two-Shot, 35mm Eye Level, snappy crisp framing on joyful palm high-five: Standing triumphantly beside the five safely anchored wooden tether pegs, Ruby (pink bow on anatomical left / viewer-right, wearing her spotless pastel-pink daisy scarf #5!) and Alex wind up and smack a crisp, joyful mid-air high-five! Both siblings burst into bright laughter as the five giant kites sway calmly in the background. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–2.2s): \"Best flying picnic ever!\" (Ruby speaks clearly from t=0.4s to t=2.2s (3.8s tail margin before end of clip); Alex keeps lips closed listening naturally.) Audio & Voice: crisp happy palm high-five, cheerful sibling laughter.; Ruby speaks in a clear medium-high US young girl voice (warm, patient, encouraging big-sister tone, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, laughing Ruby and Alex finish their cheerful high-five beside the five anchored wooden pegs. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "236be59598e3c702",
+    "dialogue": "Best flying picnic ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Sibling High-Five Two-Shot, 35mm Eye Level, snappy crisp framing on joyful palm high-five: Standing triumphantly beside the five safely anchored wooden tether pegs, Ruby (pink bow on anatomical left / viewer-right, wearing her spotless pastel-pink daisy scarf #5!) and Alex wind up and smack a crisp, joyful mid-air high-five! Both siblings burst into bright laughter as the five giant kites sway calmly in the background."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep42_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0381–0387 | kb location: env_29_kite_festival_hill cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_ben @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Dad Lesson Two-Shot, 35mm Eye Level, warm conversational framing on checkered mat corner. Steady warm framing holding hatted Dad Ben sharing a crisp red apple slice with attentive Fin Shot 1 (0s-6s): Dad Lesson Two-Shot, 35mm Eye Level, warm conversational framing on checkered mat corner: Sitting cross-legged on the corner of checkered mat #8 wearing his golden straw hat (#4) squarely again, Ben hands Fin a crisp red apple slice (#9), takes a cheerful crunch of his own, and holds up one friendly teaching finger before giving Fin a warm playful thumbs-up! Fin nods enthusiastically mid-crunch. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–4.0s): \"Remember: hold one kite string at a time!\" (Ben speaks clearly from t=0.4s to t=4.0s (2.0s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: crisp apple crunch, warm dad laugh, gentle hilltop breeze.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, hatted Ben gives a warm thumbs-up beside apple-crunching Fin on checkered mat #8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "47f189e0ea28d275",
+    "dialogue": "Remember: hold one kite string at a time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Dad Lesson Two-Shot, 35mm Eye Level, warm conversational framing on checkered mat corner: Sitting cross-legged on the corner of checkered mat #8 wearing his golden straw hat (#4) squarely again, Ben hands Fin a crisp red apple slice (#9), takes a cheerful crunch of his own, and holds up one friendly teaching finger before giving Fin a warm playful thumbs-up! Fin nods enthusiastically mid-crunch."
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep42_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0388–0394 | kb location: env_29_kite_festival_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Button Gag Setup Shot, 35mm Low 65 cm Eye Level, playful sneaky push-in on mini kite and cup. Cheeky low-angle push-in highlighting the tiny 28 cm turquoise pocket kite resting on Fin's empty juice cup Shot 1 (0s-6s): Button Gag Setup Shot, 35mm Low 65 cm Eye Level, playful sneaky push-in on mini kite and cup: BUTTON GAG SETUP: Sitting happily on checkered mat #8 beside his pastel snack plate (#9), Fin lets out a mischievous little giggle and cheekily rests a tiny 28 cm turquoise diamond pocket kite and matching mini red wooden spool (#10) right across the handle of his empty lightweight plastic juice cup—looking sideways with a playful twinkle in his eyes! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Hee-hee! One tiny baby kite!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: playful toddler giggle, light plastic cup clink.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, mischievous Fin grins beside his empty juice cup tethered to the tiny 28 cm turquoise pocket kite #10. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dc0bf67ce7899727",
+    "dialogue": "Hee-hee! One tiny baby kite!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Button Gag Setup Shot, 35mm Low 65 cm Eye Level, playful sneaky push-in on mini kite and cup: BUTTON GAG SETUP: Sitting happily on checkered mat #8 beside his pastel snack plate (#9), Fin lets out a mischievous little giggle and cheekily rests a tiny 28 cm turquoise diamond pocket kite and matching mini red wooden spool (#10) right across the handle of his empty lightweight plastic juice cup—looking sideways with a playful twinkle in his eyes!"
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep42_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0395–0401 | kb location: env_29_kite_festival_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_fin @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Tiny Lift Surprise Shot, 35mm Low 65 cm Eye Level, quick cute upward tilt on floating cup. Snappy mini upward tilt tracking the empty plastic juice cup popping 15 cm off the mat Shot 1 (0s-6s): Tiny Lift Surprise Shot, 35mm Low 65 cm Eye Level, quick cute upward tilt on floating cup: FWOOSH! A cheeky tiny left-to-right puff of breeze lifts the 28 cm turquoise diamond pocket kite (#10) straight up—tilting Fin's empty lightweight plastic juice cup (#9) 15 cm clean off checkered mat #8! Fin's huge eyes pop wide in hilarious repeat surprise as he lunges playfully toward the dangling mini red spool! Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.1s): \"Uh-oh! Not my snack cup too!\" (Fin speaks clearly from t=0.4s to t=3.1s (2.9s tail margin before end of clip); single visible character closes mouth cleanly after speaking.) Audio & Voice: tiny cute wind FWOOSH!, playful cup wobble, amused toddler gasp.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, wide-eyed Fin grabs the mini red spool as his empty juice cup floats 15 cm above mat #8. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "765db24e1cb48d27",
+    "dialogue": "Uh-oh! Not my snack cup too!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Tiny Lift Surprise Shot, 35mm Low 65 cm Eye Level, quick cute upward tilt on floating cup: FWOOSH! A cheeky tiny left-to-right puff of breeze lifts the 28 cm turquoise diamond pocket kite (#10) straight up—tilting Fin's empty lightweight plastic juice cup (#9) 15 cm clean off checkered mat #8! Fin's huge eyes pop wide in hilarious repeat surprise as he lunges playfully toward the dangling mini red spool!"
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep42_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0402–0408 | kb location: env_29_kite_festival_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_fin @char_ben @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Button Gag Payoff Two-Shot, 35mm Eye Level, brisk push-in on Fin's pro mini-spool reel-in. Lively comedic push-in framing Fin's proud smooth mini-spool winding while Dad Ben laughs applauding Shot 1 (0s-6s): Button Gag Payoff Two-Shot, 35mm Eye Level, brisk push-in on Fin's pro mini-spool reel-in: BUTTON GAG PAYOFF: Showing off his brand-new kite mastery like a tiny pro, Fin grips the mini red wooden spool (#10) with both hands and smoothly winds the 28 cm turquoise pocket kite straight back down—plopping his empty plastic juice cup (#9) neatly upright on checkered mat #8! Beside him, hatted Ben bursts out laughing applauding softly. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Ben (0.4s–2.7s): \"Nice steady pull, Captain Kite!\" (Ben speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Fin keeps lips closed listening naturally.) Audio & Voice: cute mini spool click, soft plastic cup settle, proud dad applause.; Ben speaks in a warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance, natural breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, proud Fin salutes beside his landed cup while hatted Dad Ben applauds warmly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "111a504e2bec01a3",
+    "dialogue": "Nice steady pull, Captain Kite!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Button Gag Payoff Two-Shot, 35mm Eye Level, brisk push-in on Fin's pro mini-spool reel-in: BUTTON GAG PAYOFF: Showing off his brand-new kite mastery like a tiny pro, Fin grips the mini red wooden spool (#10) with both hands and smoothly winds the 28 cm turquoise pocket kite straight back down—plopping his empty plastic juice cup (#9) neatly upright on checkered mat #8! Beside him, hatted Ben bursts out laughing applauding softly."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep42_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_42.md lines 0409–0414 | kb location: env_29_kite_festival_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin @char_ben @env_29_kite_festival_hill @props_ep42_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Grand Symmetrical Finale Wide Shot, 28mm Eye Level, gentle celebratory pull-back across hilltop. Warm triumphant pull-back revealing waving Fin and Ben framed by the grounded basket and five anchored kites Shot 1 (0s-6s): Grand Symmetrical Finale Wide Shot, 28mm Eye Level, gentle celebratory pull-back across hilltop: Bright ~5500K wide symmetrical finale on the sunlit hilltop clearing: 85 cm Fin and 180 cm Dad Ben (golden straw hat #4 on) wave warmly straight to the viewer seated on checkered mat #8 beside grounded wicker basket #2, intact snacks #9, rested mini kite #10, and all five giant kites (#1) anchored safely behind the fluttering cedar bunting fence! Fin bounces with a final joyful two-handed wave. Lighting: Crisp ~5500K neutral midday sunlight, consistent Screen-Left to Screen-Right outdoor breeze, soft clean shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–2.7s): \"Happy windy picnic, everyone! Bye-bye!\" (Fin speaks clearly from t=0.4s to t=2.7s (3.3s tail margin before end of clip); Ben keeps lips closed listening naturally.) Audio & Voice: cheerful sunny breeze, fluttering pastel bunting, warm waving goodbye.; Fin speaks in a bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps, light breath, clear slow A1-A2 pacing); bright sunny hilltop breeze ambience, no background music. End Frame: At 6s, Fin and hatted Dad Ben wave happily on checkered mat #8 with all five kites safely anchored behind them. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "932b09bd77330a1f",
+    "dialogue": "Happy windy picnic, everyone! Bye-bye!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Grand Symmetrical Finale Wide Shot, 28mm Eye Level, gentle celebratory pull-back across hilltop: Bright ~5500K wide symmetrical finale on the sunlit hilltop clearing: 85 cm Fin and 180 cm Dad Ben (golden straw hat #4 on) wave warmly straight to the viewer seated on checkered mat #8 beside grounded wicker basket #2, intact snacks #9, rested mini kite #10, and all five giant kites (#1) anchored safely behind the fluttering cedar bunting fence! Fin bounces with a final joyful two-handed wave."
+      }
+    ]
+  }
+]

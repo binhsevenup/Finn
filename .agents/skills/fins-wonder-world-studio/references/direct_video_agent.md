@@ -4,7 +4,9 @@ description: Synchronized Video JSON & 7-Block Seedance 2.0 / Flow Video Prompt 
 ---
 # VIDEO PROMPT SPECIFICATION (`video_XX.md` & `video_prompts_seedance_XX.md` — `v7.8-FWW`)
 
-Hệ thống xuất song song 2 định dạng prompt video sạch 100% lỗi cắt chữ để dùng linh hoạt trên mọi công cụ render (**Seedance 2.0**, **Google Flow / Veo**, **Kling / Hailuo**):
+Hệ thống xuất song song 2 định dạng prompt video sạch 100% lỗi cắt chữ để dùng linh hoạt trên mọi công cụ render (**Seedance 2.0**, **Google Flow / Veo**, **Meta Muse Video 2**, **Kling / Hailuo**):
+
+> **Khi render bằng Meta Muse Video 2 (`muse-video-2.0`):** Bắt buộc đọc thêm **`references/muse2_production_agent.md`** — nạp ảnh trực tiếp từ `EP_XX/refs/` kèm khóa `single uninterrupted full-frame 16:9, zero grid borders`, 1 động tác camera/shot, chốt biên kết thúc bằng `STOP.`, ghi rõ `"No dialogue."` cho cảnh không thoại, khóa giọng bằng `@Audio1`, dùng *Delta Prompt* khi nối `previous_video` và sửa cục bộ `1–2` yếu tố qua `reference_videos`.
 
 ## 0. Chọn luồng sản xuất video trước khi viết prompt (`v7.9`)
 - Mỗi clip thuộc **đúng 1** trong 2 luồng — đọc chi tiết tại `references/video_production_modes.md`:

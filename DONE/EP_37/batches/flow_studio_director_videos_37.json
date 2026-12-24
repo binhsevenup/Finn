@@ -1,0 +1,874 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep37_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0011–0016 | kb location: env_19_dino_museum_atrium cell 6",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @001:start @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Low Toddler Eye-Level (65 cm) Heroic Up-Angle, 28mm stylized lens (cell 6).. Clip 001 (env_19_dino_museum_atrium cell 6): quick subtle upward tilt from Fin amidst the spilled book-cart mess toward the towering 250 cm Triceratops skeleton. Shot 1 (0s-6s): Low Toddler Eye-Level (65 cm) Heroic Up-Angle, 28mm stylized lens (cell 6): Mid-disaster cleanly outside the 60 cm crimson velvet rope beside bumped prop #5 (wooden book cart), scattered museum books, tipped prop #10 wooden rule sign, and popped-open prop #1 lunchbox with prop #2 banana peeking out, Fin sits wide-eyed as a final book settles flat, the red velvet rope ripples, and a booming comical rumble echoes beneath the glass dome overhead. Fin claps both hands to his rosy cheeks staring straight up at the untouched 250 cm Triceratops skeleton. Lighting: Clip 001: crisp ~5500K early-morning skylight through arched glass dome, soft neutral shadows, zero yellow cast across env_19_dino_museum_atrium cell 6. Dialogue & Lip-Sync: Fin (0.4s–4.2s): \"Uh-oh! Crash! Did I wake the dinosaur?!\" (Fin gasps and articulates clearly in comical panic from t=0.4s to t=4.2s looking straight up at the skeleton, then closes his lips in wide-eyed alarm (>=1.8s silent visual tail margin).) Audio & Voice: Scene 001 (cell 6): clattering hardcover books settling on parquet wood floor, gentle brass stanchion rattle, deep comical resonant GRRR-RUMBLE reverberating under the glass dome. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin sits wide-eyed outside the swaying 60 cm crimson velvet rope amidst the scattered books, crooked cart, tipped rule sign, and open lunchbox. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "652615ee2c35ce72",
+    "dialogue": "Uh-oh! Crash! Did I wake the dinosaur?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler Eye-Level (65 cm) Heroic Up-Angle, 28mm stylized lens (cell 6): Mid-disaster cleanly outside the 60 cm crimson velvet rope beside bumped prop #5 (wooden book cart), scattered museum books, tipped prop #10 wooden rule sign, and popped-open prop #1 lunchbox with prop #2 banana peeking out, Fin sits wide-eyed as a final book settles flat, the red velvet rope ripples, and a booming comical rumble echoes beneath the glass dome overhead. Fin claps both hands to his rosy cheeks staring straight up at the untouched 250 cm Triceratops skeleton."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep37_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0018–0023 | kb location: env_19_dino_museum_atrium cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @002:start @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Front Straight-On Medium-Wide Shot, 35mm stylized lens (cell 2).. Clip 002 (env_19_dino_museum_atrium cell 2): steady straight-on medium-wide framing with quick gentle push-in toward Fin amidst the spilled cart mess. Shot 1 (0s-6s): Front Straight-On Medium-Wide Shot, 35mm stylized lens (cell 2): As a second playful booming rumble rattles the fallen prop #10 (wooden 'LOOK WITH YOUR EYES' rule sign) on the herringbone floor beside bumped prop #5 (rolling book cart) and 4–5 scattered books, Fin scrambles upright cleanly outside the 60 cm crimson rope gripping prop #3 (teal magnifying glass) low in his right hand and frantically presses his left index finger to his lips shushing the towering skeleton. Lighting: Clip 002: crisp ~5500K morning skylight, clean neutral highlights, zero yellow cast across env_19_dino_museum_atrium cell 2. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Shh, whisper! Please stay on your stand!\" (Fin whispers urgently from t=0.4s to t=4.0s with his finger near his lips, then seals his lips tightly glancing nervously at the spilled cart (>=2.0s silent visual tail margin).) Audio & Voice: Scene 002 (cell 2): echoing rumble overhead, rattling wooden rule sign on parquet floor, frantic hushed toddler whisper. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin stands nervously outside the 60 cm red rope beside the tipped wooden rule sign and scattered books, glancing urgently toward the crooked rolling cart. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "31c7c35932151b78",
+    "dialogue": "Shh, whisper! Please stay on your stand!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Front Straight-On Medium-Wide Shot, 35mm stylized lens (cell 2): As a second playful booming rumble rattles the fallen prop #10 (wooden 'LOOK WITH YOUR EYES' rule sign) on the herringbone floor beside bumped prop #5 (rolling book cart) and 4–5 scattered books, Fin scrambles upright cleanly outside the 60 cm crimson rope gripping prop #3 (teal magnifying glass) low in his right hand and frantically presses his left index finger to his lips shushing the towering skeleton."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep37_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0025–0030 | kb location: env_19_dino_museum_atrium cell 9",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @003:start @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Archway Portal Medium-Wide Shot, 35mm stylized lens (cell 9).. Clip 003 (env_19_dino_museum_atrium cell 9): steady portal framing tracking the runaway book cart as it rolls straight through the wide cream-stone archway into the fossil hall. Shot 1 (0s-6s): Archway Portal Medium-Wide Shot, 35mm stylized lens (cell 9): With prop #10 wooden rule sign hastily set back upright slightly crooked behind him, Fin shoves prop #5 (two-tier rolling wooden book cart holding crooked messy stacks of colorful books) toward the sunlit archway with both small hands — pushing too hard! The cart rolls away smoothly through the archway into the fossil discovery hall on its own, bouncing THUMP-THUMP over the threshold as Fin reaches forward in wide-eyed comical panic. Lighting: Clip 003: crisp ~5500K bright morning daylight pouring through wide cream-stone archway, zero yellow cast across env_19_dino_museum_atrium cell 9. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Oops! Roll back, cart! Not in there!\" (Fin speaks in wide-eyed comic alarm from t=0.4s to t=4.0s chasing two steps toward the archway, then freezes with closed lips watching the cart roll out of sight (>=2.0s silent visual tail margin).) Audio & Voice: Scene 003 (cell 9): brisk rubber caster wheels spinning across parquet wood, echoing hollow THUMP-THUMP over archway threshold seam, alarmed cute toddler cry. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, the messy wooden book cart has vanished through the sunlit stone archway into the fossil hall while Fin freezes sheepishly looking after it beside the crooked rule sign. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "87a3e51e986d3d2f",
+    "dialogue": "Oops! Roll back, cart! Not in there!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Archway Portal Medium-Wide Shot, 35mm stylized lens (cell 9): With prop #10 wooden rule sign hastily set back upright slightly crooked behind him, Fin shoves prop #5 (two-tier rolling wooden book cart holding crooked messy stacks of colorful books) toward the sunlit archway with both small hands — pushing too hard! The cart rolls away smoothly through the archway into the fossil discovery hall on its own, bouncing THUMP-THUMP over the threshold as Fin reaches forward in wide-eyed comical panic."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep37_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0032–0037 | kb location: env_19_dino_museum_atrium cell 7",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @004:start @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Floor-Level Close-Up along Velvet Rope, 35mm stylized lens (cell 7).. Clip 004 (env_19_dino_museum_atrium cell 7): low floor-level close push-in along the velvet rope onto Fin grabbing the banana inside his popped-open yellow lunchbox. Shot 1 (0s-6s): Floor-Level Close-Up along Velvet Rope, 35mm stylized lens (cell 7): With book cart #5 completely cleared out of sight, Fin crouches hurriedly on the safe outer side of the 60 cm crimson velvet rope beside the settled brass stanchion, holding prop #1 (popped-open yellow 'Fin's' lunchbox) steady with his left hand and grasping prop #2 (whole bright yellow banana resting inside) with his right hand, beaming with sudden bold snack-bribe cartoon logic. Lighting: Clip 004: crisp ~5500K bright morning light across warm herringbone wood floor, zero yellow cast across env_19_dino_museum_atrium cell 7. Dialogue & Lip-Sync: Fin (0.4s–4.1s): \"Wait! Angry dinosaur! Eat my shiny banana!\" (Fin speaks earnestly from t=0.4s to t=4.1s holding up the edge of the open lunchbox toward the banana, then closes his mouth in a determined toothy grin (>=1.9s silent visual tail margin).) Audio & Voice: Scene 004 (cell 7): soft hinged plastic lunchbox creak, eager determined toddler voice, playful cartoon lightbulb chime. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin crouches excitedly outside the crimson velvet rope holding open prop #1 lunchbox with his right hand ready on prop #2 whole yellow banana inside. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1514b2b9dde8cb15",
+    "dialogue": "Wait! Angry dinosaur! Eat my shiny banana!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Floor-Level Close-Up along Velvet Rope, 35mm stylized lens (cell 7): With book cart #5 completely cleared out of sight, Fin crouches hurriedly on the safe outer side of the 60 cm crimson velvet rope beside the settled brass stanchion, holding prop #1 (popped-open yellow 'Fin's' lunchbox) steady with his left hand and grasping prop #2 (whole bright yellow banana resting inside) with his right hand, beaming with sudden bold snack-bribe cartoon logic."
+      }
+    ]
+  },
+  {
+    "scene_id": "005-006",
+    "job_name": "ep37_vid_005-006",
+    "expected_filename": "005-006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0039–0051 | kb location: env_19_dino_museum_atrium cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @005:start @006 @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Floor-Level Medium Close-Up, 50mm stylized lens (cell 7). | Shot 2 (5-10s): 45-Degree Two-Plane Medium Shot, 35mm stylized lens (cell 4).. Clip 005-006 (cell 7 -> cell 4): floor close-up cutting cleanly at t=5.0s to a 45-degree two-plane shot revealing the towering 250 cm skeleton. Shot 1 (0s-5s) (matching @005): Floor-Level Medium Close-Up, 50mm stylized lens (cell 7): Crouching outside the crimson velvet rope beside open prop #1 (yellow lunchbox), Fin lifts prop #2 (whole unpeeled bright yellow banana) out smoothly with both small hands and admires it proudly. Shot 2 (5s-10s) (matching @006): 45-Degree Two-Plane Medium Shot, 35mm stylized lens (cell 4): Standing squarely outside the 60 cm crimson velvet rope on Screen-Left facing Screen-Right toward the 250 cm Triceratops skeleton, Fin hoists prop #2 (whole yellow banana) overhead with both hands and waves it invitingly. Lighting: Clip 005-006: crisp ~5500K morning daylight illuminating clean bright primary colors, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 7 to env_19_dino_museum_atrium cell 4. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"One shiny yellow banana! Museum snack time!\" | Fin (5.3s–8.3s): \"Hey, tall dinosaur! Catch this yummy snack!\" (Shot 1: Fin speaks clearly from t=0.4s to t=3.9s then closes lips cleanly at cut. Shot 2: Fin speaks brightly from t=5.3s to t=8.3s then holds an eager offering grin (>=1.7s silent visual tail margin).) Audio & Voice: Scene 005 (cell 7): soft hinged plastic lid lift, cheerful proud toddler giggle. | Scene 006 (cell 4): airy bright morning museum ambience, cheerful toddler voice echoing softly under dome. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin stands safely outside the 60 cm crimson velvet rope holding the whole unpeeled yellow banana high toward the motionless 250 cm skeleton. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "0273f89eb39c59ca",
+    "dialogue": "One shiny yellow banana! Museum snack time! Hey, tall dinosaur! Catch this yummy snack!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Floor-Level Medium Close-Up, 50mm stylized lens (cell 7): Crouching outside the crimson velvet rope beside open prop #1 (yellow lunchbox), Fin lifts prop #2 (whole unpeeled bright yellow banana) out smoothly with both small hands and admires it proudly."
+      },
+      {
+        "duration": "5s",
+        "description": "45-Degree Two-Plane Medium Shot, 35mm stylized lens (cell 4): Standing squarely outside the 60 cm crimson velvet rope on Screen-Left facing Screen-Right toward the 250 cm Triceratops skeleton, Fin hoists prop #2 (whole yellow banana) overhead with both hands and waves it invitingly."
+      }
+    ]
+  },
+  {
+    "scene_id": "007-008",
+    "job_name": "ep37_vid_007-008",
+    "expected_filename": "007-008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0053–0065 | kb location: env_19_dino_museum_atrium cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @007:start @008 @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low-Angle Medium Shot (65 cm), 35mm stylized lens (cell 6). | Shot 2 (5-10s): Floor-Level Close-Up, 50mm stylized lens (cell 7).. Clip 007-008 (cell 6 -> cell 7): low-angle upward inspection cutting cleanly at t=5.0s to a crisp floor-level close-up of banana peeling. Shot 1 (0s-5s) (matching @007): Low-Angle Medium Shot (65 cm), 35mm stylized lens (cell 6): Standing outside the 60 cm red rope, Fin peers through prop #3 (teal magnifying glass) in his right hand at the motionless 250 cm skeleton while holding prop #2 (whole banana) in his left hand, then nods with a bright cartoon-logic grin. Shot 2 (5s-10s) (matching @008): Floor-Level Close-Up, 50mm stylized lens (cell 7): Crouching neatly beside prop #1 lunchbox and resting prop #3 magnifying glass outside the red rope, Fin carefully peels back three curled yellow flaps on prop #2 to expose its creamy white banana tip. Lighting: Clip 007-008: crisp ~5500K morning skylight, neutral bright highlights, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 6 to env_19_dino_museum_atrium cell 7. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Oh! No hands to peel? I can help!\" | Fin (5.4s–8.2s): \"Peel, peel! Easy to eat now!\" (Shot 1: Fin speaks thoughtfully from t=0.4s to t=3.9s then closes lips before cut. Shot 2: Fin speaks happily from t=5.4s to t=8.2s while peeling, then finishes with a proud smile (>=1.8s silent visual tail margin).) Audio & Voice: Scene 007 (cell 6): quiet sunlit atrium stillness, playful sparkling lightbulb chime. | Scene 008 (cell 7): soft crisp banana peel pull, proud gentle toddler hum. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin crouches beside his yellow lunchbox and teal magnifying glass outside the red rope holding the neatly half-peeled yellow banana. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "bd14c77aaa8131de",
+    "dialogue": "Oh! No hands to peel? I can help! Peel, peel! Easy to eat now!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low-Angle Medium Shot (65 cm), 35mm stylized lens (cell 6): Standing outside the 60 cm red rope, Fin peers through prop #3 (teal magnifying glass) in his right hand at the motionless 250 cm skeleton while holding prop #2 (whole banana) in his left hand, then nods with a bright cartoon-logic grin."
+      },
+      {
+        "duration": "5s",
+        "description": "Floor-Level Close-Up, 50mm stylized lens (cell 7): Crouching neatly beside prop #1 lunchbox and resting prop #3 magnifying glass outside the red rope, Fin carefully peels back three curled yellow flaps on prop #2 to expose its creamy white banana tip."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep37_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0067–0072 | kb location: env_19_dino_museum_atrium cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @009:start @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Behind-Bench Medium-Wide Shot, 35mm stylized lens (cell 5).. Clip 009 (env_19_dino_museum_atrium cell 5): steady behind-bench medium-wide framing watching Fin place the snack and tiptoe back. Shot 1 (0s-6s): Behind-Bench Medium-Wide Shot, 35mm stylized lens (cell 5): Glancing respectfully at prop #10 (wooden 'LOOK WITH YOUR EYES' sign), Fin shuts prop #1 (yellow lunchbox), balances prop #2 (half-peeled yellow banana) upright atop the closed lid outside the 60 cm red rope, and tiptoes carefully backward toward the cream bench. Lighting: Clip 009: crisp ~5500K sunlit atrium, clean bright palette, zero yellow cast across env_19_dino_museum_atrium cell 5. Dialogue & Lip-Sync: Fin (0.4s–3.7s): \"Right outside the red rope! All yours!\" (Fin speaks kindly from t=0.4s to t=3.7s as he parks the banana, then closes his mouth tightly while tiptoeing backward (>=2.3s silent visual tail margin).) Audio & Voice: Scene 009 (cell 5): gentle plastic lunchbox click, soft bare-sole tiptoe steps on warm herringbone wood. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, the half-peeled banana rests balanced atop the closed yellow lunchbox outside the red rope as Fin tiptoes toward the cream bench. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7c20dcbe0a5fbcf8",
+    "dialogue": "Right outside the red rope! All yours!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Behind-Bench Medium-Wide Shot, 35mm stylized lens (cell 5): Glancing respectfully at prop #10 (wooden 'LOOK WITH YOUR EYES' sign), Fin shuts prop #1 (yellow lunchbox), balances prop #2 (half-peeled yellow banana) upright atop the closed lid outside the 60 cm red rope, and tiptoes carefully backward toward the cream bench."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep37_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0074–0079 | kb location: env_20_fossil_discovery_hall cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @010:start @char_ben @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Master Wide Shot of Fossil Discovery Hall, 35mm stylized lens (cell 1).. Clip 010 (env_20_fossil_discovery_hall cell 1): steady master wide shot across the sunlit fossil hall toward Ben by the glass cases. Shot 1 (0s-6s): Master Wide Shot of Fossil Discovery Hall, 35mm stylized lens (cell 1): Standing solo inside the sunlit fossil discovery hall near the stone archway wearing prop #4 (volunteer lanyard) while tidying museum pamphlets, Ben halts comically as his own stomach unleashes a booming rumble, chuckles warmly, and rubs his sage-olive polo tummy. Lighting: Clip 010: crisp ~5500K morning sunlight streaming through tall arched windows, zero yellow cast across env_20_fossil_discovery_hall cell 1. Dialogue & Lip-Sync: Ben (0.4s–4.1s): \"Oops! My tummy! I skipped breakfast again!\" (Ben speaks with an amused chuckle from t=0.4s to t=4.1s after his stomach rumbles, then smiles sheepishly with lips closed (>=1.9s silent visual tail margin).) Audio & Voice: Scene 010 (cell 1): huge comical resonant stomach GRRR-RUMBLE echoing back through the archway, warm amused dad chuckle. Voice direction (3-Force): Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with affectionate warmth and clear slow A1-A2 pacing. End Frame: At 6s, Ben stands smiling good-naturedly inside the sunlit fossil discovery hall with his hand resting lightly near his volunteer badge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dfb5c75b1aa825b1",
+    "dialogue": "Oops! My tummy! I skipped breakfast again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Master Wide Shot of Fossil Discovery Hall, 35mm stylized lens (cell 1): Standing solo inside the sunlit fossil discovery hall near the stone archway wearing prop #4 (volunteer lanyard) while tidying museum pamphlets, Ben halts comically as his own stomach unleashes a booming rumble, chuckles warmly, and rubs his sage-olive polo tummy."
+      }
+    ]
+  },
+  {
+    "scene_id": "011-012",
+    "job_name": "ep37_vid_011-012",
+    "expected_filename": "011-012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0081–0093 | kb location: env_19_dino_museum_atrium cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @011:start @012 @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Straight-On Medium Shot of Cream Bench, 50mm stylized lens (cell 8). | Shot 2 (5-10s): Wide Atrium Shot, 28mm stylized lens (cell 1).. Clip 011-012 (cell 8 -> cell 1): straight-on medium bench shot cutting cleanly at t=5.0s to a wide atrium peek across toward the skeleton. Shot 1 (0s-5s) (matching @011): Straight-On Medium Shot of Cream Bench, 50mm stylized lens (cell 8): Crouching behind the cream three-seater bench near the potted plant as the rumble echo fades overhead, Fin hugs prop #6 (green plush mini Triceratops) in his left arm and lifts prop #3 (teal magnifying glass) in his right hand with proud delight. Shot 2 (5s-10s) (matching @012): Wide Atrium Shot, 28mm stylized lens (cell 1): Peeking around the cream bench edge on Screen-Left hugging prop #6 plush, Fin gazes across the atrium where prop #2 (half-peeled banana) sits untouched atop prop #1 lunchbox outside the red rope before the motionless skeleton. Lighting: Clip 011-012: crisp ~5500K bright sunlit limestone wall behind cream bench, soft neutral shadows, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 8 to env_19_dino_museum_atrium cell 1. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Whoa! Hear that? It loves the banana smell!\" | Fin (5.1s–8.4s): \"Huh? Still sitting there? Maybe it is shy!\" (Shot 1: Fin speaks excitedly from t=0.4s to t=3.9s then closes lips cleanly at cut. Shot 2: Fin speaks curiously from t=5.1s to t=8.4s then tilts his head silently (>=1.6s silent visual tail margin).) Audio & Voice: Scene 011 (cell 8): echoing low comical rumble overhead under glass dome, delighted excited toddler whisper. | Scene 012 (cell 1): quiet sunlit museum ambience, thoughtful curious toddler murmur. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin peeks around the cream bench edge with his green plush dino as the untouched half-peeled banana rests outside the red rope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "aa6c1313563acc1f",
+    "dialogue": "Whoa! Hear that? It loves the banana smell! Huh? Still sitting there? Maybe it is shy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium Shot of Cream Bench, 50mm stylized lens (cell 8): Crouching behind the cream three-seater bench near the potted plant as the rumble echo fades overhead, Fin hugs prop #6 (green plush mini Triceratops) in his left arm and lifts prop #3 (teal magnifying glass) in his right hand with proud delight."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Atrium Shot, 28mm stylized lens (cell 1): Peeking around the cream bench edge on Screen-Left hugging prop #6 plush, Fin gazes across the atrium where prop #2 (half-peeled banana) sits untouched atop prop #1 lunchbox outside the red rope before the motionless skeleton."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep37_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0095–0100 | kb location: env_19_dino_museum_atrium cell 9",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @013:start @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Archway Portal Medium-Wide Shot, 35mm stylized lens (cell 9).. Clip 013 (env_19_dino_museum_atrium cell 9): subtle gentle push-in toward Fin framing the sunlit stone archway into the fossil hall. Shot 1 (0s-6s): Archway Portal Medium-Wide Shot, 35mm stylized lens (cell 9): Hearing rhythmic hollow thumps echo through the wide cream-stone archway, Fin pivots smoothly on Screen-Left gripping prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush mini Triceratops) in his left arm while spotting the trail of footprint tiles beyond the arch. Lighting: Clip 013: crisp ~5500K radiant morning sun pouring through wide cream-stone archway, zero yellow cast across env_19_dino_museum_atrium cell 9. Dialogue & Lip-Sync: Fin (0.4s–3.6s): \"Wait! Footsteps in the fossil hall!\" (Fin speaks alertly from t=0.4s to t=3.6s facing the stone archway, then closes his lips attentively listening to the distant thumps (>=2.4s silent visual tail margin).) Audio & Voice: Scene 013 (cell 9): distant rhythmic hollow THUMP-THUMP echoing from inside the fossil discovery hall. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin stands poised at the sunlit atrium archway gripping his magnifying glass and plush dino toward the fossil discovery hall. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "610a32831ffcbdd6",
+    "dialogue": "Wait! Footsteps in the fossil hall!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Archway Portal Medium-Wide Shot, 35mm stylized lens (cell 9): Hearing rhythmic hollow thumps echo through the wide cream-stone archway, Fin pivots smoothly on Screen-Left gripping prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush mini Triceratops) in his left arm while spotting the trail of footprint tiles beyond the arch."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep37_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0102–0107 | kb location: env_20_fossil_discovery_hall cell 4",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @014:start @char_alex @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Aisle Tracking Medium-Wide Shot, 35mm stylized lens (cell 4).. Clip 014 (env_20_fossil_discovery_hall cell 4): smooth low aisle tracking alongside Alex rolling the wooden book cart over tile seams. Shot 1 (0s-6s): Aisle Tracking Medium-Wide Shot, 35mm stylized lens (cell 4): Striding alone along the sunlit fossil glass display cases aisle after intercepting the runaway cart, Alex pushes prop #5 (two-tier light-wood rolling book cart with slightly crooked messy stacks of colorful museum guidebooks) with both hands as its dark-grey rubber caster wheels bounce noisily across recessed floor tile seams. Lighting: Clip 014: crisp ~5500K bright morning sunlight through tall arched windows with clean reflections on fossil glass cases, zero yellow cast across env_20_fossil_discovery_hall cell 4. Dialogue & Lip-Sync: Alex (0.4s–3.8s): \"Whoa, messy cart! And bumpy floor!\" (Alex speaks amusedly from t=0.4s to t=3.8s while steadying the crooked book stacks, then closes his lips with a playful grin as he rolls forward (>=2.2s silent visual tail margin).) Audio & Voice: Scene 014 (cell 4): rhythmic hollow THUMP-THUMP caster wheel bumps over wood seams, cheerful older-brother voice. Voice direction (3-Force): Alex: Lively medium-high US older-brother voice: playful, energetic, supportive teammate cadence with bright clarity and slow A1-A2 pacing. End Frame: At 6s, Alex rolls the slightly messy two-tier wooden book cart smoothly down the fossil cases aisle toward the atrium archway. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c9824ec9bed84dc7",
+    "dialogue": "Whoa, messy cart! And bumpy floor!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Aisle Tracking Medium-Wide Shot, 35mm stylized lens (cell 4): Striding alone along the sunlit fossil glass display cases aisle after intercepting the runaway cart, Alex pushes prop #5 (two-tier light-wood rolling book cart with slightly crooked messy stacks of colorful museum guidebooks) with both hands as its dark-grey rubber caster wheels bounce noisily across recessed floor tile seams."
+      }
+    ]
+  },
+  {
+    "scene_id": "015-016",
+    "job_name": "ep37_vid_015-016",
+    "expected_filename": "015-016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0109–0121 | kb location: env_19_dino_museum_atrium cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @015:start @016 @char_fin @char_alex @env_19_dino_museum_atrium @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Front Medium-Wide Shot, 35mm stylized lens (cell 2). | Shot 2 (5-10s): Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens (cell 2).. Clip 015-016 (env_19 cell 2 -> env_20 cell 2): front atrium two-shot cutting cleanly at t=5.0s to reciprocal fossil-hall archway framing. Shot 1 (0s-5s) (matching @015): Front Medium-Wide Shot, 35mm stylized lens (cell 2): Peeking past the cream bench edge on Screen-Left hugging prop #6 (green plush mini Triceratops), Fin gasps wide-eyed as through the distant Screen-Right archway opening Alex rolls the upper shelf of prop #5 wooden book cart briskly past. Shot 2 (5s-10s) (matching @016): Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens (cell 2): In the sunlit fossil hall looking back toward the stone archway, Alex pauses beside parked prop #5 book cart waving prop #7 (museum map) cheerfully at Fin, who grins like a secret agent around the arch pillar and waves his right hand back. Lighting: Clip 015-016: crisp ~5500K sunlit atrium, crisp clean colors, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 2 to env_20_fossil_discovery_hall cell 2. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Whoa! Something huge just walked past!\" | Alex (5.3s–8.4s): \"Hey Fin! Exploring the museum? See ya!\" (Shot 1: Fin speaks in hushed awe from t=0.4s to t=3.9s while Alex keeps lips closed passing behind arch. Shot 2: Alex speaks brightly from t=5.3s to t=8.4s while Fin keeps lips closed smiling warmly (>=1.6s silent visual tail margin).) Audio & Voice: Scene 015 (cell 2): hollow rolling wooden cart thump fading beyond stone archway, dramatic hushed toddler whisper. | Scene 016 (cell 2): cheerful big-brother greeting, light cart wheels rolling smoothly away around glass cases. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. Alex: Lively medium-high US older-brother voice: playful, energetic, supportive teammate cadence with bright clarity and slow A1-A2 pacing. End Frame: At 10s, Alex rolls his wooden book cart around the glass cases while Fin grins mischievously from beside the stone archway pillar. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "fa76f9c5644f04e6",
+    "dialogue": "Whoa! Something huge just walked past! Hey Fin! Exploring the museum? See ya!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Front Medium-Wide Shot, 35mm stylized lens (cell 2): Peeking past the cream bench edge on Screen-Left hugging prop #6 (green plush mini Triceratops), Fin gasps wide-eyed as through the distant Screen-Right archway opening Alex rolls the upper shelf of prop #5 wooden book cart briskly past."
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens (cell 2): In the sunlit fossil hall looking back toward the stone archway, Alex pauses beside parked prop #5 book cart waving prop #7 (museum map) cheerfully at Fin, who grins like a secret agent around the arch pillar and waves his right hand back."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep37_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0123–0128 | kb location: env_20_fossil_discovery_hall cell 1",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @017:start @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Wide Entrance Tracking Shot, 28mm stylized lens (cell 1).. Clip 017 (env_20_fossil_discovery_hall cell 1): steady entrance tracking following Fin boldly across the sunlit stone threshold. Shot 1 (0s-6s): Wide Entrance Tracking Shot, 28mm stylized lens (cell 1): The moment the aisle clears ahead, Fin marches briskly on Screen-Left through the sunlit stone archway into the fossil discovery hall, pointing prop #3 (teal magnifying glass) ahead in his right hand with prop #6 (green plush mini Triceratops) tucked securely under his left arm. Lighting: Clip 017: crisp ~5500K bright sunlit hall through skylights and tall arched windows, zero yellow cast across env_20_fossil_discovery_hall cell 1. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Come on, mini dino! Detective mode on!\" (Fin speaks eagerly from t=0.4s to t=3.9s as he marches through the archway, then seals his lips with focused detective determination (>=2.1s silent visual tail margin).) Audio & Voice: Scene 017 (cell 1): determined soft footsteps on herringbone parquet floor, upbeat playful detective melody. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Detective Fin stands squarely inside the sunlit fossil discovery hall aiming his magnifying glass toward the footprint floor trail. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1d74713aacb51212",
+    "dialogue": "Come on, mini dino! Detective mode on!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Entrance Tracking Shot, 28mm stylized lens (cell 1): The moment the aisle clears ahead, Fin marches briskly on Screen-Left through the sunlit stone archway into the fossil discovery hall, pointing prop #3 (teal magnifying glass) ahead in his right hand with prop #6 (green plush mini Triceratops) tucked securely under his left arm."
+      }
+    ]
+  },
+  {
+    "scene_id": "018-019",
+    "job_name": "ep37_vid_018-019",
+    "expected_filename": "018-019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0130–0142 | kb location: env_20_fossil_discovery_hall cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @018:start @019 @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Floor Footprint Close-Up (65 cm), 35mm stylized lens (cell 6). | Shot 2 (5-10s): High 60-Degree Overhead Medium Shot, 35mm stylized lens (cell 7).. Clip 018-019 (cell 6 -> cell 7): low floor close-up cutting cleanly at t=5.0s to high 60-degree overhead size-comparison framing. Shot 1 (0s-5s) (matching @018): Low Floor Footprint Close-Up (65 cm), 35mm stylized lens (cell 6): Crouching low at 65 cm beside a recessed beige 3-toe dinosaur footprint floor tile and nearby prop #8 (light-grey EVA foam footprint mat), Fin sweeps prop #3 (teal magnifying glass) in his right hand back and forth over the giant three toes. Shot 2 (5s-10s) (matching @019): High 60-Degree Overhead Medium Shot, 35mm stylized lens (cell 7): From a high 60-degree overhead view kneeling on the wood floor, Fin sets prop #6 (green plush mini Triceratops) upright right beside prop #8 (giant grey EVA foam footprint mat), then lifts both small hands to his rosy cheeks. Lighting: Clip 018-019: crisp ~5500K morning sunbeams across polished parquet planks and recessed tile, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 6 to env_20_fossil_discovery_hall cell 7. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"A giant footprint! The dinosaur walked right here!\" | Fin (5.3s–8.4s): \"Tiny dino versus giant dino! Big trouble!\" (Shot 1: Fin speaks in amazed discovery from t=0.4s to t=4.0s then closes lips cleanly at cut. Shot 2: Fin speaks excitedly from t=5.3s to t=8.4s then holds his cheeks with closed lips in wide-eyed awe (>=1.6s silent visual tail margin).) Audio & Voice: Scene 018 (cell 6): soft inquisitive toddler gasp, gentle wood floor ambience. | Scene 019 (cell 7): playful size-contrast cartoon chime, excited dramatic toddler sigh. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin kneels beside the giant grey EVA foam footprint mat and tiny green plush dino with both hands pressed playfully to his cheeks. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "42e9d939f5dff7c0",
+    "dialogue": "A giant footprint! The dinosaur walked right here! Tiny dino versus giant dino! Big trouble!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Floor Footprint Close-Up (65 cm), 35mm stylized lens (cell 6): Crouching low at 65 cm beside a recessed beige 3-toe dinosaur footprint floor tile and nearby prop #8 (light-grey EVA foam footprint mat), Fin sweeps prop #3 (teal magnifying glass) in his right hand back and forth over the giant three toes."
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Medium Shot, 35mm stylized lens (cell 7): From a high 60-degree overhead view kneeling on the wood floor, Fin sets prop #6 (green plush mini Triceratops) upright right beside prop #8 (giant grey EVA foam footprint mat), then lifts both small hands to his rosy cheeks."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep37_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0144–0149 | kb location: env_20_fossil_discovery_hall cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @020:start @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Shot Behind Glass Case, 35mm stylized lens (cell 5).. Clip 020 (env_20_fossil_discovery_hall cell 5): steady medium shot behind the wooden glass ammonite display case. Shot 1 (0s-6s): Medium Shot Behind Glass Case, 35mm stylized lens (cell 5): Kneeling playfully behind the wooden glass ammonite case out of sight of the main aisle, Ruby (pink bow pinned on her anatomical left temple) clicks ON prop #9 (cream three-legged portable LED spotlight) with her right hand and waves prop #7 (folded colorful museum map) gently across its warm beam. Lighting: Clip 020: crisp ~5500K morning sunbeams blended with warm glowing beam from portable three-legged LED spotlight, zero yellow cast across env_20_fossil_discovery_hall cell 5. Dialogue & Lip-Sync: Ruby (0.4s–4.0s): \"Cool! This little lamp makes awesome shadows!\" (Ruby speaks cheerfully from t=0.4s to t=4.0s while tilting the museum map before the beam, then closes her lips in a warm smile watching the wall glow (>=2.0s silent visual tail margin).) Audio & Voice: Scene 020 (cell 5): crisp portable LED lamp switch click, playful cheerful big-sister giggle. Voice direction (3-Force): Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 6s, Ruby kneels brightly behind the glass display case holding the folded museum map in front of the glowing three-legged LED spotlight. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9546ed37407f7471",
+    "dialogue": "Cool! This little lamp makes awesome shadows!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot Behind Glass Case, 35mm stylized lens (cell 5): Kneeling playfully behind the wooden glass ammonite case out of sight of the main aisle, Ruby (pink bow pinned on her anatomical left temple) clicks ON prop #9 (cream three-legged portable LED spotlight) with her right hand and waves prop #7 (folded colorful museum map) gently across its warm beam."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep37_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0151–0156 | kb location: env_20_fossil_discovery_hall cell 3",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @021:start @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium-Wide Wall Reaction Shot, 28mm stylized lens (cell 3).. Clip 021 (env_20_fossil_discovery_hall cell 3): medium-wide wall reaction framing capturing Fin on Screen-Right and the bobbing shadow on Screen-Left. Shot 1 (0s-6s): Medium-Wide Wall Reaction Shot, 28mm stylized lens (cell 3): Standing on Screen-Right foreground facing the sunlit cream limestone wall on Screen-Left, Fin clutches prop #3 (teal magnifying glass) in his right hand and hugs prop #6 (green plush mini Triceratops) in his left arm as a huge comical bobbing dinosaur silhouette dances across the sunlit wall. Lighting: Clip 021: crisp ~5500K bright diagonal morning sunlight across cream limestone wall with clean playful silhouette, zero horror darkness across env_20_fossil_discovery_hall cell 3. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Whoa! A giant shadow on the wall!\" (Fin speaks in wide-eyed amazement from t=0.4s to t=3.8s watching the moving wall silhouette, then closes his lips in playful suspense (>=2.2s silent visual tail margin).) Audio & Voice: Scene 021 (cell 3): playful swooshing shadow motion, excited wide-eyed toddler gasp. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin stands firmly in Screen-Right foreground staring wide-eyed at the playful giant dinosaur silhouette dancing on the sunlit wall. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dd64c0845b5fd000",
+    "dialogue": "Whoa! A giant shadow on the wall!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium-Wide Wall Reaction Shot, 28mm stylized lens (cell 3): Standing on Screen-Right foreground facing the sunlit cream limestone wall on Screen-Left, Fin clutches prop #3 (teal magnifying glass) in his right hand and hugs prop #6 (green plush mini Triceratops) in his left arm as a huge comical bobbing dinosaur silhouette dances across the sunlit wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep37_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0158–0163 | kb location: env_20_fossil_discovery_hall cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @022:start @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Close-Up Behind Glass Case, 50mm stylized lens (cell 5).. Clip 022 (env_20_fossil_discovery_hall cell 5): steady medium close-up behind the glass case focused on Ruby's expressive hand-shadow play. Shot 1 (0s-6s): Medium Close-Up Behind Glass Case, 50mm stylized lens (cell 5): Kneeling behind the wooden glass fossil case with prop #7 (folded museum map) resting neatly beside glowing prop #9 (cream three-legged LED spotlight), Ruby cups both hands cleanly in front of the warm light beam and snaps them open and shut like a funny dinosaur mouth. Lighting: Clip 022: crisp ~5500K bright sunlit hall with warm glowing spotlight beam across Ruby's cupped hands, zero yellow cast across env_20_fossil_discovery_hall cell 5. Dialogue & Lip-Sync: Ruby (0.4s–3.6s): \"Chomp, chomp! Hungry shadow dinosaur!\" (Ruby laughs and voices the playful chomp line from t=0.4s to t=3.6s matching her opening-and-closing hands, then giggles silently with closed lips (>=2.4s silent visual tail margin).) Audio & Voice: Scene 022 (cell 5): cheerful big-sister giggles, playful snapping hand-puppet rhythm. Voice direction (3-Force): Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 6s, Ruby kneels smiling behind the glass display case holding her cupped hands in the warm beam of the three-legged spotlight. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4179f491bad36abb",
+    "dialogue": "Chomp, chomp! Hungry shadow dinosaur!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Behind Glass Case, 50mm stylized lens (cell 5): Kneeling behind the wooden glass fossil case with prop #7 (folded museum map) resting neatly beside glowing prop #9 (cream three-legged LED spotlight), Ruby cups both hands cleanly in front of the warm light beam and snaps them open and shut like a funny dinosaur mouth."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep37_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0165–0170 | kb location: env_20_fossil_discovery_hall cell 8",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @023:start @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Straight-On Medium Shot of Blue Bench, 50mm stylized lens (cell 8).. Clip 023 (env_20_fossil_discovery_hall cell 8): subtle slow push-in toward Fin sitting on the pale sky-blue reading bench. Shot 1 (0s-6s): Straight-On Medium Shot of Blue Bench, 50mm stylized lens (cell 8): Perched squarely on the pale sky-blue cushioned reading bench refusing to cry or flee, Fin narrows his brows courageously, glances down at prop #6 (green plush mini Triceratops) in his left arm and prop #3 (teal magnifying glass) in his right hand, and lights up with a clever counter-attack grin. Lighting: Clip 023: crisp ~5500K bright morning sunlight across pale sky-blue bench and cream limestone wall, zero yellow cast across env_20_fossil_discovery_hall cell 8. Dialogue & Lip-Sync: Fin (0.4s–4.2s): \"Hey! Do not scare me! I have a plan!\" (Fin speaks boldly from t=0.4s to t=4.2s with narrowed determined brows, then breaks into a mischievous closed-lip genius grin (>=1.8s silent visual tail margin).) Audio & Voice: Scene 023 (cell 8): upbeat heroic cartoon chime, bold confident toddler voice. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin beams with a fearless mischievous grin on the pale sky-blue bench gripping his green plush dino and magnifying glass. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8b622176e7dde82d",
+    "dialogue": "Hey! Do not scare me! I have a plan!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Medium Shot of Blue Bench, 50mm stylized lens (cell 8): Perched squarely on the pale sky-blue cushioned reading bench refusing to cry or flee, Fin narrows his brows courageously, glances down at prop #6 (green plush mini Triceratops) in his left arm and prop #3 (teal magnifying glass) in his right hand, and lights up with a clever counter-attack grin."
+      }
+    ]
+  },
+  {
+    "scene_id": "024-025",
+    "job_name": "ep37_vid_024-025",
+    "expected_filename": "024-025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0172–0184 | kb location: env_20_fossil_discovery_hall cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @024:start @025 @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Dynamic Low-Angle Medium Shot, 28mm stylized lens (cell 3). | Shot 2 (5-10s): Wide Wall Comedic Reveal Shot, 28mm stylized lens (cell 3).. Clip 024-025 (env_20 cell 3 -> cell 3): dynamic low-angle setup cutting cleanly at t=5.0s to wide wall comedic reveal of Fin's giant shadow. Shot 1 (0s-5s) (matching @024): Dynamic Low-Angle Medium Shot, 28mm stylized lens (cell 3): Stepping boldly into the bright light beam on Center-Right facing the sunlit Screen-Left limestone wall, Fin hoists prop #6 (green plush mini Triceratops) high with his left hand and positions prop #3 (teal magnifying glass) before it with his right hand. Shot 2 (5s-10s) (matching @025): Wide Wall Comedic Reveal Shot, 28mm stylized lens (cell 3): Moving prop #6 plush and prop #3 magnifying glass closer into the light path from Screen-Right, Fin projects an enormous towering three-horned Triceratops silhouette on the sunlit wall that dwarfs the smaller chomping hand shadow, pumping his little fist happily. Lighting: Clip 024-025: crisp ~5500K bright diagonal sunlit beam crossing open cream limestone wall, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 3 to env_20_fossil_discovery_hall cell 3. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Take this! Super giant Triceratops shadow!\" | Fin (5.3s–8.4s): \"Roar! My shadow dinosaur is way bigger!\" (Shot 1: Fin speaks boldly from t=0.4s to t=4.0s while lining up the toys, closing lips cleanly at cut. Shot 2: Fin gives a cute playful roar and line from t=5.3s to t=8.4s then beams proudly with closed lips (>=1.6s silent visual tail margin).) Audio & Voice: Scene 024 (cell 3): playful heroic swoosh SFX, confident excited toddler voice. | Scene 025 (cell 3): cute playful toddler roar, comical booming shadow swell SFX. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin cheers triumphantly on Screen-Right as the colossal three-horned Triceratops silhouette dominates the sunlit Screen-Left limestone wall. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "96a73446e5d1988f",
+    "dialogue": "Take this! Super giant Triceratops shadow! Roar! My shadow dinosaur is way bigger!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Dynamic Low-Angle Medium Shot, 28mm stylized lens (cell 3): Stepping boldly into the bright light beam on Center-Right facing the sunlit Screen-Left limestone wall, Fin hoists prop #6 (green plush mini Triceratops) high with his left hand and positions prop #3 (teal magnifying glass) before it with his right hand."
+      },
+      {
+        "duration": "5s",
+        "description": "Wide Wall Comedic Reveal Shot, 28mm stylized lens (cell 3): Moving prop #6 plush and prop #3 magnifying glass closer into the light path from Screen-Right, Fin projects an enormous towering three-horned Triceratops silhouette on the sunlit wall that dwarfs the smaller chomping hand shadow, pumping his little fist happily."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep37_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0186–0191 | kb location: env_20_fossil_discovery_hall cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @026:start @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Medium Shot Behind Glass Case, 35mm stylized lens (cell 5).. Clip 026 (env_20_fossil_discovery_hall cell 5): steady medium shot behind the glass case capturing Ruby's comic startled jump. Shot 1 (0s-6s): Medium Shot Behind Glass Case, 35mm stylized lens (cell 5): Kneeling behind the wooden glass fossil case beside glowing prop #9 (cream three-legged LED spotlight) and folded map prop #7 on the floor, Ruby spots the gigantic three-horned Triceratops silhouette looming over her hand shadow, jerks both hands back in a funny cartoon hop, and gasps in mock shock. Lighting: Clip 026: crisp ~5500K bright sunlit fossil hall with warm three-legged LED spotlight glowing cleanly on floor, zero yellow cast across env_20_fossil_discovery_hall cell 5. Dialogue & Lip-Sync: Ruby (0.4s–4.0s): \"Eek! Wait — is that a REAL dinosaur?!\" (Ruby gasps and delivers her startled question from t=0.4s to t=4.0s, then keeps her lips closed wide-eyed peering toward the case edge (>=2.0s silent visual tail margin).) Audio & Voice: Scene 026 (cell 5): comical cartoon spring-boing jump SFX, funny startled big-sister gasp. Voice direction (3-Force): Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 6s, Ruby crouches wide-eyed beside the glowing three-legged LED spotlight leaning cautiously toward the corner of the glass fossil case. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e1460adee48b47e7",
+    "dialogue": "Eek! Wait — is that a REAL dinosaur?!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot Behind Glass Case, 35mm stylized lens (cell 5): Kneeling behind the wooden glass fossil case beside glowing prop #9 (cream three-legged LED spotlight) and folded map prop #7 on the floor, Ruby spots the gigantic three-horned Triceratops silhouette looming over her hand shadow, jerks both hands back in a funny cartoon hop, and gasps in mock shock."
+      }
+    ]
+  },
+  {
+    "scene_id": "027-028",
+    "job_name": "ep37_vid_027-028",
+    "expected_filename": "027-028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0193–0209 | kb location: env_20_fossil_discovery_hall cell 5",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @027:start @028 @char_ruby @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Medium Two-Shot around Case Corner, 35mm stylized lens (cell 5). | Shot 2 (5-10s): Straight-On Medium Two-Shot by Blue Bench, 35mm stylized lens (cell 8).. Clip 027-028 (cell 5 -> cell 8): corner reveal two-shot cutting cleanly at t=5.0s to straight-on bench shadow demonstration. Shot 1 (0s-5s) (matching @027): Medium Two-Shot around Case Corner, 35mm stylized lens (cell 5): Peeking around the glass fossil case corner on Screen-Left beside glowing prop #9 (cream three-legged LED spotlight), Ruby locks eyes with triumphant Fin on Screen-Right holding prop #6 (green plush mini Triceratops) and prop #3 (teal magnifying glass) and bursts into amazed laughter. Shot 2 (5s-10s) (matching @028): Straight-On Medium Two-Shot by Blue Bench, 35mm stylized lens (cell 8): Kneeling beside the pale sky-blue reading bench and glowing prop #9 spotlight on Screen-Left, Ruby wiggles both hands cheerfully in the warm beam showing the shadow trick while Fin giggles and claps happily on Screen-Right. Lighting: Clip 027-028: crisp ~5500K bright morning sunlight across glass fossil cases and herringbone wood floor, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 5 to env_20_fossil_discovery_hall cell 8. Dialogue & Lip-Sync: Ruby (0.4s–3.8s): \"Fin?! That was your plush dino?!\" | Ruby (5.0s–8.7s): \"Haha! You got me! It is just a shadow!\" (Shot 1: Ruby speaks in surprised amusement from t=0.4s to t=3.8s while Fin grins silently with closed lips. Shot 2: Ruby laughs and speaks clearly from t=5.0s to t=8.7s while Fin claps happily without speaking (>=1.3s silent visual tail margin).) Audio & Voice: Scene 027 (cell 5): playful comedy pause beat followed by bright sibling giggles. | Scene 028 (cell 8): bright joyful sibling laughter, soft playful light beam hum. Voice direction (3-Force): Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 10s, Ruby kneels laughing beside the glowing three-legged spotlight near the blue bench while Fin claps gleefully on Screen-Right. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "85be8111ec2749d7",
+    "dialogue": "Fin?! That was your plush dino?! Haha! You got me! It is just a shadow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium Two-Shot around Case Corner, 35mm stylized lens (cell 5): Peeking around the glass fossil case corner on Screen-Left beside glowing prop #9 (cream three-legged LED spotlight), Ruby locks eyes with triumphant Fin on Screen-Right holding prop #6 (green plush mini Triceratops) and prop #3 (teal magnifying glass) and bursts into amazed laughter."
+      },
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium Two-Shot by Blue Bench, 35mm stylized lens (cell 8): Kneeling beside the pale sky-blue reading bench and glowing prop #9 spotlight on Screen-Left, Ruby wiggles both hands cheerfully in the warm beam showing the shadow trick while Fin giggles and claps happily on Screen-Right."
+      }
+    ]
+  },
+  {
+    "scene_id": "029-030",
+    "job_name": "ep37_vid_029-030",
+    "expected_filename": "029-030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0211–0223 | kb location: env_20_fossil_discovery_hall cell 3",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @029:start @030 @char_ruby @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Medium-Wide Wall Two-Shot, 35mm stylized lens (cell 3). | Shot 2 (5-10s): Reciprocal Medium Two-Shot, 35mm stylized lens (cell 2).. Clip 029-030 (cell 3 -> cell 2): wall-play two-shot cutting cleanly at t=5.0s to reciprocal detective team-up framing. Shot 1 (0s-5s) (matching @029): Medium-Wide Wall Two-Shot, 35mm stylized lens (cell 3): As Ruby steadies glowing prop #9 (three-legged LED spotlight) on Screen-Left and Fin waves prop #6 (green plush mini Triceratops) in the beam on Screen-Right, a booming rhythmic thump echoes down the fossil aisle and both siblings turn sharply toward the display cases. Shot 2 (5s-10s) (matching @030): Reciprocal Medium Two-Shot, 35mm stylized lens (cell 2): Kneeling at Fin's eye level on Screen-Left, Ruby switches off prop #9 spotlight (lens unlit) with her left hand and playfully taps prop #3 (teal magnifying glass) held upright by Fin on Screen-Right with her right fingertips. Lighting: Clip 029-030: crisp ~5500K bright sunlit limestone wall and herringbone wood floor, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 3 to env_20_fossil_discovery_hall cell 2. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Wait! Listen! The giant footsteps are back!\" | Ruby (5.3s–8.4s): \"Museum Detectives! Let us track that sound!\" (Shot 1: Fin speaks alertly from t=0.4s to t=3.8s while Ruby listens with lips closed. Shot 2: Ruby speaks cheerfully from t=5.3s to t=8.4s while Fin nods proudly with closed lips (>=1.6s silent visual tail margin).) Audio & Voice: Scene 029 (cell 3): booming rhythmic THUMP-THUMP echoing clearly down the sunlit fossil cases aisle. | Scene 030 (cell 2): crisp portable LED switch click-off, upbeat detective-duo sparkle chime. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 10s, Ruby clicks off the spotlight and taps Fin's magnifying glass as the Museum Detectives get ready to investigate. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "6faf97bda483b673",
+    "dialogue": "Wait! Listen! The giant footsteps are back! Museum Detectives! Let us track that sound!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Medium-Wide Wall Two-Shot, 35mm stylized lens (cell 3): As Ruby steadies glowing prop #9 (three-legged LED spotlight) on Screen-Left and Fin waves prop #6 (green plush mini Triceratops) in the beam on Screen-Right, a booming rhythmic thump echoes down the fossil aisle and both siblings turn sharply toward the display cases."
+      },
+      {
+        "duration": "5s",
+        "description": "Reciprocal Medium Two-Shot, 35mm stylized lens (cell 2): Kneeling at Fin's eye level on Screen-Left, Ruby switches off prop #9 spotlight (lens unlit) with her left hand and playfully taps prop #3 (teal magnifying glass) held upright by Fin on Screen-Right with her right fingertips."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep37_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0225–0230 | kb location: env_20_fossil_discovery_hall cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @031:start @char_fin @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Reciprocal Wide-to-Low Toddler Tracking Two-Shot, 28mm stylized lens (cell 2).. Clip 031 (cell 2): gentle lateral tracking glide dropping slightly toward toddler eye-level as Fin marches stubbornly the wrong way with his upside-down map. Shot 1 (0s-6s): Reciprocal Wide-to-Low Toddler Tracking Two-Shot, 28mm stylized lens (cell 2): Holding prop #7 (colorful tri-fold museum map) completely upside-down in both small hands, Fin shakes his curly head at the footprint aisle Ruby points toward, puffs out his cheeks like a stubborn chief detective, and marches confidently the wrong direction toward the sunlit glass ammonite corner while Ruby shrugs playfully behind him. Lighting: Clip 031: crisp ~5500K bright morning daylight streaming through high arched windows across Fossil Discovery Hall, soft neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"No! My map says check the snail rocks!\" (Fin speaks earnestly with puffed cheeks from t=0.4s to t=3.8s marching proudly with the upside-down map while Ruby listens silently pointing down the footprint aisle, then Fin seals his lips marching onward (>=2.2s silent visual tail margin).) Audio & Voice: Scene 031 (cell 2): crisp folded paper map rustle, stubborn toddler steps on parquet wood floor, playful bassoon wrong-turn sting. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin marches proudly toward the sunlit glass ammonite corner holding his colorful map upside-down while puzzled Ruby follows behind him. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e95b92a74a8e17be",
+    "dialogue": "No! My map says check the snail rocks!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Reciprocal Wide-to-Low Toddler Tracking Two-Shot, 28mm stylized lens (cell 2): Holding prop #7 (colorful tri-fold museum map) completely upside-down in both small hands, Fin shakes his curly head at the footprint aisle Ruby points toward, puffs out his cheeks like a stubborn chief detective, and marches confidently the wrong direction toward the sunlit glass ammonite corner while Ruby shrugs playfully behind him."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep37_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0232–0237 | kb location: env_20_fossil_discovery_hall cell 9",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @032:start @char_fin @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Fossil Cases Close-Medium to Over-the-Shoulder Push-In Two-Shot, 35mm stylized lens (cell 9).. Clip 032 (cell 9): smooth slow arc-and-push around Fin's magnifying glass toward the frozen spiral ammonite inside the sunlit glass case, settling on skeptical Ruby. Shot 1 (0s-8s): Fossil Cases Close-Medium to Over-the-Shoulder Push-In Two-Shot, 35mm stylized lens (cell 9): Standing cleanly on the warm wood floor outside the sunlit glass fossil case, Fin leans slightly forward peering through prop #3 (teal magnifying glass) in his right hand to coax the totally frozen giant spiral ammonite behind the glass, gesturing gently toward prop #6 (green plush mini Triceratops) sitting upright on the floor as bait; long comical museum silence hangs as faint distant THUMP-THUMP footsteps fade away behind them while Ruby watches with an amused skeptical brow holding folded prop #7. Lighting: Clip 032: crisp ~5500K warm morning sunbeams shining through tall arched windows across wooden-framed glass fossil cases, soft neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.6s–4.1s): \"Hello, snail dinosaur! Come out and play!\" (Fin calls coaxingly toward the frozen spiral ammonite from t=0.6s to t=4.1s while Ruby watches silently with an amused raised brow, followed by a rich comical silent waiting beat as the fossil stays totally still (>=3.9s silent visual tail margin).) Audio & Voice: Scene 032 (cell 9): eager hushed toddler coaxing, awkward resonant glass-hall stillness, faint distant THUMP-THUMP footsteps fading completely away behind them. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 8s, Fin blinks expectantly through his teal magnifying glass at the completely frozen spiral ammonite behind glass beside his upright plush bait while Ruby looks down at the folded map in her hands. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "d6b86edb72efaf5e",
+    "dialogue": "Hello, snail dinosaur! Come out and play!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Fossil Cases Close-Medium to Over-the-Shoulder Push-In Two-Shot, 35mm stylized lens (cell 9): Standing cleanly on the warm wood floor outside the sunlit glass fossil case, Fin leans slightly forward peering through prop #3 (teal magnifying glass) in his right hand to coax the totally frozen giant spiral ammonite behind the glass, gesturing gently toward prop #6 (green plush mini Triceratops) sitting upright on the floor as bait; long comical museum silence hangs as faint distant THUMP-THUMP footsteps fade away behind them while Ruby watches with an amused skeptical brow holding folded prop #7."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep37_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0239–0244 | kb location: env_20_fossil_discovery_hall cell 9",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @033:start @char_fin @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Tight Map-Flip Reveal Two-Shot, 50mm stylized lens (cell 9).. Clip 033 (cell 9): crisp steady 50mm medium-close hold isolating Ruby flipping the upside-down map right-side-up and Fin's hilarious wide-eyed dead-end realization. Shot 1 (0s-6s): Tight Map-Flip Reveal Two-Shot, 50mm stylized lens (cell 9): As the spiral ammonite remains totally frozen behind glass and all footsteps vanish into silence, Ruby gently flips prop #7 (colorful tri-fold museum map) 180 degrees right-side-up in both hands and taps the dinosaur footprint trail icon with a playful 'uh-oh' grin; Fin lowers prop #3 (teal magnifying glass) in his right hand and blinks wide-eyed realizing they marched straight into a dead-end corner. Lighting: Clip 033: crisp ~5500K bright morning daylight across glass fossil cases and warm parquet floor, soft neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Ruby (0.4s–3.9s): \"Uh-oh, Fin! Your map was upside down!\" (Ruby speaks playfully from t=0.4s to t=3.9s rotating the colorful map right-side-up while Fin blinks silently in comical wide-eyed shock, then Ruby closes her lips smiling warmly as Fin slumps slightly (>=2.1s silent visual tail margin).) Audio & Voice: Scene 033 (cell 9): quiet museum corner hush, crisp paper map flip, playful muted trombone wah-wah dead-end beat. Voice direction (3-Force): Ruby: Clear expressive US 7-year-old girl voice: playful, warm big-sister clarity, relaxed A1-A2 pacing. End Frame: At 6s, Ruby holds the right-side-up museum map open toward Fin, who blinks wide-eyed holding his lowered teal magnifying glass beside his upright green plush. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bad6ceb9b6d3f809",
+    "dialogue": "Uh-oh, Fin! Your map was upside down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Tight Map-Flip Reveal Two-Shot, 50mm stylized lens (cell 9): As the spiral ammonite remains totally frozen behind glass and all footsteps vanish into silence, Ruby gently flips prop #7 (colorful tri-fold museum map) 180 degrees right-side-up in both hands and taps the dinosaur footprint trail icon with a playful 'uh-oh' grin; Fin lowers prop #3 (teal magnifying glass) in his right hand and blinks wide-eyed realizing they marched straight into a dead-end corner."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep37_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0246–0251 | kb location: env_20_fossil_discovery_hall cell 8",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @034:start @char_fin @char_ruby @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Blue Bench Straight-On to Encouraging Low-Angle Pivot Two-Shot, 35mm stylized lens (cell 8).. Clip 034 (cell 8): gentle optimistic push-in as Fin plops sheepishly onto the sky-blue bench then perks right back up following Ruby's pointing hand toward the real footprints. Shot 1 (0s-6s): Blue Bench Straight-On to Encouraging Low-Angle Pivot Two-Shot, 35mm stylized lens (cell 8): Plopping sheepishly onto the pale sky-blue reading bench cushion with prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush mini Triceratops) resting neatly upright beside him, Fin gives a funny sheepish shrug admitting the dead end; Ruby smiles warmly holding right-side-up prop #7 (museum map) in her left hand and points encouragingly back toward the recessed footprint tiles, making Fin perk right back up with a determined detective grin. Lighting: Clip 034: crisp ~5500K warm sunlit limestone wall behind the pale sky-blue reading bench, soft neutral shadows, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Oops! Dead end! Let us follow real footprints!\" (Fin speaks sheepishly at first then perks up brightly from t=0.4s to t=3.8s while Ruby smiles silently pointing back toward the footprint aisle, then Fin closes his lips in a determined grin ready to hop up (>=2.2s silent visual tail margin).) Audio & Voice: Scene 034 (cell 8): soft blue bench cushion plop, bright optimistic reset chime leading straight back into the footprint chase. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin leans eagerly forward on the pale sky-blue bench gripping his teal magnifying glass beside his upright plush as Ruby smiles warmly pointing back toward the real footprint trail. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e8067c5bd5c9a9b0",
+    "dialogue": "Oops! Dead end! Let us follow real footprints!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Blue Bench Straight-On to Encouraging Low-Angle Pivot Two-Shot, 35mm stylized lens (cell 8): Plopping sheepishly onto the pale sky-blue reading bench cushion with prop #3 (teal magnifying glass) in his right hand and prop #6 (green plush mini Triceratops) resting neatly upright beside him, Fin gives a funny sheepish shrug admitting the dead end; Ruby smiles warmly holding right-side-up prop #7 (museum map) in her left hand and points encouragingly back toward the recessed footprint tiles, making Fin perk right back up with a determined detective grin."
+      }
+    ]
+  },
+  {
+    "scene_id": "035-036",
+    "job_name": "ep37_vid_035-036",
+    "expected_filename": "035-036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0253–0265 | kb location: env_20_fossil_discovery_hall cell 4",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @035:start @036 @char_fin @char_ruby @char_alex @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Aisle Tracking Medium-Wide Two-Shot, 35mm stylized lens (cell 4). | Shot 2 (5-10s): Aisle Reveal Medium-Wide Two-Shot, 35mm stylized lens (cell 4).. Clip 035-036 (cell 4 -> cell 4): smooth aisle tracking along fossil cases cutting cleanly at t=5.0s to corner reveal catching Alex. Shot 1 (0s-5s) (matching @035): Aisle Tracking Medium-Wide Two-Shot, 35mm stylized lens (cell 4): Leading the detective march on tiptoe along the fossil cases, Fin holds prop #3 (teal magnifying glass) forward in his right hand and puts his left finger to his lips while Ruby tiptoes right behind him along the recessed footprint tiles. Shot 2 (5s-10s) (matching @036): Aisle Reveal Medium-Wide Two-Shot, 35mm stylized lens (cell 4): Rounding the wooden glass display case corner on Screen-Right (as Ruby remains hidden around the corner), Fin pops out pointing prop #3 (teal magnifying glass) straight at Alex on Screen-Left, who halts mid-push behind prop #5 wooden rolling book cart over a floor seam. Lighting: Clip 035-036: crisp ~5500K sunlit fossil aisle with crisp clean glass reflections, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 4 to env_20_fossil_discovery_hall cell 4. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Shh, whisper! Follow the dinosaur footprints!\" | Fin (5.3s–8.3s): \"Freeze! We caught the giant footsteps!\" (Shot 1: Fin whispers softly from t=0.4s to t=3.9s while Ruby tiptoes silently behind him. Shot 2: Fin calls out playfully from t=5.3s to t=8.3s while startled Alex listens with closed mouth (>=1.7s silent visual tail margin).) Audio & Voice: Scene 035 (cell 4): playful sneaky tiptoes on wood floor, louder approaching THUMP-THUMP ahead. | Scene 036 (cell 4): loud caster wheel THUMP-THUMP stopping abruptly, comical startled halt. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin aims his magnifying glass triumphantly at surprised Alex halted behind the rolling wooden book cart over the floor seam. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "ac081d5d122ccf42",
+    "dialogue": "Shh, whisper! Follow the dinosaur footprints! Freeze! We caught the giant footsteps!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Aisle Tracking Medium-Wide Two-Shot, 35mm stylized lens (cell 4): Leading the detective march on tiptoe along the fossil cases, Fin holds prop #3 (teal magnifying glass) forward in his right hand and puts his left finger to his lips while Ruby tiptoes right behind him along the recessed footprint tiles."
+      },
+      {
+        "duration": "5s",
+        "description": "Aisle Reveal Medium-Wide Two-Shot, 35mm stylized lens (cell 4): Rounding the wooden glass display case corner on Screen-Right (as Ruby remains hidden around the corner), Fin pops out pointing prop #3 (teal magnifying glass) straight at Alex on Screen-Left, who halts mid-push behind prop #5 wooden rolling book cart over a floor seam."
+      }
+    ]
+  },
+  {
+    "scene_id": "037-038",
+    "job_name": "ep37_vid_037-038",
+    "expected_filename": "037-038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0267–0279 | kb location: env_20_fossil_discovery_hall cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @037:start @038 @char_alex @char_fin @env_20_fossil_discovery_hall @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Floor-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6). | Shot 2 (5-10s): High 60-Degree Overhead Two-Shot, 35mm stylized lens (cell 7).. Clip 037-038 (cell 6 -> cell 7): low floor wheel close-up cutting cleanly at t=5.0s to high 60-degree overhead foam mat check. Shot 1 (0s-5s) (matching @037): Low Floor-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6): Crouching beside parked prop #5 (two-tier rolling wooden book cart) on Screen-Left, Alex laughs heartily and taps one dark-grey rubber caster wheel over the recessed floor tile seam with his right hand as Fin leans in laughing on Screen-Right. Shot 2 (5s-10s) (matching @038): High 60-Degree Overhead Two-Shot, 35mm stylized lens (cell 7): From a high 60-degree overhead angle, Alex kneels lifting one corner of prop #8 (thick light-grey EVA foam footprint mat) with his right hand while Fin kneels eagerly squishing the soft spongy edge with both small hands. Lighting: Clip 037-038: crisp ~5500K clean morning daylight across herringbone floor and rubber caster wheel, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 6 to env_20_fossil_discovery_hall cell 7. Dialogue & Lip-Sync: Alex (0.4s–3.9s): \"Busted! Haha! It is just a rolling cart!\" | Alex (5.1s–8.4s): \"And this giant footprint is just soft foam!\" (Shot 1: Alex laughs and speaks warmly from t=0.4s to t=3.9s while Fin giggles with closed lips. Shot 2: Alex speaks cheerfully from t=5.1s to t=8.4s while Fin squishes the foam smiling (>=1.6s silent visual tail margin).) Audio & Voice: Scene 037 (cell 6): gentle tap on rubber caster wheel against floor tile edge, cheerful sibling laughter. | Scene 038 (cell 7): soft spongy EVA foam squish sound, bright delighted toddler giggle. Voice direction (3-Force): Alex: Lively medium-high US older-brother voice: playful, energetic, supportive teammate cadence with bright clarity and slow A1-A2 pacing. End Frame: At 10s, Alex holds up the edge of the soft grey foam footprint mat while Fin squishes it happily on the sunlit wood floor. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "d29d56a335715e9c",
+    "dialogue": "Busted! Haha! It is just a rolling cart! And this giant footprint is just soft foam!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Floor-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6): Crouching beside parked prop #5 (two-tier rolling wooden book cart) on Screen-Left, Alex laughs heartily and taps one dark-grey rubber caster wheel over the recessed floor tile seam with his right hand as Fin leans in laughing on Screen-Right."
+      },
+      {
+        "duration": "5s",
+        "description": "High 60-Degree Overhead Two-Shot, 35mm stylized lens (cell 7): From a high 60-degree overhead angle, Alex kneels lifting one corner of prop #8 (thick light-grey EVA foam footprint mat) with his right hand while Fin kneels eagerly squishing the soft spongy edge with both small hands."
+      }
+    ]
+  },
+  {
+    "scene_id": "039-040",
+    "job_name": "ep37_vid_039-040",
+    "expected_filename": "039-040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0281–0293 | kb location: env_20_fossil_discovery_hall cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @039:start @040 @char_ruby @char_fin @env_20_fossil_discovery_hall @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens (cell 2). | Shot 2 (5-10s): Archway Portal Medium-Wide Two-Shot, 35mm stylized lens (cell 9).. Clip 039-040 (env_20 cell 2 -> env_19 cell 9): reciprocal fossil-hall archway shot cutting cleanly at t=5.0s to atrium portal scouting shot. Shot 1 (0s-5s) (matching @039): Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens (cell 2): Holding prop #3 (teal magnifying glass) alone in his left hand while prop #6 (green plush mini Triceratops) rests upright on the nearby wooden display ledge behind him, Fin high-fives Ruby with his free right hand until a huge echoing rumble rolls from the atrium and both whip around toward the stone archway. Shot 2 (5s-10s) (matching @040): Archway Portal Medium-Wide Two-Shot, 35mm stylized lens (cell 9): Peeking side-by-side through the wide cream-stone archway into the sunlit atrium, Ruby holds prop #7 (folded museum map) in her left hand and points with her right hand toward untouched prop #2 (half-peeled banana) on closed prop #1 yellow lunchbox outside the red rope. Lighting: Clip 039-040: crisp ~5500K sunlit hall looking straight toward open sunlit atrium archway, zero yellow cast maintained seamlessly from env_20_fossil_discovery_hall cell 2 to env_19_dino_museum_atrium cell 9. Dialogue & Lip-Sync: Fin (0.4s–3.8s): \"Wait! Another rumble! Back to the atrium!\" | Ruby (5.0s–8.7s): \"Look with your eyes! The banana is still there!\" (Shot 1: Fin speaks urgently from t=0.4s to t=3.8s while Ruby turns silently toward the arch. Shot 2: Ruby speaks clearly from t=5.0s to t=8.7s while Fin peers intently with closed lips (>=1.3s silent visual tail margin).) Audio & Voice: Scene 039 (cell 2): crisp happy high-five clap interrupted by huge echoing GRRR-RUMBLE from the atrium. | Scene 040 (cell 9): quiet sunlit atrium air, sharp excited detective whisper. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 10s, Ruby points across the atrium from the stone archway beside Fin toward the untouched banana waiting atop the lunchbox. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "b9d50e6eac28194d",
+    "dialogue": "Wait! Another rumble! Back to the atrium! Look with your eyes! The banana is still there!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Reciprocal Medium-Wide Two-Shot toward Archway, 35mm stylized lens (cell 2): Holding prop #3 (teal magnifying glass) alone in his left hand while prop #6 (green plush mini Triceratops) rests upright on the nearby wooden display ledge behind him, Fin high-fives Ruby with his free right hand until a huge echoing rumble rolls from the atrium and both whip around toward the stone archway."
+      },
+      {
+        "duration": "5s",
+        "description": "Archway Portal Medium-Wide Two-Shot, 35mm stylized lens (cell 9): Peeking side-by-side through the wide cream-stone archway into the sunlit atrium, Ruby holds prop #7 (folded museum map) in her left hand and points with her right hand toward untouched prop #2 (half-peeled banana) on closed prop #1 yellow lunchbox outside the red rope."
+      }
+    ]
+  },
+  {
+    "scene_id": "041-042",
+    "job_name": "ep37_vid_041-042",
+    "expected_filename": "041-042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0295–0307 | kb location: env_19_dino_museum_atrium cell 8",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @041:start @042 @char_ruby @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Straight-On Medium Two-Shot Behind Cream Bench, 50mm stylized lens (cell 8). | Shot 2 (5-10s): Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens (cell 5).. Clip 041-042 (cell 8 -> cell 5): straight-on bench whisper shot cutting cleanly at t=5.0s to behind-bench stakeout framing. Shot 1 (0s-5s) (matching @041): Straight-On Medium Two-Shot Behind Cream Bench, 50mm stylized lens (cell 8): Crouching behind the cream three-seater bench, Fin hugs prop #6 (green plush mini Triceratops) under his left arm, holds prop #3 (teal magnifying glass) in his right hand, and whispers his Banana Trap plan eagerly into Ruby's ear. Shot 2 (5s-10s) (matching @042): Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens (cell 5): Ducking snugly behind the cream bench looking across the atrium, Ruby gives an enthusiastic right thumbs-up before crouching beside Fin as he aims prop #3 (teal magnifying glass) straight toward prop #1 lunchbox and prop #2 banana outside the red rope. Lighting: Clip 041-042: crisp ~5500K bright sunlit limestone wall by the cream three-seater bench, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 8 to env_19_dino_museum_atrium cell 5. Dialogue & Lip-Sync: Fin (0.4s–3.9s): \"Whisper, Ruby! Banana trap! Catch the rumbler!\" | Ruby (5.3s–8.4s): \"Genius plan, Detective Fin! Watch closely!\" (Shot 1: Fin whispers his trap plan from t=0.4s to t=3.9s while Ruby keeps lips closed listening closely. Shot 2: Ruby speaks brightly from t=5.3s to t=8.4s while Fin keeps lips closed peering through his magnifying glass (>=1.6s silent visual tail margin).) Audio & Voice: Scene 041 (cell 8): conspiratorial giggling toddler whisper, playful sneaking pizzicato beat. | Scene 042 (cell 5): slow approaching sneaker footsteps echoing softly across herringbone parquet wood. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 10s, Ruby ducks eagerly behind the cream bench beside Fin aiming his teal magnifying glass across at the banana trap. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "52fc3b877b6bd8cb",
+    "dialogue": "Whisper, Ruby! Banana trap! Catch the rumbler! Genius plan, Detective Fin! Watch closely!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Straight-On Medium Two-Shot Behind Cream Bench, 50mm stylized lens (cell 8): Crouching behind the cream three-seater bench, Fin hugs prop #6 (green plush mini Triceratops) under his left arm, holds prop #3 (teal magnifying glass) in his right hand, and whispers his Banana Trap plan eagerly into Ruby's ear."
+      },
+      {
+        "duration": "5s",
+        "description": "Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens (cell 5): Ducking snugly behind the cream bench looking across the atrium, Ruby gives an enthusiastic right thumbs-up before crouching beside Fin as he aims prop #3 (teal magnifying glass) straight toward prop #1 lunchbox and prop #2 banana outside the red rope."
+      }
+    ]
+  },
+  {
+    "scene_id": "043-044",
+    "job_name": "ep37_vid_043-044",
+    "expected_filename": "043-044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0309–0321 | kb location: env_19_dino_museum_atrium cell 1",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @043:start @044 @char_ben @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Wide Atrium Shot, 28mm stylized lens (cell 1). | Shot 2 (5-10s): Floor-Level Medium Close-Up along Velvet Rope, 35mm stylized lens (cell 7).. Clip 043-044 (cell 1 -> cell 7): wide atrium entrance shot cutting cleanly at t=5.0s to floor-level rope close-up over the lunchbox. Shot 1 (0s-5s) (matching @043): Wide Atrium Shot, 28mm stylized lens (cell 1): Strolling back into the sunlit atrium wearing prop #4 (volunteer lanyard) and rubbing his tummy with his right hand, Ben halts in comical surprise upon spotting prop #2 (half-peeled yellow banana) balanced atop prop #1 (bright-yellow sun-emblem lunchbox) cleanly outside the 60 cm red rope. Shot 2 (5s-10s) (matching @044): Floor-Level Medium Close-Up along Velvet Rope, 35mm stylized lens (cell 7): Crouching politely outside the 60 cm crimson velvet rope right over prop #1 (yellow sun-emblem lunchbox) and prop #2 (half-peeled banana), Ben leans down curiously just as his own stomach unleashes a gigantic comical rumble. Lighting: Clip 043-044: crisp ~5500K bright morning skylight through arched glass dome, clean neutral colors, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 1 to env_19_dino_museum_atrium cell 7. Dialogue & Lip-Sync: Ben (0.4s–4.0s): \"Ooh! A peeled banana? Wait — whose snack?\" | Ben (5.3s–8.2s): \"Oh boy, my tummy is super loud!\" (Shot 1: Ben speaks curiously from t=0.4s to t=4.0s noticing the banana, closing lips at cut. Shot 2: Ben laughs and speaks from t=5.3s to t=8.2s after his stomach rumbles, keeping lips in a wry smile (>=1.8s silent visual tail margin).) Audio & Voice: Scene 043 (cell 1): slow sneaker footsteps, echoing stomach rumble, amused curious dad voice. | Scene 044 (cell 7): gigantic comical stomach GRRR-RUMBLE echoing under museum dome, sheepish dad laugh. Voice direction (3-Force): Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with affectionate warmth and clear slow A1-A2 pacing. End Frame: At 10s, Ben crouches outside the crimson velvet rope chuckling sheepishly over the half-peeled banana on the yellow lunchbox. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "60329fdff5497b57",
+    "dialogue": "Ooh! A peeled banana? Wait — whose snack? Oh boy, my tummy is super loud!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Wide Atrium Shot, 28mm stylized lens (cell 1): Strolling back into the sunlit atrium wearing prop #4 (volunteer lanyard) and rubbing his tummy with his right hand, Ben halts in comical surprise upon spotting prop #2 (half-peeled yellow banana) balanced atop prop #1 (bright-yellow sun-emblem lunchbox) cleanly outside the 60 cm red rope."
+      },
+      {
+        "duration": "5s",
+        "description": "Floor-Level Medium Close-Up along Velvet Rope, 35mm stylized lens (cell 7): Crouching politely outside the 60 cm crimson velvet rope right over prop #1 (yellow sun-emblem lunchbox) and prop #2 (half-peeled banana), Ben leans down curiously just as his own stomach unleashes a gigantic comical rumble."
+      }
+    ]
+  },
+  {
+    "scene_id": "045-046",
+    "job_name": "ep37_vid_045-046",
+    "expected_filename": "045-046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0323–0335 | kb location: env_19_dino_museum_atrium cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @045:start @046 @char_ben @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Toddler Eye-Level (65 cm) Two-Shot, 28mm stylized lens (cell 6). | Shot 2 (5-10s): Floor-Level Medium Two-Shot outside Velvet Rope, 35mm stylized lens (cell 7).. Clip 045-046 (cell 6 -> cell 7): low toddler eye-level pop-out two-shot cutting cleanly at t=5.0s to floor-level laughter beside the rope. Shot 1 (0s-5s) (matching @045): Low Toddler Eye-Level (65 cm) Two-Shot, 28mm stylized lens (cell 6): Popping right out on the safe side of the 60 cm crimson velvet rope on Screen-Right, Detective Fin aims prop #3 (teal magnifying glass) in his right hand straight at the sage-olive polo tummy of startled grinning Ben on Screen-Left (wearing prop #4 volunteer lanyard). Shot 2 (5s-10s) (matching @046): Floor-Level Medium Two-Shot outside Velvet Rope, 35mm stylized lens (cell 7): Kneeling outside the crimson velvet rope on Screen-Left, Ben bursts into hearty laughter, raises his left hand in playful surrender, and pats his tummy with his right hand as Fin giggles beside the yellow lunchbox. Lighting: Clip 045-046: crisp ~5500K bright sunlit atrium, vivid cheerful colors, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 6 to env_19_dino_museum_atrium cell 7. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Aha! Caught you! Daddy is the hungry dinosaur!\" | Ben (5.1s–8.4s): \"Busted! Haha! It is just a hungry daddy!\" (Shot 1: Fin calls out triumphantly from t=0.4s to t=4.0s while surprised Ben keeps lips closed smiling. Shot 2: Ben laughs and speaks from t=5.1s to t=8.4s while Fin giggles with lips closed gently (>=1.6s silent visual tail margin).) Audio & Voice: Scene 045 (cell 6): triumphant ta-da chime, joyful proud detective toddler exclamation. | Scene 046 (cell 7): hearty warm dad laughter blended with bright infectious toddler giggles. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with affectionate warmth and clear slow A1-A2 pacing. End Frame: At 10s, Ben kneels laughing warmly with his hand on his tummy beside giggling Detective Fin outside the crimson velvet rope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "e4aa458450834b0e",
+    "dialogue": "Aha! Caught you! Daddy is the hungry dinosaur! Busted! Haha! It is just a hungry daddy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Toddler Eye-Level (65 cm) Two-Shot, 28mm stylized lens (cell 6): Popping right out on the safe side of the 60 cm crimson velvet rope on Screen-Right, Detective Fin aims prop #3 (teal magnifying glass) in his right hand straight at the sage-olive polo tummy of startled grinning Ben on Screen-Left (wearing prop #4 volunteer lanyard)."
+      },
+      {
+        "duration": "5s",
+        "description": "Floor-Level Medium Two-Shot outside Velvet Rope, 35mm stylized lens (cell 7): Kneeling outside the crimson velvet rope on Screen-Left, Ben bursts into hearty laughter, raises his left hand in playful surrender, and pats his tummy with his right hand as Fin giggles beside the yellow lunchbox."
+      }
+    ]
+  },
+  {
+    "scene_id": "047-048",
+    "job_name": "ep37_vid_047-048",
+    "expected_filename": "047-048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0337–0349 | kb location: env_19_dino_museum_atrium cell 2",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @047:start @048 @char_emma @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Front Straight-On Medium-Wide Two-Shot, 35mm stylized lens (cell 2). | Shot 2 (5-10s): Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6).. Clip 047-048 (cell 2 -> cell 6): straight-on two-shot cutting cleanly at t=5.0s to warm low eye-level kneeling close-up beside the wood rule sign. Shot 1 (0s-5s) (matching @047): Front Straight-On Medium-Wide Two-Shot, 35mm stylized lens (cell 2): Stepping warmly into the sunlit atrium on Screen-Left carrying prop #7 (colorful museum map) in her left hand, Emma applauds proudly as Detective Fin beams on Screen-Right outside the crimson velvet rope holding prop #3 (teal magnifying glass). Shot 2 (5s-10s) (matching @048): Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6): Kneeling at Fin's eye level on Screen-Left outside the crimson rope, Emma touches gently near her round glasses with her right hand and gestures kindly toward prop #10 (wooden 'LOOK WITH YOUR EYES' sign) while Fin smiles brightly. Lighting: Clip 047-048: crisp ~5500K bright morning daylight from glass skylight roof and tall arched windows, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 2 to env_19_dino_museum_atrium cell 6. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"Detective Fin! You solved the whole museum mystery!\" | Emma (5.3s–8.4s): \"Look with your eyes, not your worries!\" (Shot 1: Emma speaks warmly from t=0.4s to t=4.0s while Fin beams silently holding his magnifying glass. Shot 2: Emma speaks gently from t=5.3s to t=8.4s while Fin nods brightly with closed lips (>=1.6s silent visual tail margin).) Audio & Voice: Scene 047 (cell 2): warm proud mom applause, bright airy sunlit atrium ambience. | Scene 048 (cell 6): warm gentle mom voice melody, soft approving toddler nod. Voice direction (3-Force): Emma: Warm medium-register US mom voice: affectionate, calm, gentle melody with proud reassuring smiles and crisp slow A1-A2 enunciation. End Frame: At 10s, Emma kneels warmly outside the velvet rope beside smiling Fin gesturing gently toward the wooden rule sign. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "308c1d64137dd305",
+    "dialogue": "Detective Fin! You solved the whole museum mystery! Look with your eyes, not your worries!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Front Straight-On Medium-Wide Two-Shot, 35mm stylized lens (cell 2): Stepping warmly into the sunlit atrium on Screen-Left carrying prop #7 (colorful museum map) in her left hand, Emma applauds proudly as Detective Fin beams on Screen-Right outside the crimson velvet rope holding prop #3 (teal magnifying glass)."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6): Kneeling at Fin's eye level on Screen-Left outside the crimson rope, Emma touches gently near her round glasses with her right hand and gestures kindly toward prop #10 (wooden 'LOOK WITH YOUR EYES' sign) while Fin smiles brightly."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep37_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0351–0356 | kb location: env_19_dino_museum_atrium cell 4",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @049:start @char_fin @char_ben @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): 45-Degree Medium-Wide Two-Shot, 28mm stylized lens (cell 4).. Clip 049 (env_19_dino_museum_atrium cell 4): gentle uplifting 45-degree push-in framing Fin and Ben calmly facing the towering 250 cm skeleton. Shot 1 (0s-8s): 45-Degree Medium-Wide Two-Shot, 28mm stylized lens (cell 4): Standing tall and fearless on Screen-Left cleanly outside the 60 cm crimson velvet rope, Fin raises prop #3 (teal magnifying glass) calmly in his right hand to admire the towering 250 cm cream Triceratops skeleton with bright wonder while Ben kneels proudly beside him on Screen-Right wearing prop #4 (volunteer lanyard). Lighting: Clip 049: crisp ~5500K radiant morning skylight gleaming softly off the cream Triceratops skeleton, zero yellow cast across env_19_dino_museum_atrium cell 4. Dialogue & Lip-Sync: Ben (0.4s–5.2s): \"Look with your eyes, not your fears! What is it?\" (Ben speaks encouragingly from t=0.4s to t=5.2s at gentle slow A1-A2 pace while Fin listens calmly with lips closed, admiring the skeleton (>=2.8s silent visual tail margin).) Audio & Voice: Scene 049 (cell 4): peaceful awe-filled morning museum ambience, warm encouraging dad cadence. Voice direction (3-Force): Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with affectionate warmth and clear slow A1-A2 pacing. End Frame: At 8s, Fin stands tall and fearless outside the 60 cm velvet rope gazing up calmly at the 250 cm Triceratops skeleton beside proud Ben. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "63b77ae46465ee80",
+    "dialogue": "Look with your eyes, not your fears! What is it?",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "45-Degree Medium-Wide Two-Shot, 28mm stylized lens (cell 4): Standing tall and fearless on Screen-Left cleanly outside the 60 cm crimson velvet rope, Fin raises prop #3 (teal magnifying glass) calmly in his right hand to admire the towering 250 cm cream Triceratops skeleton with bright wonder while Ben kneels proudly beside him on Screen-Right wearing prop #4 (volunteer lanyard)."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep37_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0358–0363 | kb location: env_19_dino_museum_atrium cell 2",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @050:start @char_ben @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Front Straight-On Hero Medium Two-Shot, 35mm stylized lens (cell 2).. Clip 050 (env_19_dino_museum_atrium cell 2): steady straight-on hero framing keeping Ben beaming on Screen-Left and Fin centered outside the rope. Shot 1 (0s-6s): Front Straight-On Hero Medium Two-Shot, 35mm stylized lens (cell 2): Standing tall at Center cleanly outside the 60 cm crimson velvet rope beside beaming kneeling Ben on Screen-Left, Fin lowers prop #3 (teal magnifying glass) in his right hand and gestures proudly up toward the gleaming 250 cm Triceratops skeleton with his left hand. Lighting: Clip 050: crisp ~5500K bright morning skylight, sparkling cheerful tone, zero yellow cast across env_19_dino_museum_atrium cell 2. Dialogue & Lip-Sync: Fin (0.4s–4.1s): \"It is just a skeleton! A friendly dinosaur!\" (Fin speaks with proud big-boy clarity from t=0.4s to t=4.1s while Ben listens beaming with lips closed, then holds a bright joyful smile (>=1.9s silent visual tail margin).) Audio & Voice: Scene 050 (cell 2): bright proud toddler declaration, warm uplifting acoustic chord. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 6s, Fin beams triumphantly outside the crimson velvet rope pointing gently up toward the friendly skeleton beside smiling Ben. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9ac37a70b4abd5ea",
+    "dialogue": "It is just a skeleton! A friendly dinosaur!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Front Straight-On Hero Medium Two-Shot, 35mm stylized lens (cell 2): Standing tall at Center cleanly outside the 60 cm crimson velvet rope beside beaming kneeling Ben on Screen-Left, Fin lowers prop #3 (teal magnifying glass) in his right hand and gestures proudly up toward the gleaming 250 cm Triceratops skeleton with his left hand."
+      }
+    ]
+  },
+  {
+    "scene_id": "051-052",
+    "job_name": "ep37_vid_051-052",
+    "expected_filename": "051-052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0365–0377 | kb location: env_19_dino_museum_atrium cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @051:start @052 @char_ben @char_fin @char_alex @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Floor-Level Medium Two-Shot, 35mm stylized lens (cell 7). | Shot 2 (5-10s): 45-Degree Medium-Wide Two-Shot, 35mm stylized lens (cell 4).. Clip 051-052 (cell 7 -> cell 4): floor high-five shot cutting cleanly at t=5.0s to 45-degree atrium thumbs-up framing with Alex. Shot 1 (0s-5s) (matching @051): Floor-Level Medium Two-Shot, 35mm stylized lens (cell 7): Kneeling outside the crimson velvet rope on Screen-Left wearing prop #4 (volunteer lanyard), Ben shares a crisp joyful right-handed high-five with Fin on Screen-Right and hands prop #7 (folded museum map) forward with his left hand. Shot 2 (5s-10s) (matching @052): 45-Degree Medium-Wide Two-Shot, 35mm stylized lens (cell 4): Parking prop #5 (two-tier wooden rolling book cart now neatly restacked) against the warm cream limestone wall on Screen-Left, Alex straightens the last colorful dinosaur guidebook with a playful grin and flashes a big-brother right thumbs-up toward sheepish, proud Fin outside the red rope. Lighting: Clip 051-052: crisp ~5500K bright sunlit herringbone parquet floor, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 7 to env_19_dino_museum_atrium cell 4. Dialogue & Lip-Sync: Ben (0.4s–3.9s): \"High five, Detective Fin! Best trap ever!\" | Alex (5.3s–8.5s): \"Awesome detective work! I fixed your cart!\" (Shot 1: Ben speaks joyfully from t=0.4s to t=3.9s while Fin bounces silently smiling. Shot 2: Alex speaks warmly with a playful grin from t=5.3s to t=8.5s while Fin smiles sheepishly and proudly with closed lips (>=1.5s silent visual tail margin).) Audio & Voice: Scene 051 (cell 7): crisp joyful high-five clap, warm father-son laugh. | Scene 052 (cell 4): gentle cart wheel brake stop, upbeat brotherly praise. Voice direction (3-Force): Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with affectionate warmth and clear slow A1-A2 pacing. Alex: Lively medium-high US older-brother voice: playful, energetic, supportive teammate cadence with bright clarity and slow A1-A2 pacing. End Frame: At 10s, Alex flashes a proud playful thumbs-up beside his neatly restacked book cart while Fin beams happily outside the red velvet rope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "6c26cf2cb02decee",
+    "dialogue": "High five, Detective Fin! Best trap ever! Awesome detective work! I fixed your cart!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Floor-Level Medium Two-Shot, 35mm stylized lens (cell 7): Kneeling outside the crimson velvet rope on Screen-Left wearing prop #4 (volunteer lanyard), Ben shares a crisp joyful right-handed high-five with Fin on Screen-Right and hands prop #7 (folded museum map) forward with his left hand."
+      },
+      {
+        "duration": "5s",
+        "description": "45-Degree Medium-Wide Two-Shot, 35mm stylized lens (cell 4): Parking prop #5 (two-tier wooden rolling book cart now neatly restacked) against the warm cream limestone wall on Screen-Left, Alex straightens the last colorful dinosaur guidebook with a playful grin and flashes a big-brother right thumbs-up toward sheepish, proud Fin outside the red rope."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep37_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0379–0384 | kb location: env_19_dino_museum_atrium cell 5",
+    "prompt": "[6s] 3D stylized animated scene [REAL] anchored from @053:start @char_ruby @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-6s): Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens (cell 5).. Clip 053 (env_19_dino_museum_atrium cell 5): steady behind-bench medium-wide two-shot framing Ruby and Fin joyfully. Shot 1 (0s-6s): Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens (cell 5): Tucking switched-off unlit prop #9 (cream three-legged portable LED spotlight) neatly under her left arm on Screen-Left, Ruby (pink bow on her anatomical left temple) laughs and snaps a playful right-hand detective salute while Fin waves prop #6 (green plush mini Triceratops) cheerfully outside the red rope on Screen-Right. Lighting: Clip 053: crisp ~5500K bright sunlit atrium across cream bench and limestone wall, zero yellow cast across env_19_dino_museum_atrium cell 5. Dialogue & Lip-Sync: Ruby (0.4s–4.0s): \"Your shadow dino still wins, Detective Fin!\" (Ruby laughs and speaks warmly from t=0.4s to t=4.0s while saluting playfully, and Fin keeps lips closed in a proud grin waving his plush (>=2.0s silent visual tail margin).) Audio & Voice: Scene 053 (cell 5): cheerful big-sister giggle, cute playful plush wave. Voice direction (3-Force): Ruby: Clear medium-high US older-sister voice: warm, expressive, playful and encouraging big-sister tone with crisp A1-A2 enunciation. End Frame: At 6s, Ruby smiles giving a playful detective salute while Fin waves his green plush mini Triceratops outside the red rope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "03563c49790a2b4d",
+    "dialogue": "Your shadow dino still wins, Detective Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Behind-Bench Medium-Wide Two-Shot, 35mm stylized lens (cell 5): Tucking switched-off unlit prop #9 (cream three-legged portable LED spotlight) neatly under her left arm on Screen-Left, Ruby (pink bow on her anatomical left temple) laughs and snaps a playful right-hand detective salute while Fin waves prop #6 (green plush mini Triceratops) cheerfully outside the red rope on Screen-Right."
+      }
+    ]
+  },
+  {
+    "scene_id": "054-055",
+    "job_name": "ep37_vid_054-055",
+    "expected_filename": "054-055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0386–0398 | kb location: env_19_dino_museum_atrium cell 7",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @054:start @055 @char_ben @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Floor-Level Medium Close-Up, 35mm stylized lens (cell 7). | Shot 2 (5-10s): Low Eye-Level Medium Two-Shot (65 cm), 35mm stylized lens (cell 6).. Clip 054-055 (cell 7 -> cell 6): floor banana-sharing close-up cutting cleanly at t=5.0s to low eye-level comical gurgle reaction. Shot 1 (0s-5s) (matching @054): Floor-Level Medium Close-Up, 35mm stylized lens (cell 7): Picking prop #2 (half-peeled yellow banana) off closed prop #1 (yellow lunchbox) outside the crimson rope on Screen-Right, Fin breaks it cleanly in half and holds the top half generously out to kneeling Ben on Screen-Left (wearing prop #4 lanyard). Shot 2 (5s-10s) (matching @055): Low Eye-Level Medium Two-Shot (65 cm), 35mm stylized lens (cell 6): Accepting his banana half in his right hand on Screen-Left, Ben laughs gratefully until a tiny comical gurgle squeaks straight from Fin's own green frog-romper tummy on Screen-Right, halting both in cute wide-eyed amusement. Lighting: Clip 054-055: crisp ~5500K bright morning daylight along warm parquet floor outside red rope, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 7 to env_19_dino_museum_atrium cell 6. Dialogue & Lip-Sync: Fin (0.4s–4.0s): \"Here, hungriest dinosaur! Half banana for Daddy!\" | Ben (5.1s–8.4s): \"Thank you, buddy! Wait — what was that?\" (Shot 1: Fin speaks cheekily from t=0.4s to t=4.0s while offering the banana half as Ben smiles silently. Shot 2: Ben speaks warmly then freezes in surprise from t=5.1s to t=8.4s while Fin widens his eyes with closed lips (>=1.6s silent visual tail margin).) Audio & Voice: Scene 054 (cell 7): soft gentle banana break, warm affectionate dad chuckle. | Scene 055 (cell 6): adorable tiny comical toddler tummy gurgle-rumble squeak, amused warm double-take pause. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. Ben: Warm resonant US dad baritone: gentle, good-humored, steady reassuring guidance with affectionate warmth and clear slow A1-A2 pacing. End Frame: At 10s, Ben and Fin hold separate halves of the yellow banana outside the red rope, looking down with cute comical surprise. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "e934df53e785401c",
+    "dialogue": "Here, hungriest dinosaur! Half banana for Daddy! Thank you, buddy! Wait — what was that?",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Floor-Level Medium Close-Up, 35mm stylized lens (cell 7): Picking prop #2 (half-peeled yellow banana) off closed prop #1 (yellow lunchbox) outside the crimson rope on Screen-Right, Fin breaks it cleanly in half and holds the top half generously out to kneeling Ben on Screen-Left (wearing prop #4 lanyard)."
+      },
+      {
+        "duration": "5s",
+        "description": "Low Eye-Level Medium Two-Shot (65 cm), 35mm stylized lens (cell 6): Accepting his banana half in his right hand on Screen-Left, Ben laughs gratefully until a tiny comical gurgle squeaks straight from Fin's own green frog-romper tummy on Screen-Right, halting both in cute wide-eyed amusement."
+      }
+    ]
+  },
+  {
+    "scene_id": "056-057",
+    "job_name": "ep37_vid_056-057",
+    "expected_filename": "056-057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0400–0412 | kb location: env_19_dino_museum_atrium cell 6",
+    "prompt": "[10s] 3D stylized animated scene [REAL] anchored from @056:start @057 @char_emma @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-5s): Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6). | Shot 2 (5-10s): Floor-Level Medium Close-Up, 50mm stylized lens (cell 7).. Clip 056-057 (cell 6 -> cell 7): low eye-level teasing two-shot cutting cleanly at t=5.0s to warm floor-level banana-bite finale. Shot 1 (0s-5s) (matching @056): Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6): Holding his half of prop #2 (yellow banana) in his right hand outside the red rope on Screen-Right, Fin glances innocently up at the motionless Triceratops skeleton and touches his green frog tummy with his left hand while Emma kneels on Screen-Left teasing playfully. Shot 2 (5s-10s) (matching @057): Floor-Level Medium Close-Up, 50mm stylized lens (cell 7): Taking a big happy bite out of his banana half in his right hand outside the red rope, Fin pats his tummy proudly with his left hand and flashes a cheeky wide grin while Emma laughs warmly beside him. Lighting: Clip 056-057: crisp ~5500K bright sunlit atrium, warm joyful contrast, zero yellow cast maintained seamlessly from env_19_dino_museum_atrium cell 6 to env_19_dino_museum_atrium cell 7. Dialogue & Lip-Sync: Emma (0.4s–4.0s): \"Wait... another hungry dinosaur in the museum?!\" | Fin (5.3s–8.2s): \"Nope! Just Baby Fin! Yummy!\" (Shot 1: Emma teases playfully from t=0.4s to t=4.0s while Fin glances innocently with closed lips. Shot 2: Fin takes a bite and speaks cheerfully from t=5.3s to t=8.2s while Emma laughs silently (>=1.8s silent visual tail margin).) Audio & Voice: Scene 056 (cell 6): playful affectionate mom tease, cute comic glance beat. | Scene 057 (cell 7): soft cheerful banana bite, warm bright family laughter. Voice direction (3-Force): Emma: Warm medium-register US mom voice: affectionate, calm, gentle melody with proud reassuring smiles and crisp slow A1-A2 enunciation. Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 10s, Fin grins happily patting his tummy with his bitten banana half beside warmly laughing Emma outside the red rope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "10s",
+    "prompt_sha256": "83372b7a2aa43f92",
+    "dialogue": "Wait... another hungry dinosaur in the museum?! Nope! Just Baby Fin! Yummy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "5s",
+        "description": "Low Eye-Level Medium Close-Up (65 cm), 35mm stylized lens (cell 6): Holding his half of prop #2 (yellow banana) in his right hand outside the red rope on Screen-Right, Fin glances innocently up at the motionless Triceratops skeleton and touches his green frog tummy with his left hand while Emma kneels on Screen-Left teasing playfully."
+      },
+      {
+        "duration": "5s",
+        "description": "Floor-Level Medium Close-Up, 50mm stylized lens (cell 7): Taking a big happy bite out of his banana half in his right hand outside the red rope, Fin pats his tummy proudly with his left hand and flashes a cheeky wide grin while Emma laughs warmly beside him."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep37_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_37.md lines 0414–0419 | kb location: env_19_dino_museum_atrium cell 1",
+    "prompt": "[8s] 3D stylized animated scene [REAL] anchored from @058:start @char_emma @char_fin @env_19_dino_museum_atrium @props_ep37_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Shot 1 (0-8s): Master Wide Two-Shot, Eye Level, 28mm stylized lens (cell 1).. Clip 058 (env_19_dino_museum_atrium cell 1): gentle slow pull-back framing Emma and Fin waving in the bright sunlit museum atrium. Shot 1 (0s-8s): Master Wide Two-Shot, Eye Level, 28mm stylized lens (cell 1): In a clean sunlit 2-character closing frame outside the 60 cm crimson velvet rope beside prop #10 (wooden 'LOOK WITH YOUR EYES' sign), Emma kneels warmly on Screen-Left with one arm behind Fin on Screen-Right, who hugs prop #6 (green plush mini Triceratops) in his left arm and waves prop #3 (teal magnifying glass) brightly toward the camera beneath the gleaming 250 cm skeleton. Lighting: Clip 058: crisp ~5500K radiant early-morning skylight through arched glass dome, zero yellow cast across env_19_dino_museum_atrium cell 1. Dialogue & Lip-Sync: Fin (0.4s–4.4s): \"Bye-bye, friendly skeleton! See you soon!\" (Fin waves and speaks cheerfully from t=0.4s to t=4.4s while Emma smiles warmly with closed lips, then Fin seals his lips in a radiant waving farewell smile (>=3.6s silent visual tail margin).) Audio & Voice: Scene 058 (cell 1): bright cheerful morning museum farewell music swell, warm happy wave. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, earnest enthusiasm with expressive gasps and clear slow A1-A2 pacing. End Frame: At 8s, Emma and Fin wave warmly outside the 60 cm crimson velvet rope beside the wooden 'LOOK WITH YOUR EYES' sign under the sunlit dome. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "prompt_sha256": "937603dc213205e4",
+    "dialogue": "Bye-bye, friendly skeleton! See you soon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Master Wide Two-Shot, Eye Level, 28mm stylized lens (cell 1): In a clean sunlit 2-character closing frame outside the 60 cm crimson velvet rope beside prop #10 (wooden 'LOOK WITH YOUR EYES' sign), Emma kneels warmly on Screen-Left with one arm behind Fin on Screen-Right, who hugs prop #6 (green plush mini Triceratops) in his left arm and waves prop #3 (teal magnifying glass) brightly toward the camera beneath the gleaming 250 cm skeleton."
+      }
+    ]
+  }
+]

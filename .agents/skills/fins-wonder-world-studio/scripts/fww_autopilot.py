@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -36,8 +37,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fww_common import (  # noqa: E402
     BARE_CODE_RE, SKILL_VERSION, TAG_RE, Registry, RegistryRow, character_states_for_ep, detect_ep_id, ep_label,
-    ep_num, env_state_by_code, all_state_declarations, is_banned_vehicle_env, is_canonical_tag, is_frozen_episode,
-    is_placeholder_code, load_canon, parse_kb_cards, parse_registry_rows, suggested_tool_tag, _ep_matches,
+    ep_num, env_state_by_code, all_state_declarations, is_banned_vehicle_env, is_canonical_tag, is_closed_legacy_episode,
+    is_frozen_episode, is_placeholder_code, load_canon, parse_kb_cards, parse_registry_rows, suggested_tool_tag, _ep_matches,
     ID_HEADER_RE, dhash_hamming, dhash_image, extract_video_first_frame, ffprobe_media_info, sanitize_ascii_name,
 )
 
@@ -68,6 +69,7 @@ def get_ep_id_from_dir(ep_dir: Path) -> str:
 
 
 def default_state(ep_dir: Path, ep_id: str, scenes: int, cast_mode: str, concept: str) -> dict:
+    ts = now_iso()
     return {
         "project": CANON.get("project", "FWW"),
         "skill_version": SKILL_VERSION,
@@ -76,11 +78,47 @@ def default_state(ep_dir: Path, ep_id: str, scenes: int, cast_mode: str, concept
         "scene_count": scenes,
         "cast_mode": cast_mode,
         "raw_concept": concept,
+        "delivery_mode": "flow_clips",
         "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+        "phase_entered_at": ts,
+        "owner": "agent",
+        "blocker": None,
+        "next_action": "Complete idea/refs and pass Phase 1 gate",
+        "expected_units": {
+            "source": "init",
+            "scenes": scenes,
+            "clips": 0,
+            "clip_ids": [],
+        },
         "checkpoints": {
             "checkpoint_1_idea_and_refs_approved": False,
             "checkpoint_2_kb_approved": False,
             "checkpoint_3_final_prompts_completed": False,
+        },
+        "human_checkpoints": {
+            "idea_and_refs_approved": False,
+            "kb_approved": False,
+            "prompts_approved": False,
+            "qc_approved": False,
+            "master_approved": False,
+            "publish_approved": False,
+            "qc_approved_by": None,
+            "qc_approved_at": None,
+            "reviewed_ids": [],
+        },
+        "master": {
+            "ready": False,
+            "path": None,
+            "resolution": None,
+            "duration_seconds": None,
+            "sha256": None,
+            "updated_at": None,
+        },
+        "publish": {
+            "published": False,
+            "platform": "youtube",
+            "url": None,
+            "published_at": None,
         },
         "files": {
             "tag_registry": f"tag_registry_{ep_id}.md",
@@ -119,7 +157,7 @@ def default_state(ep_dir: Path, ep_id: str, scenes: int, cast_mode: str, concept
         },
         "reference_inheritance": {},
         "last_audit": {},
-        "updated_at": now_iso(),
+        "updated_at": ts,
     }
 
 
@@ -297,6 +335,11 @@ def cmd_init(args: argparse.Namespace) -> int:
     state["episode_dir"] = str(ep_dir)
     state["scene_count"] = args.scenes
     state["cast_mode"] = args.cast_mode
+    dm_arg = getattr(args, "delivery_mode", "auto")
+    if dm_arg and dm_arg != "auto":
+        state["delivery_mode"] = dm_arg
+    else:
+        state["delivery_mode"] = _detect_delivery_mode_from_decisions(ep_dir, ep_id) or state.get("delivery_mode") or "flow_clips"
     if args.concept:
         state["raw_concept"] = args.concept
     if old_version and old_version != SKILL_VERSION:
@@ -742,6 +785,10 @@ def cmd_gate_check(args: argparse.Namespace) -> int:
     if args.phase in ("3c", "all"):
         targets.append(("storyboard_sheet", ep_dir / state["files"].get("storyboard_sheet", f"storyboard_sheet_{ep_id}.md"), "image"))
         targets.append(("storyboard_video", ep_dir / state["files"].get("storyboard_video", f"storyboard_video_{ep_id}.md"), "direct_video"))
+    if args.phase in ("qc", "all"):
+        qc_p = ep_dir / state["files"].get("qc_notes", f"qc_notes_{ep_id}.md")
+        if qc_p.exists():
+            targets.append(("qc_notes", qc_p, "qc_notes"))
 
     overall_rc = 0
     for label, fpath, mode in targets:
@@ -1488,6 +1535,74 @@ def cmd_verify_render(args: argparse.Namespace) -> int:
         if len(vid_files) > 0 and len([ln for ln in qc_txt.splitlines() if ln.strip().startswith("|")]) <= 2:
             warnings.append(f"UNREVIEWED RENDERS: {len(vid_files)} videos on disk but {qc_p.name} has 0 QC rows.")
 
+    # Optional Auto-QC integration (0-Token Gatekeeper L-03)
+    if getattr(args, "run_auto_qc", False):
+        sc_dir = Path(os.environ.get("FWW_STUDIO_CORE_DIR", r"E:\studio_core"))
+        venv_py = sc_dir / ".venv_qc" / "Scripts" / "python.exe"
+        py_exe = str(venv_py) if venv_py.exists() else sys.executable
+        env_qc = dict(os.environ)
+        prev_pp = env_qc.get("PYTHONPATH", "")
+        env_qc["PYTHONPATH"] = f"{sc_dir}{os.pathsep}{prev_pp}".strip(os.pathsep)
+        proc = subprocess.run(
+            [py_exe, "-m", "auto_qc", "episode", "--ep-dir", str(ep_dir)],
+            capture_output=True, text=True, encoding="utf-8", errors="replace", env=env_qc,
+        )
+        if proc.returncode != 0:
+            print(f"Error running auto_qc (exit {proc.returncode}): {proc.stderr or proc.stdout}", file=sys.stderr)
+            return 1
+
+    explicit_aqc = getattr(args, "auto_qc_json", None)
+    aqc_path = Path(explicit_aqc) if explicit_aqc else (ep_dir / "qc_reports" / f"auto_qc_{ep_id}.json")
+    auto_qc_summary: dict = {
+        "present": False,
+        "total": 0,
+        "auto_pass": 0,
+        "flagged_warn": 0,
+        "flagged_error": 0,
+        "flagged_items": [],
+    }
+    if explicit_aqc and not aqc_path.exists():
+        errors.append(f"AUTO-QC REPORT MISSING: {aqc_path}")
+    elif aqc_path.exists():
+        try:
+            aqc_data = json.loads(aqc_path.read_text(encoding="utf-8"))
+            items = aqc_data.get("items") or []
+            ap = fw = fe = 0
+            flagged_items: list[dict] = []
+            for it in items:
+                if not isinstance(it, dict):
+                    continue
+                verdict = str(it.get("verdict", "AUTO_PASS"))
+                if verdict == "AUTO_PASS":
+                    ap += 1
+                    continue
+                if verdict == "FLAGGED_ERROR":
+                    fe += 1
+                else:
+                    fw += 1
+                flag_strs = []
+                for fl in it.get("flags") or []:
+                    if isinstance(fl, dict):
+                        flag_strs.append(f"{fl.get('code', 'FLAG')}: {fl.get('detail', '')}".strip(": "))
+                    else:
+                        flag_strs.append(str(fl))
+                flagged_items.append({
+                    "id": str(it.get("id", "?")),
+                    "kind": str(it.get("kind", "?")),
+                    "verdict": verdict,
+                    "flags": flag_strs,
+                })
+            auto_qc_summary = {
+                "present": True,
+                "total": len(items),
+                "auto_pass": ap,
+                "flagged_warn": fw,
+                "flagged_error": fe,
+                "flagged_items": flagged_items,
+            }
+        except Exception as exc:
+            errors.append(f"AUTO-QC PARSE ERROR ({aqc_path.name}): {exc}")
+
     report = {
         "episode": ep_label(ep_id),
         "images_count": len(img_files),
@@ -1496,17 +1611,53 @@ def cmd_verify_render(args: argparse.Namespace) -> int:
         "videos_resolutions": vid_res_counts,
         "errors": errors,
         "warnings": warnings,
+        "auto_qc_summary": auto_qc_summary,
     }
-    print(f"=== verify-render {ep_label(ep_id)}: {len(img_files)} images {img_res_counts}, {len(vid_files)} videos {vid_res_counts} ===")
-    for w in warnings:
-        print(f"  ⚠️ {w}")
-    for e in errors:
-        print(f"  ❌ {e}")
     if getattr(args, "json_out", None):
         out_p = Path(args.json_out)
         out_p.parent.mkdir(parents=True, exist_ok=True)
         out_p.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    if errors or (getattr(args, "strict", False) and warnings):
+
+    strict = bool(getattr(args, "strict", False))
+    if getattr(args, "gatekeeper", False):
+        has_fatal = bool(errors) or auto_qc_summary["flagged_error"] > 0 or (
+            strict and (bool(warnings) or auto_qc_summary["flagged_warn"] > 0)
+        )
+        has_nonfatal = bool(warnings) or auto_qc_summary["flagged_warn"] > 0
+        if not has_fatal and not has_nonfatal:
+            print(
+                f"0-TOKEN GATEKEEPER [{ep_label(ep_id)}]: PASS "
+                f"(images={len(img_files)}, videos={len(vid_files)}, "
+                f"auto_pass={auto_qc_summary['auto_pass']}, flagged=0) — 0 action required."
+            )
+            return 0
+        status_lbl = "BLOCKED" if has_fatal else "WARN"
+        print(
+            f"0-TOKEN GATEKEEPER [{ep_label(ep_id)}]: {status_lbl} "
+            f"(images={len(img_files)}, videos={len(vid_files)}, "
+            f"auto_pass={auto_qc_summary['auto_pass']}, "
+            f"flagged_warn={auto_qc_summary['flagged_warn']}, flagged_error={auto_qc_summary['flagged_error']})"
+        )
+        for w in warnings:
+            print(f"  ⚠️ {w}")
+        for e in errors:
+            print(f"  ❌ {e}")
+        for fi in auto_qc_summary["flagged_items"]:
+            icon = "❌" if fi["verdict"] == "FLAGGED_ERROR" else "⚠️"
+            print(f"  {icon} [{fi['kind']}:{fi['id']}] {fi['verdict']} — {'; '.join(fi['flags'])}")
+        return 1 if has_fatal else 0
+
+    print(f"=== verify-render {ep_label(ep_id)}: {len(img_files)} images {img_res_counts}, {len(vid_files)} videos {vid_res_counts} ===")
+    if auto_qc_summary["present"]:
+        print(
+            f"  Auto-QC: {auto_qc_summary['auto_pass']} AUTO_PASS, "
+            f"{auto_qc_summary['flagged_warn']} FLAGGED_WARN, {auto_qc_summary['flagged_error']} FLAGGED_ERROR"
+        )
+    for w in warnings:
+        print(f"  ⚠️ {w}")
+    for e in errors:
+        print(f"  ❌ {e}")
+    if errors or (strict and warnings):
         return 1
     return 0
 
@@ -1770,9 +1921,331 @@ def cmd_compile_seedance(args: argparse.Namespace) -> int:
 
 
 PHASE_ORDER = [
-    "PHASE_1_IDEA_AND_REF_PROMPTS", "PHASE_2_KB_LEDGER_EDITPLAN", "PHASE_3_PROMPTS_READY",
-    "PHASE_4_IMAGES_RENDERED", "PHASE_5_VIDEOS_RENDERED",
+    "PHASE_1_IDEA_AND_REF_PROMPTS",
+    "PHASE_2_KB_LEDGER_EDITPLAN",
+    "PHASE_3_PROMPTS_READY",
+    "PHASE_4_IMAGES_RENDERED",
+    "PHASE_5_VIDEOS_RENDERED",
+    "PHASE_6_QC_APPROVED",
+    "PHASE_7_MASTER_READY",
+    "PHASE_8_PUBLISHED",
+    "CLOSED",
 ]
+
+MACRO_CLIP_RE = re.compile(r"^(M\d{2}[a-z]?)_(\d{3}-\d{3})_(\d+s)(.*)$", re.IGNORECASE)
+VERSION_SUFFIX_RE = re.compile(r"(?:\s*\(\d+\)|_v\d+|_\d{8}-\d{4}_v\d+)$", re.IGNORECASE)
+EP_RANGE_CLIP_RE = re.compile(r"^EP\d{2}_(\d{3}-\d{3})(?:_.*)?$", re.IGNORECASE)
+STALE_SYNC_HOURS_THRESHOLD = 48.0
+
+
+def _phase_rank(phase: str) -> int:
+    ph = str(phase or "").strip()
+    if ph.startswith("CLOSED"):
+        return 9
+    m = re.match(r"PHASE_(\d+)", ph)
+    return int(m.group(1)) if m else 0
+
+
+def _parse_iso_ts(val: str | None) -> float | None:
+    if not val:
+        return None
+    try:
+        return datetime.fromisoformat(str(val).replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return None
+
+
+def _ensure_human_checkpoints(state: dict) -> dict:
+    """Return normalized human_checkpoints without ever auto-approving from disk."""
+    hc = dict(state.get("human_checkpoints") or {})
+    defaults = {
+        "idea_and_refs_approved": False,
+        "kb_approved": False,
+        "prompts_approved": False,
+        "qc_approved": False,
+        "master_approved": False,
+        "publish_approved": False,
+        "qc_approved_by": None,
+        "qc_approved_at": None,
+        "reviewed_ids": list((state.get("render_review") or {}).get("reviewed_ids") or []),
+    }
+    for k, v in defaults.items():
+        hc.setdefault(k, v)
+    return hc
+
+
+def _ensure_master(state: dict) -> dict:
+    m = dict(state.get("master") or {})
+    for k, v in (("ready", False), ("path", None), ("resolution", None), ("duration_seconds", None), ("sha256", None), ("updated_at", None)):
+        m.setdefault(k, v)
+    return m
+
+
+def _ensure_publish(state: dict) -> dict:
+    p = dict(state.get("publish") or {})
+    for k, v in (("published", False), ("platform", "youtube"), ("url", None), ("published_at", None)):
+        p.setdefault(k, v)
+    return p
+
+
+def _load_macro_plan_clips(ep_dir: Path, ep_id: str) -> tuple[list[dict], str | None]:
+    """Load macro clip definitions from batches/muse2_full_20_30s_XX.json if present."""
+    p = ep_dir / "batches" / f"muse2_full_20_30s_{ep_id}.json"
+    if not p.exists():
+        return [], None
+    try:
+        raw = json.loads(p.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return [], None
+    items = raw if isinstance(raw, list) else (raw.get("clips") if isinstance(raw, dict) else [])
+    out = []
+    for it in items or []:
+        if not isinstance(it, dict):
+            continue
+        mid = str(it.get("macro_id") or "").strip()
+        sc = it.get("scenes") or []
+        if mid:
+            srange = f"{sc[0]}-{sc[-1]}" if len(sc) >= 2 else (str(sc[0]) if sc else "")
+            out.append({"clip_id": mid, "scene_range": srange, "scenes": [str(x) for x in sc]})
+    return out, f"batches/{p.name}"
+
+
+def _newest_media_mtime(ep_dir: Path, ep_id: str) -> tuple[float | None, str | None]:
+    newest: float | None = None
+    newest_rel: str | None = None
+    for sub in ("image", "video", "refs", f"refs_{ep_id}"):
+        d = ep_dir / sub
+        if not d.is_dir():
+            continue
+        for p in d.iterdir():
+            if not p.is_file():
+                continue
+            if p.suffix.lower() not in IMAGE_EXTS + (".mp4", ".mov", ".webm"):
+                continue
+            mt = p.stat().st_mtime
+            if newest is None or mt > newest:
+                newest = mt
+                newest_rel = f"{sub}/{p.name}"
+    return newest, newest_rel
+
+
+def _match_video_files(
+    vid_files: list[Path],
+    expected_clips: list[str],
+    delivery_mode: str,
+    manifest_map: dict[str, dict] | None = None,
+    macro_ranges: dict[str, str] | None = None,
+) -> dict:
+    """Match .mp4 files on disk against expected clip IDs (single, merged, macro, and versioned).
+
+    Versioned files (e.g. '001 (2).mp4', 'M07_027-030_22s (2).mp4', '001_v2.mp4') are ALWAYS
+    reported explicitly in `versioned_videos` and NEVER silently counted as clean canonical clips
+    unless explicitly declared in `render_manifest.json` (and even then still flagged).
+    """
+    expected_set = set(expected_clips)
+    canonical_matched: dict[str, str] = {}
+    manifest_present: dict[str, str] = {}
+    versioned_videos: list[dict] = []
+    unmatched_videos: list[str] = []
+
+    fname_to_path = {p.name: p for p in vid_files}
+    claimed_files: set[str] = set()
+
+    # 1. If render_manifest.json explicitly maps clip_id -> filename, check those exact files first.
+    if manifest_map:
+        for cid, entry in manifest_map.items():
+            fn = str(entry.get("filename") or "")
+            if fn and fn in fname_to_path:
+                claimed_files.add(fn)
+                manifest_present[cid] = fn
+                stem = Path(fn).stem
+                is_ver = bool(VERSION_SUFFIX_RE.search(stem)) or bool(entry.get("is_versioned_filename"))
+                is_nonstd = bool(EP_RANGE_CLIP_RE.match(stem)) or bool(entry.get("naming_note"))
+                if is_ver or is_nonstd:
+                    versioned_videos.append({
+                        "filename": fn,
+                        "clip_id": cid,
+                        "reason": entry.get("naming_note") or "versioned_or_non_canonical_filename",
+                        "in_render_manifest": True,
+                    })
+                else:
+                    canonical_matched[cid] = fn
+
+    # 2. Match remaining .mp4 files by canonical or versioned grammar.
+    for p in vid_files:
+        if p.name in claimed_files:
+            continue
+        stem = p.stem
+        ver_m = VERSION_SUFFIX_RE.search(stem)
+        clean_stem = VERSION_SUFFIX_RE.sub("", stem).strip() if ver_m else stem
+
+        # 2a. Exact single/merged clip ID (e.g. 001, 002-003)
+        if clean_stem in expected_set:
+            if ver_m:
+                versioned_videos.append({
+                    "filename": p.name,
+                    "clip_id": clean_stem,
+                    "reason": f"version_suffix:{ver_m.group(0).strip()}",
+                    "in_render_manifest": False,
+                })
+            else:
+                canonical_matched.setdefault(clean_stem, p.name)
+            continue
+
+        # 2b. Macro clip filename: M01_001-004_24s[.mp4], M01a_001-002_12s, M08_031-034_26s_phuong_an_sai
+        mm = MACRO_CLIP_RE.match(clean_stem)
+        if mm:
+            mid = mm.group(1)
+            mid_base = re.sub(r"[a-z]$", "", mid, flags=re.IGNORECASE)
+            target_id = mid if mid in expected_set else (mid_base if mid_base in expected_set else None)
+            if target_id:
+                if ver_m:
+                    versioned_videos.append({
+                        "filename": p.name,
+                        "clip_id": target_id,
+                        "reason": f"version_suffix:{ver_m.group(0).strip()}",
+                        "in_render_manifest": False,
+                    })
+                else:
+                    canonical_matched.setdefault(target_id, p.name)
+                continue
+
+        # 2c. Non-standard EP_XX scene-range replacement (e.g. EP40_023-026_wrapped_dad_present.mp4)
+        em = EP_RANGE_CLIP_RE.match(clean_stem)
+        if em and macro_ranges:
+            sr = em.group(1)
+            matched_mid = next((k for k, v in macro_ranges.items() if v == sr), None)
+            if matched_mid:
+                versioned_videos.append({
+                    "filename": p.name,
+                    "clip_id": matched_mid,
+                    "reason": "non_canonical_replacement_filename",
+                    "in_render_manifest": False,
+                })
+                continue
+
+        unmatched_videos.append(p.name)
+
+    present_ids = set(canonical_matched) | set(manifest_present)
+    missing_videos = [c for c in expected_clips if c not in present_ids]
+    return {
+        "canonical_matched": canonical_matched,
+        "manifest_present": manifest_present,
+        "present_count": len(present_ids),
+        "canonical_count": len(canonical_matched),
+        "versioned_videos": versioned_videos,
+        "unmatched_videos": unmatched_videos,
+        "missing_videos": missing_videos,
+    }
+
+
+def _detect_delivery_mode_from_decisions(ep_dir: Path, ep_id: str) -> str | None:
+    """Detect delivery_mode from decisions_XX.md when explicitly locked."""
+    dp = ep_dir / f"decisions_{ep_id}.md"
+    if not dp.exists():
+        return None
+    txt = dp.read_text(encoding="utf-8", errors="replace")
+    if re.search(r"muse\s+video\s*2|muse2_macro|macro\s+clips?\s*\(?14|pure\s+meta\s+muse", txt, re.IGNORECASE):
+        return "muse2_macro"
+    return None
+
+
+def _compute_phase1_readiness(ep_dir: Path, ep_id: str, state: dict) -> dict:
+    """Measure real Phase 1 asset readiness from tag_registry_XX.md, refs/, contact sheet, and visual truth."""
+    files = state.get("files", {})
+    reg_p = ep_dir / files.get("tag_registry", f"tag_registry_{ep_id}.md")
+    rows = parse_registry_rows(reg_p.read_text(encoding="utf-8", errors="replace"))[0] if reg_p.exists() else []
+
+    refs_dir = ep_dir / files.get("refs_dir", "refs")
+    alt_refs_dir = ep_dir / f"refs_{ep_id}"
+    active_refs_dir = refs_dir if (refs_dir.is_dir() and any(refs_dir.iterdir())) else (alt_refs_dir if alt_refs_dir.is_dir() else refs_dir)
+    ref_stems = {p.stem.lower(): p for p in active_refs_dir.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_EXTS} if active_refs_dir.is_dir() else {}
+
+    missing_refs: list[str] = []
+    review_only_refs: list[str] = []
+
+    for r in rows:
+        code = r.code.lower()
+        if code not in ref_stems:
+            missing_refs.append(r.code)
+        if code.startswith("props_") and ("_grid" in code or code.startswith("props_scale_")):
+            review_only_refs.append(r.code)
+
+    # Contact sheet check (existence + staleness vs newest ref)
+    cs_candidates = [ep_dir / f"refs_contact_sheet_{ep_id}.jpg", ep_dir / f"refs_contact_sheet_{ep_id}.png"]
+    cs_path = next((p for p in cs_candidates if p.exists()), None)
+    if cs_path is None:
+        cs_glob = sorted(p for p in ep_dir.glob("*contact_sheet*") if p.is_file() and p.suffix.lower() in IMAGE_EXTS)
+        cs_path = cs_glob[0] if cs_glob else None
+    newest_ref_mtime = max((p.stat().st_mtime for p in ref_stems.values()), default=0.0)
+    if cs_path is None:
+        contact_sheet_status = "missing"
+    elif newest_ref_mtime > 0 and cs_path.stat().st_mtime < newest_ref_mtime - 1.0:
+        contact_sheet_status = "contact_sheet_stale"
+    else:
+        contact_sheet_status = "ok"
+
+    # Visual truth check (cannot be 'approved' while Checkpoint 1 human_checkpoints.idea_and_refs_approved is false)
+    hc = _ensure_human_checkpoints(state)
+    vt_p = ep_dir / files.get("visual_truth", f"00_visual_truth_{ep_id}.md")
+    if not vt_p.is_file():
+        vt_status = "missing"
+    else:
+        vt_txt = vt_p.read_text(encoding="utf-8", errors="replace")
+        if re.search(r"DRAFT\s*[—\-]+\s*NOT\s+APPROVED", vt_txt, re.IGNORECASE):
+            vt_status = "draft"
+        elif hc.get("idea_and_refs_approved"):
+            vt_status = "approved"
+        else:
+            vt_status = "unapproved_file"
+
+    refs_ready = bool(rows) and not missing_refs and contact_sheet_status == "ok"
+    if hc.get("idea_and_refs_approved"):
+        cp1_status = "approved"
+    elif refs_ready:
+        cp1_status = "ready_for_user_review"
+    else:
+        cp1_status = "incomplete_refs"
+
+    return {
+        "registry_codes_count": len(rows),
+        "refs_present_count": len(rows) - len(missing_refs),
+        "refs_ready": refs_ready,
+        "missing_refs": missing_refs,
+        "review_only_refs": review_only_refs,
+        "contact_sheet": contact_sheet_status,
+        "contact_sheet_file": cs_path.name if cs_path else None,
+        "visual_truth": vt_status,
+        "checkpoint_1_status": cp1_status,
+    }
+
+
+def _load_studio_queue(root: Path) -> dict:
+    qp = root / "studio_queue.json"
+    default_wip = CANON.get("wip_limits") or {"max_kb_prompt_episodes": 1, "max_render_episodes": 1}
+    if qp.exists():
+        try:
+            q = json.loads(qp.read_text(encoding="utf-8"))
+            q.setdefault("wip_limits", default_wip)
+            q.setdefault("order", [])
+            q.setdefault("override_wip", False)
+            return q
+        except (json.JSONDecodeError, OSError):
+            pass
+    return {"wip_limits": default_wip, "order": [], "override_wip": False}
+
+
+def _queue_status_for_ep(ep_label_str: str, active_eps: list[str], queue_cfg: dict) -> tuple[str, str | None]:
+    order = [str(x) for x in (queue_cfg.get("order") or []) if str(x) in active_eps]
+    for e in active_eps:
+        if e not in order:
+            order.append(e)
+    if not order:
+        return "unscheduled", None
+    first = order[0]
+    if ep_label_str == first:
+        return "active_next", first
+    return f"queued (waiting for {first})", first
 
 
 def derive_disk_state(ep_dir: Path, state: dict) -> dict:
@@ -1782,75 +2255,762 @@ def derive_disk_state(ep_dir: Path, state: dict) -> dict:
     ep_id = state_ep_id(state, ep_dir)
     img_md, vid_md = f("image", f"image_{ep_id}.md"), f("video", f"video_{ep_id}.md")
     scenes = [s for s, _ in _parse_id_units(img_md.read_text(encoding="utf-8"))] if img_md.exists() else []
-    clips = [c for c, _ in _parse_id_units(vid_md.read_text(encoding="utf-8"))] if vid_md.exists() else []
+
     img_dir, vid_dir = ep_dir / "image", ep_dir / "video"
     imgs = sorted(p.stem for p in img_dir.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_EXTS) if img_dir.is_dir() else []
-    vids = sorted(p.stem for p in vid_dir.iterdir() if p.is_file() and p.suffix.lower() == ".mp4") if vid_dir.is_dir() else []
+    vid_files = sorted(p for p in vid_dir.iterdir() if p.is_file() and p.suffix.lower() == ".mp4") if vid_dir.is_dir() else []
+    vids = [p.stem for p in vid_files]
+
+    # Determine expected_units & delivery_mode from render_manifest.json -> macro plan -> edit_plan.json -> video_XX.md
+    rm_path = ep_dir / "render_manifest.json"
+    ep_plan_path = f("edit_plan", "edit_plan.json")
+    macro_clips, macro_src = _load_macro_plan_clips(ep_dir, ep_id)
+    has_macro_files = any(MACRO_CLIP_RE.match(VERSION_SUFFIX_RE.sub("", p.stem).strip()) for p in vid_files)
+
+    expected_source = "none"
+    dec_mode = _detect_delivery_mode_from_decisions(ep_dir, ep_id)
+    delivery_mode = str(state.get("delivery_mode") or dec_mode or "flow_clips")
+    if dec_mode == "muse2_macro" and state.get("delivery_mode") in (None, "", "flow_clips") and not (ep_dir / "video").is_dir():
+        delivery_mode = "muse2_macro"
+    expected_clips: list[str] = []
+    manifest_map: dict[str, dict] | None = None
+    macro_ranges: dict[str, str] = {}
+    provisional_macro_clips: str | None = None
+
+    if rm_path.exists():
+        try:
+            rm = json.loads(rm_path.read_text(encoding="utf-8"))
+            rm_clips = rm.get("clips") or []
+            if rm_clips:
+                expected_source = "render_manifest.json"
+                delivery_mode = str(rm.get("delivery_mode") or "muse2_macro")
+                manifest_map = {str(c["clip_id"]): c for c in rm_clips if c.get("clip_id")}
+                expected_clips = list(manifest_map.keys())
+                macro_ranges = {str(c["clip_id"]): str(c.get("scene_range") or "") for c in rm_clips if c.get("clip_id")}
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    if not expected_clips and macro_clips and (has_macro_files or delivery_mode == "muse2_macro"):
+        expected_source = macro_src or f"batches/muse2_full_20_30s_{ep_id}.json"
+        delivery_mode = "muse2_macro"
+        expected_clips = [c["clip_id"] for c in macro_clips]
+        macro_ranges = {c["clip_id"]: c["scene_range"] for c in macro_clips}
+
+    if not expected_clips and ep_plan_path.exists():
+        try:
+            ep_obj = json.loads(ep_plan_path.read_text(encoding="utf-8"))
+            ep_clips = [str(c.get("clip_id")) for c in (ep_obj.get("clips") or []) if c.get("clip_id")]
+            if ep_clips:
+                expected_source = ep_plan_path.name
+                expected_clips = ep_clips
+                if not rm_path.exists() and not has_macro_files:
+                    delivery_mode = str(state.get("delivery_mode") or "flow_clips")
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    if not expected_clips and vid_md.exists():
+        expected_source = vid_md.name
+        expected_clips = [c for c, _ in _parse_id_units(vid_md.read_text(encoding="utf-8"))]
+
+    if not scenes and ep_plan_path.exists():
+        try:
+            ep_obj = json.loads(ep_plan_path.read_text(encoding="utf-8"))
+            scenes = sorted({str(s) for c in (ep_obj.get("clips") or []) for s in (c.get("source_scenes") or [])})
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    if not expected_clips and delivery_mode == "muse2_macro":
+        expected_source = "decisions_provisional"
+        provisional_macro_clips = "14–16 (TBD at edit_plan)"
+
+    p1 = _compute_phase1_readiness(ep_dir, ep_id, state)
+
     qc_p = f("qc_notes", f"qc_notes_{ep_id}.md")
     qc_txt = qc_p.read_text(encoding="utf-8") if qc_p.exists() else ""
-    qc_rows = len(re.findall(r"^\|\s*(?:QC-|IMG-|VID-|V\d|\d{2}\s*\|)", qc_txt, re.M))
+    qc_rows = len(re.findall(r"^\|\s*(?:QC-|IMG-|VID-|V\d|\d+\s*\|)", qc_txt, re.M))
+
     refs_dir = ep_dir / files.get("refs_dir", "refs")
+    alt_refs_dir = ep_dir / f"refs_{ep_id}"
+    has_refs = (refs_dir.is_dir() and any(refs_dir.iterdir())) or (alt_refs_dir.is_dir() and any(alt_refs_dir.iterdir()))
     has = {
-        "refs": refs_dir.is_dir() and any(refs_dir.iterdir()),
+        "refs": has_refs,
         "idea": f("idea", f"idea_{ep_id}.md").exists(),
         "kb": f("kb", f"kb_{ep_id}.md").exists(),
-        "edit_plan": f("edit_plan", "edit_plan.json").exists(),
-        "image_md": img_md.exists(), "video_md": vid_md.exists(),
+        "edit_plan": ep_plan_path.exists(),
+        "image_md": img_md.exists(),
+        "video_md": vid_md.exists(),
+        "render_manifest": rm_path.exists(),
     }
+
     missing_imgs = [s for s in scenes if s not in imgs]
-    missing_vids = [c for c in clips if c not in vids]
+    vmatch = _match_video_files(vid_files, expected_clips, delivery_mode, manifest_map, macro_ranges)
+    missing_vids = vmatch["missing_videos"]
+
     phase = PHASE_ORDER[0]
     if has["kb"] and has["edit_plan"]:
         phase = PHASE_ORDER[1]
-    if has["image_md"] and has["video_md"]:
+    if has["image_md"] and (has["video_md"] or bool(macro_clips)):
         phase = PHASE_ORDER[2]
     if scenes and not missing_imgs:
         phase = PHASE_ORDER[3]
-    if phase == PHASE_ORDER[3] and clips and not missing_vids:
+    if expected_clips and not missing_vids and (delivery_mode == "muse2_macro" or phase == PHASE_ORDER[3] or vmatch["present_count"] >= len(expected_clips)):
         phase = PHASE_ORDER[4]
-    integrity = []
+
+    # Human-gated / downstream phases (strictly from explicit state, NEVER inferred from disk alone)
+    hc = _ensure_human_checkpoints(state)
+    master = _ensure_master(state)
+    publish = _ensure_publish(state)
+    master_exists = bool(master.get("ready") and master.get("path") and (ep_dir / str(master["path"])).exists())
+
+    effective_phase = phase
+    if phase == PHASE_ORDER[4] and hc.get("qc_approved"):
+        effective_phase = PHASE_ORDER[5]  # PHASE_6_QC_APPROVED
+    if effective_phase == PHASE_ORDER[5] and master_exists:
+        effective_phase = PHASE_ORDER[6]  # PHASE_7_MASTER_READY
+    if effective_phase == PHASE_ORDER[6] and publish.get("published"):
+        effective_phase = PHASE_ORDER[7]  # PHASE_8_PUBLISHED
+    if str(state.get("current_phase", "")).startswith("CLOSED") and hc.get("qc_approved") and master_exists and publish.get("published"):
+        effective_phase = PHASE_ORDER[8]  # CLOSED
+
+    integrity: list[str] = []
+    if not (refs_dir.is_dir() and any(refs_dir.iterdir())) and (alt_refs_dir.is_dir() and any(alt_refs_dir.iterdir())):
+        integrity.append(f"Refs stored in '{alt_refs_dir.name}/' instead of canonical '{refs_dir.name}/'")
     if re.search(r"54\s*/\s*54", qc_txt) and not imgs:
         integrity.append(f"{qc_p.name} claims 54/54 verified but image/ is empty")
-    extra_vids = [v for v in vids if v not in clips]
-    if clips and vids and extra_vids:
-        integrity.append(f"{len(extra_vids)} video file(s) do not match {vid_md.name} clip ids (e.g. {extra_vids[:4]}) — plan changed after render?")
-    if vids and qc_rows == 0 and not re.search(r"USABLE_CLEAN|SIGN-OFF|PASS", qc_txt):
-        integrity.append(f"{len(vids)} videos on disk but no QC verdict in {qc_p.name}")
+    for vv in vmatch["versioned_videos"]:
+        tag = "declared in render_manifest.json" if vv["in_render_manifest"] else "NOT counted as canonical clip"
+        integrity.append(f"Versioned/non-canonical video '{vv['filename']}' (clip {vv['clip_id']}, {vv['reason']}) — {tag}")
+    if expected_clips and vmatch["unmatched_videos"]:
+        integrity.append(
+            f"{len(vmatch['unmatched_videos'])} extra/unmatched video file(s) in video/ (e.g. {vmatch['unmatched_videos'][:4]})"
+        )
+    if vmatch["present_count"] > 0 and qc_rows == 0 and not re.search(r"USABLE_CLEAN|SIGN-OFF|PASS|PENDING_RECHECK", qc_txt):
+        integrity.append(f"{vmatch['present_count']} videos on disk but no QC verdict in {qc_p.name}")
+
+    # Stale warnings
+    stale_warnings: list[str] = []
+    synced_ts = _parse_iso_ts((state.get("disk_sync") or {}).get("synced_at") or (state.get("disk_facts") or {}).get("synced_at") or state.get("updated_at"))
+    newest_media_ts, newest_media_rel = _newest_media_mtime(ep_dir, ep_id)
+    now_ts = datetime.now(timezone.utc).timestamp()
+    is_active = not (effective_phase in ("PHASE_8_PUBLISHED", "CLOSED") or is_frozen_episode(CANON, ep_id))
+    if newest_media_ts and (synced_ts is None or newest_media_ts > synced_ts + 1.0):
+        stale_warnings.append(f"STALE_STATE: newest media '{newest_media_rel}' is newer than last disk_sync")
+    if is_active and synced_ts is not None:
+        age_hours = (now_ts - synced_ts) / 3600.0
+        if age_hours > STALE_SYNC_HOURS_THRESHOLD:
+            stale_warnings.append(f"STALE_SYNC: disk_sync is {age_hours:.1f}h old (>{int(STALE_SYNC_HOURS_THRESHOLD)}h threshold)")
+
+    # Derive owner / blocker / next_action
+    owner = "agent"
+    blocker: str | None = None
+    next_action = "Review episode status"
+    if effective_phase == "PHASE_1_IDEA_AND_REF_PROMPTS":
+        if not p1["refs_ready"]:
+            missing_parts = []
+            if p1["missing_refs"]:
+                missing_parts.append(f"refs({', '.join(p1['missing_refs'][:3])})")
+            if p1["contact_sheet"] != "ok":
+                missing_parts.append(f"contact_sheet({p1['contact_sheet']})")
+            detail = "; ".join(missing_parts) or "tag_registry / refs"
+            owner = "agent"
+            blocker = f"Incomplete Phase 1 assets: {detail}"
+            next_action = f"Complete missing Phase 1 assets: {detail}"
+        elif not hc.get("idea_and_refs_approved"):
+            owner = "user"
+            blocker = "Awaiting Checkpoint 1 approval"
+            next_action = "Review contact sheet and approve/reject refs"
+        elif p1["visual_truth"] != "approved":
+            owner = "agent"
+            blocker = "Missing approved 00_visual_truth"
+            next_action = f"Create 00_visual_truth_{ep_id}.md and reverse-sync tag_registry/decisions"
+        else:
+            owner = "agent"
+            blocker = None
+            next_action = f"Write kb_{ep_id}.md (Phase 2)"
+    elif effective_phase == "PHASE_2_KB_LEDGER_EDITPLAN":
+        next_action = "Pass Phase 2 gate and write Step 4 image/video prompts"
+    elif effective_phase == "PHASE_3_PROMPTS_READY":
+        next_action = f"Render images ({len(imgs)}/{len(scenes)}) and videos ({vmatch['present_count']}/{len(expected_clips)})"
+    elif effective_phase == "PHASE_4_IMAGES_RENDERED":
+        next_action = f"Render remaining videos ({vmatch['present_count']}/{len(expected_clips)})"
+    elif effective_phase == "PHASE_5_VIDEOS_RENDERED":
+        aqc_p = ep_dir / "qc_reports" / f"auto_qc_{ep_id}.json"
+        if not aqc_p.exists():
+            owner = "agent"
+            blocker = f"Missing Auto-QC report ({aqc_p.relative_to(ep_dir).as_posix()})"
+            next_action = f"Run local Auto-QC on EP_{ep_id} videos, then request user QC sign-off"
+        else:
+            owner = "user"
+            blocker = "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)"
+            next_action = "User reviews FLAGGED + sample AUTO_PASS clips and approves QC"
+    elif effective_phase == "PHASE_6_QC_APPROVED":
+        owner = "user"
+        blocker = "Awaiting upscale + NLE master export"
+        next_action = "Upscale clips to 1080p/4K, assemble NLE master, and record master.path"
+    elif effective_phase == "PHASE_7_MASTER_READY":
+        owner = "user"
+        blocker = "Awaiting user publish to YouTube"
+        next_action = "Publish master video using youtube_pack_XX.md and record publish.url"
+    elif effective_phase == "PHASE_8_PUBLISHED":
+        owner = "user"
+        next_action = "Mark episode CLOSED after post-publish check"
+    elif effective_phase == "CLOSED":
+        owner = "user"
+        next_action = "None (Closed)"
+
+    scene_target = len(scenes) if scenes else int(state.get("scene_count") or 0)
     return {
-        "phase_from_disk": phase, "has": has,
-        "expected_scenes": len(scenes), "images_on_disk": len(imgs), "missing_images": missing_imgs[:20],
-        "expected_clips": len(clips), "videos_on_disk": len(vids), "missing_videos": missing_vids[:20],
-        "qc_rows": qc_rows, "integrity_warnings": integrity, "synced_at": now_iso(),
+        "phase_from_disk": phase,
+        "effective_phase": effective_phase,
+        "delivery_mode": delivery_mode,
+        "expected_units": {
+            "source": expected_source,
+            "scenes": scene_target,
+            "clips": len(expected_clips) if expected_clips else None,
+            "provisional_macro_clips": provisional_macro_clips,
+            "clip_ids": expected_clips,
+        },
+        "phase1_readiness": p1,
+        "has": has,
+        "expected_scenes": scene_target,
+        "images_on_disk": len(imgs),
+        "missing_images": missing_imgs[:20],
+        "expected_clips": len(expected_clips),
+        "provisional_macro_clips": provisional_macro_clips,
+        "videos_on_disk": vmatch["present_count"],
+        "canonical_videos_on_disk": vmatch["canonical_count"],
+        "total_mp4_files_on_disk": len(vid_files),
+        "versioned_videos": vmatch["versioned_videos"],
+        "unmatched_videos": vmatch["unmatched_videos"][:20],
+        "missing_videos": missing_vids[:20],
+        "qc_rows": qc_rows,
+        "integrity_warnings": integrity,
+        "stale_warnings": stale_warnings,
+        "newest_media": newest_media_rel,
+        "owner": owner,
+        "blocker": blocker,
+        "next_action": next_action,
+        "synced_at": now_iso(),
     }
 
 
 def cmd_sync_state(args: argparse.Namespace) -> int:
     ep_dir = Path(args.ep_dir).resolve()
     state = load_or_init_state(ep_dir)
+    ep_id = state_ep_id(state, ep_dir)
+    if is_closed_legacy_episode(CANON, ep_id) and not getattr(args, "allow_legacy", False):
+        print(
+            f"Refusing to sync-state on {ep_label(ep_id)}: marked as CLOSED LEGACY in fww_canon.json "
+            f"(completed per user confirmation — lessons only). Pass --allow-legacy to override.",
+            file=sys.stderr,
+        )
+        return 2
+
     ds = derive_disk_state(ep_dir, state)
-    old_phase = state.get("current_phase", "")
-    keep_closed = str(old_phase).startswith("CLOSED")
-    rank = lambda ph: int(m.group(1)) if (m := re.match(r"PHASE_(\d+)", str(ph))) else 0  # noqa: E731
-    # never move backwards: keep a richer human-set phase name when it is at least as advanced as the disk facts
-    new_phase = old_phase if (keep_closed or rank(old_phase) >= rank(ds["phase_from_disk"])) else ds["phase_from_disk"]
-    print(f"=== sync-state {state.get('episode_id')}: {old_phase or '-'} -> {new_phase} | images {ds['images_on_disk']}/{ds['expected_scenes']} "
-          f"| videos {ds['videos_on_disk']}/{ds['expected_clips']} | qc_rows {ds['qc_rows']} | render_review stays '{state.get('render_review', {}).get('status')}'")
+    old_phase = str(state.get("current_phase") or "")
+    target_phase = ds["effective_phase"]
+    keep_closed = old_phase.startswith("CLOSED")
+    if keep_closed or (_phase_rank(old_phase) > _phase_rank(target_phase) and _phase_rank(old_phase) >= 6):
+        new_phase = old_phase
+    else:
+        new_phase = target_phase
+
+    # Queue status from workspace studio_queue.json (if present)
+    q_cfg = _load_studio_queue(ep_dir.parent)
+    active_eps = sorted(
+        [d.name for d in ep_dir.parent.iterdir() if d.is_dir() and re.fullmatch(r"EP_\d{2}", d.name) and not is_closed_legacy_episode(CANON, d.name)],
+        key=ep_num,
+    )
+    q_status, _first = _queue_status_for_ep(ep_label(ep_id), active_eps, q_cfg)
+
+    vid_disp = f"{ds['videos_on_disk']}/{ds['expected_clips']}" if ds["expected_clips"] else (ds.get("provisional_macro_clips") or "0/0")
+    print(
+        f"=== sync-state {state.get('episode_id')} [{ds['delivery_mode']}]: {old_phase or '-'} -> {new_phase} "
+        f"| refs_ready={ds['phase1_readiness']['refs_ready']} | images {ds['images_on_disk']}/{ds['expected_scenes']} "
+        f"| videos {vid_disp} | queue={q_status} | owner={ds['owner']}"
+    )
     for w in ds["integrity_warnings"]:
         print(f"  ⚠️ INTEGRITY: {w}")
+    for sw in ds["stale_warnings"]:
+        print(f"  ⚠️ STALE: {sw}")
     if not args.apply:
         print("  (dry run — pass --apply to write pipeline_state.json)")
         return 0
+
+    # Backup legacy schema state before first migration into ep_dir/archive/
+    st_file = ep_dir / "pipeline_state.json"
+    if st_file.exists() and "human_checkpoints" not in state:
+        arch = ep_dir / "archive"
+        arch.mkdir(exist_ok=True)
+        bak = arch / f"pipeline_state_pre_migration_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
+        shutil.copy2(st_file, bak)
+        print(f"  [backup] Saved pre-migration state -> {bak}")
+
+    if not state.get("phase_entered_at"):
+        # Estimate from existing updated_at if migrating an old state
+        if state.get("updated_at") and new_phase == old_phase:
+            state["phase_entered_at"] = state["updated_at"]
+            state["phase_entered_at_estimated"] = True
+        else:
+            state["phase_entered_at"] = ds["synced_at"]
+            state["phase_entered_at_estimated"] = False
+    elif new_phase != old_phase:
+        state["phase_entered_at"] = ds["synced_at"]
+        state["phase_entered_at_estimated"] = False
+
     state["current_phase"] = new_phase
-    state["disk_sync"] = ds
-    ck = state.setdefault("checkpoints", {})
-    idx = PHASE_ORDER.index(ds["phase_from_disk"]) if ds["phase_from_disk"] in PHASE_ORDER else 0
-    if idx >= 1:
-        ck["checkpoint_1_idea_and_refs_approved"] = True
-    if idx >= 2:
-        ck["checkpoint_2_kb_approved"] = True
-        ck["checkpoint_3_final_prompts_completed"] = True
-    ck["inferred_from_disk_at"] = ds["synced_at"]
+    state["delivery_mode"] = ds["delivery_mode"]
+    state["expected_units"] = ds["expected_units"]
+    state["disk_facts"] = ds
+    state["disk_sync"] = ds  # backward-compatible alias
+    state["human_checkpoints"] = _ensure_human_checkpoints(state)
+    state["master"] = _ensure_master(state)
+    state["publish"] = _ensure_publish(state)
+    state["queue_status"] = q_status
+    state["owner"] = ds["owner"]
+    state["blocker"] = ds["blocker"]
+    state["next_action"] = ds["next_action"]
+    if isinstance(state.get("reference_inheritance"), dict) and state["reference_inheritance"]:
+        state["reference_inheritance"].setdefault(
+            "scope_note",
+            "Historical snapshot at inherit-refs time; current ref completeness source of truth is tag_registry_XX.md + disk_facts.phase1_readiness.",
+        )
+    # NOTE: script NEVER sets human_checkpoints.*_approved or checkpoints.*_approved = True!
     save_state(ep_dir, state)
+    return 0
+
+
+def cmd_init_visual_truth(args: argparse.Namespace) -> int:
+    """Create 00_visual_truth_XX.md. Official creation is BLOCKED until Checkpoint 1 is approved; --draft stamps DRAFT."""
+    ep_dir = Path(args.ep_dir).resolve()
+    state = load_or_init_state(ep_dir)
+    ep_id = state_ep_id(state, ep_dir)
+    if is_closed_legacy_episode(CANON, ep_id):
+        print(f"Refusing init-visual-truth on closed legacy {ep_label(ep_id)}.", file=sys.stderr)
+        return 2
+    hc = _ensure_human_checkpoints(state)
+    if not args.draft and not hc.get("idea_and_refs_approved"):
+        print(
+            f"❌ BLOCKED: Cannot create official 00_visual_truth_{ep_id}.md for {ep_label(ep_id)} — "
+            f"human_checkpoints.idea_and_refs_approved is false (Checkpoint 1 not approved). "
+            f"Pass --draft to generate a non-binding draft (blocked from Phase 2).",
+            file=sys.stderr,
+        )
+        return 1
+    out_p = ep_dir / f"00_visual_truth_{ep_id}.md"
+    reg_p = ep_dir / state.get("files", {}).get("tag_registry", f"tag_registry_{ep_id}.md")
+    rows = parse_registry_rows(reg_p.read_text(encoding="utf-8", errors="replace"))[0] if reg_p.exists() else []
+    banner = (
+        "> **STATUS: DRAFT — NOT APPROVED (Checkpoint 1 pending — BLOCKED from Phase 2 by audit_gate.py)**\n"
+        if args.draft
+        else f"> **STATUS: APPROVED** (Checkpoint 1 approved by `{hc.get('idea_and_refs_approved_by') or 'user'}` at `{hc.get('idea_and_refs_approved_at') or now_iso()}`)\n"
+    )
+    lines = [
+        f"# {ep_label(ep_id)} — 00 Visual Truth Lock",
+        "",
+        banner.strip(),
+        "",
+        "| Code | Ref File | Observed Visual Truth (Pixel-Locked) | Reverse-Sync Notes |",
+        "| :--- | :--- | :--- | :--- |",
+    ]
+    for r in rows:
+        lines.append(f"| `{r.code}` | `refs/{r.code}.png` | (TODO: verify from approved contact sheet) | — |")
+    out_p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Wrote {out_p} ({'DRAFT' if args.draft else 'OFFICIAL'})")
+    return 0
+
+
+def _format_phase_age(entered_iso: str | None) -> str:
+    ts = _parse_iso_ts(entered_iso)
+    if ts is None:
+        return "-"
+    delta_h = max(0.0, (datetime.now(timezone.utc).timestamp() - ts) / 3600.0)
+    if delta_h < 24.0:
+        return f"{delta_h:.1f}h"
+    return f"{delta_h / 24.0:.1f}d"
+
+
+def cmd_status_all(args: argparse.Namespace) -> int:
+    root = Path(args.root).resolve()
+    include_legacy = bool(getattr(args, "include_legacy", False))
+    queue_cfg = _load_studio_queue(root)
+
+    active_dirs: list[Path] = []
+    legacy_dirs: list[Path] = []
+    seen_legacy: set[str] = set()
+
+    for d in root.iterdir():
+        if d.is_dir() and re.fullmatch(r"EP_\d{2}", d.name):
+            if is_closed_legacy_episode(CANON, d.name):
+                legacy_dirs.append(d)
+                seen_legacy.add(d.name)
+            else:
+                active_dirs.append(d)
+    done_dir = root / "DONE"
+    if done_dir.is_dir():
+        for d in done_dir.iterdir():
+            if d.is_dir() and re.fullmatch(r"EP_\d{2}", d.name) and d.name not in seen_legacy:
+                if is_closed_legacy_episode(CANON, d.name):
+                    legacy_dirs.append(d)
+                    seen_legacy.add(d.name)
+
+    active_dirs.sort(key=lambda p: ep_num(p.name))
+    legacy_dirs.sort(key=lambda p: ep_num(p.name))
+    active_names = [d.name for d in active_dirs]
+
+    rows = []
+    kb_prompt_active: list[str] = []
+    render_active: list[str] = []
+
+    for ep_dir in active_dirs:
+        state = load_or_init_state(ep_dir)
+        ds = derive_disk_state(ep_dir, state)
+        hc = _ensure_human_checkpoints(state)
+        master = _ensure_master(state)
+        publish = _ensure_publish(state)
+        p1 = ds["phase1_readiness"]
+        entered = state.get("phase_entered_at") or state.get("updated_at")
+        ep_lbl = state.get("episode_id") or ep_dir.name
+        q_status, first_ep = _queue_status_for_ep(ep_lbl, active_names, queue_cfg)
+
+        eff = ds["effective_phase"]
+        if eff in ("PHASE_2_KB_LEDGER_EDITPLAN", "PHASE_3_PROMPTS_READY"):
+            kb_prompt_active.append(ep_lbl)
+        elif eff in ("PHASE_4_IMAGES_RENDERED", "PHASE_5_VIDEOS_RENDERED"):
+            render_active.append(ep_lbl)
+
+        # Format Scenes / Clips clearly (never misleading '0/0' for macro TBD)
+        if ds["expected_clips"]:
+            img_disp = f"{ds['images_on_disk']}/{ds['expected_scenes']}"
+            vid_disp = f"{ds['videos_on_disk']}/{ds['expected_clips']}"
+        elif ds["delivery_mode"] == "muse2_macro":
+            img_disp = f"—/{ds['expected_scenes']} scenes"
+            vid_disp = ds.get("provisional_macro_clips") or "14–16 (TBD)"
+        else:
+            img_disp = f"{ds['images_on_disk']}/{ds['expected_scenes']}"
+            vid_disp = "TBD"
+
+        owner = ds["owner"]
+        blocker = ds["blocker"] or "-"
+        next_action = ds["next_action"]
+        # Enforce queue visibility: if episode is queued and ready to write KB (post-CP1 + approved VT), show waiting on active EP
+        if q_status.startswith("queued") and eff == "PHASE_1_IDEA_AND_REF_PROMPTS" and p1["refs_ready"] and hc.get("idea_and_refs_approved") and p1["visual_truth"] == "approved":
+            blocker = f"Queued (waiting for {first_ep})"
+            next_action = f"Wait in queue behind {first_ep}"
+
+        ep_row = {
+            "episode_id": ep_lbl,
+            "delivery_mode": ds["delivery_mode"],
+            "state_phase": state.get("current_phase") or "-",
+            "disk_phase": ds["phase_from_disk"],
+            "effective_phase": eff,
+            "queue_status": q_status,
+            "phase_age": _format_phase_age(entered),
+            "phase_entered_at": entered,
+            "images": img_disp,
+            "videos": vid_disp,
+            "canonical_videos": ds["canonical_videos_on_disk"],
+            "versioned_videos_count": len(ds["versioned_videos"]),
+            "refs_ready": p1["refs_ready"],
+            "refs_present": f"{p1['refs_present_count']}/{p1['registry_codes_count']}",
+            "missing_refs": p1["missing_refs"],
+            "contact_sheet": p1["contact_sheet"],
+            "visual_truth": p1["visual_truth"],
+            "checkpoint_1_status": p1["checkpoint_1_status"],
+            "qc_approved": bool(hc.get("qc_approved")),
+            "master_ready": bool(master.get("ready")),
+            "published": bool(publish.get("published")),
+            "owner": owner,
+            "blocker": blocker,
+            "next_action": next_action,
+            "stale_warnings": ds["stale_warnings"],
+            "integrity_warnings": ds["integrity_warnings"],
+        }
+        rows.append(ep_row)
+
+    # WIP limit check
+    wip_cfg = queue_cfg.get("wip_limits") or CANON.get("wip_limits") or {"max_kb_prompt_episodes": 1, "max_render_episodes": 1}
+    wip_violations: list[str] = []
+    if not queue_cfg.get("override_wip"):
+        max_kb = int(wip_cfg.get("max_kb_prompt_episodes", 1))
+        max_ren = int(wip_cfg.get("max_render_episodes", 1))
+        if len(kb_prompt_active) > max_kb:
+            wip_violations.append(f"WIP_VIOLATION (KB/Prompt): {len(kb_prompt_active)} active ({', '.join(kb_prompt_active)}) > limit {max_kb}")
+        if len(render_active) > max_ren:
+            wip_violations.append(f"WIP_VIOLATION (Render): {len(render_active)} active ({', '.join(render_active)}) > limit {max_ren}")
+
+    legacy_ids = [f"EP_{ep_num(e):02d}" for e in (CANON.get("closed_legacy_episodes") or [])]
+    legacy_range = f"{legacy_ids[0]}–{legacy_ids[-1]}" if len(legacy_ids) >= 2 else (", ".join(legacy_ids) or "none")
+    legacy_summary = {
+        "count": len(legacy_ids),
+        "range": legacy_range,
+        "episodes": legacy_ids,
+        "decision": CANON.get("closed_legacy_decision") or {"confirmed_by": "user", "confirmed_at": "2026-12-23"},
+    }
+    legacy_rows: list[dict] = []
+    if include_legacy:
+        for ep_id_str in legacy_ids:
+            d = next((p for p in legacy_dirs if p.name == ep_id_str), None)
+            legacy_rows.append({
+                "episode_id": ep_id_str,
+                "status": "CLOSED_LEGACY",
+                "location": str(d.relative_to(root).as_posix()) if d else "archived",
+                "note": "Completed per user confirmation (2026-12-23) — lessons only",
+            })
+
+    ts = now_iso()
+    payload = {
+        "auto_generated_warning": "AUTO-GENERATED by fww_autopilot.py status-all — DO NOT EDIT MANUALLY",
+        "generated_at": ts,
+        "root": str(root),
+        "episode_count": len(rows),
+        "closed_legacy": legacy_summary,
+        "wip_limits": wip_cfg,
+        "wip_violations": wip_violations,
+        "episodes": rows,
+        **({"legacy_episodes": legacy_rows} if include_legacy else {}),
+    }
+    json_out = Path(args.json_out).resolve() if args.json_out else (root / "studio_status.json")
+    md_out = Path(args.md_out).resolve() if args.md_out else (root / "STUDIO_STATUS.md")
+    json_out.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    md_lines = [
+        "<!-- AUTO-GENERATED by fww_autopilot.py status-all — DO NOT EDIT MANUALLY -->",
+        "# FIN'S WONDER WORLD — STUDIO STATUS",
+        "",
+        f"> **File sinh tự động — KHÔNG sửa tay.** Cập nhật lúc `{ts}` bởi `fww_autopilot.py status-all`.",
+        f"> **Closed legacy:** `{legacy_range}` ({len(legacy_ids)} episodes, lessons only — completed per user confirmation `2026-12-23`).",
+        f"> **WIP limits:** max `{wip_cfg.get('max_kb_prompt_episodes', 1)}` KB/prompt + max `{wip_cfg.get('max_render_episodes', 1)}` render (queue: `studio_queue.json`).",
+    ]
+    if wip_violations:
+        md_lines.append(f"> **⚠️ WIP VIOLATIONS:** {' | '.join(wip_violations)}")
+    md_lines += [
+        "",
+        "| EP | Mode | Phase | Queue | Refs | CS / VT | Scenes / Clips | Owner | Blocker | Next Action |",
+        "| :--- | :--- | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- |",
+    ]
+    for r in rows:
+        refs_lbl = f"{'READY' if r['refs_ready'] else 'INCOMPLETE'} ({r['refs_present']})"
+        detail_p1 = f"cs:{r['contact_sheet']} · vt:{r['visual_truth']}"
+        media_lbl = f"{r['images']} · {r['videos']}"
+        md_lines.append(
+            f"| `{r['episode_id']}` | `{r['delivery_mode']}` | `{r['effective_phase']}` | {r['queue_status']} "
+            f"| {refs_lbl} | {detail_p1} | {media_lbl} | {r['owner']} | {r['blocker']} | {r['next_action']} |"
+        )
+    if include_legacy and legacy_rows:
+        md_lines += [
+            "",
+            "## Closed Legacy Episodes (`--include-legacy`, read-only)",
+            "",
+            "| EP | Status | Location | Note |",
+            "| :--- | :---: | :--- | :--- |",
+        ]
+        for lr in legacy_rows:
+            md_lines.append(f"| `{lr['episode_id']}` | `{lr['status']}` | `{lr['location']}` | {lr['note']} |")
+
+    md_out.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
+    print(f"Wrote {md_out} and {json_out} ({len(rows)} active episodes, {len(legacy_ids)} closed legacy)")
+    return 0
+
+
+def _parse_md_table_rows(path: Path) -> list[list[str]]:
+    """Extract non-header, non-separator Markdown table rows from an episode record file."""
+    if not path.exists():
+        return []
+    table_lines = [ln.strip() for ln in path.read_text(encoding="utf-8", errors="replace").splitlines() if ln.strip().startswith("|")]
+    if len(table_lines) <= 2:
+        return []
+    rows: list[list[str]] = []
+    for ln in table_lines[1:]:
+        cells = [c.strip() for c in ln.strip("|").split("|")]
+        if not cells or set("".join(cells)) <= set(":- "):
+            continue
+        if any(c for c in cells):
+            rows.append(cells)
+    return rows
+
+
+def cmd_pack_context(args: argparse.Namespace) -> int:
+    """Read-only L0 context pre-packer (L-01 AI Sandwich): emits phase-scoped canon + active Tier-3 state."""
+    ep_dir = Path(args.ep_dir).resolve()
+    if not ep_dir.exists():
+        print(f"Error: Episode directory not found: {ep_dir}", file=sys.stderr)
+        return 1
+    state = load_or_init_state(ep_dir)
+    ep_id = state_ep_id(state, ep_dir)
+    ds = derive_disk_state(ep_dir, state)
+    phase_arg = str(getattr(args, "phase", "auto")).lower()
+    if phase_arg == "auto":
+        m = re.match(r"PHASE_(\d+)", str(ds.get("phase_from_disk", "PHASE_1")))
+        phase_num = int(m.group(1)) if m else 1
+    else:
+        phase_num = int(phase_arg)
+
+    files = state.get("files", {})
+    failed_gates = [k for k, v in (state.get("last_audit") or {}).items() if isinstance(v, dict) and not v.get("passed")]
+    lines: list[str] = [f"# FWW L0 PACKED CONTEXT — {ep_label(ep_id)} (phase={phase_num})"]
+
+    # [1. EPISODE & GATE STATUS]
+    lines.append("\n## [1. EPISODE & GATE STATUS]")
+    lines.append(
+        f"- episode_id={ep_label(ep_id)} | skill_version={state.get('skill_version', SKILL_VERSION)} "
+        f"| current_phase={state.get('current_phase', '-')} | phase_from_disk={ds['phase_from_disk']}"
+    )
+    lines.append(
+        f"- scene_count={state.get('scene_count')} | cast_mode={state.get('cast_mode')} "
+        f"| images={ds['images_on_disk']}/{ds['expected_scenes']} | videos={ds['videos_on_disk']}/{ds['expected_clips']} "
+        f"| render_review={(state.get('render_review') or {}).get('status', '-')}"
+    )
+    if state.get("raw_concept"):
+        lines.append(f"- raw_concept: {state['raw_concept']}")
+    lines.append(f"- failed_gates: {', '.join(failed_gates) if failed_gates else 'all audited gates passed'}")
+    for w in ds.get("integrity_warnings") or []:
+        lines.append(f"- INTEGRITY_WARNING: {w}")
+
+    # [2. PHASE-SCOPED CANON LOCKS]
+    lines.append("\n## [2. PHASE-SCOPED CANON LOCKS]")
+    heights = ((CANON.get("scale_and_wardrobe_v76") or {}).get("character_heights_cm") or {
+        "char_fin": 85, "char_ruby": 115, "char_alex": 130, "char_emma": 167, "char_ben": 180,
+    })
+    lines.append("- character_heights_cm: " + ", ".join(f"{k}={v}cm" for k, v in heights.items()))
+    gf = CANON.get("google_flow_and_studio_director_v515") or {}
+    avoid_words = gf.get("flow_child_filter_avoid_words") or []
+    if phase_num in (1, 2, 3, 4) and avoid_words:
+        lines.append("- flow_child_filter_avoid_words: " + ", ".join(avoid_words))
+    if phase_num in (2, 3, 4):
+        vg = gf.get("video_generation") or {}
+        vqc = CANON.get("video_render_qc_v76") or {}
+        lines.append(
+            f"- prompt_caps: image_hard_cap=2400, max_chain_depth=2, video_max_refs=7, non_storyboard_max_root_refs=6, "
+            f"max_readable_chars=2, dialogue_max_wps={vg.get('english_dialogue_words_per_sec', 2.5)}, "
+            f"tail_min_margin_s={vqc.get('dialogue_tail_min_margin_sec', 1.2)} (rec 1.5s)"
+        )
+
+    # [3. TIER-3 ACTIVE RECORDS]
+    lines.append("\n## [3. TIER-3 ACTIVE RECORDS (EMPTY TEMPLATES SUPPRESSED)]")
+    include_sup = bool(getattr(args, "include_superseded", False))
+    record_status: dict[str, dict] = {}
+    for key, default_name in (
+        ("decisions", f"decisions_{ep_id}.md"),
+        ("lessons", f"lessons_{ep_id}.md"),
+        ("qc_notes", f"qc_notes_{ep_id}.md"),
+    ):
+        p = ep_dir / files.get(key, default_name)
+        if not p.exists():
+            lines.append(f"- {p.name}: MISSING")
+            record_status[key] = {"status": "MISSING", "active_rows": 0, "superseded_omitted": 0}
+            continue
+        rows = _parse_md_table_rows(p)
+        if not rows:
+            lines.append(f"- {p.name}: EMPTY_TEMPLATE")
+            record_status[key] = {"status": "EMPTY_TEMPLATE", "active_rows": 0, "superseded_omitted": 0}
+            continue
+        sup_omitted = 0
+        active: list[list[str]] = []
+        for r in rows:
+            if key == "decisions" and not include_sup and r[-1].upper().startswith("SUPERSEDED"):
+                sup_omitted += 1
+                continue
+            active.append(r)
+        sup_note = f" ({sup_omitted} superseded rows omitted)" if sup_omitted else ""
+        lines.append(f"- {p.name}: {len(active)} active row(s){sup_note}")
+        for r in active[-15:]:
+            lines.append("  * " + " | ".join(r))
+        record_status[key] = {"status": "ACTIVE", "active_rows": len(active), "superseded_omitted": sup_omitted}
+
+    # [4. TAG REGISTRY & VISUAL TRUTH LOCKS]
+    reg_summary: list[str] = []
+    if phase_num in (1, 2, 3, 4):
+        lines.append("\n## [4. TAG REGISTRY & VISUAL TRUTH LOCKS]")
+        reg_p = ep_dir / files.get("tag_registry", f"tag_registry_{ep_id}.md")
+        if reg_p.exists():
+            reg = Registry.from_file(reg_p, CANON, ep_id)
+            todos = [r.code for r in reg.rows if "(TODO)" in r.plain]
+            if todos:
+                lines.append(f"- REGISTRY_TODO_WARNING: {todos}")
+            for r in reg.rows:
+                entry = f"@{r.code} | {r.plain} | grid={r.grid or '-'} | {r.source}"
+                reg_summary.append(entry)
+                lines.append(f"  * {entry}")
+        else:
+            lines.append(f"- {reg_p.name}: MISSING")
+        vt_p = ep_dir / files.get("visual_truth", f"00_visual_truth_{ep_id}.md")
+        if vt_p.exists():
+            vt_lines = [
+                ln.strip() for ln in vt_p.read_text(encoding="utf-8", errors="replace").splitlines()
+                if ln.strip().startswith(("##", "###", "-", "*", "1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9.", "10."))
+            ]
+            lines.append(f"- {vt_p.name}: {len(vt_lines)} lock line(s)")
+            for vln in vt_lines[:30]:
+                lines.append(f"  {vln}")
+        else:
+            lines.append(f"- {vt_p.name}: MISSING")
+
+    # [5. TIMELINE & AUTO-QC SUMMARY]
+    lines.append("\n## [5. TIMELINE & AUTO-QC SUMMARY]")
+    timeline_info: dict = {"present": False}
+    ep_plan_p = ep_dir / files.get("edit_plan", "edit_plan.json")
+    if phase_num >= 2 and ep_plan_p.exists():
+        try:
+            ep_data = json.loads(ep_plan_p.read_text(encoding="utf-8"))
+            clips = [c for c in (ep_data.get("clips") or []) if isinstance(c, dict)]
+            total_dur = sum(float(c.get("duration_seconds", 0) or 0) for c in clips)
+            merged_ids = [str(c.get("clip_id")) for c in clips if "-" in str(c.get("clip_id", ""))]
+            modes: dict[str, int] = {}
+            for c in clips:
+                vm = str(c.get("video_mode") or "start_frame")
+                modes[vm] = modes.get(vm, 0) + 1
+            timeline_info = {
+                "present": True, "clips_count": len(clips), "total_duration_s": round(total_dur, 2),
+                "merged_clip_ids": merged_ids, "video_modes": modes,
+            }
+            lines.append(
+                f"- edit_plan.json: clips={len(clips)}, total_duration={total_dur:.1f}s, "
+                f"merged={len(merged_ids)} ({merged_ids[:8]}), modes={modes}"
+            )
+        except Exception as exc:
+            lines.append(f"- edit_plan.json: PARSE_ERROR ({exc})")
+    aqc_p = ep_dir / "qc_reports" / f"auto_qc_{ep_id}.json"
+    if phase_num >= 4 and aqc_p.exists():
+        try:
+            aqc = json.loads(aqc_p.read_text(encoding="utf-8"))
+            items = [it for it in (aqc.get("items") or []) if isinstance(it, dict)]
+            flagged = [it for it in items if str(it.get("verdict", "AUTO_PASS")) != "AUTO_PASS"]
+            lines.append(f"- auto_qc_{ep_id}.json: total={len(items)}, auto_pass={len(items) - len(flagged)}, flagged={len(flagged)}")
+            for fi in flagged[:15]:
+                lines.append(f"  * [{fi.get('kind')}:{fi.get('id')}] {fi.get('verdict')}")
+        except Exception as exc:
+            lines.append(f"- auto_qc_{ep_id}.json: PARSE_ERROR ({exc})")
+
+    text_out = "\n".join(lines)
+    max_chars = max(500, int(getattr(args, "max_chars", 12000) or 12000))
+    truncated = False
+    if len(text_out) > max_chars:
+        suffix = "\n... [TRUNCATED AT --max-chars; use slice-kb for scene cards]"
+        text_out = text_out[: max(0, max_chars - len(suffix))] + suffix
+        truncated = True
+
+    if getattr(args, "out", None):
+        out_p = Path(args.out)
+        out_p.parent.mkdir(parents=True, exist_ok=True)
+        out_p.write_text(text_out + "\n", encoding="utf-8")
+    if getattr(args, "json_out", None):
+        jp = Path(args.json_out)
+        jp.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "episode_id": ep_label(ep_id),
+            "phase": phase_num,
+            "phase_from_disk": ds["phase_from_disk"],
+            "failed_gates": failed_gates,
+            "character_heights_cm": heights,
+            "records": record_status,
+            "registry_count": len(reg_summary),
+            "timeline": timeline_info,
+            "truncated": truncated,
+            "char_length": len(text_out),
+        }
+        jp.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(text_out)
     return 0
 
 
@@ -1865,6 +3025,8 @@ def main() -> int:
     p_init.add_argument("--ep-id", help="2-digit episode ID (e.g. 03)")
     p_init.add_argument("--scenes", type=int, default=CANON["series_structure"]["default_scene_count"], help='Target scene count (e.g. 54 for HYBRID_54 or 60 for FULL_AI_60)')
     p_init.add_argument("--cast-mode", default=default_cast_mode(), choices=CANON["series_structure"]["cast_modes"])
+    p_init.add_argument("--delivery-mode", default="auto", choices=["auto", "muse2_macro", "flow_clips", "hybrid"],
+                        help="Delivery mode (default 'auto' detects from decisions_XX.md)")
     p_init.add_argument("--concept", default="", help="Raw episode anomaly idea from user")
 
     p_status = sub.add_parser("status", help="Show current Autopilot phase and file status")
@@ -1892,7 +3054,7 @@ def main() -> int:
 
     p_gate = sub.add_parser("gate-check", help="Run deterministic audit_gate.py across episode phase outputs")
     p_gate.add_argument("--ep-dir", required=True)
-    p_gate.add_argument("--phase", default="all", choices=["1", "2", "3", "3a", "3b", "3c", "all"],
+    p_gate.add_argument("--phase", default="all", choices=["1", "2", "3", "3a", "3b", "3c", "qc", "all"],
                         help="1 idea/refs, 2 kb + edit_plan + continuity ledger, 3a Mode 4A, 3b Mode 4B, 3c Mode 4C (storyboard sheets + video JSON)")
     p_gate.add_argument("--no-state-write", action="store_true", help="Do not update pipeline_state.json")
 
@@ -1907,6 +3069,9 @@ def main() -> int:
     p_ver.add_argument("--ep-dir", required=True)
     p_ver.add_argument("--json-out", help="Write machine-readable JSON verification report")
     p_ver.add_argument("--strict", action="store_true", help="Return non-zero on spec/staleness warnings too")
+    p_ver.add_argument("--auto-qc-json", help="Path to auto_qc_XX.json (defaults to <ep-dir>/qc_reports/auto_qc_XX.json if present)")
+    p_ver.add_argument("--run-auto-qc", action="store_true", help="Run E:\\studio_core auto_qc episode check before evaluating")
+    p_ver.add_argument("--gatekeeper", action="store_true", help="0-Token Gatekeeper mode: suppress AUTO_PASS items and wake only on errors/flagged items")
 
     p_ing = sub.add_parser("ingest-render", help="Deterministically match & ffprobe-verify downloaded renders (job_name / ID / perceptual dHash)")
     p_ing.add_argument("--ep-dir", required=True)
@@ -1924,9 +3089,28 @@ def main() -> int:
     p_cs.add_argument("--ep-dir", required=True)
     p_cs.add_argument("--write", action="store_true", help="Overwrite video_prompts_seedance_XX.md (default: batches/*.compiled.md preview)")
 
-    p_ss = sub.add_parser("sync-state", help="Sync pipeline_state.json phase/checkpoints with files on disk (dry run unless --apply)")
+    p_ss = sub.add_parser("sync-state", help="Sync pipeline_state.json disk facts without auto-approving human checkpoints (dry run unless --apply)")
     p_ss.add_argument("--ep-dir", required=True)
     p_ss.add_argument("--apply", action="store_true")
+    p_ss.add_argument("--allow-legacy", action="store_true", help="Explicitly allow syncing a closed legacy episode")
+
+    p_sa = sub.add_parser("status-all", help="Generate STUDIO_STATUS.md and studio_status.json across active EP_XX folders")
+    p_sa.add_argument("--root", default=".", help="Workspace root containing EP_XX folders (default: current directory)")
+    p_sa.add_argument("--md-out", help="Optional Markdown output path (default: <root>/STUDIO_STATUS.md)")
+    p_sa.add_argument("--json-out", help="Optional JSON output path (default: <root>/studio_status.json)")
+    p_sa.add_argument("--include-legacy", action="store_true", help="Include read-only table of closed legacy episodes")
+
+    p_vt = sub.add_parser("init-visual-truth", help="Create 00_visual_truth_XX.md (blocked before Checkpoint 1 unless --draft)")
+    p_vt.add_argument("--ep-dir", required=True)
+    p_vt.add_argument("--draft", action="store_true", help="Write a non-binding DRAFT (blocked from Phase 2)")
+
+    p_pc = sub.add_parser("pack-context", help="Pre-pack compact read-only L0 episode & phase context (suppresses empty templates & superseded rows)")
+    p_pc.add_argument("--ep-dir", required=True)
+    p_pc.add_argument("--phase", default="auto", choices=["auto", "1", "2", "3", "4", "5"])
+    p_pc.add_argument("--max-chars", type=int, default=12000)
+    p_pc.add_argument("--include-superseded", action="store_true")
+    p_pc.add_argument("--out", help="Optional Markdown output path")
+    p_pc.add_argument("--json-out", help="Optional structured JSON summary path")
 
     args = parser.parse_args()
     return {
@@ -1934,7 +3118,8 @@ def main() -> int:
         "heal": cmd_heal, "gate-check": cmd_gate_check, "export-flow": cmd_export_flow,
         "verify-render": cmd_verify_render, "ingest-render": cmd_ingest_render,
         "suggest-video-modes": cmd_suggest_video_modes, "compile-seedance": cmd_compile_seedance,
-        "sync-state": cmd_sync_state,
+        "sync-state": cmd_sync_state, "status-all": cmd_status_all, "init-visual-truth": cmd_init_visual_truth,
+        "pack-context": cmd_pack_context,
     }[args.cmd](args)
 
 

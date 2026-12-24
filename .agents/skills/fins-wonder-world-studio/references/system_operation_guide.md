@@ -1,25 +1,40 @@
-# HƯỚNG DẪN VẬN HÀNH HỆ THỐNG `FIN'S WONDER WORLD STUDIO` (`v7.8-FWW`)
+# HƯỚNG DẪN VẬN HÀNH HỆ THỐNG `FIN'S WONDER WORLD STUDIO` (`v7.9-FWW`)
 
 ## 1. Sơ Đồ Thư Mục Toàn Dự Án (`E:\Finn`)
 - `AGENTS.md` — Quy tắc tự động kích hoạt cho mọi phiên làm việc.
-- `.agents/skills/fins-wonder-world-studio/` — Bộ máy sản xuất chính thức của dự án (`SKILL.md`, `fww_canon.json`, `references/`, `scripts/`).
-- `cinema-critic-studio/` — Bộ não Phê bình Điện ảnh & Hoạt hình (`05_short_and_animation_branch.md` kích hoạt chính thức cho `FWW`).
-- `ai_film_production_v7_8_kit/` — Giáo trình & 8 mẫu prompt kỹ thuật `v7.8`.
-- `EP_00_MASTER_REFS/` — Kho Ref gốc chuẩn hóa của đại gia đình Fin (`Fin`, `Ben`, `Emma`, `Ruby`, `Alex`, `veh_01_family_suv`, `env_01_family_kitchen`, `env_ui_quiz_board`) + Báo cáo kiểm toán bộ bàn giao.
-- `EP_26/`, `EP_27/`, ... — Các tập sản xuất mới theo chuẩn `v7.8-FWW`:
-  - Đầu ra ảnh sản xuất mặc định: `EP_XX/image_XX.md` → `EP_XX/image/001.jpg`..`NNN.jpg`
-  - Đầu ra video sản xuất mặc định: `EP_XX/video_XX.md` (+ `video_prompts_seedance_XX.md`) → `EP_XX/video/001.mp4`..`NNN.mp4` (hoặc `002-003.mp4`)
-  - Đóng gói kênh & slide giáo viên: `EP_XX/youtube_pack_XX.md`
-- `hand_over_raw/` — Kho lưu trữ nguyên trạng các tập bàn giao thô (`Tập 22–25 ENG fin` và `Tập 21 ENW Tuan Anh` tách biệt) để tra cứu đối chiếu khi cần.
+- `.agents/skills/fins-wonder-world-studio/` — Bộ máy sản xuất chính thức (`SKILL.md`, `fww_canon.json`, `references/`, `scripts/`).
+- `STUDIO_STATUS.md` & `studio_status.json` — Bảng trạng thái toàn studio sinh tự động bởi `fww_autopilot.py status-all` (**KHÔNG sửa tay**).
+- `studio_queue.json` — Hàng đợi sản xuất do người dùng chỉnh sửa (`EP_41` `active_next`, `EP_42–EP_45` `queued`) + giới hạn WIP (`max 1` KB/prompt, `max 1` render).
+- `CHECKPOINT1_REVIEW_41_45.md` — Gói duyệt Checkpoint 1 một lần cho `EP_41–EP_45`.
+- `LESSONS_LEGACY_DIGEST.md` — Tóm tắt bài học & bảng ánh xạ cổng kiểm soát rút từ `DONE/EP_26..EP_40`.
+- `EP_00_MASTER_REFS/` — Kho Ref gốc chuẩn hóa của đại gia đình Fin.
+- `DONE/EP_26..EP_40/` — Các tập **Closed Legacy** (`fww_canon.json → closed_legacy_episodes`, xác nhận 2026-12-23): chỉ đọc để rút bài học, không đưa vào hàng đợi mở hay đề xuất Auto-QC/master/publish.
+- `EP_41/` .. `EP_45/` — Các tập đang hoạt động (`delivery_mode: muse2_macro`, `58` cảnh `100% [REAL]`).
 
 ## 2. Lệnh CLI Thường Dùng
+
 ```powershell
-# Khởi tạo tập mới (ví dụ EP_26)
-python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py init --ep-dir EP_26 --ep-id 26 --scenes 54 --cast-mode FIN_RUBY --concept "..."
+# Khởi tạo tập mới (tự nhận delivery_mode từ decisions_XX.md hoặc truyền --delivery-mode)
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py init --ep-dir EP_46 --ep-id 46 --scenes 58 --delivery-mode muse2_macro --concept "..."
 
-# Kiểm định toàn bộ hồ sơ của tập (Phase 1, 2, 3 hoặc all)
-python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py gate-check --ep-dir EP_26 --phase all
+# Đồng bộ trạng thái đĩa & đo Phase 1 readiness (dry-run; thêm --apply để ghi; tự sao lưu state cũ vào archive/)
+# Lưu ý: từ chối chạy trên closed legacy EP_26..EP_40 trừ khi truyền --allow-legacy
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py sync-state --ep-dir EP_41
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py sync-state --ep-dir EP_41 --apply
 
-# Hậu kiểm video 0.5s & trích khung cứu clip
-python .agents/skills/fins-wonder-world-studio/scripts/make_review_sheet.py EP_26/video/001.mp4
+# Xuất bảng trạng thái toàn studio (mặc định chỉ liệt kê tập đang mở; thêm --include-legacy để xem bảng legacy chỉ đọc)
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py status-all --root .
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py status-all --root . --include-legacy
+
+# Tạo 00_visual_truth_XX.md (chặn cứng bản chính thức khi Checkpoint 1 chưa duyệt; --draft tạo bản nháp bị gate Phase 2 chặn)
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py init-visual-truth --ep-dir EP_41
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py init-visual-truth --ep-dir EP_41 --draft
+
+# Kiểm định toàn bộ hồ sơ của tập (Phase 1, 2, 3, qc hoặc all)
+python .agents/skills/fins-wonder-world-studio/scripts/fww_autopilot.py gate-check --ep-dir EP_41 --phase 1 --no-state-write
 ```
+
+## 3. Quy Tắc Phase 1 Readiness, Hàng Đợi WIP & Visual Truth
+- **Phase 1 Readiness (`disk_facts.phase1_readiness`):** Đối chiếu `tag_registry_XX.md` với `refs/` (không sử dụng `refs_single/`), contact sheet (cảnh báo `contact_sheet_stale` nếu cũ hơn ref mới nhất) và `00_visual_truth_XX.md`.
+- **Chủ sở hữu (`owner`):** Thiếu asset Phase 1 → `agent`; đủ asset và chưa duyệt Checkpoint 1 → `user` (`Awaiting Checkpoint 1 approval`); script không bao giờ tự bật bất kỳ `human_checkpoints.*_approved` nào.
+- **Cổng Visual Truth:** Không tạo `00_visual_truth_XX.md` chính thức trước khi `human_checkpoints.idea_and_refs_approved = true`. Bản `DRAFT — NOT APPROVED` hoặc file chưa có duyệt Checkpoint 1 sẽ bị `audit_gate.py` chặn ở Phase 2 (`kb_XX.md`).

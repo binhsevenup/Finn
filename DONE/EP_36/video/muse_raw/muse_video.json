@@ -1,0 +1,40 @@
+{
+  "jobid": "task_1e33e8d5eb0e40b98225",
+  "displayJobId": "j1797569460000-task_1e33e8d5eb0e40b98225-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-18T04:51:00Z",
+  "createdAtMs": 1797569460000,
+  "updatedAtMs": 1797569573000,
+  "prompt": "In exactly 16:9 aspect ratio, 6 seconds, 24fps, high-end 3D stylized family animation matching image_1.\nLow doorway action shot at eye level on a locked static tripod, 35mm lens (zero drifting zoom). Keep Fin from image_2 (85 cm young cartoon boy, fluffy golden-blonde curls, rosy cheeks, huge dark-brown eyes, kelly-green frog-print strap-shoulder romper, no shoes or socks) standing firmly on both feet on the cream limestone threshold of the sunlit white botanical glasshouse from image_1, facing out through the wide-open white double glass doors toward the bright sunlit garden terrace.\nAction: Starting immediately from image_1, Fin excitedly swings the small honey-wood oval hand mirror with its dangling faceted crystal prism upward to catch a sunbeam—WHOOSH! A sudden strong garden breeze sweeps through the open white glass doors, lifting the entire flock of 7 large vivid hero butterflies (Monarch, electric Blue Morpho, sunny yellow, magenta-pink, emerald-teal, coral-rose, sky-blue swallowtail) and dozens of colorful distant butterflies straight out the open doors into the bright blue sky. Fin gasps in wide-eyed startled shock, lowers the mirror slightly in his right hand, and reaches his free left hand toward the escaping butterflies before freezing in stunned worry at the doorway. STOP.\nLighting: crisp ~5500K midday natural garden daylight pouring through the glasshouse roof and open doors with soft clean ambient bounce, zero dark shadows, zero text or subtitles.\nNative audio: loud rushing sunlit garden wind gust and dramatic swirling hundred-wing butterfly whoosh, soft startled toddler gasp; Fin speaks in a bright high-register US toddler boy voice with crisp A1–A2 pacing and panicked urgency from 0.4s to 2.7s: \"Whoa! Big wind! Stop, butterflies!\" Then Fin closes his lips in silent stunned expression with gentle fading breeze and distant garden bird ambience until the end of the clip, no background music.",
+  "accountId": "d52da1346ee3",
+  "account": "parkerhenry604xb@monteam.net",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 6,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/2227568bfe664140a431402308c6ef50.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/2227568bfe664140a431402308c6ef50.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/2227568bfe664140a431402308c6ef50.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/2227568bfe664140a431402308c6ef50.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:2227568bfe664140a431402308c6ef50.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 6364561,
+        "url": "http://127.0.0.1:8090/v1/media/2227568bfe664140a431402308c6ef50.mp4"
+      }
+    ]
+  }
+}

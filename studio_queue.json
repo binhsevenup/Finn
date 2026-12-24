@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-23",
+  "wip_limits": {
+    "max_kb_prompt_episodes": 1,
+    "max_render_episodes": 1
+  },
+  "order": [
+    "EP_41",
+    "EP_42",
+    "EP_43",
+    "EP_44",
+    "EP_45"
+  ],
+  "override_wip": false,
+  "notes": "Editable production queue for active episodes. Default order: EP_41 goes first (active_next), EP_42..EP_45 queued. Edit 'order' to change priority."
+}

@@ -1,0 +1,404 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_40",
+  "episode_dir": "E:\\Finn\\EP_40",
+  "scene_count": 58,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin Wrapped DAD as a Christmas Present! (KB_v4 58-scene 100% REAL fast-turn + 031-034 Wrong-Choice Dead-End Branch + 14-clip Pure Meta Muse Video 2 20-26s Macro Pack, <=2 chars/scene, strict kids-safe below-shoulder wrapping)",
+  "current_phase": "PHASE_5_VIDEOS_RENDERED",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": true,
+    "checkpoint_3_final_prompts_completed": true,
+    "inferred_from_disk_at": "2026-12-16T08:52:25+07:00"
+  },
+  "files": {
+    "tag_registry": "tag_registry_40.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_40.md",
+    "idea": "idea_40.md",
+    "ref_prompts": "ref_prompts_40.md",
+    "kb": "kb_40.md",
+    "image": "image_40.md",
+    "video": "video_40.md",
+    "thoai": "thoai_40.md",
+    "direct_video": "direct_video_40.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_40.md",
+    "storyboard_video": "storyboard_video_40.md",
+    "continuity_ledger": "continuity_ledger_40.md",
+    "decisions": "decisions_40.md",
+    "lessons": "lessons_40.md",
+    "qc_notes": "qc_notes_40.md",
+    "overview_report": "overview_40.html",
+    "video_seedance": "video_prompts_seedance_40.md",
+    "youtube_pack": "youtube_pack_40.md"
+  },
+  "batches": {
+    "kb_batches_done": [],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Gate 0 errors = text structure only. Only a human check of every rendered frame/video changes this.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-14T09:51:47+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_26",
+      "EP_27",
+      "EP_28",
+      "EP_29",
+      "EP_30",
+      "EP_31",
+      "EP_32",
+      "EP_33",
+      "EP_34",
+      "EP_35",
+      "EP_36",
+      "EP_37",
+      "EP_38",
+      "EP_39"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_ben_winter": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_00_MASTER_REFS\\refs\\char_ben_winter.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_ben_winter.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_fin_winter": {
+        "source_ep": "EP_00",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_00_MASTER_REFS\\refs\\char_fin_winter.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_fin_winter.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_36",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_36\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_40\\refs\\char_ruby.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "env_25_snowy_front_porch",
+      "env_26_christmas_living_room",
+      "props_ep40_grid",
+      "props_scale_ep40"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-22T08:31:19+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-22T08:31:19+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-22T08:31:19+07:00",
+      "skill_version": "7.8"
+    },
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-22T08:55:05+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-22T08:55:05+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-22T08:55:05+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-22T09:08:36+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-22T09:08:36+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-22T09:08:37+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-23T10:02:29+07:00",
+  "disk_sync": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "effective_phase": "PHASE_5_VIDEOS_RENDERED",
+    "delivery_mode": "muse2_macro",
+    "expected_units": {
+      "source": "render_manifest.json",
+      "scenes": 58,
+      "clips": 16,
+      "clip_ids": [
+        "M01a",
+        "M01b",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14a",
+        "M14b"
+      ]
+    },
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true,
+      "render_manifest": true
+    },
+    "expected_scenes": 58,
+    "images_on_disk": 58,
+    "missing_images": [],
+    "expected_clips": 16,
+    "videos_on_disk": 16,
+    "canonical_videos_on_disk": 13,
+    "total_mp4_files_on_disk": 16,
+    "versioned_videos": [
+      {
+        "filename": "EP40_023-026_wrapped_dad_present.mp4",
+        "clip_id": "M06",
+        "reason": "Non-standard replacement filename for M06 (023-026); original preserved untouched",
+        "in_render_manifest": true
+      },
+      {
+        "filename": "M07_027-030_22s (2).mp4",
+        "clip_id": "M07",
+        "reason": "Contains version suffix ' (2)'; original preserved untouched",
+        "in_render_manifest": true
+      },
+      {
+        "filename": "M08_031-034_26s_phuong_an_sai.mp4",
+        "clip_id": "M08",
+        "reason": "Contains descriptive suffix '_phuong_an_sai'",
+        "in_render_manifest": true
+      }
+    ],
+    "unmatched_videos": [],
+    "missing_videos": [],
+    "qc_rows": 16,
+    "integrity_warnings": [
+      "Versioned/non-canonical video 'EP40_023-026_wrapped_dad_present.mp4' (clip M06, Non-standard replacement filename for M06 (023-026); original preserved untouched) — declared in render_manifest.json",
+      "Versioned/non-canonical video 'M07_027-030_22s (2).mp4' (clip M07, Contains version suffix ' (2)'; original preserved untouched) — declared in render_manifest.json",
+      "Versioned/non-canonical video 'M08_031-034_26s_phuong_an_sai.mp4' (clip M08, Contains descriptive suffix '_phuong_an_sai') — declared in render_manifest.json"
+    ],
+    "stale_warnings": [],
+    "newest_media": "video/M14b_057-058_10s.mp4",
+    "owner": "user",
+    "blocker": "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)",
+    "next_action": "User reviews FLAGGED + sample AUTO_PASS clips and approves QC",
+    "synced_at": "2026-12-23T10:02:29+07:00"
+  },
+  "phase_entered_at": "2026-12-23T09:54:41+07:00",
+  "delivery_mode": "muse2_macro",
+  "expected_units": {
+    "source": "render_manifest.json",
+    "scenes": 58,
+    "clips": 16,
+    "clip_ids": [
+      "M01a",
+      "M01b",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M14a",
+      "M14b"
+    ]
+  },
+  "disk_facts": {
+    "phase_from_disk": "PHASE_5_VIDEOS_RENDERED",
+    "effective_phase": "PHASE_5_VIDEOS_RENDERED",
+    "delivery_mode": "muse2_macro",
+    "expected_units": {
+      "source": "render_manifest.json",
+      "scenes": 58,
+      "clips": 16,
+      "clip_ids": [
+        "M01a",
+        "M01b",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14a",
+        "M14b"
+      ]
+    },
+    "has": {
+      "refs": true,
+      "idea": true,
+      "kb": true,
+      "edit_plan": true,
+      "image_md": true,
+      "video_md": true,
+      "render_manifest": true
+    },
+    "expected_scenes": 58,
+    "images_on_disk": 58,
+    "missing_images": [],
+    "expected_clips": 16,
+    "videos_on_disk": 16,
+    "canonical_videos_on_disk": 13,
+    "total_mp4_files_on_disk": 16,
+    "versioned_videos": [
+      {
+        "filename": "EP40_023-026_wrapped_dad_present.mp4",
+        "clip_id": "M06",
+        "reason": "Non-standard replacement filename for M06 (023-026); original preserved untouched",
+        "in_render_manifest": true
+      },
+      {
+        "filename": "M07_027-030_22s (2).mp4",
+        "clip_id": "M07",
+        "reason": "Contains version suffix ' (2)'; original preserved untouched",
+        "in_render_manifest": true
+      },
+      {
+        "filename": "M08_031-034_26s_phuong_an_sai.mp4",
+        "clip_id": "M08",
+        "reason": "Contains descriptive suffix '_phuong_an_sai'",
+        "in_render_manifest": true
+      }
+    ],
+    "unmatched_videos": [],
+    "missing_videos": [],
+    "qc_rows": 16,
+    "integrity_warnings": [
+      "Versioned/non-canonical video 'EP40_023-026_wrapped_dad_present.mp4' (clip M06, Non-standard replacement filename for M06 (023-026); original preserved untouched) — declared in render_manifest.json",
+      "Versioned/non-canonical video 'M07_027-030_22s (2).mp4' (clip M07, Contains version suffix ' (2)'; original preserved untouched) — declared in render_manifest.json",
+      "Versioned/non-canonical video 'M08_031-034_26s_phuong_an_sai.mp4' (clip M08, Contains descriptive suffix '_phuong_an_sai') — declared in render_manifest.json"
+    ],
+    "stale_warnings": [],
+    "newest_media": "video/M14b_057-058_10s.mp4",
+    "owner": "user",
+    "blocker": "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)",
+    "next_action": "User reviews FLAGGED + sample AUTO_PASS clips and approves QC",
+    "synced_at": "2026-12-23T10:02:29+07:00"
+  },
+  "human_checkpoints": {
+    "idea_and_refs_approved": false,
+    "kb_approved": false,
+    "prompts_approved": false,
+    "qc_approved": false,
+    "master_approved": false,
+    "publish_approved": false,
+    "qc_approved_by": null,
+    "qc_approved_at": null,
+    "reviewed_ids": []
+  },
+  "master": {
+    "ready": false,
+    "path": null,
+    "resolution": null,
+    "duration_seconds": null,
+    "sha256": null,
+    "updated_at": null
+  },
+  "publish": {
+    "published": false,
+    "platform": "youtube",
+    "url": null,
+    "published_at": null
+  },
+  "owner": "user",
+  "blocker": "Awaiting human QC sign-off (human_checkpoints.qc_approved=false)",
+  "next_action": "User reviews FLAGGED + sample AUTO_PASS clips and approves QC"
+}

@@ -1,0 +1,40 @@
+{
+  "jobid": "task_ce31bfc0fe8a4012a1c7",
+  "displayJobId": "j1797576807000-task_ce31bfc0fe8a4012a1c7-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-18T06:53:27Z",
+  "createdAtMs": 1797576807000,
+  "updatedAtMs": 1797576956000,
+  "prompt": "In exactly 16:9 aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animation starting from image_1 and progressing to image_2 (strictly single full-frame cinema view, zero reference-sheet borders or grid panels).\nCharacters & Setting: Keep Fin (85 cm young cartoon boy, golden-blonde curls, kelly-green frog-print romper, no shoes or socks) matching image_3 on the bright ~5500K sunbeam flower terrace beside the tall wooden flower planter with a colorful rainbow pinwheel matching image_1, image_2, and image_4.\nMulti-Shot Sequence (straight hard cuts only, zero drifting zoom, zero morphing):\nShot 1 (0.0-2.8s) — 45-degree diagonal medium shot beside the rainbow pinwheel on a locked static tripod, 35mm lens (matching image_1): Starting from image_1, Fin trots eagerly beside the tall rainbow pinwheel and angles his wooden mirror steadily at its spinning blades, beaming a sparkling rainbow patch that draws vivid hero butterflies swooping down closer.\nShot 2 (2.8-5.5s) — Hard cut to a tight close-up of the spinning rainbow pinwheel and swooping Monarch and Blue Morpho butterflies on a locked static tripod, 50mm lens: Suddenly a brisk playful garden gust hits the pinwheel, spinning it into a fast blur and sweeping the startled butterflies sideways away toward the far white fence.\nShot 3 (5.5-8.0s) — Hard cut to a medium-wide shot of Fin on a locked static tripod, 35mm lens (matching image_2): Fin twists toward frame-right clutching his mirror with comical wide-eyed surprise (strictly dry eyes, zero tears), watching the wind carry the flock away, then leans forward ready to chase them. STOP.\nEmotion rule: STRICTLY dry eyes, zero tears, zero crying, zero sobbing on any character.\nLighting: crisp ~5500K midday natural daylight with soft clean ambient bounce, zero dark shadows, zero text or subtitles.\nNative audio: Playful plastic pinwheel whirring faster in a sudden breeze, quick butterfly wing flutter, startled toddler exclamation; Fin encourages excitedly (0.3s-3.5s): \"Point it at the pinwheel! Come down!\" Then exclaims in comical dismay (4.2s-6.5s): \"Oh no! Wind took them!\" Fading sunlit breeze until 8s. Strictly NO background music, NO musical score, NO soundtrack.",
+  "accountId": "e3381bfe142b",
+  "account": "heather.gibson885@monteam.net",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 8,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/ddcc6e63a2fa497485892c3874f5eefc.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/ddcc6e63a2fa497485892c3874f5eefc.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/ddcc6e63a2fa497485892c3874f5eefc.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/ddcc6e63a2fa497485892c3874f5eefc.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:ddcc6e63a2fa497485892c3874f5eefc.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10285361,
+        "url": "http://127.0.0.1:8090/v1/media/ddcc6e63a2fa497485892c3874f5eefc.mp4"
+      }
+    ]
+  }
+}

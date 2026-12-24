@@ -1,0 +1,772 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "EP_40",
+  "delivery_mode": "muse2_macro",
+  "generated_at": "2026-12-23T09:52:08+07:00",
+  "source_refs": {
+    "edit_plan": "edit_plan.json",
+    "thoai": "thoai_40.md",
+    "macro_plan": "batches/muse2_full_20_30s_40.json"
+  },
+  "summary": {
+    "expected_clip_count": 16,
+    "present_clip_count": 16,
+    "total_duration_seconds": 325.11,
+    "edit_plan_scene_count": 58,
+    "covered_scene_count": 58,
+    "missing_scenes": [],
+    "duplicate_scenes": [],
+    "thoai_lines_total": 58,
+    "all_clips_have_audio": true,
+    "resolutions": [
+      "1280x720"
+    ],
+    "human_qc_approved": false,
+    "auto_qc_pass_count": 12,
+    "auto_qc_flagged_count": 4,
+    "auto_qc_generated_at": "2026-12-23T09:58:49"
+  },
+  "clips": [
+    {
+      "clip_id": "M01a",
+      "scene_range": "001-002",
+      "scenes": [
+        "001",
+        "002"
+      ],
+      "filename": "M01a_001-002_12s.mp4",
+      "relative_path": "video/M01a_001-002_12s.mp4",
+      "version": "v2",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 12,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 2,
+      "expected_dialogue": [
+        "Ben: So... sleepy... just... one quick nap!",
+        "Fin: Whoa! Daddy fell asleep so fast!"
+      ],
+      "qc_verdict": "FLAGGED_WARN",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 12.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 1908567,
+      "sha256": "a2c245dd49b34abba5d9dd82d96a6e07b1c1d5c692dac4a26b5dfc5931bcafeb",
+      "mtime": "2026-12-22T14:09:24+07:00",
+      "qc_flags": [
+        "AUDIO_LINE_MISMATCH"
+      ],
+      "qc_wer": 0.417,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M01b",
+      "scene_range": "003-004",
+      "scenes": [
+        "003",
+        "004"
+      ],
+      "filename": "M01b_003-004_12s.mp4",
+      "relative_path": "video/M01b_003-004_12s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 12,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 2,
+      "expected_dialogue": [
+        "Fin: Wait... Dad is the biggest Christmas present!",
+        "Ruby: Fin! Is Mom's surprise ready yet?!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 12.021,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 11769505,
+      "sha256": "3edda714471b939619b2cdfb53724e88730def9cf2749f287e0a3705562a8be8",
+      "mtime": "2026-12-22T12:29:53+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.077,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M02",
+      "scene_range": "005-008",
+      "scenes": [
+        "005",
+        "006",
+        "007",
+        "008"
+      ],
+      "filename": "M02_005-008_22s.mp4",
+      "relative_path": "video/M02_005-008_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Shh! This gift is for Mom! Don't wake Dad!",
+        "Fin: Okay! Wrap super fast and super quiet!",
+        "Fin: Soft and loose... right below your shoulders!",
+        "Fin: Just one quiet piece of tape..."
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 5036789,
+      "sha256": "de6192547a874909f07959f9a0778fbd852c03ff346bc9b7296767f47e72aedd",
+      "mtime": "2026-12-22T11:57:28+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT"
+      ],
+      "qc_wer": 0.103,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M03",
+      "scene_range": "009-013",
+      "scenes": [
+        "009",
+        "010",
+        "011",
+        "012",
+        "013"
+      ],
+      "filename": "M03_009-013_26s.mp4",
+      "relative_path": "video/M03_009-013_26s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 26,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Fin: Uh-oh! Sticky strap! Let go!",
+        "Ben: Mmm... cozy... five more minutes...",
+        "Fin: Phew! Still asleep! Close call!",
+        "Fin: Whew! Now the green polka-dot paper!",
+        "Fin: Red stars, green dots, giant red bow!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 26.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 20240009,
+      "sha256": "40733082fcee133ccf63afd9b82894782d0037afd61b00421a46f88a17c99990",
+      "mtime": "2026-12-22T11:53:06+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT",
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 0.033,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M04",
+      "scene_range": "014-018",
+      "scenes": [
+        "014",
+        "015",
+        "016",
+        "017",
+        "018"
+      ],
+      "filename": "M04_014-018_24s.mp4",
+      "relative_path": "video/M04_014-018_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Fin: Uh-oh! Footsteps! Hide behind the table!",
+        "Ruby: Fin, why is a giant red bow moving?",
+        "Fin: Nothing! Just a big Christmas surprise!",
+        "Ben: Zzz... mmm...",
+        "Ruby: Wait... those are Dad's white shoes! Genius!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 24.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4304087,
+      "sha256": "020f4b540ad731fc67938f713f19178589d27b89ae2c8d381785406ff8ff4974",
+      "mtime": "2026-12-22T11:52:26+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT"
+      ],
+      "qc_wer": 0.133,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M05",
+      "scene_range": "019-022",
+      "scenes": [
+        "019",
+        "020",
+        "021",
+        "022"
+      ],
+      "filename": "M05_019-022_22s.mp4",
+      "relative_path": "video/M05_019-022_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Ruby: I am in! Let's decorate Dad's sneakers!",
+        "Fin: Teamwork! This gift is for Mom!",
+        "Ruby: Shh! Wrap Dad's feet tight—only his head shows!",
+        "Fin: Don't forget the big gift tag!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4116833,
+      "sha256": "7301f6948a6707c69b568622153cfa3a4e6d25f6e0303c9522776417f51c4d5f",
+      "mtime": "2026-12-22T11:54:19+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.036,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M06",
+      "scene_range": "023-026",
+      "scenes": [
+        "023",
+        "024",
+        "025",
+        "026"
+      ],
+      "filename": "EP40_023-026_wrapped_dad_present.mp4",
+      "relative_path": "video/EP40_023-026_wrapped_dad_present.mp4",
+      "version": "v2",
+      "is_versioned_filename": false,
+      "naming_note": "Non-standard replacement filename for M06 (023-026); original preserved untouched",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Tag under the bow... Santa hat here!",
+        "Ruby: Tie shiny gold ribbon... from neck to toe!",
+        "Fin: Ta-da! The biggest Christmas present ever!",
+        "Ruby: Quick! Let's check the tree before Mom comes!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 24.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 5224662,
+      "sha256": "e19ac2de410c847a7af096e6b216529d2aa295fc6be4c5e50a32060e8038d315",
+      "mtime": "2026-12-22T13:57:44+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.033,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M07",
+      "scene_range": "027-030",
+      "scenes": [
+        "027",
+        "028",
+        "029",
+        "030"
+      ],
+      "filename": "M07_027-030_22s (2).mp4",
+      "relative_path": "video/M07_027-030_22s (2).mp4",
+      "version": "v2",
+      "is_versioned_filename": true,
+      "naming_note": "Contains version suffix ' (2)'; original preserved untouched",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Ben: Hehe... my turn for a funny surprise!",
+        "Ben: Shh... Mom's real gift is right here!",
+        "Ben: Oops, footsteps! Back to fake snoring... zzz!",
+        "Fin: Hmm... gifts belong right under the Christmas tree!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4128605,
+      "sha256": "e463634cb88d7ba19542f3918648c0936feb1390415828e15c37eec666e1b840",
+      "mtime": "2026-12-22T14:04:09+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.138,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M08",
+      "scene_range": "031-034",
+      "scenes": [
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "filename": "M08_031-034_26s_phuong_an_sai.mp4",
+      "relative_path": "video/M08_031-034_26s_phuong_an_sai.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "Contains descriptive suffix '_phuong_an_sai'",
+      "planned_duration_seconds": 26,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Wait! Push the whole giant present under the tree!",
+        "Ruby: Huff! Puff! This giant sofa is way too heavy!",
+        "Ben: Hehe... not moving one tiny inch!",
+        "Fin: Oops! Dead end! Bring tree magic to the sofa!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 26.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 4484006,
+      "sha256": "a34e0c51a2506ae496488d2eeca21118a27b3e2e9c0efa6593803cfb6c66bae1",
+      "mtime": "2026-12-22T12:04:16+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.03,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M09",
+      "scene_range": "035-039",
+      "scenes": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "filename": "M09_035-039_24s.mp4",
+      "relative_path": "video/M09_035-039_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 5,
+      "expected_dialogue": [
+        "Fin: Alex, come fast! This gift is for Mom!",
+        "Alex: Whoa! What is inside this giant present?",
+        "Ruby: Look closely at the wiggling gift feet, Alex!",
+        "Ben: Wiggle, wiggle... hehe!",
+        "Fin: Whoa! The present moved! It is magic!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 24.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 8648165,
+      "sha256": "189124aefc73077db515d422bde2082bcc469ffdd915dd8d61e298652e8896c4",
+      "mtime": "2026-12-22T12:07:02+07:00",
+      "qc_flags": [
+        "AUDIO_TAIL_TIGHT"
+      ],
+      "qc_wer": 0.03,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M10",
+      "scene_range": "040-043",
+      "scenes": [
+        "040",
+        "041",
+        "042",
+        "043"
+      ],
+      "filename": "M10_040-043_22s.mp4",
+      "relative_path": "video/M10_040-043_22s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 22,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Fin: Mommy, hurry! This gift is for you!",
+        "Emma: Oh my! What is inside this big present?",
+        "Fin: It is a magic Christmas surprise, Mommy!",
+        "Ruby: Careful, Mom! This present likes to wiggle!"
+      ],
+      "qc_verdict": "FLAGGED_ERROR",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 22.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 5384182,
+      "sha256": "3853eb40f85861213eb5b91306c4c1db82575934252fedb183f9f69c2abc8158",
+      "mtime": "2026-12-22T12:04:54+07:00",
+      "qc_flags": [
+        "AUDIO_EXTRA_SPEECH",
+        "AUDIO_CUTOFF"
+      ],
+      "qc_wer": 0.31,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M11",
+      "scene_range": "044-047",
+      "scenes": [
+        "044",
+        "045",
+        "046",
+        "047"
+      ],
+      "filename": "M11_044-047_24s.mp4",
+      "relative_path": "video/M11_044-047_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Ben: Ho, ho, ho! Merry Christmas!",
+        "Fin: Whoa! My Christmas present can talk!",
+        "Ben: Surprise! Merry Christmas, everyone!",
+        "Ben: I was awake! Here is Mom's real gift!"
+      ],
+      "qc_verdict": "FLAGGED_ERROR",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 24.042,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 5691830,
+      "sha256": "945d411012b294b502f4aa88edad87a5fbbf7a0297eab4dbcd8d81b1fbf9cb21",
+      "mtime": "2026-12-22T12:11:11+07:00",
+      "qc_flags": [
+        "AUDIO_STUTTER",
+        "AUDIO_REPEAT_PHRASE",
+        "AUDIO_EXTRA_SPEECH"
+      ],
+      "qc_wer": 0.304,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M12",
+      "scene_range": "048-050",
+      "scenes": [
+        "048",
+        "049",
+        "050"
+      ],
+      "filename": "M12_048-050_20s.mp4",
+      "relative_path": "video/M12_048-050_20s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 20,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 3,
+      "expected_dialogue": [
+        "Emma: Hahaha! You tricked us all, Ben!",
+        "Fin: Hehe! Daddy was awake the whole time!",
+        "Ben: You wrapped me so gently, little helper!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 20.042,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 6636415,
+      "sha256": "8588baaa32555a806fce99c7cd04f4c8ddb91011eb6a8b63d2811417603f3d8a",
+      "mtime": "2026-12-22T12:13:03+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.15,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M13",
+      "scene_range": "051-054",
+      "scenes": [
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "filename": "M13_051-054_24s.mp4",
+      "relative_path": "video/M13_051-054_24s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 24,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 4,
+      "expected_dialogue": [
+        "Ruby: Teamwork! Let's fold the paper neatly!",
+        "Alex: Great job rolling the gold ribbon, Fin!",
+        "Emma: Best Christmas surprise ever, Fin!",
+        "Ben: The best gift is family. Right, Fin?"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 24.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 3884372,
+      "sha256": "3d6a467be0848aec3fc5b53aa2aefd07b257d2ed3c9a918a78dcaa5571e8494a",
+      "mtime": "2026-12-22T12:18:12+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.12,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M14a",
+      "scene_range": "055-056",
+      "scenes": [
+        "055",
+        "056"
+      ],
+      "filename": "M14a_055-056_11s.mp4",
+      "relative_path": "video/M14a_055-056_11s.mp4",
+      "version": "v1",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 11,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 2,
+      "expected_dialogue": [
+        "Fin: Yes! The best gift is family!",
+        "Ben: Now YOU are our favorite Christmas present!"
+      ],
+      "qc_verdict": "AUTO_PASS",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 11.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 1375993,
+      "sha256": "35e39fef8ee0d40e3345e2911dd7c10af13f78ef5394b6fe563de688366965ec",
+      "mtime": "2026-12-22T12:12:15+07:00",
+      "qc_flags": [],
+      "qc_wer": 0.0,
+      "qc_sha256_match": true
+    },
+    {
+      "clip_id": "M14b",
+      "scene_range": "057-058",
+      "scenes": [
+        "057",
+        "058"
+      ],
+      "filename": "M14b_057-058_10s.mp4",
+      "relative_path": "video/M14b_057-058_10s.mp4",
+      "version": "v2",
+      "is_versioned_filename": false,
+      "naming_note": "",
+      "planned_duration_seconds": 10,
+      "render_source": "muse-video-2.0",
+      "expected_dialogue_count": 2,
+      "expected_dialogue": [
+        "Fin: Hehe! Best gift is family!",
+        "Ben: Merry Christmas, everyone! See you next time!"
+      ],
+      "qc_verdict": "FLAGGED_ERROR",
+      "qc_human_approved": false,
+      "qc_evidence_files": [
+        "qc_reports/auto_qc_40.json",
+        "qc_reports/auto_qc_40.md",
+        "qc_reports/auto_qc_flagged_40.jpg"
+      ],
+      "duration_seconds": 10.0,
+      "width": 1280,
+      "height": 720,
+      "resolution": "1280x720",
+      "fps": 24.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "size_bytes": 9167330,
+      "sha256": "b448e9767acf36373675fe24324a1d0d810b4bc5613b41be392485c0a2620a87",
+      "mtime": "2026-12-22T14:09:41+07:00",
+      "qc_flags": [
+        "AUDIO_CUTOFF",
+        "AUDIO_EXTRA_SPEECH",
+        "AUDIO_CUTOFF",
+        "GHOST_SMEAR"
+      ],
+      "qc_wer": 1.0,
+      "qc_sha256_match": true
+    }
+  ],
+  "extra_files_in_video_dir": [
+    {
+      "filename": "thoai_40.md",
+      "relative_path": "video/thoai_40.md",
+      "role": "stray_text_copy",
+      "note": "Copy of thoai_40.md placed inside video/; kept untouched",
+      "size_bytes": 3107,
+      "sha256": "9a3bf6d8bfa14e819bc42593b9f122391fa57957e766e061f72c2b7445c87b42"
+    }
+  ]
+}

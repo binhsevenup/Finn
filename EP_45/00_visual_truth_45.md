@@ -1,0 +1,9 @@
+# EP_45 — 00 VISUAL TRUTH LOCK (APPROVED 2026-12-23)
+
+- **Ref QC Status:** `6/6 NEW` + `5/5 Family Inherited` = **`100% PASS (USABLE_CLEAN)`**, `1344x756` `16:9`, `~5500K` vibrant coastal daylight, `refs_single/` ready (with clean single-view seagull cutouts!).
+- **Pixel Truth Locks:**
+  - `env_35_boardwalk_icecream_stand` (`3x3`): Pastel-mint clapboard boardwalk stand, coral-and-cream scalloped striped awning, crisp `"ICE CREAM"` roof sign, `90 cm` white tiled counter, stainless-steel soft-serve dispenser with chunky red-capped pull-lever, `25 cm` pastel-mint 2-step stool, turquoise ocean horizon.
+  - `env_36_sunny_pier_plaza` (`3x3`, polished): Honey-oak wooden pier plaza, white rounded railing bollards, foreground round picnic table with OPEN white circular center ring (`cell_8`) and folded coral-and-cream striped umbrella leaning beside the leg, second shaded umbrella table, pastel-mint flip-top trash bin, distant `"ICE CREAM"` stand.
+  - `props_ep45_grid` (`5x2`) & `props_ep45_giant_tower_hero` (`single`, 100% synced): Chunky golden waffle cone with yellow-and-white scalloped paper collar holding smooth glossy 4-layer rainbow soft-serve in LOCKED bottom-to-top order: **(1) Pastel-Pink Strawberry → (2) Sunny Vanilla Cream → (3) Fresh Mint-Aqua → (4) Soft Blueberry-Lavender curled peak** (NO sprinkles on the tower; sprinkles stay in `#9` shaker for the Sundae Party!).
+  - `creature_seagull_ep45` (`4-view`, 100% synced to `#10`) & `refs_single/creature_seagull_{front,flight}.jpg`: Cute plump white-and-dove-grey cartoon coastal seagull, raised playful eyebrow, sunny-orange beak & webbed feet.
+  - `props_scale_ep45` (`review-only`, NEVER attach to scene prompts): Locks Fin `85 cm`, Ruby `115 cm` (pink bow on anatomical left / viewer-right), Giant Tower `150 cm`, Ben `180 cm`.

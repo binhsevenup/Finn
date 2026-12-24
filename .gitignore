@@ -46,3 +46,15 @@ _backup_pre_upgrade_*/
 
 # --- Heavy third-party tool bundles ---
 blender_lab/tools/
+
+# --- Secrets & local credentials (Zero-Trust L-05) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*client_secret*.json
+*credentials*.json
+*hatch_sess*
+*cookies*.txt
+

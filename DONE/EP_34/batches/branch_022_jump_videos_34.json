@@ -1,0 +1,54 @@
+[
+  {
+    "scene_id": "022B1",
+    "kb_trace": "Branch from EP_34 scene 022 | location: env_13_pine_forest_trail cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022B1:start @char_fin @env_13_pine_forest_trail @props_ep34_grid; keep exact character face, 85 cm proportions, green frog romper, and sunny creekside geometry. STRICTLY ONLY ONE toddler boy (Fin) in frame at all times. Camera: Shot 1 (0-8s): Low Toddler Eye-Level Action Shot (65 cm) behind the near-bank flat gray slab stone. Shot 1 (0s-8s): Standing dry on the near-bank flat gray stone before the crystal-clear 90 cm wide, 10 cm shallow colorful-pebble creek, Fin wears prop #2 (mint-green explorer backpack) and lets the wooden scout whistle on its sky-blue lanyard (prop #4) rest unused on his chest; he puffs out his rosy cheeks with a playful overconfident grin, bends both knees into a bouncy little frog-crouch swinging his arms back and forth, and springs cheerfully upward to try jumping across by himself! Lighting: crisp ~5500K midday pine-park sunlight sparkling on clear shallow pebbles, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–4.8s): \"Hmm... I do not need help! One, two, three... hop!\" (Fin speaks clearly from t=0.4s to t=4.8s with bouncy determined energy, then springs into his little frog hop. Clean >=1.5s visual tail margin before clip end.) Audio & Voice: gentle clear stream babble, playful rising woodwind bounce, cartoon spring *boing!* on hop. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: curious, bouncy, playful determination with clear slow A1-A2 pacing. Strictly zero injury, zero deep water, zero duplicate characters, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Hmm... I do not need help! One, two, three... hop!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "Low Toddler Eye-Level Action Shot (65 cm): Fin decides to jump solo instead of using his whistle, bends into a playful frog crouch on the dry gray stone, counts one-two-three, and springs forward."
+      }
+    ]
+  },
+  {
+    "scene_id": "022B2",
+    "kb_trace": "Branch from EP_34 scene 022 | location: env_13_pine_forest_trail cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022B2:start @char_fin @env_13_pine_forest_trail @props_ep34_grid; keep exact character face, 85 cm proportions, green frog romper, and sunny creekside geometry. STRICTLY ONLY ONE toddler boy (Fin) in frame, water strictly 10 cm ankle-deep and crystal-clear, 100% safe and playful with zero harm or crying. Camera: Shot 1 (0-8s): 45-Degree Creekside Medium-Wide Comedy Shot. Shot 1 (0s-8s): Fin's little frog hop lands short right in the middle of the crystal-clear 10 cm ankle-deep pebble creek — sitting down gently on the smooth colorful river pebbles with a bright sparkling ring of clear water droplets splashing playfully up (*SPLISH-SPLASH!*) while his mint-green backpack (prop #2) stays safely high and dry above the water! A tiny bright-green fern leaf flutters softly onto his golden curls as Fin blinks in goofy cartoon surprise and giggles at the cool splash. Lighting: crisp ~5500K midday sunlight sparkling through clear water droplets, zero yellow cast. Dialogue & Lip-Sync: Fin (0.6s–4.6s): \"Whoa... splish! Oops, that water is chilly!\" (Fin speaks clearly from t=0.6s to t=4.6s with comical surprise and a cute little shiver-giggle, then looks down at the ripples. Clean >=1.5s visual tail margin before clip end.) Audio & Voice: bright playful water *SPLISH-SPLASH!*, comical xylophone plink, light toddler giggle. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: goofy surprise, cheerful playful reaction, clear slow A1-A2 pacing. Strictly zero danger, zero crying, zero submersion, zero duplicate characters, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Whoa... splish! Oops, that water is chilly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "45-Degree Creekside Medium-Wide Comedy Shot: Fin lands gently sitting in the 10 cm ankle-deep crystal-clear pebble creek with a bright playful splash, backpack dry above water, tiny green leaf landing on his curls."
+      }
+    ]
+  },
+  {
+    "scene_id": "022B3",
+    "kb_trace": "Branch from EP_34 scene 022 | location: env_13_pine_forest_trail cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022B3:start @char_fin @env_13_pine_forest_trail @props_ep34_grid; keep exact character face, 85 cm proportions, damp-hem green frog romper, and sunny creekside geometry. STRICTLY ONLY ONE toddler boy (Fin) in frame. Camera: Shot 1 (0-8s): TRUE 180-Degree Reciprocal Medium Comedy Shot. Shot 1 (0s-8s): Standing right back up from the 10 cm shallow creek completely unhurt, Fin waddles comically like a tiny wet frog back onto the sunlit flat gray slab stone on the near bank; sparkling clear water droplets drip harmlessly from the damp hem of his green frog romper while his mint-green backpack (prop #2) stays dry and the tiny green leaf sits on top of his curly golden hair. Fin holds both arms out doing a cute playful wiggle-shake with a sheepish grin! Lighting: crisp ~5500K reciprocal midday sunlight glinting on water droplets, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–5.0s): \"Brrr... my frog suit is all wet! Oh no, too slippery!\" (Fin speaks clearly from t=0.4s to t=5.0s with funny playful shivers, then smiles sheepishly shaking off water drops. Clean >=1.5s visual tail margin before clip end.) Audio & Voice: squishy-splashy tiny footsteps stepping onto dry stone, comical light pizzicato waddle, cheerful birdsong. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: funny playful shiver, cute sheepish tone, clear slow A1-A2 pacing. Strictly zero tears, zero injury, zero duplicate characters, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Brrr... my frog suit is all wet! Oh no, too slippery!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "TRUE 180-Degree Reciprocal Medium Comedy Shot: Fin waddles safely back out of the 10 cm shallow creek onto the dry gray stone, dripping harmlessly with a tiny green leaf on his curls and doing a funny wiggle-shake."
+      }
+    ]
+  },
+  {
+    "scene_id": "022B4",
+    "kb_trace": "Branch from EP_34 scene 022 | location: env_13_pine_forest_trail cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022B4:start @char_fin @env_13_pine_forest_trail @props_ep34_grid; keep exact character face, 85 cm proportions, slightly damp-hem green frog romper, and sunny creekside geometry. STRICTLY ONLY ONE toddler boy (Fin) in frame. Camera: Shot 1 (0-8s): 45-Degree Creekside Medium-Close Warm Lesson Shot. Shot 1 (0s-8s): Standing safely back on the warm sunlit flat gray slab stone, Fin reaches up to pluck the tiny green leaf off his golden curls with a bright cheerful giggle, lets the leaf float gently onto the grass, and then lifts his smooth wooden scout whistle on its sky-blue lanyard (prop #4) up with both small hands — nodding wisely with sparkling dark-brown eyes ready to ask for help! Lighting: crisp ~5500K warm midday pine-forest sunlight, zero yellow cast. Dialogue & Lip-Sync: Fin (0.4s–5.2s): \"Haha... jumping alone was silly! Next time, I will ask for help!\" (Fin speaks clearly from t=0.4s to t=5.2s with warm cheerful self-awareness, then holds his wooden whistle ready with a proud smile. Clean >=1.5s visual tail margin before clip end.) Audio & Voice: cute toddler giggle, warm bright acoustic guitar lesson chord, soft breeze in pine trees. Voice direction (3-Force): Fin: Bright high-register US toddler boy voice: warm, cheerful, wise little explorer realization with clear slow A1-A2 pacing. Strictly zero sadness, zero injury, zero duplicate characters, zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "8s",
+    "dialogue": "Haha... jumping alone was silly! Next time, I will ask for help!",
+    "multi_shot_sequence": [
+      {
+        "duration": "8s",
+        "description": "45-Degree Creekside Medium-Close Warm Lesson Shot: Fin plucks the green leaf off his curls with a warm giggle and lifts his wooden scout whistle, realizing asking for help is the smarter choice."
+      }
+    ]
+  }
+]
