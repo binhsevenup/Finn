@@ -1,0 +1,84 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_50",
+  "episode_dir": "E:\\Finn\\EP_50",
+  "scene_count": 54,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin's Cardboard Rocket to the Moon",
+  "current_phase": "PHASE_1_REFS_APPROVED",
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": true,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "files": {
+    "tag_registry": "tag_registry_50.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_50.md",
+    "idea": "idea_50.md",
+    "ref_prompts": "ref_prompts_50.md",
+    "decisions": "decisions_50.md",
+    "qc_notes": "qc_notes_50.md",
+    "kb": "kb_50.md",
+    "image": "image_50.md",
+    "video": "video_50.md",
+    "thoai": "thoai_50.md",
+    "direct_video": "direct_video_50.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_50.md",
+    "storyboard_video": "storyboard_video_50.md",
+    "continuity_ledger": "continuity_ledger_50.md",
+    "lessons": "lessons_50.md",
+    "overview_report": "overview_50.html",
+    "video_seedance": "video_prompts_seedance_50.md",
+    "youtube_pack": "youtube_pack_50.md"
+  },
+  "refs": {
+    "expected": 11,
+    "present": 11,
+    "reused_ep00": 5,
+    "new": 6,
+    "independent_generation": true,
+    "rule": "No completed EP_46-EP_50 image used as reference for a later image; scale/state from EP_00 originals only, others text-only.",
+    "contact_sheet": "refs_contact_sheet_50.jpg"
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Checkpoint 1 refs approved by user 2026-12-25.",
+    "reviewed_ids": []
+  },
+  "last_audit": {
+    "kb": {
+      "passed": true,
+      "checked_at": "2026-12-25T10:34:35+07:00",
+      "skill_version": "7.8"
+    },
+    "edit_plan": {
+      "passed": true,
+      "checked_at": "2026-12-25T10:34:35+07:00",
+      "skill_version": "7.8"
+    },
+    "continuity_ledger": {
+      "passed": true,
+      "checked_at": "2026-12-25T10:34:35+07:00",
+      "skill_version": "7.8"
+    },
+    "image": {
+      "passed": true,
+      "checked_at": "2026-12-25T10:34:36+07:00",
+      "skill_version": "7.8"
+    },
+    "video": {
+      "passed": true,
+      "checked_at": "2026-12-25T10:34:36+07:00",
+      "skill_version": "7.8"
+    },
+    "video_seedance": {
+      "passed": true,
+      "checked_at": "2026-12-25T10:34:37+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-25T10:34:37+07:00"
+}

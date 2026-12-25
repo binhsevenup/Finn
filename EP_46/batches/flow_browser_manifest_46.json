@@ -1,0 +1,1565 @@
+{
+  "episode_id": "EP_46",
+  "generated_at": "2026-12-25T10:23:53+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_38_starfish_hall_giant_jellyfish_ep46",
+        "tool_tag": "@env_38_starfish_hall_giant_jellyfish_ep46",
+        "plain_name": "the starfish hall with the giant jellyfish",
+        "source": "[VARIANT: rendered PASS 2026-12-25]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\env_38_starfish_hall_giant_jellyfish_ep46.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "props_ep46_giant_jellyfish_hero",
+        "tool_tag": "@props_ep46_giant_jellyfish_hero",
+        "plain_name": "the giant plush jellyfish",
+        "source": "[NEW: EP_46]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\props_ep46_giant_jellyfish_hero.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_38_aquarium_starfish_hall",
+        "tool_tag": "@env_38_aquarium_starfish_hall",
+        "plain_name": "the aquarium starfish hall",
+        "source": "[NEW: EP_46]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\env_38_aquarium_starfish_hall.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep46_grid",
+        "tool_tag": "@props_ep46_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_46]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\props_ep46_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "creature_sea_turtle_ep46",
+        "tool_tag": "@creature_sea_turtle_ep46",
+        "plain_name": "the baby sea turtle",
+        "source": "[NEW: EP_46]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\creature_sea_turtle_ep46.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_37_aquarium_ocean_tunnel",
+        "tool_tag": "@env_37_aquarium_ocean_tunnel",
+        "plain_name": "the aquarium ocean tunnel",
+        "source": "[NEW: EP_46]",
+        "local_ref_path": "E:\\Finn\\EP_46\\refs\\env_37_aquarium_ocean_tunnel.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "005",
+        "006",
+        "010",
+        "018",
+        "020"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "040",
+        "051",
+        "053",
+        "054"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "022",
+        "028",
+        "031",
+        "036",
+        "039"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "049"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "009",
+        "014",
+        "016",
+        "052",
+        "055"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "058"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "007",
+        "012",
+        "017",
+        "041",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "024",
+        "033",
+        "035"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "011",
+        "042",
+        "050"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "023",
+        "032",
+        "057"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "034",
+        "037"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_sea_turtle_ep46",
+        "env_37_aquarium_ocean_tunnel"
+      ],
+      "scene_ids": [
+        "008",
+        "027"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_alex",
+        "char_emma",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "038"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_alex",
+        "char_emma",
+        "env_38_aquarium_starfish_hall"
+      ],
+      "scene_ids": [
+        "056"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_alex",
+        "char_emma",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "021"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "030"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "025"
+      ]
+    },
+    {
+      "wave_index": 18,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "013"
+      ]
+    },
+    {
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "019"
+      ]
+    },
+    {
+      "wave_index": 20,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "046"
+      ]
+    },
+    {
+      "wave_index": 21,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "029"
+      ]
+    },
+    {
+      "wave_index": 22,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "026"
+      ]
+    },
+    {
+      "wave_index": 23,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "props_ep46_giant_jellyfish_hero",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "015"
+      ]
+    },
+    {
+      "wave_index": 24,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "045"
+      ]
+    },
+    {
+      "wave_index": 25,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel"
+      ],
+      "scene_ids": [
+        "048"
+      ]
+    },
+    {
+      "wave_index": 26,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "043"
+      ]
+    },
+    {
+      "wave_index": 27,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_sea_turtle_ep46",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "scene_ids": [
+        "047"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep46_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2042,
+      "prompt_sha256": "bba3dac54b7aad6d",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). HOOK BEAT 1 (0.0s In-Media-Res): Fin runs two steps and hugs the GIANT 140 cm pastel-pink plush jellyfish (prop #2, 11 visible mint spots, exactly 8 mint-and-lavender ribbon tentacles) face-first, so the soft dome squishes around his golden curls and all eight ribbons flop over his shoulders like a silly wig. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Toddler-Eye Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · giant jellyfish upright prop #2 · first hug). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep46_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2012,
+      "prompt_sha256": "a68acecc231307f5",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Ruby stands beside the jellyfish and stretches one hand up to its dome, showing the 140 cm plush towers over Fin and even over Ruby, while Fin points up with both hands in amazement. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Straight-On Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · height comparison 85/115/140). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep46_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1955,
+      "prompt_sha256": "b6817336ce23890d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ben lifts the soft dome gently with both hands to show it is light, and one lavender ribbon slides down and loops loosely over the arm of his round glasses, making him blink cross-eyed at it. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 2 (row 1 col 2, straight-on medium view of round white starfish touch pool, bright sunlit ocean aquarium window behind, mint-green play mat, low wooden cubby shelf). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · first ribbon loop on Ben glasses). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep46_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1849,
+      "prompt_sha256": "c07c8b67a8d567af",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Emma dips the coral bubble wand (prop #5) and blows exactly three big soap bubbles that float over the jellyfish dome while Fin reaches up on tiptoe trying to catch the lowest one. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 4 (row 2 col 1, left-side wide view across mint-green play mat showing tall curved turquoise ocean window, potted plants, and starfish touch pool). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #5 coral-pink clear bubble wand. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · three bubbles floating). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep46_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2148,
+      "prompt_sha256": "83c2e0b9683fc53e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). HOOK BEAT 3 (Lock-the-Exit): Fin spins once with joy holding two ribbons, and a mint ribbon wraps softly around Ruby's pastel pink bow, gently tugging her head sideways as she squeaks. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Medium Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 1 · ribbon on Ruby bow + Ben glasses). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep46_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1980,
+      "prompt_sha256": "dc2bc9ab8be83e48",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ruby raises one palm like a tiny traffic guard and Fin freezes with one foot in the air, ribbons hanging still, learning the family rule for the day. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 1 · freeze beat). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep46_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2034,
+      "prompt_sha256": "b8ba328006a53bae",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex rolls in the teal toy submarine (prop #6) along the mat edge and a loose ribbon drapes over its tiny periscope, so the submarine looks like it is wearing a lavender scarf. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 5 (row 2 col 2, reverse center view across starfish hall looking toward low bookshelf, potted greenery, and bright white curved ceiling skylight). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #6 chunky teal-and-yellow toy submarine on smooth wheels. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 1 · ribbon on submarine periscope). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep46_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_sea_turtle_ep46",
+        "env_37_aquarium_ocean_tunnel"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1632,
+      "prompt_sha256": "8cce01b65bc28c8e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_sea_turtle_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the baby sea turtle (45 cm cute stylized mint-green sea turtle with big expressive eyes and smooth patterned shell behind curved tunnel glass). Through the curved tunnel glass, the baby sea turtle swims slowly alongside Fin and taps the glass once with a flipper, and Fin taps back gently with one fingertip. **Environment:** @env_37_aquarium_ocean_tunnel cell 2 (row 1 col 2, medium eye-level view alongside curved turquoise glass wall of ocean tunnel with coral reef and swimming sea life behind glass). Single full frame, no 3x3 grid. **Props:** Clean aquarium background with no extra handheld props. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Shot through tunnel glass, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · turtle behind glass, no contact). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep46_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1927,
+      "prompt_sha256": "3b065b556587a82e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). Fin tries the fast way and pulls his two ribbons hard, but the soft knot in the middle only squeezes tighter and Ben's glasses tilt further, proving fast does not work. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 3 (row 1 col 3, diagonal corner view across mint-green play mat toward arched ocean tunnel doorway and coral-pink cushion cluster). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · knot tightens, prop #3 state begins). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep46_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1997,
+      "prompt_sha256": "66a09b28ad2432bb",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Ruby lifts two ribbons like a jump-rope arch and Fin crawls under on hands and knees, popping out the other side with one ribbon still looped around his ankle. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Mat-Level Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · ribbon on Fin ankle). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep46_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1959,
+      "prompt_sha256": "1c235e16a990d7cc",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Emma kneels and holds the chunky mint magnifying glass (prop #8) over the soft knot so Fin can see exactly which ribbon goes over and which goes under. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 8 (row 3 col 2, close-up low angle near mint play mat edge and starfish pool rim with bright clean turquoise water reflections). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #8 chunky mint-green toy magnifying glass. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Close Medium Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · knot inspected). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep46_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1925,
+      "prompt_sha256": "871f3d83505ff5bd",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers). One soap bubble drifts down and pops softly on the jellyfish dome, and Fin and Alex both freeze with round surprised mouths while the ribbons sway. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 4 (row 2 col 1, left-side wide view across mint-green play mat showing tall curved turquoise ocean window, potted plants, and starfish touch pool). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · freeze beat). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep46_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2121,
+      "prompt_sha256": "7d63630333b17f95",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Alex steps back from a ribbon, his heel lands on the coral starfish cushion (prop #7), and he windmills his arms in a slow silly wobble without falling, while Ruby reaches out to steady him. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 5 (row 2 col 2, reverse center view across starfish hall looking toward low bookshelf, potted greenery, and bright white curved ceiling skylight). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #7 round coral-pink plush starfish floor cushion. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Medium Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · near-miss cameo). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep46_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1919,
+      "prompt_sha256": "880d95a12290b466",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). Fin pops the sky-blue bucket (prop #9) on his head like a captain helmet, salutes Ben, and Ben salutes back while a ribbon drapes over the bucket rim. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #9 light-blue beach bucket. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · bucket helmet). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep46_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_emma",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2051,
+      "prompt_sha256": "811dafdbd1f5a357",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_emma, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers). Emma holds the ribbon still while Ruby slowly unwinds it from her pink bow loop by loop, and both cheer quietly when the bow pops free, still on her anatomical left side. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 2 (row 1 col 2, straight-on medium view of round white starfish touch pool, bright sunlit ocean aquarium window behind, mint-green play mat, low wooden cubby shelf). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · Ruby bow freed). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep46_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2091,
+      "prompt_sha256": "1e36bada49923d04",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). The knotted jellyfish leans slowly sideways like a sleepy tower and Fin pushes the coral cushion under its dome just in time, so it lands with a soft plush bounce. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #7 round coral-pink plush starfish floor cushion. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · jellyfish leaning on cushion). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep46_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2065,
+      "prompt_sha256": "c98887b9ee2044de",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex opens the top plain picture book (prop #10, zero text) to a big jellyfish picture and Fin points at the pictured tentacles, then at the real ribbons, matching them one by one. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 7 (row 3 col 1, high diagonal overview of starfish hall showing mint play mat, white touch pool, coral cushions, and arched tunnel entrance). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #1 small 40 cm pastel-pink plush jellyfish; prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #10 stack of wordless pastel picture books. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Over-Shoulder Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · counting ribbons). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep46_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1990,
+      "prompt_sha256": "6bb546991ddfe7df",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Fin stands back-to-back with the leaning jellyfish, stretches both arms up, and still cannot reach the dome top, while Ruby measures the gap with her hand. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 2 · height callback). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep46_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1957,
+      "prompt_sha256": "011518b363d087e1",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ben, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). As Ben lifts the jellyfish upright again, a free ribbon loops around Emma's cream cardigan sleeve and another stays on Ben's wrist, linking the parents like a soft pink chain. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 4 (row 2 col 1, left-side wide view across mint-green play mat showing tall curved turquoise ocean window, potted plants, and starfish touch pool). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · Emma sleeve + Ben wrist linked). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep46_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2130,
+      "prompt_sha256": "7ab5502f88980a53",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Fin takes the front ribbon like a train driver, Ruby holds the next loop, and the whole family chain is ready to walk slowly toward the ocean tunnel doorway together. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Master Shot, 24mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · family chain formed). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep46_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_alex",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1931,
+      "prompt_sha256": "57116f6ece221401",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_alex, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers). Emma counts the family chain out loud touching each ribbon loop in turn while Alex holds his loop up high, making sure nobody is left out before they move. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 3 (row 1 col 3, diagonal corner view across mint-green play mat toward arched ocean tunnel doorway and coral-pink cushion cluster). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · chain counted). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep46_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1926,
+      "prompt_sha256": "74c092ff31053b1e",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). The family chain shuffles slowly into the ocean tunnel, Ben carrying the jellyfish dome high while Fin leads at toddler pace under the curved glass and turquoise water. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 1 (row 1 col 1, wide centered view down bright curved glass underwater aquarium tunnel with turquoise water, colorful coral reef, swimming fish, light wood floor, and soft coral benches). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Tunnel Master Shot, 24mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · entering tunnel). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep46_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1931,
+      "prompt_sha256": "69428942045435b6",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Fin forgets and hurries three quick steps, the ribbon chain stretches and wobbles, and Ruby leans back like an anchor until everyone stops. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 4 (row 2 col 1, side angle beside coral-pink tunnel bench looking across light wood floor toward curved glass aquarium arch). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Diagonal Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · chain wobbles). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep46_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1842,
+      "prompt_sha256": "3485fd898060cc15",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_emma, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers). Emma starts a slow clapping chant and Fin matches each clap with one careful step, ribbons swaying gently in rhythm. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 2 (row 1 col 2, medium eye-level view alongside curved turquoise glass wall of ocean tunnel with coral reef and swimming sea life behind glass). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · rhythm restored). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep46_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1572,
+      "prompt_sha256": "28d02e403e1a953c",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex rolls the toy submarine ahead like a tiny guide train and Fin follows its path along the tunnel walkway, keeping the chain straight. **Environment:** @env_37_aquarium_ocean_tunnel cell 9 (row 3 col 3, exit approach along curved glass ocean tunnel opening into bright white starfish hall). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #6 chunky teal-and-yellow toy submarine on smooth wheels. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Side Tracking Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · guided path). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep46_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1644,
+      "prompt_sha256": "d04558edc98f2392",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Emma blows a small trail of bubbles ahead of the chain and Ruby pops each one slowly with one fingertip as they pass, one pop per careful step. **Environment:** @env_37_aquarium_ocean_tunnel cell 5 (row 2 col 2, mid-tunnel curve angle with overhead circular skylight rings and glowing clean turquoise water overhead). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #5 coral-pink clear bubble wand. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · bubble trail). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep46_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_sea_turtle_ep46",
+        "env_37_aquarium_ocean_tunnel"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1578,
+      "prompt_sha256": "77e2b30fc99b1457",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_sea_turtle_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the baby sea turtle (45 cm cute stylized mint-green sea turtle with big expressive eyes and smooth patterned shell behind curved tunnel glass). At a round porthole window the baby turtle presses its nose to the glass and Fin presses his nose to the same spot from the other side, both cross-eyed and giggling. **Environment:** @env_37_aquarium_ocean_tunnel cell 8 (row 3 col 2, close-up view beside circular aquarium porthole windows and light teal handrail along tunnel wall). Single full frame, no 3x3 grid. **Props:** Clean aquarium background with no extra handheld props. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Close Medium Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · turtle boop). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep46_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1818,
+      "prompt_sha256": "242dfc83c04aa225",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). A ribbon stretches across the walkway at Ben's chest height and tall Ben limbo-bends under it in slow motion while Fin watches with both hands on his cheeks. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 6 (row 2 col 3, low toddler-eye view along light wood walkway beside railing and curved glass wall). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Medium Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · Ben limbo). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep46_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1907,
+      "prompt_sha256": "4f742265f80e4ed7",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ruby, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Ruby holds a ribbon low near the floor and Emma steps over it one careful foot at a time like a dancer, cardigan sleeve still looped. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 3 (row 1 col 3, reverse view down ocean tunnel toward bright sunlit starfish hall doorway at far end). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · Emma steps over). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep46_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1884,
+      "prompt_sha256": "8d6f9e64d6f8062f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers). The sliding knot settles around Fin's waist like a soft pink belt with ribbons hanging like a skirt, and Alex kneels to inspect it without pulling. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 2 (row 1 col 2, medium eye-level view alongside curved turquoise glass wall of ocean tunnel with coral reef and swimming sea life behind glass). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tangle stage 3 · ribbon belt on Fin). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep46_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1893,
+      "prompt_sha256": "0473d2235189ab9a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). Fin raises one finger with a big idea and announces he will spin fast to unwind everything at once, while Ben raises both eyebrows in worry. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 1 (row 1 col 1, wide centered view down bright curved glass underwater aquarium tunnel with turquoise water, colorful coral reef, swimming fish, light wood floor, and soft coral benches). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Medium Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (wrong-choice setup · spin plan). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep46_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1908,
+      "prompt_sha256": "3f1856a8c0ca92c8",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Fin spins once and the ribbons fly out in a pink circle, wrapping one extra loop around Ruby's arm instead of unwinding. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 4 (row 2 col 1, side angle beside coral-pink tunnel bench looking across light wood floor toward curved glass aquarium arch). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (wrong-choice 1 · extra loop on Ruby). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep46_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1834,
+      "prompt_sha256": "bb99a6528e715f64",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_emma, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers). Fin spins again the other way, the knot squeezes tighter around his waist belt, and Emma reaches out to steady his wobbling shoulders. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 5 (row 2 col 2, mid-tunnel curve angle with overhead circular skylight rings and glowing clean turquoise water overhead). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (wrong-choice 2 · knot tighter). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep46_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1992,
+      "prompt_sha256": "a50f7b13f28fcbd0",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). The whole chain sits down on the walkway in a dizzy row, ribbons everywhere, while the jellyfish dome rests on the cushion like a pink umbrella. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 7 (row 3 col 1, elevated three-quarter exterior-style cutaway perspective of curved aquarium tunnel walkway). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #7 round coral-pink plush starfish floor cushion. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** High Overview Two-Shot, 24mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (wrong-choice 3 · chain seated). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep46_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1838,
+      "prompt_sha256": "5bd3ae684a06e023",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Emma breathes in slowly with raised hands and Fin copies her, shoulders dropping, ribbons settling still around them. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 2 (row 1 col 2, medium eye-level view alongside curved turquoise glass wall of ocean tunnel with coral reef and swimming sea life behind glass). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Calm Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm reset · breathing). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep46_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1922,
+      "prompt_sha256": "5e76366f6c64d2fa",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ben lifts the jellyfish dome high above his head so all eight ribbons hang straight down like a curtain, and the knot slides loose where everyone can see it. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 1 (row 1 col 1, wide centered view down bright curved glass underwater aquarium tunnel with turquoise water, colorful coral reef, swimming fish, light wood floor, and soft coral benches). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Low-Angle Two-Shot, 24mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (untangle begins · ribbons hang straight). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep46_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1912,
+      "prompt_sha256": "18e1592584a680ae",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_alex, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers). Ruby slowly unwinds the extra loop from Alex's arm, counting each turn out loud, and Alex shakes his free arm happily. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 4 (row 2 col 1, side angle beside coral-pink tunnel bench looking across light wood floor toward curved glass aquarium arch). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (untangle · Alex freed). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep46_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_emma",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1816,
+      "prompt_sha256": "d27cc14b7b9f270c",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_emma, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers). Alex slides the ribbon loop off Emma's cardigan sleeve with two careful fingers and Emma flexes her free hand with a smile. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 3 (row 1 col 3, reverse view down ocean tunnel toward bright sunlit starfish hall doorway at far end). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (untangle · Emma freed). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep46_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1813,
+      "prompt_sha256": "9adc8f56959e4452",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). Ben holds the dome steady while Fin slowly crawls backward out of his ribbon belt, one careful wiggle at a time, until the last loop slips off his ankle. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 6 (row 2 col 3, low toddler-eye view along light wood walkway beside railing and curved glass wall). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (untangle · Fin freed last). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep46_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2140,
+      "prompt_sha256": "57f3d491205339a9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Back in the starfish hall, the giant jellyfish stands upright and clean again (prop #2 state), ribbons hanging neat, and Fin and Ruby hug it gently from opposite sides without squeezing. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Master Two-Shot, 24mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean again · jellyfish upright prop #2). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep46_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1874,
+      "prompt_sha256": "0a387f9b836cf8e9",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex rolls the toy submarine in one slow victory circle around the jellyfish base and Fin salutes it like a captain, bucket helmet nowhere in sight. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 5 (row 2 col 2, reverse center view across starfish hall looking toward low bookshelf, potted greenery, and bright white curved ceiling skylight). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #6 chunky teal-and-yellow toy submarine on smooth wheels; prop #9 light-blue beach bucket. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · victory circle). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep46_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1937,
+      "prompt_sha256": "e52dcfe613c3fe68",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). The jellyfish becomes a soft reading cushion on the mint mat, Emma sits beside it with a plain picture book and Fin leans his cheek against the dome, listening. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 7 (row 3 col 1, high diagonal overview of starfish hall showing mint play mat, white touch pool, coral cushions, and arched tunnel entrance). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #1 small 40 cm pastel-pink plush jellyfish; prop #7 round coral-pink plush starfish floor cushion; prop #10 stack of wordless pastel picture books. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** High Overview Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm · reading cushion). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep46_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1733,
+      "prompt_sha256": "e990f0f4f32b0258",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ruby holds the book and tells a slow turtle story while Fin hugs the mint plush turtle (prop #4) and makes it swim through the air in slow circles. **Environment:** @env_38_aquarium_starfish_hall cell 2 (row 1 col 2, straight-on medium view of round white starfish touch pool, bright sunlit ocean aquarium window behind, mint-green play mat, low wooden cubby shelf). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #4 soft mint-green plush sea turtle toy; prop #10 stack of wordless pastel picture books. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm · plush turtle play). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep46_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1968,
+      "prompt_sha256": "284626c214936197",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex parks the toy submarine neatly beside the touch-pool rim and Fin pats its periscope like a goodnight tap, ribbons nowhere near it this time. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 8 (row 3 col 2, close-up low angle near mint play mat edge and starfish pool rim with bright clean turquoise water reflections). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle); prop #6 chunky teal-and-yellow toy submarine on smooth wheels. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Close Medium Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm · submarine parked). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep46_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1644,
+      "prompt_sha256": "24b21c26cfd3fed1",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Emma blows three gentle bubbles again and Ruby catches one on her fingertip without popping it, holding her breath in delight. **Environment:** @env_38_aquarium_starfish_hall cell 4 (row 2 col 1, left-side wide view across mint-green play mat showing tall curved turquoise ocean window, potted plants, and starfish touch pool). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #5 coral-pink clear bubble wand. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm · bubble catch). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep46_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1637,
+      "prompt_sha256": "453a4edf0c4c3a37",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ben holds the sky-blue bucket while Fin carefully puts the bubble wand and magnifier inside one at a time, tidying the play corner together. **Environment:** @env_38_aquarium_starfish_hall cell 5 (row 2 col 2, reverse center view across starfish hall looking toward low bookshelf, potted greenery, and bright white curved ceiling skylight). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #5 coral-pink clear bubble wand; prop #8 chunky mint-green toy magnifying glass; prop #9 light-blue beach bucket. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (tidy-up · props into bucket). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep46_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_sea_turtle_ep46",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1546,
+      "prompt_sha256": "a1bd21e5220b4945",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_sea_turtle_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the baby sea turtle (45 cm cute stylized mint-green sea turtle with big expressive eyes and smooth patterned shell behind curved tunnel glass). Fin holds the magnifier up to the porthole and the baby turtle's smiling face looks big and round through the lens, making Fin giggle. **Environment:** @env_37_aquarium_ocean_tunnel cell 8 (row 3 col 2, close-up view beside circular aquarium porthole windows and light teal handrail along tunnel wall). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #8 chunky mint-green toy magnifying glass. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Close Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm · magnifier turtle). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep46_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_37_aquarium_ocean_tunnel"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1617,
+      "prompt_sha256": "3c72b67a5bd9a495",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). The baby turtle waves one flipper behind the glass and Fin and Ruby wave back slowly with matching big arm waves. **Environment:** @env_37_aquarium_ocean_tunnel cell 2 (row 1 col 2, medium eye-level view alongside curved turquoise glass wall of ocean tunnel with coral reef and swimming sea life behind glass). Single full frame, no 3x3 grid. **Props:** Clean aquarium background with no extra handheld props. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (calm · turtle farewell). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep46_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1795,
+      "prompt_sha256": "5552b269422b2088",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). The family walks the tunnel again untangled, Ben carrying the jellyfish neatly while Fin leads at the same slow chant pace, nobody linked by ribbons. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 9 (row 3 col 3, exit approach along curved glass ocean tunnel opening into bright white starfish hall). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Side Tracking Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · untangled walk). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep46_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1894,
+      "prompt_sha256": "1760e8f1f0ff2a40",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_emma, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers). Fin holds exactly one ribbon gently like holding a friend's hand and walks three slow steps without pulling, and Emma nods with proud approval. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Low Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · gentle ribbon hold). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep46_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2030,
+      "prompt_sha256": "c5044bfc588b431b",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ruby hands Fin the small 30 cm plush jellyfish (prop #1) and Fin holds it up beside the giant one, comparing small and big with wide eyes. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 2 (row 1 col 2, straight-on medium view of round white starfish touch pool, bright sunlit ocean aquarium window behind, mint-green play mat, low wooden cubby shelf). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #1 small 40 cm pastel-pink plush jellyfish; prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (clean · small vs giant). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep46_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1969,
+      "prompt_sha256": "b00c01df2106f91e",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ben kneels to Fin's eye level beside the giant jellyfish and shares the lesson warmly while Fin nods and pats the dome gently. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Warm Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (moral beat · kneeling Ben). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep46_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2038,
+      "prompt_sha256": "a11481e18fb406c9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). BUTTON GAG: Fin hugs the small jellyfish and one tiny ribbon flops softly onto the tip of his nose, making him cross-eyed while Ruby bursts out laughing. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 6 (row 2 col 3, low toddler-eye (85 cm) angle across mint-green play mat beside round starfish touch pool and coral cushions). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #1 small 40 cm pastel-pink plush jellyfish; prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Tight Medium Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (button gag · ribbon on Fin nose). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep46_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2001,
+      "prompt_sha256": "1d4265434aa0ae3d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). BUTTON GAG: A giant jellyfish ribbon drifts down and lands softly on Ruby's pink bow again, and this time Ruby just smiles and lifts it off slowly herself. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 2 (row 1 col 2, straight-on medium view of round white starfish touch pool, bright sunlit ocean aquarium window behind, mint-green play mat, low wooden cubby shelf). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (button gag · bow callback). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep46_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1901,
+      "prompt_sha256": "425543986a975cd4",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). BUTTON GAG: One lavender ribbon loops over Ben's glasses arm one last time and Fin points and giggles while Ben slowly slides it off with one finger. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 4 (row 2 col 1, left-side wide view across mint-green play mat showing tall curved turquoise ocean window, potted plants, and starfish touch pool). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (button gag · glasses callback). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep46_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_alex",
+        "env_38_aquarium_starfish_hall"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1596,
+      "prompt_sha256": "b70e24f50844b693",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde shoulder-length hair, round glasses, lavender top under cream knit cardigan, pastel floral skirt, white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, bright brown eyes, blue denim jacket over kelly-green dinosaur graphic tee, khaki shorts, blue-white sneakers). BUTTON GAG: A last soap bubble lands on Emma's nose and stays there shining while Alex covers his mouth laughing and Emma crosses her eyes at it. **Environment:** @env_38_aquarium_starfish_hall cell 5 (row 2 col 2, reverse center view across starfish hall looking toward low bookshelf, potted greenery, and bright white curved ceiling skylight). Single full frame, no 3x3 grid. **Props:** Clean aquarium background with no extra handheld props. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (button gag · bubble nose). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep46_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep46_giant_jellyfish_hero",
+        "env_37_aquarium_ocean_tunnel",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1888,
+      "prompt_sha256": "fe2e2d3bf0f9fed9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep46_giant_jellyfish_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut-brown hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pastel-pink daisy corduroy pinafore, white frilly socks, pink-white sneakers). Fin turns to camera in the tunnel and waves in exaggerated slow motion while Ruby copies him, ribbons and turtle both calm behind them. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_37_aquarium_ocean_tunnel cell 3 (row 1 col 3, reverse view down ocean tunnel toward bright sunlit starfish hall doorway at far end). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #3 giant 140 cm pastel-pink plush jellyfish (11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles in soft playful tangle). **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (outro setup · slow wave). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep46_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep46_giant_jellyfish_hero",
+        "env_38_starfish_hall_giant_jellyfish_ep46",
+        "env_38_aquarium_starfish_hall",
+        "props_ep46_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2054,
+      "prompt_sha256": "dd6f025d9dadfa21",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep46_giant_jellyfish_hero, @env_38_starfish_hall_giant_jellyfish_ep46 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy chestnut-brown hair, trimmed beard, round black glasses, sage-green polo shirt, beige chinos, white sneakers). FINAL OUTRO: Fin with the small jellyfish and Ben beside the giant jellyfish wave goodbye together in the bright starfish hall, ribbons neat and everyone smiling. Giant jellyfish lock: 140 cm pastel-pink dome with curved smiling eyes, rosy cheeks, 11 visible mint spots, 8 mint-and-lavender plush ribbon tentacles. **Environment:** @env_38_aquarium_starfish_hall cell 1 (row 1 col 1, wide bright aquarium starfish play hall with round white shallow starfish touch pool on mint-green play mat, coral-pink floor cushions on right, low wooden bookshelf with wordless color blocks, arched tunnel doorway, bright ocean window). Single full frame, no 3x3 grid. **Props:** @props_ep46_grid — prop #1 small 40 cm pastel-pink plush jellyfish; prop #2 giant 140 cm pastel-pink plush jellyfish with 11 visible mint spots and 8 mint-and-lavender plush ribbon tentacles. **Lighting:** bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast. **Camera:** Wide Outro Two-Shot, 24mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel aquarium palette, single uninterrupted 16:9 frame. **Consistency Lock:** keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, giant jellyfish 140 cm) and visual truth state (final outro · neat ribbons). **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    }
+  ]
+}

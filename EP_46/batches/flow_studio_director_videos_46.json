@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep46_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0010–0016 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Medium Shot, 35mm. Steady eye-level hold framing Fin during hook beat 1: fin hugs the giant jellyfish face-first Shot 1 (0s-6s): Low Toddler-Eye Medium Shot, 35mm: Scene 001 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): Fin runs two steps and hugs the GIANT 140 cm pastel-pink plush jellyfish (prop #2, 11 visible mint spots, exactly 8 mint-and-lavender ribbon tentacles) face-first, so the soft dome squishes around his golden curls and all eight ribbons flop over his shoulders like a silly wig. Scene 001 follow-through: Fin finishes \"Whoa! A giant jellyfish!\" cleanly and settles into a bright smiling reaction matching clean - giant jellyfish upright prop #2 - first hug. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Whoa! A giant jellyfish!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush squish, happy toddler giggle, gentle aquarium water hum.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · giant jellyfish upright prop #2 · first hug. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9c3714b5edb43d1f",
+    "dialogue": "Whoa! A giant jellyfish!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Medium Shot, 35mm: Scene 001 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): Fin runs two steps and hugs the GIANT 140 cm pastel-pink plush jellyfish (prop #2, 11 visible mint spots, exactly 8 mint-and-lavender ribbon tentacles) face-first, so the soft dome squishes around his golden curls and all eight ribbons flop over his shoulders like a silly wig. Scene 001 follow-through: Fin finishes \"Whoa! A giant jellyfish!\" cleanly and settles into a bright smiling reaction matching clean - giant jellyfish upright prop #2 - first hug."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep46_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0017–0023 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 38 aquarium starfish hall Shot 1 (0s-6s): Straight-On Medium Two-Shot, 35mm: Scene 002 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 002 core action: Ruby stands beside the jellyfish and stretches one hand up to its dome, showing the 140 cm plush towers over Fin and even over Ruby, while Fin points up with both hands in amazement. Scene 002 follow-through: Fin finishes \"It is bigger than me!\" cleanly and settles into a bright smiling reaction matching clean - height comparison 85/115/140. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"It is bigger than me!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft ribbon rustle, amazed sister gasp.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · height comparison 85/115/140. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bbe57cf9bcfa7550",
+    "dialogue": "It is bigger than me!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Medium Two-Shot, 35mm: Scene 002 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 002 core action: Ruby stands beside the jellyfish and stretches one hand up to its dome, showing the 140 cm plush towers over Fin and even over Ruby, while Fin points up with both hands in amazement. Scene 002 follow-through: Fin finishes \"It is bigger than me!\" cleanly and settles into a bright smiling reaction matching clean - height comparison 85/115/140."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep46_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0024–0030 | kb location: env_38_aquarium_starfish_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_ben @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting ben lifts the dome, tentacle finds his glasses Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 003 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 003 core action: Ben lifts the soft dome gently with both hands to show it is light, and one lavender ribbon slides down and loops loosely over the arm of his round glasses, making him blink cross-eyed at it. Scene 003 follow-through: Ben finishes \"Oh! My glasses!\" cleanly and settles into a bright smiling reaction matching clean - first ribbon loop on Ben glasses. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.1s): \"Oh! My glasses!\" (Ben speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: plush lift whoosh, comical glasses wobble.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · first ribbon loop on Ben glasses. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7e461ccd69921649",
+    "dialogue": "Oh! My glasses!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 003 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 003 core action: Ben lifts the soft dome gently with both hands to show it is light, and one lavender ribbon slides down and loops loosely over the arm of his round glasses, making him blink cross-eyed at it. Scene 003 follow-through: Ben finishes \"Oh! My glasses!\" cleanly and settles into a bright smiling reaction matching clean - first ribbon loop on Ben glasses."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep46_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0031–0037 | kb location: env_38_aquarium_starfish_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_emma @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift keeping clean clear Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 004 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 004 core action: Emma dips the coral bubble wand (prop #5) and blows exactly three big soap bubbles that float over the jellyfish dome while Fin reaches up on tiptoe trying to catch the lowest one. Scene 004 follow-through: Emma finishes \"Look, Fin. Three bubbles!\" cleanly and settles into a bright smiling reaction matching clean - three bubbles floating. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Look, Fin. Three bubbles!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle bubble blow, soft pop sparkle.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · three bubbles floating. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "64762b0724a40a09",
+    "dialogue": "Look, Fin. Three bubbles!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 004 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 004 core action: Emma dips the coral bubble wand (prop #5) and blows exactly three big soap bubbles that float over the jellyfish dome while Fin reaches up on tiptoe trying to catch the lowest one. Scene 004 follow-through: Emma finishes \"Look, Fin. Three bubbles!\" cleanly and settles into a bright smiling reaction matching clean - three bubbles floating."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep46_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0038–0044 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Medium Two-Shot, 28mm. Gentle optical push-in focusing on hook beat 3: fin spins, ribbon wraps ruby's bow Shot 1 (0s-6s): Wide Medium Two-Shot, 28mm: Scene 005 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 005 core action: HOOK BEAT 3 (Lock-the-Exit): Fin spins once with joy holding two ribbons, and a mint ribbon wraps softly around Ruby's pastel pink bow, gently tugging her head sideways as she squeaks. Scene 005 follow-through: Ruby finishes \"Fin! My bow!\" cleanly and settles into a bright smiling reaction matching tangle stage 1 - ribbon on Ruby bow + Ben glasses. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Fin! My bow!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon swish, sister squeak, toddler laugh.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 1 · ribbon on Ruby bow + Ben glasses. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "93a3144ae3c7578b",
+    "dialogue": "Fin! My bow!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Medium Two-Shot, 28mm: Scene 005 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 005 core action: HOOK BEAT 3 (Lock-the-Exit): Fin spins once with joy holding two ribbons, and a mint ribbon wraps softly around Ruby's pastel pink bow, gently tugging her head sideways as she squeaks. Scene 005 follow-through: Ruby finishes \"Fin! My bow!\" cleanly and settles into a bright smiling reaction matching tangle stage 1 - ribbon on Ruby bow + Ben glasses."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep46_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0045–0051 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_ruby @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 35mm. Steady eye-level hold framing Ruby during move slowly, please Shot 1 (0s-6s): Low Medium Two-Shot, 35mm: Scene 006 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 006 core action: Ruby raises one palm like a tiny traffic guard and Fin freezes with one foot in the air, ribbons hanging still, learning the family rule for the day. Scene 006 follow-through: Ruby finishes \"Move slowly, please.\" cleanly and settles into a bright smiling reaction matching tangle stage 1 - freeze beat. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Move slowly, please.\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: sudden freeze, soft ribbon settle.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 1 · freeze beat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e28eeb8dbd3f6a81",
+    "dialogue": "Move slowly, please.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 35mm: Scene 006 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 006 core action: Ruby raises one palm like a tiny traffic guard and Fin freezes with one foot in the air, ribbons hanging still, learning the family rule for the day. Scene 006 follow-through: Ruby finishes \"Move slowly, please.\" cleanly and settles into a bright smiling reaction matching tangle stage 1 - freeze beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep46_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0052–0058 | kb location: env_38_aquarium_starfish_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_alex @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Alex across env 38 aquarium starfish hall Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 007 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 007 core action: Alex rolls in the teal toy submarine (prop #6) along the mat edge and a loose ribbon drapes over its tiny periscope, so the submarine looks like it is wearing a lavender scarf. Scene 007 follow-through: Alex finishes \"My submarine has a scarf!\" cleanly and settles into a bright smiling reaction matching tangle stage 1 - ribbon on submarine periscope. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.0s): \"My submarine has a scarf!\" (Alex speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: toy wheels rumble, playful brother laugh.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 1 · ribbon on submarine periscope. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2fa1d925e811835a",
+    "dialogue": "My submarine has a scarf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 007 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 007 core action: Alex rolls in the teal toy submarine (prop #6) along the mat edge and a loose ribbon drapes over its tiny periscope, so the submarine looks like it is wearing a lavender scarf. Scene 007 follow-through: Alex finishes \"My submarine has a scarf!\" cleanly and settles into a bright smiling reaction matching tangle stage 1 - ribbon on submarine periscope."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep46_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0059–0065 | kb location: env_37_aquarium_ocean_tunnel cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_fin @creature_sea_turtle_ep46 @env_37_aquarium_ocean_tunnel; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot through tunnel glass, 35mm. Subtle low-angle tilt-up highlighting the baby turtle follows Shot 1 (0s-6s): Medium Shot through tunnel glass, 35mm: Scene 008 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 008 core action: Through the curved tunnel glass, the baby sea turtle swims slowly alongside Fin and taps the glass once with a flipper, and Fin taps back gently with one fingertip. Scene 008 follow-through: Fin finishes \"Hello, little turtle!\" cleanly and settles into a bright smiling reaction matching clean - turtle behind glass, no contact. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Hello, little turtle!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft glass tap, muffled water bubbles.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · turtle behind glass, no contact. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "10a24b1c7576e6ad",
+    "dialogue": "Hello, little turtle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot through tunnel glass, 35mm: Scene 008 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 008 core action: Through the curved tunnel glass, the baby sea turtle swims slowly alongside Fin and taps the glass once with a flipper, and Fin taps back gently with one fingertip. Scene 008 follow-through: Fin finishes \"Hello, little turtle!\" cleanly and settles into a bright smiling reaction matching clean - turtle behind glass, no contact."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep46_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0066–0072 | kb location: env_38_aquarium_starfish_hall cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_fin @char_ben @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift keeping tangle stage 2 clear Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 009 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 009 core action: Fin tries the fast way and pulls his two ribbons hard, but the soft knot in the middle only squeezes tighter and Ben's glasses tilt further, proving fast does not work. Scene 009 follow-through: Ben finishes \"Slowly, Fin. Slowly.\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - knot tightens, prop #3 state begins. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.1s): \"Slowly, Fin. Slowly.\" (Ben speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon stretch squeak, dad gentle warning.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · knot tightens, prop #3 state begins. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b135b6f3e9dd32ae",
+    "dialogue": "Slowly, Fin. Slowly.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 009 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 009 core action: Fin tries the fast way and pulls his two ribbons hard, but the soft knot in the middle only squeezes tighter and Ben's glasses tilt further, proving fast does not work. Scene 009 follow-through: Ben finishes \"Slowly, Fin. Slowly.\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - knot tightens, prop #3 state begins."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep46_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0073–0079 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Mat-Level Shot, 28mm. Gentle optical push-in focusing on fin crawls under the ribbons Shot 1 (0s-6s): Low Mat-Level Shot, 28mm: Scene 010 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 010 core action: Ruby lifts two ribbons like a jump-rope arch and Fin crawls under on hands and knees, popping out the other side with one ribbon still looped around his ankle. Scene 010 follow-through: Fin finishes \"I can go under!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - ribbon on Fin ankle. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"I can go under!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft crawling pats, ribbon rustle.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · ribbon on Fin ankle. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5bee19d0e33eceb6",
+    "dialogue": "I can go under!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Mat-Level Shot, 28mm: Scene 010 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 010 core action: Ruby lifts two ribbons like a jump-rope arch and Fin crawls under on hands and knees, popping out the other side with one ribbon still looped around his ankle. Scene 010 follow-through: Fin finishes \"I can go under!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - ribbon on Fin ankle."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep46_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0080–0086 | kb location: env_38_aquarium_starfish_hall cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_emma @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Medium Two-Shot, 50mm. Steady eye-level hold framing Emma during emma finds the knot with the magnifier Shot 1 (0s-6s): Close Medium Two-Shot, 50mm: Scene 011 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 011 core action: Emma kneels and holds the chunky mint magnifying glass (prop #8) over the soft knot so Fin can see exactly which ribbon goes over and which goes under. Scene 011 follow-through: Emma finishes \"Look. Over, then under.\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - knot inspected. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Look. Over, then under.\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle magnifier tap, curious toddler hum.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · knot inspected. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5f6f5c4c99bae4e1",
+    "dialogue": "Look. Over, then under.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Medium Two-Shot, 50mm: Scene 011 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 011 core action: Emma kneels and holds the chunky mint magnifying glass (prop #8) over the soft knot so Fin can see exactly which ribbon goes over and which goes under. Scene 011 follow-through: Emma finishes \"Look. Over, then under.\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - knot inspected."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep46_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0087–0093 | kb location: env_38_aquarium_starfish_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_fin @char_alex @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 38 aquarium starfish hall Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 012 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 012 core action: One soap bubble drifts down and pops softly on the jellyfish dome, and Fin and Alex both freeze with round surprised mouths while the ribbons sway. Scene 012 follow-through: Alex finishes \"Pop! Do not move!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - freeze beat. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Pop! Do not move!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: single soft bubble pop, held breath.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · freeze beat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dee05fc1d3355fdc",
+    "dialogue": "Pop! Do not move!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 012 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 012 core action: One soap bubble drifts down and pops softly on the jellyfish dome, and Fin and Alex both freeze with round surprised mouths while the ribbons sway. Scene 012 follow-through: Alex finishes \"Pop! Do not move!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - freeze beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep46_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0094–0100 | kb location: env_38_aquarium_starfish_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_alex @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Medium Two-Shot, 28mm. Subtle low-angle tilt-up highlighting near-miss: alex and the cushion Shot 1 (0s-6s): Wide Medium Two-Shot, 28mm: Scene 013 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 013 core action: Alex steps back from a ribbon, his heel lands on the coral starfish cushion (prop #7), and he windmills his arms in a slow silly wobble without falling, while Ruby reaches out to steady him. Scene 013 follow-through: Ruby finishes \"Careful, Alex!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - near-miss cameo. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Careful, Alex!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cushion squish, wobble whoosh.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · near-miss cameo. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fd676f2d8565e23d",
+    "dialogue": "Careful, Alex!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Medium Two-Shot, 28mm: Scene 013 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 013 core action: Alex steps back from a ribbon, his heel lands on the coral starfish cushion (prop #7), and he windmills his arms in a slow silly wobble without falling, while Ruby reaches out to steady him. Scene 013 follow-through: Ruby finishes \"Careful, Alex!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - near-miss cameo."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep46_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0101–0107 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_fin @char_ben @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 35mm. Calm medium optical drift keeping tangle stage 2 clear Shot 1 (0s-6s): Low Medium Two-Shot, 35mm: Scene 014 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 014 core action: Fin pops the sky-blue bucket (prop #9) on his head like a captain helmet, salutes Ben, and Ben salutes back while a ribbon drapes over the bucket rim. Scene 014 follow-through: Fin finishes \"I am Captain Fin!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - bucket helmet. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"I am Captain Fin!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: bucket hollow bonk, dad chuckle.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · bucket helmet. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9fea6422ba28bd54",
+    "dialogue": "I am Captain Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 35mm: Scene 014 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 014 core action: Fin pops the sky-blue bucket (prop #9) on his head like a captain helmet, salutes Ben, and Ben salutes back while a ribbon drapes over the bucket rim. Scene 014 follow-through: Fin finishes \"I am Captain Fin!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - bucket helmet."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep46_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0108–0114 | kb location: env_38_aquarium_starfish_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_ruby @char_emma @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on ruby frees her bow Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 015 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 015 core action: Emma holds the ribbon still while Ruby slowly unwinds it from her pink bow loop by loop, and both cheer quietly when the bow pops free, still on her anatomical left side. Scene 015 follow-through: Ruby finishes \"Yes! My bow is free!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - Ruby bow freed. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Yes! My bow is free!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow ribbon unwind, quiet cheer.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · Ruby bow freed. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "27a8f720b2440f85",
+    "dialogue": "Yes! My bow is free!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 015 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 015 core action: Emma holds the ribbon still while Ruby slowly unwinds it from her pink bow loop by loop, and both cheer quietly when the bow pops free, still on her anatomical left side. Scene 015 follow-through: Ruby finishes \"Yes! My bow is free!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - Ruby bow freed."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep46_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0115–0121 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_ben @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Two-Shot, 28mm. Steady eye-level hold framing Ben during the jellyfish leans, cushion catches it Shot 1 (0s-6s): Wide Two-Shot, 28mm: Scene 016 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 016 core action: The knotted jellyfish leans slowly sideways like a sleepy tower and Fin pushes the coral cushion under its dome just in time, so it lands with a soft plush bounce. Scene 016 follow-through: Ben finishes \"Good catch, Fin!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - jellyfish leaning on cushion. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.1s): \"Good catch, Fin!\" (Ben speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow lean creak, cushion plush bounce.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · jellyfish leaning on cushion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "81c85f0efd0a9e62",
+    "dialogue": "Good catch, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Two-Shot, 28mm: Scene 016 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 016 core action: The knotted jellyfish leans slowly sideways like a sleepy tower and Fin pushes the coral cushion under its dome just in time, so it lands with a soft plush bounce. Scene 016 follow-through: Ben finishes \"Good catch, Fin!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - jellyfish leaning on cushion."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep46_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0122–0128 | kb location: env_38_aquarium_starfish_hall cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_alex @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Over-Shoulder Medium Shot, 35mm. Smooth lateral optical glide tracking Alex across env 38 aquarium starfish hall Shot 1 (0s-6s): Over-Shoulder Medium Shot, 35mm: Scene 017 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 017 core action: Alex opens the top plain picture book (prop #10, zero text) to a big jellyfish picture and Fin points at the pictured tentacles, then at the real ribbons, matching them one by one. Scene 017 follow-through: Alex finishes \"One, two, three ribbons!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - counting ribbons. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"One, two, three ribbons!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: page turn, counting taps.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · counting ribbons. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5b6e5422140d8514",
+    "dialogue": "One, two, three ribbons!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Over-Shoulder Medium Shot, 35mm: Scene 017 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 017 core action: Alex opens the top plain picture book (prop #10, zero text) to a big jellyfish picture and Fin points at the pictured tentacles, then at the real ribbons, matching them one by one. Scene 017 follow-through: Alex finishes \"One, two, three ribbons!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - counting ribbons."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep46_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0129–0135 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting bigger than me, again Shot 1 (0s-6s): Low Medium Two-Shot, 35mm: Scene 018 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 018 core action: Fin stands back-to-back with the leaning jellyfish, stretches both arms up, and still cannot reach the dome top, while Ruby measures the gap with her hand. Scene 018 follow-through: Fin finishes \"Still bigger than me!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - height callback. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Still bigger than me!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: stretch grunt, sister giggle.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 2 · height callback. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2492b0b6ae4d7db2",
+    "dialogue": "Still bigger than me!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 35mm: Scene 018 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 018 core action: Fin stands back-to-back with the leaning jellyfish, stretches both arms up, and still cannot reach the dome top, while Ruby measures the gap with her hand. Scene 018 follow-through: Fin finishes \"Still bigger than me!\" cleanly and settles into a bright smiling reaction matching tangle stage 2 - height callback."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep46_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0136–0142 | kb location: env_38_aquarium_starfish_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_emma @char_ben @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift keeping tangle stage 3 clear Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 019 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 019 core action: As Ben lifts the jellyfish upright again, a free ribbon loops around Emma's cream cardigan sleeve and another stays on Ben's wrist, linking the parents like a soft pink chain. Scene 019 follow-through: Emma finishes \"Oh! Now we are linked!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - Emma sleeve + Ben wrist linked. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Oh! Now we are linked!\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon slide, parents laugh.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · Emma sleeve + Ben wrist linked. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cda408a7cc2cfdcd",
+    "dialogue": "Oh! Now we are linked!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 019 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 019 core action: As Ben lifts the jellyfish upright again, a free ribbon loops around Emma's cream cardigan sleeve and another stays on Ben's wrist, linking the parents like a soft pink chain. Scene 019 follow-through: Emma finishes \"Oh! Now we are linked!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - Emma sleeve + Ben wrist linked."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep46_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0143–0154 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Shot, 24mm. Gentle optical push-in focusing on the family chain forms Shot 1 (0s-6s): Wide Master Shot, 24mm: Scene 020 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 020 core action: Fin takes the front ribbon like a train driver, Ruby holds the next loop, and the whole family chain is ready to walk slowly toward the ocean tunnel doorway together. Scene 020 follow-through: Fin finishes \"Together! Slowly!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - family chain formed. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Together! Slowly!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon chain rustle, family murmur.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · family chain formed. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "55b4bd2f9e32ccfb",
+    "dialogue": "Together! Slowly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Master Shot, 24mm: Scene 020 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 020 core action: Fin takes the front ribbon like a train driver, Ruby holds the next loop, and the whole family chain is ready to walk slowly toward the ocean tunnel doorway together. Scene 020 follow-through: Fin finishes \"Together! Slowly!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - family chain formed."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep46_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0155–0161 | kb location: env_38_aquarium_starfish_hall cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_emma @char_alex @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Emma during emma counts the chain Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 021 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 021 core action: Emma counts the family chain out loud touching each ribbon loop in turn while Alex holds his loop up high, making sure nobody is left out before they move. Scene 021 follow-through: Emma finishes \"One, two, three, four, five!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - chain counted. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"One, two, three, four, five!\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: counting taps on ribbons.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · chain counted. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "debaae1f4a74e502",
+    "dialogue": "One, two, three, four, five!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 021 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 021 core action: Emma counts the family chain out loud touching each ribbon loop in turn while Alex holds his loop up high, making sure nobody is left out before they move. Scene 021 follow-through: Emma finishes \"One, two, three, four, five!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - chain counted."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep46_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0162–0168 | kb location: env_37_aquarium_ocean_tunnel cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_fin @char_ben @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Tunnel Master Shot, 24mm. Smooth lateral optical glide tracking Fin across env 37 aquarium ocean tunnel Shot 1 (0s-6s): Wide Tunnel Master Shot, 24mm: Scene 022 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 022 core action: The family chain shuffles slowly into the ocean tunnel, Ben carrying the jellyfish dome high while Fin leads at toddler pace under the curved glass and turquoise water. Scene 022 follow-through: Ben finishes \"Slow steps, everyone.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - entering tunnel. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.1s): \"Slow steps, everyone.\" (Ben speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow shuffle steps, water hum.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · entering tunnel. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fa1cc7130b7a3eef",
+    "dialogue": "Slow steps, everyone.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Tunnel Master Shot, 24mm: Scene 022 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 022 core action: The family chain shuffles slowly into the ocean tunnel, Ben carrying the jellyfish dome high while Fin leads at toddler pace under the curved glass and turquoise water. Scene 022 follow-through: Ben finishes \"Slow steps, everyone.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - entering tunnel."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep46_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0169–0175 | kb location: env_37_aquarium_ocean_tunnel cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_fin @char_ruby @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Diagonal Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting fin leads too fast Shot 1 (0s-6s): Diagonal Medium Two-Shot, 35mm: Scene 023 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 023 core action: Fin forgets and hurries three quick steps, the ribbon chain stretches and wobbles, and Ruby leans back like an anchor until everyone stops. Scene 023 follow-through: Ruby finishes \"Too fast, Fin!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - chain wobbles. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Too fast, Fin!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: quick steps, ribbon stretch.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · chain wobbles. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8892861263789f36",
+    "dialogue": "Too fast, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Diagonal Medium Two-Shot, 35mm: Scene 023 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 023 core action: Fin forgets and hurries three quick steps, the ribbon chain stretches and wobbles, and Ruby leans back like an anchor until everyone stops. Scene 023 follow-through: Ruby finishes \"Too fast, Fin!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - chain wobbles."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep46_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0176–0182 | kb location: env_37_aquarium_ocean_tunnel cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_fin @char_emma @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift keeping tangle stage 3 clear Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 024 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 024 core action: Emma starts a slow clapping chant and Fin matches each clap with one careful step, ribbons swaying gently in rhythm. Scene 024 follow-through: Emma finishes \"Slow, slow, together.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - rhythm restored. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.1s): \"Slow, slow, together.\" (Emma speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow claps, soft steps.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · rhythm restored. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "19073ebddb848b05",
+    "dialogue": "Slow, slow, together.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 024 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 024 core action: Emma starts a slow clapping chant and Fin matches each clap with one careful step, ribbons swaying gently in rhythm. Scene 024 follow-through: Emma finishes \"Slow, slow, together.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - rhythm restored."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep46_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0183–0189 | kb location: env_37_aquarium_ocean_tunnel cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_alex @char_fin @env_37_aquarium_ocean_tunnel @props_ep46_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Side Tracking Medium Shot, 35mm. Gentle optical push-in focusing on submarine leads the way Shot 1 (0s-6s): Side Tracking Medium Shot, 35mm: Scene 025 opening anticipation: Alex shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 025 core action: Alex rolls the toy submarine ahead like a tiny guide train and Fin follows its path along the tunnel walkway, keeping the chain straight. Scene 025 follow-through: Alex finishes \"Follow my submarine!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - guided path. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.1s): \"Follow my submarine!\" (Alex speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: toy wheels, tunnel echo.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · guided path. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "49ec4c73af9b41ac",
+    "dialogue": "Follow my submarine!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Side Tracking Medium Shot, 35mm: Scene 025 opening anticipation: Alex shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 025 core action: Alex rolls the toy submarine ahead like a tiny guide train and Fin follows its path along the tunnel walkway, keeping the chain straight. Scene 025 follow-through: Alex finishes \"Follow my submarine!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - guided path."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep46_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0190–0196 | kb location: env_37_aquarium_ocean_tunnel cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_emma @char_ruby @env_37_aquarium_ocean_tunnel @props_ep46_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Emma during bubble trail Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 026 opening anticipation: Emma shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 026 core action: Emma blows a small trail of bubbles ahead of the chain and Ruby pops each one slowly with one fingertip as they pass, one pop per careful step. Scene 026 follow-through: Ruby finishes \"Pop. Pop. Slowly.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - bubble trail. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Pop. Pop. Slowly.\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle bubble pops in rhythm.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · bubble trail. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ae23a6ddd34c5685",
+    "dialogue": "Pop. Pop. Slowly.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 026 opening anticipation: Emma shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 026 core action: Emma blows a small trail of bubbles ahead of the chain and Ruby pops each one slowly with one fingertip as they pass, one pop per careful step. Scene 026 follow-through: Ruby finishes \"Pop. Pop. Slowly.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - bubble trail."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep46_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0197–0203 | kb location: env_37_aquarium_ocean_tunnel cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_fin @creature_sea_turtle_ep46 @env_37_aquarium_ocean_tunnel; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Medium Shot, 50mm. Smooth lateral optical glide tracking Fin across env 37 aquarium ocean tunnel Shot 1 (0s-6s): Close Medium Shot, 50mm: Scene 027 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 027 core action: At a round porthole window the baby turtle presses its nose to the glass and Fin presses his nose to the same spot from the other side, both cross-eyed and giggling. Scene 027 follow-through: Fin finishes \"Boop, turtle!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - turtle boop. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Boop, turtle!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft glass boop, giggles.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · turtle boop. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dc360c8296a35a86",
+    "dialogue": "Boop, turtle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Medium Shot, 50mm: Scene 027 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 027 core action: At a round porthole window the baby turtle presses its nose to the glass and Fin presses his nose to the same spot from the other side, both cross-eyed and giggling. Scene 027 follow-through: Fin finishes \"Boop, turtle!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - turtle boop."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep46_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0204–0210 | kb location: env_37_aquarium_ocean_tunnel cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_ben @char_fin @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 28mm. Subtle low-angle tilt-up highlighting ben limbo under a ribbon Shot 1 (0s-6s): Low Medium Two-Shot, 28mm: Scene 028 opening anticipation: Ben shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 028 core action: A ribbon stretches across the walkway at Ben's chest height and tall Ben limbo-bends under it in slow motion while Fin watches with both hands on his cheeks. Scene 028 follow-through: Ben finishes \"Tall dad, low ribbon!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - Ben limbo. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Tall dad, low ribbon!\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow limbo creak, toddler gasp.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · Ben limbo. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "95ba0c65f8ad5ea7",
+    "dialogue": "Tall dad, low ribbon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 28mm: Scene 028 opening anticipation: Ben shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 028 core action: A ribbon stretches across the walkway at Ben's chest height and tall Ben limbo-bends under it in slow motion while Fin watches with both hands on his cheeks. Scene 028 follow-through: Ben finishes \"Tall dad, low ribbon!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - Ben limbo."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep46_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0211–0217 | kb location: env_37_aquarium_ocean_tunnel cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_emma @char_ruby @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift keeping tangle stage 3 clear Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 029 opening anticipation: Emma shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 029 core action: Ruby holds a ribbon low near the floor and Emma steps over it one careful foot at a time like a dancer, cardigan sleeve still looped. Scene 029 follow-through: Emma finishes \"One foot. Two feet.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - Emma steps over. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"One foot. Two feet.\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: careful steps, soft laugh.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · Emma steps over. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "22009c1c1df8c62a",
+    "dialogue": "One foot. Two feet.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 029 opening anticipation: Emma shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 029 core action: Ruby holds a ribbon low near the floor and Emma steps over it one careful foot at a time like a dancer, cardigan sleeve still looped. Scene 029 follow-through: Emma finishes \"One foot. Two feet.\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - Emma steps over."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep46_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0218–0224 | kb location: env_37_aquarium_ocean_tunnel cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_fin @char_alex @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on ribbon belt for fin Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 030 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 030 core action: The sliding knot settles around Fin's waist like a soft pink belt with ribbons hanging like a skirt, and Alex kneels to inspect it without pulling. Scene 030 follow-through: Alex finishes \"Nice belt, Captain!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - ribbon belt on Fin. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.1s): \"Nice belt, Captain!\" (Alex speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon slide, brother chuckle.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tangle stage 3 · ribbon belt on Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d46a8b3b99e29d96",
+    "dialogue": "Nice belt, Captain!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 030 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 030 core action: The sliding knot settles around Fin's waist like a soft pink belt with ribbons hanging like a skirt, and Alex kneels to inspect it without pulling. Scene 030 follow-through: Alex finishes \"Nice belt, Captain!\" cleanly and settles into a bright smiling reaction matching tangle stage 3 - ribbon belt on Fin."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep46_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0225–0231 | kb location: env_37_aquarium_ocean_tunnel cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_fin @char_ben @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Medium Two-Shot, 28mm. Steady eye-level hold framing Fin during fin's big idea: spin fast! Shot 1 (0s-6s): Wide Medium Two-Shot, 28mm: Scene 031 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 031 core action: Fin raises one finger with a big idea and announces he will spin fast to unwind everything at once, while Ben raises both eyebrows in worry. Scene 031 follow-through: Fin finishes \"I spin fast! Watch!\" cleanly and settles into a bright smiling reaction matching wrong-choice setup - spin plan. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"I spin fast! Watch!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: idea sparkle chime, dad gulp.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice setup · spin plan. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f77a1b1bd35267e1",
+    "dialogue": "I spin fast! Watch!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Medium Two-Shot, 28mm: Scene 031 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 031 core action: Fin raises one finger with a big idea and announces he will spin fast to unwind everything at once, while Ben raises both eyebrows in worry. Scene 031 follow-through: Fin finishes \"I spin fast! Watch!\" cleanly and settles into a bright smiling reaction matching wrong-choice setup - spin plan."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep46_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0232–0238 | kb location: env_37_aquarium_ocean_tunnel cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin @char_ruby @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 37 aquarium ocean tunnel Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 032 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 032 core action: Fin spins once and the ribbons fly out in a pink circle, wrapping one extra loop around Ruby's arm instead of unwinding. Scene 032 follow-through: Ruby finishes \"Whoa! More ribbons!\" cleanly and settles into a bright smiling reaction matching wrong-choice 1 - extra loop on Ruby. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Whoa! More ribbons!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: spin whoosh, ribbon flap.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice 1 · extra loop on Ruby. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8126488e5d4573b7",
+    "dialogue": "Whoa! More ribbons!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 032 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 032 core action: Fin spins once and the ribbons fly out in a pink circle, wrapping one extra loop around Ruby's arm instead of unwinding. Scene 032 follow-through: Ruby finishes \"Whoa! More ribbons!\" cleanly and settles into a bright smiling reaction matching wrong-choice 1 - extra loop on Ruby."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep46_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0239–0245 | kb location: env_37_aquarium_ocean_tunnel cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_fin @char_emma @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting spin two: knot squeezes Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 033 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 033 core action: Fin spins again the other way, the knot squeezes tighter around his waist belt, and Emma reaches out to steady his wobbling shoulders. Scene 033 follow-through: Emma finishes \"Stop, Fin. Breathe.\" cleanly and settles into a bright smiling reaction matching wrong-choice 2 - knot tighter. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.1s): \"Stop, Fin. Breathe.\" (Emma speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: dizzy wobble, mom steady hands.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice 2 · knot tighter. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8867be30be87ad7f",
+    "dialogue": "Stop, Fin. Breathe.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 033 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 033 core action: Fin spins again the other way, the knot squeezes tighter around his waist belt, and Emma reaches out to steady his wobbling shoulders. Scene 033 follow-through: Emma finishes \"Stop, Fin. Breathe.\" cleanly and settles into a bright smiling reaction matching wrong-choice 2 - knot tighter."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep46_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0246–0252 | kb location: env_37_aquarium_ocean_tunnel cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_alex @char_ruby @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: High Overview Two-Shot, 24mm. Calm medium optical drift keeping wrong-choice 3 clear Shot 1 (0s-6s): High Overview Two-Shot, 24mm: Scene 034 opening anticipation: Alex shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 034 core action: The whole chain sits down on the walkway in a dizzy row, ribbons everywhere, while the jellyfish dome rests on the cushion like a pink umbrella. Scene 034 follow-through: Alex finishes \"Fast is not working.\" cleanly and settles into a bright smiling reaction matching wrong-choice 3 - chain seated. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Fast is not working.\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: collective plop, dizzy sighs.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice 3 · chain seated. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8ec74a7fe685ce8b",
+    "dialogue": "Fast is not working.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High Overview Two-Shot, 24mm: Scene 034 opening anticipation: Alex shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 034 core action: The whole chain sits down on the walkway in a dizzy row, ribbons everywhere, while the jellyfish dome rests on the cushion like a pink umbrella. Scene 034 follow-through: Alex finishes \"Fast is not working.\" cleanly and settles into a bright smiling reaction matching wrong-choice 3 - chain seated."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep46_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0253–0259 | kb location: env_37_aquarium_ocean_tunnel cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_emma @char_fin @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Calm Medium Two-Shot, 35mm. Gentle optical push-in focusing on breathe in, breathe out Shot 1 (0s-6s): Calm Medium Two-Shot, 35mm: Scene 035 opening anticipation: Emma shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 035 core action: Emma breathes in slowly with raised hands and Fin copies her, shoulders dropping, ribbons settling still around them. Scene 035 follow-through: Emma finishes \"Breathe in. Breathe out.\" cleanly and settles into a bright smiling reaction matching calm reset - breathing. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Breathe in. Breathe out.\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow breathing, water hum.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm reset · breathing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0460560f5937e663",
+    "dialogue": "Breathe in. Breathe out.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Calm Medium Two-Shot, 35mm: Scene 035 opening anticipation: Emma shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 035 core action: Emma breathes in slowly with raised hands and Fin copies her, shoulders dropping, ribbons settling still around them. Scene 035 follow-through: Emma finishes \"Breathe in. Breathe out.\" cleanly and settles into a bright smiling reaction matching calm reset - breathing."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep46_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0260–0266 | kb location: env_37_aquarium_ocean_tunnel cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_ben @char_fin @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Low-Angle Two-Shot, 24mm. Steady eye-level hold framing Ben during ben lifts the dome high Shot 1 (0s-6s): Wide Low-Angle Two-Shot, 24mm: Scene 036 opening anticipation: Ben shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 036 core action: Ben lifts the jellyfish dome high above his head so all eight ribbons hang straight down like a curtain, and the knot slides loose where everyone can see it. Scene 036 follow-through: Ben finishes \"Now we can see it!\" cleanly and settles into a bright smiling reaction matching untangle begins - ribbons hang straight. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Now we can see it!\" (Ben speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: plush lift, ribbons dangling.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching untangle begins · ribbons hang straight. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c4c163afd02ce9ac",
+    "dialogue": "Now we can see it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Low-Angle Two-Shot, 24mm: Scene 036 opening anticipation: Ben shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 036 core action: Ben lifts the jellyfish dome high above his head so all eight ribbons hang straight down like a curtain, and the knot slides loose where everyone can see it. Scene 036 follow-through: Ben finishes \"Now we can see it!\" cleanly and settles into a bright smiling reaction matching untangle begins - ribbons hang straight."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep46_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0267–0273 | kb location: env_37_aquarium_ocean_tunnel cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_ruby @char_alex @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Ruby across env 37 aquarium ocean tunnel Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 037 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 037 core action: Ruby slowly unwinds the extra loop from Alex's arm, counting each turn out loud, and Alex shakes his free arm happily. Scene 037 follow-through: Ruby finishes \"One turn. Two turns. Free!\" cleanly and settles into a bright smiling reaction matching untangle - Alex freed. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"One turn. Two turns. Free!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: counting unwind, arm shake.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching untangle · Alex freed. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3095eff8f4000999",
+    "dialogue": "One turn. Two turns. Free!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 037 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 037 core action: Ruby slowly unwinds the extra loop from Alex's arm, counting each turn out loud, and Alex shakes his free arm happily. Scene 037 follow-through: Ruby finishes \"One turn. Two turns. Free!\" cleanly and settles into a bright smiling reaction matching untangle - Alex freed."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep46_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0274–0280 | kb location: env_37_aquarium_ocean_tunnel cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_alex @char_emma @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting alex frees emma's sleeve Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 038 opening anticipation: Alex shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 038 core action: Alex slides the ribbon loop off Emma's cardigan sleeve with two careful fingers and Emma flexes her free hand with a smile. Scene 038 follow-through: Alex finishes \"Your turn, Mom. Free!\" cleanly and settles into a bright smiling reaction matching untangle - Emma freed. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Your turn, Mom. Free!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle slide, mom laugh.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching untangle · Emma freed. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b2a84c6694bcbd0d",
+    "dialogue": "Your turn, Mom. Free!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 038 opening anticipation: Alex shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 038 core action: Alex slides the ribbon loop off Emma's cardigan sleeve with two careful fingers and Emma flexes her free hand with a smile. Scene 038 follow-through: Alex finishes \"Your turn, Mom. Free!\" cleanly and settles into a bright smiling reaction matching untangle - Emma freed."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep46_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0281–0287 | kb location: env_37_aquarium_ocean_tunnel cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_fin @char_ben @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 35mm. Calm medium optical drift keeping untangle clear Shot 1 (0s-6s): Low Medium Two-Shot, 35mm: Scene 039 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 039 core action: Ben holds the dome steady while Fin slowly crawls backward out of his ribbon belt, one careful wiggle at a time, until the last loop slips off his ankle. Scene 039 follow-through: Fin finishes \"Slowly. Slowly. Free!\" cleanly and settles into a bright smiling reaction matching untangle - Fin freed last. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Slowly. Slowly. Free!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow wiggle, ribbon slip.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching untangle · Fin freed last. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "762a12726e6b8d5f",
+    "dialogue": "Slowly. Slowly. Free!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 35mm: Scene 039 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 039 core action: Ben holds the dome steady while Fin slowly crawls backward out of his ribbon belt, one careful wiggle at a time, until the last loop slips off his ankle. Scene 039 follow-through: Fin finishes \"Slowly. Slowly. Free!\" cleanly and settles into a bright smiling reaction matching untangle - Fin freed last."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep46_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0288–0299 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Master Two-Shot, 24mm. Gentle optical push-in focusing on the jellyfish is free Shot 1 (0s-6s): Wide Master Two-Shot, 24mm: Scene 040 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 040 core action: Back in the starfish hall, the giant jellyfish stands upright and clean again (prop #2 state), ribbons hanging neat, and Fin and Ruby hug it gently from opposite sides without squeezing. Scene 040 follow-through: Ruby finishes \"We did it together!\" cleanly and settles into a bright smiling reaction matching clean again - jellyfish upright prop #2. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"We did it together!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: happy cheer, plush hug.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean again · jellyfish upright prop #2. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "648d3e6e7ac0fcc7",
+    "dialogue": "We did it together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Master Two-Shot, 24mm: Scene 040 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 040 core action: Back in the starfish hall, the giant jellyfish stands upright and clean again (prop #2 state), ribbons hanging neat, and Fin and Ruby hug it gently from opposite sides without squeezing. Scene 040 follow-through: Ruby finishes \"We did it together!\" cleanly and settles into a bright smiling reaction matching clean again - jellyfish upright prop #2."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep46_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0300–0306 | kb location: env_38_aquarium_starfish_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_alex @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Alex during alex submarine salute Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 041 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 041 core action: Alex rolls the toy submarine in one slow victory circle around the jellyfish base and Fin salutes it like a captain, bucket helmet nowhere in sight. Scene 041 follow-through: Alex finishes \"Slow circle. Well done!\" cleanly and settles into a bright smiling reaction matching clean - victory circle. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Slow circle. Well done!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: toy wheels slow circle, salute tap.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · victory circle. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b5d10379f5f30148",
+    "dialogue": "Slow circle. Well done!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 041 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 041 core action: Alex rolls the toy submarine in one slow victory circle around the jellyfish base and Fin salutes it like a captain, bucket helmet nowhere in sight. Scene 041 follow-through: Alex finishes \"Slow circle. Well done!\" cleanly and settles into a bright smiling reaction matching clean - victory circle."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep46_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0307–0313 | kb location: env_38_aquarium_starfish_hall cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_emma @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: High Overview Two-Shot, 28mm. Smooth lateral optical glide tracking Emma across env 38 aquarium starfish hall Shot 1 (0s-6s): High Overview Two-Shot, 28mm: Scene 042 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 042 core action: The jellyfish becomes a soft reading cushion on the mint mat, Emma sits beside it with a plain picture book and Fin leans his cheek against the dome, listening. Scene 042 follow-through: Emma finishes \"Story time, slowly.\" cleanly and settles into a bright smiling reaction matching calm - reading cushion. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.1s): \"Story time, slowly.\" (Emma speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: page turn, calm water hum.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm · reading cushion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7eb2e4a46a3c2e11",
+    "dialogue": "Story time, slowly.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High Overview Two-Shot, 28mm: Scene 042 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 042 core action: The jellyfish becomes a soft reading cushion on the mint mat, Emma sits beside it with a plain picture book and Fin leans his cheek against the dome, listening. Scene 042 follow-through: Emma finishes \"Story time, slowly.\" cleanly and settles into a bright smiling reaction matching calm - reading cushion."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep46_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0314–0320 | kb location: env_38_aquarium_starfish_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_ruby @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting ruby tells the turtle story Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 043 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 043 core action: Ruby holds the book and tells a slow turtle story while Fin hugs the mint plush turtle (prop #4) and makes it swim through the air in slow circles. Scene 043 follow-through: Ruby finishes \"The turtle swims slowly.\" cleanly and settles into a bright smiling reaction matching calm - plush turtle play. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"The turtle swims slowly.\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: story voice, plush swim whoosh.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm · plush turtle play. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "35a186082971e423",
+    "dialogue": "The turtle swims slowly.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 043 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 043 core action: Ruby holds the book and tells a slow turtle story while Fin hugs the mint plush turtle (prop #4) and makes it swim through the air in slow circles. Scene 043 follow-through: Ruby finishes \"The turtle swims slowly.\" cleanly and settles into a bright smiling reaction matching calm - plush turtle play."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep46_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0321–0327 | kb location: env_38_aquarium_starfish_hall cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_alex @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Medium Two-Shot, 50mm. Calm medium optical drift keeping calm clear Shot 1 (0s-6s): Close Medium Two-Shot, 50mm: Scene 044 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 044 core action: Alex parks the toy submarine neatly beside the touch-pool rim and Fin pats its periscope like a goodnight tap, ribbons nowhere near it this time. Scene 044 follow-through: Alex finishes \"Parked. No scarf now!\" cleanly and settles into a bright smiling reaction matching calm - submarine parked. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Parked. No scarf now!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: toy park click, pat tap.. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm · submarine parked. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f92e7cc2d4939872",
+    "dialogue": "Parked. No scarf now!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Medium Two-Shot, 50mm: Scene 044 opening anticipation: Alex shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 044 core action: Alex parks the toy submarine neatly beside the touch-pool rim and Fin pats its periscope like a goodnight tap, ribbons nowhere near it this time. Scene 044 follow-through: Alex finishes \"Parked. No scarf now!\" cleanly and settles into a bright smiling reaction matching calm - submarine parked."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep46_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0328–0334 | kb location: env_38_aquarium_starfish_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_emma @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on gentle bubbles again Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 045 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 045 core action: Emma blows three gentle bubbles again and Ruby catches one on her fingertip without popping it, holding her breath in delight. Scene 045 follow-through: Ruby finishes \"I caught a bubble!\" cleanly and settles into a bright smiling reaction matching calm - bubble catch. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"I caught a bubble!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft blow, held breath.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm · bubble catch. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4563f20d22539c6c",
+    "dialogue": "I caught a bubble!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 045 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 045 core action: Emma blows three gentle bubbles again and Ruby catches one on her fingertip without popping it, holding her breath in delight. Scene 045 follow-through: Ruby finishes \"I caught a bubble!\" cleanly and settles into a bright smiling reaction matching calm - bubble catch."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep46_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0335–0341 | kb location: env_38_aquarium_starfish_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_ben @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Ben during ben tidies the bucket Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 046 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 046 core action: Ben holds the sky-blue bucket while Fin carefully puts the bubble wand and magnifier inside one at a time, tidying the play corner together. Scene 046 follow-through: Ben finishes \"One by one. Good job.\" cleanly and settles into a bright smiling reaction matching tidy-up - props into bucket. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"One by one. Good job.\" (Ben speaks clearly from t=0.5s to t=3.0s then closes lips in a warm natural expression (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle clinks into bucket.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching tidy-up · props into bucket. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "67fd61f3fc380ad3",
+    "dialogue": "One by one. Good job.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 046 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 046 core action: Ben holds the sky-blue bucket while Fin carefully puts the bubble wand and magnifier inside one at a time, tidying the play corner together. Scene 046 follow-through: Ben finishes \"One by one. Good job.\" cleanly and settles into a bright smiling reaction matching tidy-up - props into bucket."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep46_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0342–0348 | kb location: env_37_aquarium_ocean_tunnel cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_fin @creature_sea_turtle_ep46 @env_37_aquarium_ocean_tunnel @props_ep46_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Shot, 50mm. Smooth lateral optical glide tracking Fin across env 37 aquarium ocean tunnel Shot 1 (0s-6s): Close Shot, 50mm: Scene 047 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 047 core action: Fin holds the magnifier up to the porthole and the baby turtle's smiling face looks big and round through the lens, making Fin giggle. Scene 047 follow-through: Fin finishes \"Big turtle face!\" cleanly and settles into a bright smiling reaction matching calm - magnifier turtle. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Big turtle face!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: giggle, soft glass tap.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm · magnifier turtle. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f8b597023309e866",
+    "dialogue": "Big turtle face!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Shot, 50mm: Scene 047 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 047 core action: Fin holds the magnifier up to the porthole and the baby turtle's smiling face looks big and round through the lens, making Fin giggle. Scene 047 follow-through: Fin finishes \"Big turtle face!\" cleanly and settles into a bright smiling reaction matching calm - magnifier turtle."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep46_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0349–0355 | kb location: env_37_aquarium_ocean_tunnel cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_fin @char_ruby @env_37_aquarium_ocean_tunnel; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting turtle waves goodbye Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 048 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 048 core action: The baby turtle waves one flipper behind the glass and Fin and Ruby wave back slowly with matching big arm waves. Scene 048 follow-through: Ruby finishes \"Bye-bye, turtle!\" cleanly and settles into a bright smiling reaction matching calm - turtle farewell. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Bye-bye, turtle!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow waves, water bubbles.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching calm · turtle farewell. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ba12d01b554307a2",
+    "dialogue": "Bye-bye, turtle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 048 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 048 core action: The baby turtle waves one flipper behind the glass and Fin and Ruby wave back slowly with matching big arm waves. Scene 048 follow-through: Ruby finishes \"Bye-bye, turtle!\" cleanly and settles into a bright smiling reaction matching calm - turtle farewell."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep46_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0356–0362 | kb location: env_37_aquarium_ocean_tunnel cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_fin @char_ben @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Side Tracking Two-Shot, 35mm. Calm medium optical drift keeping clean clear Shot 1 (0s-6s): Side Tracking Two-Shot, 35mm: Scene 049 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 049 core action: The family walks the tunnel again untangled, Ben carrying the jellyfish neatly while Fin leads at the same slow chant pace, nobody linked by ribbons. Scene 049 follow-through: Fin finishes \"Slow, slow, together!\" cleanly and settles into a bright smiling reaction matching clean - untangled walk. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Slow, slow, together!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: matched slow steps.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · untangled walk. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d0118dc3fb0d800a",
+    "dialogue": "Slow, slow, together!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Side Tracking Two-Shot, 35mm: Scene 049 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 049 core action: The family walks the tunnel again untangled, Ben carrying the jellyfish neatly while Fin leads at the same slow chant pace, nobody linked by ribbons. Scene 049 follow-through: Fin finishes \"Slow, slow, together!\" cleanly and settles into a bright smiling reaction matching clean - untangled walk."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep46_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0363–0369 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_fin @char_emma @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 35mm. Gentle optical push-in focusing on holding one ribbon gently Shot 1 (0s-6s): Low Medium Two-Shot, 35mm: Scene 050 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 050 core action: Fin holds exactly one ribbon gently like holding a friend's hand and walks three slow steps without pulling, and Emma nods with proud approval. Scene 050 follow-through: Emma finishes \"Gentle hands, Fin.\" cleanly and settles into a bright smiling reaction matching clean - gentle ribbon hold. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.1s): \"Gentle hands, Fin.\" (Emma speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft steps, proud hum.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · gentle ribbon hold. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e4619ded8a3a7cc7",
+    "dialogue": "Gentle hands, Fin.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 35mm: Scene 050 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 050 core action: Fin holds exactly one ribbon gently like holding a friend's hand and walks three slow steps without pulling, and Emma nods with proud approval. Scene 050 follow-through: Emma finishes \"Gentle hands, Fin.\" cleanly and settles into a bright smiling reaction matching clean - gentle ribbon hold."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep46_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0370–0376 | kb location: env_38_aquarium_starfish_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_ruby @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Ruby during small jellyfish, big lesson Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 051 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 051 core action: Ruby hands Fin the small 30 cm plush jellyfish (prop #1) and Fin holds it up beside the giant one, comparing small and big with wide eyes. Scene 051 follow-through: Fin finishes \"Small one. Big one!\" cleanly and settles into a bright smiling reaction matching clean - small vs giant. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Small one. Big one!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: plush squeak, comparison giggle.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean · small vs giant. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "baa8aef43b4ce285",
+    "dialogue": "Small one. Big one!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 051 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 051 core action: Ruby hands Fin the small 30 cm plush jellyfish (prop #1) and Fin holds it up beside the giant one, comparing small and big with wide eyes. Scene 051 follow-through: Fin finishes \"Small one. Big one!\" cleanly and settles into a bright smiling reaction matching clean - small vs giant."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep46_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0377–0383 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_ben @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Warm Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Ben across env 38 aquarium starfish hall Shot 1 (0s-6s): Warm Medium Two-Shot, 35mm: Scene 052 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 052 core action: Ben kneels to Fin's eye level beside the giant jellyfish and shares the lesson warmly while Fin nods and pats the dome gently. Scene 052 follow-through: Ben finishes \"Move slowly, together.\" cleanly and settles into a bright smiling reaction matching moral beat - kneeling Ben. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.1s): \"Move slowly, together.\" (Ben speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle dad voice, plush pat.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching moral beat · kneeling Ben. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2c976777c83472dd",
+    "dialogue": "Move slowly, together.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Warm Medium Two-Shot, 35mm: Scene 052 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 052 core action: Ben kneels to Fin's eye level beside the giant jellyfish and shares the lesson warmly while Fin nods and pats the dome gently. Scene 052 follow-through: Ben finishes \"Move slowly, together.\" cleanly and settles into a bright smiling reaction matching moral beat - kneeling Ben."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep46_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0384–0390 | kb location: env_38_aquarium_starfish_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_fin @char_ruby @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Tight Medium Two-Shot, 50mm. Subtle low-angle tilt-up highlighting button gag 1: small jelly on fin's nose Shot 1 (0s-6s): Tight Medium Two-Shot, 50mm: Scene 053 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 053 core action: BUTTON GAG: Fin hugs the small jellyfish and one tiny ribbon flops softly onto the tip of his nose, making him cross-eyed while Ruby bursts out laughing. Scene 053 follow-through: Fin finishes \"Uh-oh! My nose!\" cleanly and settles into a bright smiling reaction matching button gag - ribbon on Fin nose. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Uh-oh! My nose!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon flop, sister laugh.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching button gag · ribbon on Fin nose. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3a8b75ae9d1f2bd0",
+    "dialogue": "Uh-oh! My nose!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Tight Medium Two-Shot, 50mm: Scene 053 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 053 core action: BUTTON GAG: Fin hugs the small jellyfish and one tiny ribbon flops softly onto the tip of his nose, making him cross-eyed while Ruby bursts out laughing. Scene 053 follow-through: Fin finishes \"Uh-oh! My nose!\" cleanly and settles into a bright smiling reaction matching button gag - ribbon on Fin nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep46_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0391–0397 | kb location: env_38_aquarium_starfish_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_ruby @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift keeping button gag clear Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 054 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 054 core action: BUTTON GAG: A giant jellyfish ribbon drifts down and lands softly on Ruby's pink bow again, and this time Ruby just smiles and lifts it off slowly herself. Scene 054 follow-through: Ruby finishes \"Slowly. Got it!\" cleanly and settles into a bright smiling reaction matching button gag - bow callback. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Slowly. Got it!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: ribbon drift, calm lift.. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching button gag · bow callback. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "41541720dd06801a",
+    "dialogue": "Slowly. Got it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 054 opening anticipation: Ruby shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 054 core action: BUTTON GAG: A giant jellyfish ribbon drifts down and lands softly on Ruby's pink bow again, and this time Ruby just smiles and lifts it off slowly herself. Scene 054 follow-through: Ruby finishes \"Slowly. Got it!\" cleanly and settles into a bright smiling reaction matching button gag - bow callback."
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep46_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0398–0404 | kb location: env_38_aquarium_starfish_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_ben @char_fin @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on button gag 3: ribbon on ben's glasses Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 055 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 055 core action: BUTTON GAG: One lavender ribbon loops over Ben's glasses arm one last time and Fin points and giggles while Ben slowly slides it off with one finger. Scene 055 follow-through: Ben finishes \"Not again! Slowly off.\" cleanly and settles into a bright smiling reaction matching button gag - glasses callback. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Not again! Slowly off.\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: glasses wobble, family giggle.. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching button gag · glasses callback. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c32c9adec4935658",
+    "dialogue": "Not again! Slowly off.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 055 opening anticipation: Ben shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 055 core action: BUTTON GAG: One lavender ribbon loops over Ben's glasses arm one last time and Fin points and giggles while Ben slowly slides it off with one finger. Scene 055 follow-through: Ben finishes \"Not again! Slowly off.\" cleanly and settles into a bright smiling reaction matching button gag - glasses callback."
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep46_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0405–0411 | kb location: env_38_aquarium_starfish_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_emma @char_alex @env_38_aquarium_starfish_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Emma during bubble on emma's nose Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 056 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 056 core action: BUTTON GAG: A last soap bubble lands on Emma's nose and stays there shining while Alex covers his mouth laughing and Emma crosses her eyes at it. Scene 056 follow-through: Emma finishes \"Oh! A bubble nose!\" cleanly and settles into a bright smiling reaction matching button gag - bubble nose. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Oh! A bubble nose!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips in a warm natural expression (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: bubble shimmer, brother laugh.. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching button gag · bubble nose. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6a845714c218d608",
+    "dialogue": "Oh! A bubble nose!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 056 opening anticipation: Emma shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 056 core action: BUTTON GAG: A last soap bubble lands on Emma's nose and stays there shining while Alex covers his mouth laughing and Emma crosses her eyes at it. Scene 056 follow-through: Emma finishes \"Oh! A bubble nose!\" cleanly and settles into a bright smiling reaction matching button gag - bubble nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep46_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0412–0418 | kb location: env_37_aquarium_ocean_tunnel cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_fin @char_ruby @env_37_aquarium_ocean_tunnel @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 37 aquarium ocean tunnel Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 057 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 057 core action: Fin turns to camera in the tunnel and waves in exaggerated slow motion while Ruby copies him, ribbons and turtle both calm behind them. Scene 057 follow-through: Fin finishes \"Move slowly, please!\" cleanly and settles into a bright smiling reaction matching outro setup - slow wave. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Move slowly, please!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: slow-motion wave, giggles.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching outro setup · slow wave. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1eeb7b701013ea13",
+    "dialogue": "Move slowly, please!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 057 opening anticipation: Fin shifts weight forward, spots the playful cue in env 37 aquarium ocean tunnel, and readies both hands. Scene 057 core action: Fin turns to camera in the tunnel and waves in exaggerated slow motion while Ruby copies him, ribbons and turtle both calm behind them. Scene 057 follow-through: Fin finishes \"Move slowly, please!\" cleanly and settles into a bright smiling reaction matching outro setup - slow wave."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep46_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_46.md lines 0419–0424 | kb location: env_38_aquarium_starfish_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin @char_ben @env_38_aquarium_starfish_hall @props_ep46_grid @props_ep46_giant_jellyfish_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Outro Two-Shot, 24mm. Subtle low-angle tilt-up highlighting outro: family and jellyfish wave Shot 1 (0s-6s): Wide Outro Two-Shot, 24mm: Scene 058 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 058 core action: FINAL OUTRO: Fin with the small jellyfish and Ben beside the giant jellyfish wave goodbye together in the bright starfish hall, ribbons neat and everyone smiling. Scene 058 follow-through: Fin finishes \"Bye-bye! Slowly!\" cleanly and settles into a bright smiling reaction matching final outro - neat ribbons. Lighting: bright neutral ~5500K aquarium daylight, turquoise water glow kept clean, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Bye-bye! Slowly!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips in a warm natural expression (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cheerful farewell, gentle water hum.. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching final outro · neat ribbons. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2c83d7cdb2894bf2",
+    "dialogue": "Bye-bye! Slowly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Outro Two-Shot, 24mm: Scene 058 opening anticipation: Fin shifts weight forward, spots the playful cue in env 38 aquarium starfish hall, and readies both hands. Scene 058 core action: FINAL OUTRO: Fin with the small jellyfish and Ben beside the giant jellyfish wave goodbye together in the bright starfish hall, ribbons neat and everyone smiling. Scene 058 follow-through: Fin finishes \"Bye-bye! Slowly!\" cleanly and settles into a bright smiling reaction matching final outro - neat ribbons."
+      }
+    ]
+  }
+]

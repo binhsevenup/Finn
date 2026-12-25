@@ -1,0 +1,79 @@
+{
+  "episode": "EP_47",
+  "title": "Fin and the Runaway Toy Train",
+  "independent_generation": true,
+  "rule": "No completed EP_46-EP_50 image may be used as a reference for a later image. Scale/state refs use EP_00 originals only; env/props/hero/creature are text-only.",
+  "refs": [
+    {
+      "code": "char_fin",
+      "file": "refs/char_fin.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_ben",
+      "file": "refs/char_ben.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_emma",
+      "file": "refs/char_emma.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_ruby",
+      "file": "refs/char_ruby.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_alex",
+      "file": "refs/char_alex.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "env_39_toy_train_station",
+      "file": "refs/env_39_toy_train_station.png",
+      "source": "NEW: EP_47",
+      "grid": "3x3",
+      "input_refs": []
+    },
+    {
+      "code": "env_40_miniature_countryside_track",
+      "file": "refs/env_40_miniature_countryside_track.png",
+      "source": "NEW: EP_47",
+      "grid": "3x3",
+      "input_refs": []
+    },
+    {
+      "code": "props_ep47_grid",
+      "file": "refs/props_ep47_grid.png",
+      "source": "NEW: EP_47",
+      "grid": "5x2",
+      "input_refs": []
+    },
+    {
+      "code": "props_scale_ep47",
+      "file": "refs/props_scale_ep47.png",
+      "source": "NEW: EP_47",
+      "grid": "single",
+      "input_refs": [
+        "EP_00 char_fin/char_ruby/char_ben originals"
+      ]
+    },
+    {
+      "code": "props_ep47_giant_locomotive_hero",
+      "file": "refs/props_ep47_giant_locomotive_hero.png",
+      "source": "NEW: EP_47",
+      "grid": "single",
+      "input_refs": []
+    },
+    {
+      "code": "char_fin_conductor_ep47",
+      "file": "refs/char_fin_conductor_ep47.png",
+      "source": "NEW: EP_47",
+      "grid": "4-view",
+      "input_refs": [
+        "EP_00 char_fin original"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "episode": "EP_49",
+  "title": "Fin and the Giant Snowman",
+  "independent_generation": true,
+  "rule": "No completed EP_46-EP_50 image may be used as a reference for a later image. Scale/state refs use EP_00 originals only; env/props/hero/creature are text-only.",
+  "refs": [
+    {
+      "code": "char_fin_winter",
+      "file": "refs/char_fin_winter.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_ben_winter",
+      "file": "refs/char_ben_winter.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_emma_winter",
+      "file": "refs/char_emma_winter.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_ruby_winter",
+      "file": "refs/char_ruby_winter.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_alex_winter",
+      "file": "refs/char_alex_winter.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "env_43_snowy_park_hill",
+      "file": "refs/env_43_snowy_park_hill.png",
+      "source": "NEW: EP_49",
+      "grid": "3x3",
+      "input_refs": []
+    },
+    {
+      "code": "env_44_ice_rink_pavilion",
+      "file": "refs/env_44_ice_rink_pavilion.png",
+      "source": "NEW: EP_49",
+      "grid": "3x3",
+      "input_refs": []
+    },
+    {
+      "code": "props_ep49_grid",
+      "file": "refs/props_ep49_grid.png",
+      "source": "NEW: EP_49",
+      "grid": "5x2",
+      "input_refs": []
+    },
+    {
+      "code": "props_scale_ep49",
+      "file": "refs/props_scale_ep49.png",
+      "source": "NEW: EP_49",
+      "grid": "single",
+      "input_refs": [
+        "EP_00 char_fin_winter/char_ruby_winter/char_ben_winter originals"
+      ]
+    },
+    {
+      "code": "props_ep49_giant_snowman_hero",
+      "file": "refs/props_ep49_giant_snowman_hero.png",
+      "source": "NEW: EP_49",
+      "grid": "single",
+      "input_refs": []
+    },
+    {
+      "code": "creature_penguin_ep49",
+      "file": "refs/creature_penguin_ep49.png",
+      "source": "NEW: EP_49",
+      "grid": "4-view",
+      "input_refs": []
+    }
+  ]
+}

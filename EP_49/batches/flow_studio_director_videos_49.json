@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep49_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0008–0014 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Snowy Clearing Two-Shot, 28mm. Steady eye-level hold framing Fin during hook beat 1: fin places the carrot nose! Shot 1 (0s-6s): Wide Snowy Clearing Two-Shot, 28mm: Scene 001 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for hook beat 1: fin places the carrot nose!. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): In the crisp snowy park clearing, Fin and Ruby stand before a freshly stacked 170 cm three-snowball snowman (no hat or scarf yet, two coal eyes, five coal smile dots, three coal belly buttons, two twig arms) as they press a bright orange carrot (prop #5) onto its face. Scene 001 follow-through: Fin finishes \"Whoa! A giant snowman!\" cleanly and beams warmly matching snowman stacked 170cm - carrot placed. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Whoa! A giant snowman!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp snow crunch, cheerful toddler cheer, bright winter breeze. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching snowman stacked 170cm - carrot placed. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "23792a998c7382e2",
+    "dialogue": "Whoa! A giant snowman!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Snowy Clearing Two-Shot, 28mm: Scene 001 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for hook beat 1: fin places the carrot nose!. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): In the crisp snowy park clearing, Fin and Ruby stand before a freshly stacked 170 cm three-snowball snowman (no hat or scarf yet, two coal eyes, five coal smile dots, three coal belly buttons, two twig arms) as they press a bright orange carrot (prop #5) onto its face. Scene 001 follow-through: Fin finishes \"Whoa! A giant snowman!\" cleanly and beams warmly matching snowman stacked 170cm - carrot placed."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep49_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0015–0021 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Straight-On Medium Two-Shot, 35mm: Scene 002 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for hook beat 2: plop! the carrot slides to the belly!. Scene 002 core action: HOOK BEAT 2: The smooth orange carrot nose slips gently off the snowman's face and pokes neatly right into the middle snowball above the three coal buttons—giving the 170 cm snowman a hilarious belly nose! Scene 002 follow-through: Ruby finishes \"Oops! His nose slid down!\" cleanly and beams warmly matching silly nose state - carrot stuck in snowman belly. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Oops! His nose slid down!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: funny snow slip-plop, surprised sibling giggle. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching silly nose state - carrot stuck in snowman belly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7c6ce7b62f49ebfe",
+    "dialogue": "Oops! His nose slid down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Medium Two-Shot, 35mm: Scene 002 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for hook beat 2: plop! the carrot slides to the belly!. Scene 002 core action: HOOK BEAT 2: The smooth orange carrot nose slips gently off the snowman's face and pokes neatly right into the middle snowball above the three coal buttons—giving the 170 cm snowman a hilarious belly nose! Scene 002 follow-through: Ruby finishes \"Oops! His nose slid down!\" cleanly and beams warmly matching silly nose state - carrot stuck in snowman belly."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep49_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0022–0028 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Close Medium Shot, 50mm. Subtle low-angle tilt-up highlighting it is cold today! Shot 1 (0s-6s): Low Toddler-Eye Close Medium Shot, 50mm: Scene 003 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for it is cold today!. Scene 003 core action: Fin rubs his cozy mint-green mittens (prop #9) together with rosy winter cheeks and puffs a tiny cheerful cloud of cool air in the bright ~5500K winter sunshine. Scene 003 follow-through: Fin finishes \"Brrr! It is cold today!\" cleanly and beams warmly matching cold winter morning beat. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Brrr! It is cold today!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cute toddler brrr shiver, soft mitten rub. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching cold winter morning beat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0cf1bc69dd21cb93",
+    "dialogue": "Brrr! It is cold today!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Close Medium Shot, 50mm: Scene 003 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for it is cold today!. Scene 003 core action: Fin rubs his cozy mint-green mittens (prop #9) together with rosy winter cheeks and puffs a tiny cheerful cloud of cool air in the bright ~5500K winter sunshine. Scene 003 follow-through: Fin finishes \"Brrr! It is cold today!\" cleanly and beams warmly matching cold winter morning beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep49_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0029–0035 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_fin_winter @creature_penguin_ep49 @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing hook beat 3: baby penguin waddles in! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 004 opening anticipation: Fin leans into the moment in env 44 ice rink pavilion clean ep49 preparing for hook beat 3: baby penguin waddles in!. Scene 004 core action: HOOK BEAT 3 (Lock-the-Exit): Right beside the cream wooden gate of the sunny ice rink pavilion, a cute 45 cm baby penguin wearing a cozy red knit scarf waddles cheerfully out onto the snow path and flaps both little wings. Scene 004 follow-through: Fin finishes \"Look! A baby penguin!\" cleanly and beams warmly matching baby penguin enters by ice rink. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Look! A baby penguin!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft penguin flipper flap, cute waddle snow crunch, delighted toddler gasp. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching baby penguin enters by ice rink. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9afee40bee9ec78b",
+    "dialogue": "Look! A baby penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 004 opening anticipation: Fin leans into the moment in env 44 ice rink pavilion clean ep49 preparing for hook beat 3: baby penguin waddles in!. Scene 004 core action: HOOK BEAT 3 (Lock-the-Exit): Right beside the cream wooden gate of the sunny ice rink pavilion, a cute 45 cm baby penguin wearing a cozy red knit scarf waddles cheerfully out onto the snow path and flaps both little wings. Scene 004 follow-through: Fin finishes \"Look! A baby penguin!\" cleanly and beams warmly matching baby penguin enters by ice rink."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep49_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0036–0042 | kb location: env_43_snowy_park_hill cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_ben_winter @char_emma_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on ben brings the red knit hat Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 005 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben brings the red knit hat. Scene 005 core action: Walking up the sunlit snowy park path, Dad Ben holds up the chunky red pom-pom knit hat (prop #7) in his right hand while Mom Emma holds the cozy teal fringed scarf (prop #6). Scene 005 follow-through: Ben finishes \"We brought a hat and scarf!\" cleanly and beams warmly matching parents bringing red hat and teal scarf. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"We brought a hat and scarf!\" (Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp boot steps in snow, warm parent voices. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching parents bringing red hat and teal scarf. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5485622648e3eed5",
+    "dialogue": "We brought a hat and scarf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 005 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben brings the red knit hat. Scene 005 core action: Walking up the sunlit snowy park path, Dad Ben holds up the chunky red pom-pom knit hat (prop #7) in his right hand while Mom Emma holds the cozy teal fringed scarf (prop #6). Scene 005 follow-through: Ben finishes \"We brought a hat and scarf!\" cleanly and beams warmly matching parents bringing red hat and teal scarf."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep49_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0043–0049 | kb location: env_43_snowy_park_hill cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Tracking Shot, 35mm. Steady eye-level hold framing Alex during alex pulls the wooden sled Shot 1 (0s-6s): Medium Tracking Shot, 35mm: Scene 006 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex pulls the wooden sled. Scene 006 core action: Alex pulls the smooth red-runner wooden sled (prop #8) loaded with a neat tray of round snowballs (prop #10) along the bright snowy trail toward the hill clearing. Scene 006 follow-through: Alex finishes \"Snowballs on the sled!\" cleanly and beams warmly matching Alex arriving with sled and snowballs. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Snowballs on the sled!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: smooth wooden sled glide on snow, energetic brother voice. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Alex arriving with sled and snowballs. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "831f126877124e2a",
+    "dialogue": "Snowballs on the sled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Tracking Shot, 35mm: Scene 006 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex pulls the wooden sled. Scene 006 core action: Alex pulls the smooth red-runner wooden sled (prop #8) loaded with a neat tray of round snowballs (prop #10) along the bright snowy trail toward the hill clearing. Scene 006 follow-through: Alex finishes \"Snowballs on the sled!\" cleanly and beams warmly matching Alex arriving with sled and snowballs."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep49_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0050–0056 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 007 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin points at the belly nose!. Scene 007 core action: The red-scarf baby penguin waddles up to the 170 cm snowman, stares at the orange carrot sticking out of its belly, and tilts its head sideways with a comical little chirp. Scene 007 follow-through: Fin finishes \"Silly belly nose, penguin!\" cleanly and beams warmly matching penguin noticing snowman belly nose. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Silly belly nose, penguin!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cute penguin chirp, bright toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching penguin noticing snowman belly nose. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "81b942c4ccd3629c",
+    "dialogue": "Silly belly nose, penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 007 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin points at the belly nose!. Scene 007 core action: The red-scarf baby penguin waddles up to the 170 cm snowman, stares at the orange carrot sticking out of its belly, and tilts its head sideways with a comical little chirp. Scene 007 follow-through: Fin finishes \"Silly belly nose, penguin!\" cleanly and beams warmly matching penguin noticing snowman belly nose."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep49_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0057–0063 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_ruby_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Clearing Two-Shot, 28mm. Subtle low-angle tilt-up highlighting ruby tries fixing the carrot again Shot 1 (0s-6s): Wide Clearing Two-Shot, 28mm: Scene 008 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for ruby tries fixing the carrot again. Scene 008 core action: Ruby gently pulls the orange carrot out of the belly snow and presses it back onto the snowman's face while Fin holds his breath watching. Scene 008 follow-through: Ruby finishes \"Stay on the face, carrot!\" cleanly and beams warmly matching Ruby resetting carrot onto face. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Stay on the face, carrot!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow press, playful sister determination. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby resetting carrot onto face. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e3882565de03f118",
+    "dialogue": "Stay on the face, carrot!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Clearing Two-Shot, 28mm: Scene 008 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for ruby tries fixing the carrot again. Scene 008 core action: Ruby gently pulls the orange carrot out of the belly snow and presses it back onto the snowman's face while Fin holds his breath watching. Scene 008 follow-through: Ruby finishes \"Stay on the face, carrot!\" cleanly and beams warmly matching Ruby resetting carrot onto face."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep49_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0064–0070 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_ruby_winter @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing slide! back down to the belly! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 009 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for slide! back down to the belly!. Scene 009 core action: The instant Ruby steps back, the smooth carrot tilts down and plops gently right back into the middle belly snowball as Alex bursts out laughing. Scene 009 follow-through: Alex finishes \"Haha! It slid right back!\" cleanly and beams warmly matching carrot slips back to belly. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.0s): \"Haha! It slid right back!\" (Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: comical snow slide-plop, lively brother laugh. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching carrot slips back to belly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "71fda4adc9c641f0",
+    "dialogue": "Haha! It slid right back!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 009 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for slide! back down to the belly!. Scene 009 core action: The instant Ruby steps back, the smooth carrot tilts down and plops gently right back into the middle belly snowball as Alex bursts out laughing. Scene 009 follow-through: Alex finishes \"Haha! It slid right back!\" cleanly and beams warmly matching carrot slips back to belly."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep49_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0071–0077 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_fin_winter @creature_penguin_ep49 @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Ice Rink Two-Shot, 28mm. Gentle optical push-in focusing on penguin slides on its belly! Shot 1 (0s-6s): Wide Ice Rink Two-Shot, 28mm: Scene 010 opening anticipation: Fin leans into the moment in env 44 ice rink pavilion clean ep49 preparing for penguin slides on its belly!. Scene 010 core action: Standing safely behind the cream wooden fence of the ice rink pavilion, Fin claps his mint mittens as the cute baby penguin slides playfully across the smooth pale-blue ice on its tummy. Scene 010 follow-through: Fin finishes \"Wheee! Slide, little penguin!\" cleanly and beams warmly matching penguin belly-sliding on ice rink. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Wheee! Slide, little penguin!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: smooth ice glide swoosh, cheerful toddler clap. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching penguin belly-sliding on ice rink. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "22773961e375efd2",
+    "dialogue": "Wheee! Slide, little penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Ice Rink Two-Shot, 28mm: Scene 010 opening anticipation: Fin leans into the moment in env 44 ice rink pavilion clean ep49 preparing for penguin slides on its belly!. Scene 010 core action: Standing safely behind the cream wooden fence of the ice rink pavilion, Fin claps his mint mittens as the cute baby penguin slides playfully across the smooth pale-blue ice on its tummy. Scene 010 follow-through: Fin finishes \"Wheee! Slide, little penguin!\" cleanly and beams warmly matching penguin belly-sliding on ice rink."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep49_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0078–0084 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_emma_winter @char_fin_winter @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Steady eye-level hold framing Emma during emma ties fin's cozy scarf Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 011 opening anticipation: Emma leans into the moment in env 44 ice rink pavilion clean ep49 preparing for emma ties fin's cozy scarf. Scene 011 core action: Beside the mint-green wooden pavilion porch, Mom Emma adjusts Fin's green-and-cream knit hat gently so his ears stay snug in the crisp winter breeze. Scene 011 follow-through: Emma finishes \"It is cold today. Stay warm!\" cleanly and beams warmly matching Emma keeping Fin cozy. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"It is cold today. Stay warm!\" (Emma speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft knit pat, warm affectionate mom voice. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Emma keeping Fin cozy. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "235c72b31dde63ab",
+    "dialogue": "It is cold today. Stay warm!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 011 opening anticipation: Emma leans into the moment in env 44 ice rink pavilion clean ep49 preparing for emma ties fin's cozy scarf. Scene 011 core action: Beside the mint-green wooden pavilion porch, Mom Emma adjusts Fin's green-and-cream knit hat gently so his ears stay snug in the crisp winter breeze. Scene 011 follow-through: Emma finishes \"It is cold today. Stay warm!\" cleanly and beams warmly matching Emma keeping Fin cozy."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep49_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0085–0091 | kb location: env_43_snowy_park_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 012 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin brings the teal scarf!. Scene 012 core action: Waddling back from the park bench, the baby penguin carries one folded end of the teal fringed scarf (prop #6) politely in its beak and sets it right at Fin's winter boots. Scene 012 follow-through: Fin finishes \"Look! Penguin brought the scarf!\" cleanly and beams warmly matching penguin delivers teal scarf. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Look! Penguin brought the scarf!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow waddle, happy toddler cheer. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching penguin delivers teal scarf. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2455e05ceb565968",
+    "dialogue": "Look! Penguin brought the scarf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 012 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin brings the teal scarf!. Scene 012 core action: Waddling back from the park bench, the baby penguin carries one folded end of the teal fringed scarf (prop #6) politely in its beak and sets it right at Fin's winter boots. Scene 012 follow-through: Fin finishes \"Look! Penguin brought the scarf!\" cleanly and beams warmly matching penguin delivers teal scarf."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep49_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0092–0098 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Subtle low-angle tilt-up highlighting fin holds up the teal scarf Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 013 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin holds up the teal scarf. Scene 013 core action: Fin lifts the long teal fringed scarf (prop #6) with both mint-mittened hands, stretching it toward Ruby so they can dress the chilly 170 cm snowman. Scene 013 follow-through: Ruby finishes \"Let's wrap the teal scarf!\" cleanly and beams warmly matching kids preparing teal scarf. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Let's wrap the teal scarf!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool scarf flutter, eager sibling chatter. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching kids preparing teal scarf. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "426f45ef937972be",
+    "dialogue": "Let's wrap the teal scarf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 013 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin holds up the teal scarf. Scene 013 core action: Fin lifts the long teal fringed scarf (prop #6) with both mint-mittened hands, stretching it toward Ruby so they can dress the chilly 170 cm snowman. Scene 013 follow-through: Ruby finishes \"Let's wrap the teal scarf!\" cleanly and beams warmly matching kids preparing teal scarf."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep49_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0099–0105 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_ruby_winter @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing wrapping the snowman's neck together Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 014 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for wrapping the snowman's neck together. Scene 014 core action: Standing on either side of the 170 cm snowman, Ruby and Alex loop the teal fringed scarf gently around its neck while the silly orange carrot still pokes out of its belly. Scene 014 follow-through: Alex finishes \"Around the neck! Nice and snug!\" cleanly and beams warmly matching teal scarf wrapped on snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Around the neck! Nice and snug!\" (Alex speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool wrap rustle, cheerful sibling teamwork. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching teal scarf wrapped on snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "49b4412414c377c5",
+    "dialogue": "Around the neck! Nice and snug!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 014 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for wrapping the snowman's neck together. Scene 014 core action: Standing on either side of the 170 cm snowman, Ruby and Alex loop the teal fringed scarf gently around its neck while the silly orange carrot still pokes out of its belly. Scene 014 follow-through: Alex finishes \"Around the neck! Nice and snug!\" cleanly and beams warmly matching teal scarf wrapped on snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep49_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0106–0112 | kb location: env_43_snowy_park_hill cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_ben_winter @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on near-miss cameo: sled slides past the bench! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 015 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for near-miss cameo: sled slides past the bench!. Scene 015 core action: NEAR-MISS CAMEO: The wooden sled (prop #8) carrying the neat snowball stack glides a few feet down the gentle slope toward the bench; Dad Ben catches the rope cleanly with his right hand and winks. Scene 015 follow-through: Ben finishes \"Whoa! Good sled catch!\" cleanly and beams warmly matching near-miss - Ben catches wooden sled. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Whoa! Good sled catch!\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp wooden sled glide, smooth rope catch, dad chuckle. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching near-miss - Ben catches wooden sled. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2f222b6dc03f3204",
+    "dialogue": "Whoa! Good sled catch!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 015 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for near-miss cameo: sled slides past the bench!. Scene 015 core action: NEAR-MISS CAMEO: The wooden sled (prop #8) carrying the neat snowball stack glides a few feet down the gentle slope toward the bench; Dad Ben catches the rope cleanly with his right hand and winks. Scene 015 follow-through: Ben finishes \"Whoa! Good sled catch!\" cleanly and beams warmly matching near-miss - Ben catches wooden sled."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep49_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0113–0119 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_fin_winter @char_ben_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Two-Shot, 35mm. Steady eye-level hold framing Fin during fin spots the red pom-pom hat Shot 1 (0s-6s): Low Toddler-Eye Two-Shot, 35mm: Scene 016 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin spots the red pom-pom hat. Scene 016 core action: Fin holds the chunky red pom-pom knit hat (prop #7) high above his head with both hands, gazing all the way up at the 170 cm snowman's top snowball. Scene 016 follow-through: Fin finishes \"Put the hat on top!\" cleanly and beams warmly matching Fin holding red hat wanting to place it on top. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Put the hat on top!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: excited toddler bounce, warm dad laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin holding red hat wanting to place it on top. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1e883afefe8bd027",
+    "dialogue": "Put the hat on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Two-Shot, 35mm: Scene 016 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin spots the red pom-pom hat. Scene 016 core action: Fin holds the chunky red pom-pom knit hat (prop #7) high above his head with both hands, gazing all the way up at the 170 cm snowman's top snowball. Scene 016 follow-through: Fin finishes \"Put the hat on top!\" cleanly and beams warmly matching Fin holding red hat wanting to place it on top."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep49_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0120–0126 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Medium Shot, 35mm: Scene 017 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for too tall for fin alone!. Scene 017 core action: Fin stretches both mittened arms skyward beside the 170 cm giant snowman, realizing the snowman's head is twice as tall as he is. Scene 017 follow-through: Fin finishes \"It is so tall! Up high!\" cleanly and beams warmly matching Fin realizes snowman is twice his height. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"It is so tall! Up high!\" (Fin speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cute toddler stretch hum, crisp snow crunch. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin realizes snowman is twice his height. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a6226bac40d9146d",
+    "dialogue": "It is so tall! Up high!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 017 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for too tall for fin alone!. Scene 017 core action: Fin stretches both mittened arms skyward beside the 170 cm giant snowman, realizing the snowman's head is twice as tall as he is. Scene 017 follow-through: Fin finishes \"It is so tall! Up high!\" cleanly and beams warmly matching Fin realizes snowman is twice his height."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep49_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0127–0133 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_ruby_winter @creature_penguin_ep49 @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Two-Shot, 50mm. Subtle low-angle tilt-up highlighting penguin flaps by the ice rink window Shot 1 (0s-6s): Medium Close-Up Two-Shot, 50mm: Scene 018 opening anticipation: Ruby leans into the moment in env 44 ice rink pavilion clean ep49 preparing for penguin flaps by the ice rink window. Scene 018 core action: Ruby waves warmly at the cute baby penguin perched beside the mint cabin's round window; the penguin gives an enthusiastic flipper wave back. Scene 018 follow-through: Ruby finishes \"Come help us, little penguin!\" cleanly and beams warmly matching Ruby inviting penguin back to hill. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Come help us, little penguin!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: happy penguin chirp, warm sister giggle. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby inviting penguin back to hill. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "eeec4969b9a0f4e2",
+    "dialogue": "Come help us, little penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Two-Shot, 50mm: Scene 018 opening anticipation: Ruby leans into the moment in env 44 ice rink pavilion clean ep49 preparing for penguin flaps by the ice rink window. Scene 018 core action: Ruby waves warmly at the cute baby penguin perched beside the mint cabin's round window; the penguin gives an enthusiastic flipper wave back. Scene 018 follow-through: Ruby finishes \"Come help us, little penguin!\" cleanly and beams warmly matching Ruby inviting penguin back to hill."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep49_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0134–0140 | kb location: env_43_snowy_park_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_emma_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing emma shows how to pack firm snow Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 019 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma shows how to pack firm snow. Scene 019 core action: Mom Emma shows Fin how to pat a small handful of clean white snow gently so a carrot nose will stay firmly in place without sliding down. Scene 019 follow-through: Emma finishes \"Pack the snow nice and firm!\" cleanly and beams warmly matching Emma showing firm snow trick. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"Pack the snow nice and firm!\" (Emma speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow packing pat, encouraging mom tone. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Emma showing firm snow trick. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "70accc78aef9d138",
+    "dialogue": "Pack the snow nice and firm!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 019 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma shows how to pack firm snow. Scene 019 core action: Mom Emma shows Fin how to pat a small handful of clean white snow gently so a carrot nose will stay firmly in place without sliding down. Scene 019 follow-through: Emma finishes \"Pack the snow nice and firm!\" cleanly and beams warmly matching Emma showing firm snow trick."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep49_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0141–0147 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Gentle optical push-in focusing on fin pats a cozy snow pillow Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 020 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin pats a cozy snow pillow. Scene 020 core action: Fin pats two small snowballs carefully with his mint mittens, grinning brightly in the crisp winter park sunshine. Scene 020 follow-through: Fin finishes \"Pat, pat! Nice and cold!\" cleanly and beams warmly matching Fin practicing firm snow pats. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Pat, pat! Nice and cold!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft rhythmic snow patting, happy toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin practicing firm snow pats. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8967a6df0d972986",
+    "dialogue": "Pat, pat! Nice and cold!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 020 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin pats a cozy snow pillow. Scene 020 core action: Fin pats two small snowballs carefully with his mint mittens, grinning brightly in the crisp winter park sunshine. Scene 020 follow-through: Fin finishes \"Pat, pat! Nice and cold!\" cleanly and beams warmly matching Fin practicing firm snow pats."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep49_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0153–0159 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_alex_winter @char_ben_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Alex during alex tests the twig arms Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 021 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex tests the twig arms. Scene 021 core action: Alex gently wiggles the snowman's sturdy brown twig arms to make sure they sit securely in the middle snowball while Dad Ben nods approvingly. Scene 021 follow-through: Alex finishes \"Both twig arms are strong!\" cleanly and beams warmly matching twig arms checked sturdy. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.0s): \"Both twig arms are strong!\" (Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snowy twig pat, friendly brother voice. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching twig arms checked sturdy. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4e3da72229d2cec1",
+    "dialogue": "Both twig arms are strong!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 021 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex tests the twig arms. Scene 021 core action: Alex gently wiggles the snowman's sturdy brown twig arms to make sure they sit securely in the middle snowball while Dad Ben nods approvingly. Scene 021 follow-through: Alex finishes \"Both twig arms are strong!\" cleanly and beams warmly matching twig arms checked sturdy."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep49_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0160–0166 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_ruby_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Clearing Two-Shot, 28mm. Smooth lateral optical glide tracking Ruby across env 43 snowy park hill Shot 1 (0s-6s): Wide Clearing Two-Shot, 28mm: Scene 022 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for penguin balances a snowball!. Scene 022 core action: The red-scarf baby penguin nudges a neat round snowball along the white clearing toward the snowman's base with its orange beak, making Ruby clap cheerfully. Scene 022 follow-through: Ruby finishes \"Good job, helper penguin!\" cleanly and beams warmly matching penguin rolling helper snowball. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Good job, helper penguin!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow roll, cheerful penguin chirp, sister clap. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching penguin rolling helper snowball. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6a069d3375c793ff",
+    "dialogue": "Good job, helper penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Clearing Two-Shot, 28mm: Scene 022 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for penguin balances a snowball!. Scene 022 core action: The red-scarf baby penguin nudges a neat round snowball along the white clearing toward the snowman's base with its orange beak, making Ruby clap cheerfully. Scene 022 follow-through: Ruby finishes \"Good job, helper penguin!\" cleanly and beams warmly matching penguin rolling helper snowball."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep49_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0167–0173 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_ben_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting ben measures the hat reach Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 023 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben measures the hat reach. Scene 023 core action: Dad Ben holds the red pom-pom hat (prop #7) beside Fin, offering to lift Fin up safely in a big dad hug so Fin can place the hat right on top. Scene 023 follow-through: Ben finishes \"Ready to put the hat on top?\" cleanly and beams warmly matching Ben offers safe lift for hat. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–4.0s): \"Ready to put the hat on top?\" (Ben speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm dad chuckle, eager toddler bounce. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ben offers safe lift for hat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c92c75ee72915942",
+    "dialogue": "Ready to put the hat on top?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 023 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben measures the hat reach. Scene 023 core action: Dad Ben holds the red pom-pom hat (prop #7) beside Fin, offering to lift Fin up safely in a big dad hug so Fin can place the hat right on top. Scene 023 follow-through: Ben finishes \"Ready to put the hat on top?\" cleanly and beams warmly matching Ben offers safe lift for hat."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep49_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0174–0180 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_fin_winter @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Calm medium optical drift framing fin wants to try from the sled first! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 024 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin wants to try from the sled first!. Scene 024 core action: Fin spots the parked wooden sled (prop #8) beside the snowman and beams with a cheeky toddler lightbulb smile, thinking he can toss the red hat up all by himself! Scene 024 follow-through: Fin finishes \"Wait! I have an idea!\" cleanly and beams warmly matching Fin gets silly solo hat-toss idea. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Wait! I have an idea!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: playful toddler giggle, crisp snow crunch. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin gets silly solo hat-toss idea. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "68391e690e83cd0d",
+    "dialogue": "Wait! I have an idea!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 024 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin wants to try from the sled first!. Scene 024 core action: Fin spots the parked wooden sled (prop #8) beside the snowman and beams with a cheeky toddler lightbulb smile, thinking he can toss the red hat up all by himself! Scene 024 follow-through: Fin finishes \"Wait! I have an idea!\" cleanly and beams warmly matching Fin gets silly solo hat-toss idea."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep49_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0181–0187 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Hero Snowy Clearing Two-Shot, 28mm. Gentle optical push-in focusing on thumbnail climax: giant 170cm silly-nose snowman! Shot 1 (0s-6s): Wide Hero Snowy Clearing Two-Shot, 28mm: Scene 025 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for thumbnail climax: giant 170cm silly-nose snowman!. Scene 025 core action: CLIMAX HERO SHOT: Standing in front of the towering 170 cm three-snowball snowman (hilarious orange carrot poking straight out of its belly), Fin raises the red pom-pom hat high while the red-scarf baby penguin flaps excitedly beside him. Scene 025 follow-through: Fin finishes \"Put the hat on top!\" cleanly and beams warmly matching climax hero shot - Fin + penguin + 170cm belly-nose snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Put the hat on top!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp winter breeze, cheerful toddler cheer, cute penguin chirp. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching climax hero shot - Fin + penguin + 170cm belly-nose snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6ee51bf73721ef17",
+    "dialogue": "Put the hat on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Hero Snowy Clearing Two-Shot, 28mm: Scene 025 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for thumbnail climax: giant 170cm silly-nose snowman!. Scene 025 core action: CLIMAX HERO SHOT: Standing in front of the towering 170 cm three-snowball snowman (hilarious orange carrot poking straight out of its belly), Fin raises the red pom-pom hat high while the red-scarf baby penguin flaps excitedly beside him. Scene 025 follow-through: Fin finishes \"Put the hat on top!\" cleanly and beams warmly matching climax hero shot - Fin + penguin + 170cm belly-nose snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep49_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0188–0194 | kb location: env_43_snowy_park_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_ruby_winter @env_43_snowy_park_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Steady eye-level hold framing Ruby during ruby watches the hat toss setup Shot 1 (0s-6s): Medium Shot, 35mm: Scene 026 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for ruby watches the hat toss setup. Scene 026 core action: Ruby stands a few steps back on the white clearing smiling playfully, watching the big red pom-pom hat wiggle in the breeze. Scene 026 follow-through: Ruby finishes \"Careful! That hat is bouncy!\" cleanly and beams warmly matching Ruby watching hat toss. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Careful! That hat is bouncy!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: playful winter breeze, warm sister laugh. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby watching hat toss. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e0025347e7bf8624",
+    "dialogue": "Careful! That hat is bouncy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 026 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for ruby watches the hat toss setup. Scene 026 core action: Ruby stands a few steps back on the white clearing smiling playfully, watching the big red pom-pom hat wiggle in the breeze. Scene 026 follow-through: Ruby finishes \"Careful! That hat is bouncy!\" cleanly and beams warmly matching Ruby watching hat toss."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep49_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0195–0201 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Medium Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Low Toddler-Eye Medium Shot, 35mm: Scene 027 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin lines up the big hat toss!. Scene 027 core action: Wrong-choice setup: Standing firmly in his tan winter boots on flat snow, Fin swings the soft red pom-pom knit hat (prop #7) back with both hands ready to toss it skyward! Scene 027 follow-through: Fin finishes \"One, two, three, up!\" cleanly and beams warmly matching wrong-choice setup - Fin winds up hat toss. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"One, two, three, up!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool whoosh, determined toddler count. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice setup - Fin winds up hat toss. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f040f503ea476bf8",
+    "dialogue": "One, two, three, up!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Medium Shot, 35mm: Scene 027 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin lines up the big hat toss!. Scene 027 core action: Wrong-choice setup: Standing firmly in his tan winter boots on flat snow, Fin swings the soft red pom-pom knit hat (prop #7) back with both hands ready to toss it skyward! Scene 027 follow-through: Fin finishes \"One, two, three, up!\" cleanly and beams warmly matching wrong-choice setup - Fin winds up hat toss."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep49_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0202–0208 | kb location: env_43_snowy_park_hill cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_alex_winter @char_emma_winter @env_43_snowy_park_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting alex covers his eyes laughing Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 028 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex covers his eyes laughing. Scene 028 core action: Alex and Emma watch from the sunny snow bench laughing warmly as the fluffy red pom-pom hat arcs high into the bright winter air. Scene 028 follow-through: Alex finishes \"Whoa, watch where it lands!\" cleanly and beams warmly matching Alex and Emma watching hat arc. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.0s): \"Whoa, watch where it lands!\" (Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm family chuckles, bright winter air. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Alex and Emma watching hat arc. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "631adccacc0c9ed7",
+    "dialogue": "Whoa, watch where it lands!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 028 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex covers his eyes laughing. Scene 028 core action: Alex and Emma watch from the sunny snow bench laughing warmly as the fluffy red pom-pom hat arcs high into the bright winter air. Scene 028 follow-through: Alex finishes \"Whoa, watch where it lands!\" cleanly and beams warmly matching Alex and Emma watching hat arc."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep49_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0209–0215 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Upward Two-Shot, 35mm. Calm medium optical drift framing up goes the red pom-pom hat! Shot 1 (0s-6s): Low Upward Two-Shot, 35mm: Scene 029 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for up goes the red pom-pom hat!. Scene 029 core action: The chunky red knit hat spins playfully upward past the 170 cm snowman's twig arm, sailing just to the left of the top snowball! Scene 029 follow-through: Fin finishes \"Go up! Land on top!\" cleanly and beams warmly matching hat flying past snowman head. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Go up! Land on top!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: light wool spin whoosh, excited toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching hat flying past snowman head. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9a71901cb42539f9",
+    "dialogue": "Go up! Land on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Upward Two-Shot, 35mm: Scene 029 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for up goes the red pom-pom hat!. Scene 029 core action: The chunky red knit hat spins playfully upward past the 170 cm snowman's twig arm, sailing just to the left of the top snowball! Scene 029 follow-through: Fin finishes \"Go up! Land on top!\" cleanly and beams warmly matching hat flying past snowman head."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep49_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0216–0222 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_ruby_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on plop! right on the twig arm! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 030 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for plop! right on the twig arm!. Scene 030 core action: The red pom-pom hat lands squarely over the end of the snowman's left brown twig arm like a giant red mitten! Scene 030 follow-through: Ruby finishes \"Haha! Now his arm has a hat!\" cleanly and beams warmly matching hat perched on snowman twig arm. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–4.0s): \"Haha! Now his arm has a hat!\" (Ruby speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool plop on twig, funny sibling laugh. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching hat perched on snowman twig arm. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f0ab6cc0baddf2b4",
+    "dialogue": "Haha! Now his arm has a hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 030 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for plop! right on the twig arm!. Scene 030 core action: The red pom-pom hat lands squarely over the end of the snowman's left brown twig arm like a giant red mitten! Scene 030 follow-through: Ruby finishes \"Haha! Now his arm has a hat!\" cleanly and beams warmly matching hat perched on snowman twig arm."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep49_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0223–0229 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_fin_winter @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_snowman_silly_nose_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Clearing Two-Shot, 28mm. Steady eye-level hold framing Fin during wrong-choice 1: fin tosses the teal scarf too! Shot 1 (0s-6s): Wide Clearing Two-Shot, 28mm: Scene 031 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for wrong-choice 1: fin tosses the teal scarf too!. Scene 031 core action: DEAD-END 031: Still grinning with toddler confidence, Fin tosses the soft teal fringed scarf (prop #6) upward toward the snowman—and it flutters down right over Alex's blue parka hood! Scene 031 follow-through: Fin finishes \"Now toss the scarf up!\" cleanly and beams warmly matching dead-end 031 - teal scarf lands on Alex head. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Now toss the scarf up!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool flutter, comical brother gasp. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end 031 - teal scarf lands on Alex head. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "24e6b5b259d5384a",
+    "dialogue": "Now toss the scarf up!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Clearing Two-Shot, 28mm: Scene 031 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for wrong-choice 1: fin tosses the teal scarf too!. Scene 031 core action: DEAD-END 031: Still grinning with toddler confidence, Fin tosses the soft teal fringed scarf (prop #6) upward toward the snowman—and it flutters down right over Alex's blue parka hood! Scene 031 follow-through: Fin finishes \"Now toss the scarf up!\" cleanly and beams warmly matching dead-end 031 - teal scarf lands on Alex head."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep49_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0230–0236 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Two-Shot, 50mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Low Close Medium Two-Shot, 50mm: Scene 032 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for wrong-choice 2: penguin wears the red hat!. Scene 032 core action: DEAD-END 032: A gentle breeze nudges the red pom-pom hat off the twig arm—plop!—right down onto the cute baby penguin's head so only its orange beak and red scarf peek out!. Scene 032 follow-through: Fin finishes \"Haha! Hat on the penguin!\" cleanly and beams warmly matching dead-end 032 - red hat resting on baby penguin. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Haha! Hat on the penguin!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: funny wool plop, cute muffled penguin chirp, toddler belly laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end 032 - red hat resting on baby penguin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bc86482686a331c9",
+    "dialogue": "Haha! Hat on the penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Two-Shot, 50mm: Scene 032 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for wrong-choice 2: penguin wears the red hat!. Scene 032 core action: DEAD-END 032: A gentle breeze nudges the red pom-pom hat off the twig arm—plop!—right down onto the cute baby penguin's head so only its orange beak and red scarf peek out!. Scene 032 follow-through: Fin finishes \"Haha! Hat on the penguin!\" cleanly and beams warmly matching dead-end 032 - red hat resting on baby penguin."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep49_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0237–0243 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_ruby_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting wrong-choice 3: penguin waddles blindly in circles Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 033 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for wrong-choice 3: penguin waddles blindly in circles. Scene 033 core action: DEAD-END 033: The baby penguin does two silly happy waddles before Ruby gently lifts the big red pom-pom hat off its head with both hands, revealing a cheerful blinking penguin! Scene 033 follow-through: Ruby finishes \"Peek-a-boo, little penguin!\" cleanly and beams warmly matching dead-end 033 - Ruby lifts hat off penguin. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Peek-a-boo, little penguin!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft hat lift, cheerful penguin chirp, sister laugh. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end 033 - Ruby lifts hat off penguin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "92aa4eca1a893509",
+    "dialogue": "Peek-a-boo, little penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 033 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for wrong-choice 3: penguin waddles blindly in circles. Scene 033 core action: DEAD-END 033: The baby penguin does two silly happy waddles before Ruby gently lifts the big red pom-pom hat off its head with both hands, revealing a cheerful blinking penguin! Scene 033 follow-through: Ruby finishes \"Peek-a-boo, little penguin!\" cleanly and beams warmly matching dead-end 033 - Ruby lifts hat off penguin."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep49_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0244–0250 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_fin_winter @char_ben_winter @env_43_snowy_park_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Calm medium optical drift framing wrong-choice 4: fin asks dad for teamwork! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 034 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for wrong-choice 4: fin asks dad for teamwork!. Scene 034 core action: DEAD-END 034 ENDS: Laughing at his silly tossing tries, Fin walks over to Dad Ben with open mittened hands and asks warmly for a teamwork lift. Scene 034 follow-through: Fin finishes \"Daddy, help me reach top!\" cleanly and beams warmly matching dead-end resolved - Fin asks Dad for teamwork. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Daddy, help me reach top!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm toddler voice, proud dad chuckle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end resolved - Fin asks Dad for teamwork. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ea20fafc06cfa2a5",
+    "dialogue": "Daddy, help me reach top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 034 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for wrong-choice 4: fin asks dad for teamwork!. Scene 034 core action: DEAD-END 034 ENDS: Laughing at his silly tossing tries, Fin walks over to Dad Ben with open mittened hands and asks warmly for a teamwork lift. Scene 034 follow-through: Fin finishes \"Daddy, help me reach top!\" cleanly and beams warmly matching dead-end resolved - Fin asks Dad for teamwork."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep49_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0251–0257 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_emma_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on emma fixes the carrot nose firmly! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 035 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma fixes the carrot nose firmly!. Scene 035 core action: Mom Emma packs a neat pinch of crisp snow around the orange carrot (prop #5) and presses it firmly into the snowman's face above the five coal smile dots—staying perfectly straight! Scene 035 follow-through: Emma finishes \"Firm snow holds the nose!\" cleanly and beams warmly matching carrot nose firmly secured on face. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Firm snow holds the nose!\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp snow pack pat, satisfied mom smile. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching carrot nose firmly secured on face. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "20c12d088ecfe809",
+    "dialogue": "Firm snow holds the nose!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 035 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma fixes the carrot nose firmly!. Scene 035 core action: Mom Emma packs a neat pinch of crisp snow around the orange carrot (prop #5) and presses it firmly into the snowman's face above the five coal smile dots—staying perfectly straight! Scene 035 follow-through: Emma finishes \"Firm snow holds the nose!\" cleanly and beams warmly matching carrot nose firmly secured on face."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep49_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0258–0264 | kb location: env_43_snowy_park_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_ruby_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Ruby during penguin hands the teal scarf to ruby Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 036 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for penguin hands the teal scarf to ruby. Scene 036 core action: The red-scarf baby penguin nudges the neatly folded teal fringed scarf (prop #6) up to Ruby, who wraps it snugly and straight around the 170 cm snowman's neck. Scene 036 follow-through: Ruby finishes \"Thank you, helper penguin!\" cleanly and beams warmly matching teal scarf tied neatly on snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Thank you, helper penguin!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool wrap, happy penguin chirp. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching teal scarf tied neatly on snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a2d60a6ba991f89a",
+    "dialogue": "Thank you, helper penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 036 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for penguin hands the teal scarf to ruby. Scene 036 core action: The red-scarf baby penguin nudges the neatly folded teal fringed scarf (prop #6) up to Ruby, who wraps it snugly and straight around the 170 cm snowman's neck. Scene 036 follow-through: Ruby finishes \"Thank you, helper penguin!\" cleanly and beams warmly matching teal scarf tied neatly on snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep49_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0265–0271 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_ben_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Clearing Two-Shot, 28mm. Smooth lateral optical glide tracking Ben across env 43 snowy park hill Shot 1 (0s-6s): Wide Clearing Two-Shot, 28mm: Scene 037 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben lifts fin safely high!. Scene 037 core action: Holding Fin securely around his waist, Dad Ben lifts Fin smoothly up beside the 170 cm snowman's head as Fin holds the red pom-pom hat (prop #7) with both mint mittens. Scene 037 follow-through: Fin finishes \"Put the hat on top!\" cleanly and beams warmly matching Ben lifting Fin to crown snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Put the hat on top!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm dad lift whoosh, delighted toddler cheer. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ben lifting Fin to crown snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c6c52f2dac6cb236",
+    "dialogue": "Put the hat on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Clearing Two-Shot, 28mm: Scene 037 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben lifts fin safely high!. Scene 037 core action: Holding Fin securely around his waist, Dad Ben lifts Fin smoothly up beside the 170 cm snowman's head as Fin holds the red pom-pom hat (prop #7) with both mint mittens. Scene 037 follow-through: Fin finishes \"Put the hat on top!\" cleanly and beams warmly matching Ben lifting Fin to crown snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep49_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0272–0278 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_ben_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting perfect crown! snowman complete! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 038 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for perfect crown! snowman complete!. Scene 038 core action: FRESH KEYFRAME REVEAL: Fin settles the chunky red pom-pom hat neatly onto the snowman's head—the complete 170 cm giant snowman (red hat, teal fringed scarf, orange carrot nose on face, 2 coal eyes, 5 smile dots, 3 buttons, 2 twig arms) looks magnificent!. Scene 038 follow-through: Ben finishes \"Right on top! Amazing job!\" cleanly and beams warmly matching giant 170cm snowman 100% complete. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Right on top! Amazing job!\" (Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft knit pat, proud family cheer. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching giant 170cm snowman 100% complete. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5d15b0e03ad1d787",
+    "dialogue": "Right on top! Amazing job!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 038 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for perfect crown! snowman complete!. Scene 038 core action: FRESH KEYFRAME REVEAL: Fin settles the chunky red pom-pom hat neatly onto the snowman's head—the complete 170 cm giant snowman (red hat, teal fringed scarf, orange carrot nose on face, 2 coal eyes, 5 smile dots, 3 buttons, 2 twig arms) looks magnificent!. Scene 038 follow-through: Ben finishes \"Right on top! Amazing job!\" cleanly and beams warmly matching giant 170cm snowman 100% complete."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep49_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0279–0285 | kb location: env_43_snowy_park_hill cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_alex_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing alex & ruby cheer by the finished snowman Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 039 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex & ruby cheer by the finished snowman. Scene 039 core action: Alex and Ruby clap their winter mittens joyfully beside the complete 170 cm snowman shining in the bright ~5500K winter sun. Scene 039 follow-through: Alex finishes \"Best giant snowman ever!\" cleanly and beams warmly matching siblings celebrating finished snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Best giant snowman ever!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cheerful mitten claps, lively sibling celebration. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching siblings celebrating finished snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fa92573066efa4f8",
+    "dialogue": "Best giant snowman ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 039 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex & ruby cheer by the finished snowman. Scene 039 core action: Alex and Ruby clap their winter mittens joyfully beside the complete 170 cm snowman shining in the bright ~5500K winter sun. Scene 039 follow-through: Alex finishes \"Best giant snowman ever!\" cleanly and beams warmly matching siblings celebrating finished snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep49_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0291–0297 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Gentle optical push-in focusing on penguin does a victory spin! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 040 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin does a victory spin!. Scene 040 core action: Back safely on the white snow in his tan boots, Fin claps happily while the red-scarf baby penguin spins in a joyful victory circle in front of the complete giant snowman. Scene 040 follow-through: Fin finishes \"Yay! Happy dance, penguin!\" cleanly and beams warmly matching victory dance beside snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Yay! Happy dance, penguin!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cute penguin victory chirp, happy toddler clap. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching victory dance beside snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "266625032de412fb",
+    "dialogue": "Yay! Happy dance, penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 040 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin does a victory spin!. Scene 040 core action: Back safely on the white snow in his tan boots, Fin claps happily while the red-scarf baby penguin spins in a joyful victory circle in front of the complete giant snowman. Scene 040 follow-through: Fin finishes \"Yay! Happy dance, penguin!\" cleanly and beams warmly matching victory dance beside snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep49_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0298–0304 | kb location: env_43_snowy_park_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_emma_winter @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Emma during emma tidies the snowball tray Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 041 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma tidies the snowball tray. Scene 041 core action: Emma and Alex stack the remaining neat round snowballs (prop #10) cleanly on the wooden sled (prop #8) beside the park bench. Scene 041 follow-through: Emma finishes \"Neat snowballs on the sled!\" cleanly and beams warmly matching sled and snowballs tidied. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Neat snowballs on the sled!\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow stack pats, calm cheerful voices. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching sled and snowballs tidied. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ae1668b9aa7e6924",
+    "dialogue": "Neat snowballs on the sled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 041 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma tidies the snowball tray. Scene 041 core action: Emma and Alex stack the remaining neat round snowballs (prop #10) cleanly on the wooden sled (prop #8) beside the park bench. Scene 041 follow-through: Emma finishes \"Neat snowballs on the sled!\" cleanly and beams warmly matching sled and snowballs tidied."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep49_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0305–0311 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_ben_winter @char_fin_winter @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Walkway Two-Shot, 28mm. Smooth lateral optical glide tracking Ben across env 44 ice rink pavilion clean ep49 Shot 1 (0s-6s): Wide Walkway Two-Shot, 28mm: Scene 042 opening anticipation: Ben leans into the moment in env 44 ice rink pavilion clean ep49 preparing for walking down to the ice rink pavilion. Scene 042 core action: Holding Dad Ben's hand along the clean snowy walkway beside the cream wooden fence of the ice rink pavilion, Fin smiles brightly in the crisp winter sunshine. Scene 042 follow-through: Ben finishes \"Let's walk by the ice rink!\" cleanly and beams warmly matching strolling by ice rink pavilion. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"Let's walk by the ice rink!\" (Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp winter boot steps, bright cheerful breeze. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching strolling by ice rink pavilion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3a682e0083462895",
+    "dialogue": "Let's walk by the ice rink!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Walkway Two-Shot, 28mm: Scene 042 opening anticipation: Ben leans into the moment in env 44 ice rink pavilion clean ep49 preparing for walking down to the ice rink pavilion. Scene 042 core action: Holding Dad Ben's hand along the clean snowy walkway beside the cream wooden fence of the ice rink pavilion, Fin smiles brightly in the crisp winter sunshine. Scene 042 follow-through: Ben finishes \"Let's walk by the ice rink!\" cleanly and beams warmly matching strolling by ice rink pavilion."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep49_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0312–0318 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_ruby_winter @char_emma_winter @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Rink Two-Shot, 28mm. Subtle low-angle tilt-up highlighting ruby waves at the sparkling ice Shot 1 (0s-6s): Wide Rink Two-Shot, 28mm: Scene 043 opening anticipation: Ruby leans into the moment in env 44 ice rink pavilion clean ep49 preparing for ruby waves at the sparkling ice. Scene 043 core action: Standing safely outside the cream wooden rink fence, Ruby and Emma admire the clean oval ice rink and the snowy mint-green pavilion cabin. Scene 043 follow-through: Ruby finishes \"Look how bright the ice is!\" cleanly and beams warmly matching admiring clean ice rink pavilion. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.5s): \"Look how bright the ice is!\" (Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp winter air, peaceful cheerful voices. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching admiring clean ice rink pavilion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f24297538d04b502",
+    "dialogue": "Look how bright the ice is!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Rink Two-Shot, 28mm: Scene 043 opening anticipation: Ruby leans into the moment in env 44 ice rink pavilion clean ep49 preparing for ruby waves at the sparkling ice. Scene 043 core action: Standing safely outside the cream wooden rink fence, Ruby and Emma admire the clean oval ice rink and the snowy mint-green pavilion cabin. Scene 043 follow-through: Ruby finishes \"Look how bright the ice is!\" cleanly and beams warmly matching admiring clean ice rink pavilion."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep49_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0319–0325 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_alex_winter @creature_penguin_ep49 @env_44_ice_rink_pavilion_clean_ep49; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Rink Angle Two-Shot, 28mm. Calm medium optical drift framing penguin glides one last lap Shot 1 (0s-6s): Wide Rink Angle Two-Shot, 28mm: Scene 044 opening anticipation: Alex leans into the moment in env 44 ice rink pavilion clean ep49 preparing for penguin glides one last lap. Scene 044 core action: The red-scarf baby penguin glides gracefully across the sparkling pale-blue ice rink waving a wing as Alex cheers from behind the cream fence. Scene 044 follow-through: Alex finishes \"Go, little penguin! Smooth!\" cleanly and beams warmly matching penguin celebratory ice glide. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Go, little penguin! Smooth!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: smooth ice skate glide, joyful penguin chirp. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching penguin celebratory ice glide. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a1afbb936ea69941",
+    "dialogue": "Go, little penguin! Smooth!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Rink Angle Two-Shot, 28mm: Scene 044 opening anticipation: Alex leans into the moment in env 44 ice rink pavilion clean ep49 preparing for penguin glides one last lap. Scene 044 core action: The red-scarf baby penguin glides gracefully across the sparkling pale-blue ice rink waving a wing as Alex cheers from behind the cream fence. Scene 044 follow-through: Alex finishes \"Go, little penguin! Smooth!\" cleanly and beams warmly matching penguin celebratory ice glide."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep49_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0326–0332 | kb location: env_44_ice_rink_pavilion_clean_ep49 cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_fin_winter @env_44_ice_rink_pavilion_clean_ep49 @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Close Medium Shot, 50mm. Gentle optical push-in focusing on fin checks his cozy mittens Shot 1 (0s-6s): Low Toddler-Eye Close Medium Shot, 50mm: Scene 045 opening anticipation: Fin leans into the moment in env 44 ice rink pavilion clean ep49 preparing for fin checks his cozy mittens. Scene 045 core action: Fin wiggles both cozy mint-green mittens (prop #9) in front of the mint pavilion porch with a big rosy-cheeked smile. Scene 045 follow-through: Fin finishes \"It is cold, but I am warm!\" cleanly and beams warmly matching Fin cozy in winter gear. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"It is cold, but I am warm!\" (Fin speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wool rub, bright happy toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin cozy in winter gear. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4c6c2751dab9e362",
+    "dialogue": "It is cold, but I am warm!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Close Medium Shot, 50mm: Scene 045 opening anticipation: Fin leans into the moment in env 44 ice rink pavilion clean ep49 preparing for fin checks his cozy mittens. Scene 045 core action: Fin wiggles both cozy mint-green mittens (prop #9) in front of the mint pavilion porch with a big rosy-cheeked smile. Scene 045 follow-through: Fin finishes \"It is cold, but I am warm!\" cleanly and beams warmly matching Fin cozy in winter gear."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep49_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0333–0339 | kb location: env_43_snowy_park_hill cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_emma_winter @char_ben_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Emma during back to the hill for photos! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 046 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for back to the hill for photos!. Scene 046 core action: Returning to the sunlit snowy park clearing, Emma and Ben beam beside the towering 170 cm complete snowman. Scene 046 follow-through: Emma finishes \"Time for our snowman photo!\" cleanly and beams warmly matching preparing snowman family photo. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Time for our snowman photo!\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp snow footsteps, warm parent laughter. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching preparing snowman family photo. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "479ddcbd38d555ce",
+    "dialogue": "Time for our snowman photo!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 046 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for back to the hill for photos!. Scene 046 core action: Returning to the sunlit snowy park clearing, Emma and Ben beam beside the towering 170 cm complete snowman. Scene 046 follow-through: Emma finishes \"Time for our snowman photo!\" cleanly and beams warmly matching preparing snowman family photo."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep49_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0340–0346 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Straight-On Medium Two-Shot, 35mm: Scene 047 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for photo pose 1: fin & ruby by snowman!. Scene 047 core action: Fin and Ruby stand proudly in front of the complete 170 cm giant snowman (red hat, teal scarf, straight carrot nose), flashing bright rosy smiles. Scene 047 follow-through: Ruby finishes \"Big smile with our snowman!\" cleanly and beams warmly matching photo pair 1 - Fin and Ruby. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Big smile with our snowman!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cheerful sibling giggles, crisp camera click. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching photo pair 1 - Fin and Ruby. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0ee60e89c68a4e10",
+    "dialogue": "Big smile with our snowman!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Medium Two-Shot, 35mm: Scene 047 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for photo pose 1: fin & ruby by snowman!. Scene 047 core action: Fin and Ruby stand proudly in front of the complete 170 cm giant snowman (red hat, teal scarf, straight carrot nose), flashing bright rosy smiles. Scene 047 follow-through: Ruby finishes \"Big smile with our snowman!\" cleanly and beams warmly matching photo pair 1 - Fin and Ruby."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep49_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0347–0353 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_alex_winter @char_ben_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Straight-On Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting photo pose 2: alex & ben by snowman! Shot 1 (0s-6s): Straight-On Medium Two-Shot, 35mm: Scene 048 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for photo pose 2: alex & ben by snowman!. Scene 048 core action: Alex flashes a bright thumbs-up next to Dad Ben beside the complete 170 cm snowman, celebrating warm family teamwork. Scene 048 follow-through: Ben finishes \"Teamwork built this giant!\" cleanly and beams warmly matching photo pair 2 - Alex and Ben. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Teamwork built this giant!\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm dad laugh, crisp camera click. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching photo pair 2 - Alex and Ben. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3e45427badc99960",
+    "dialogue": "Teamwork built this giant!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Straight-On Medium Two-Shot, 35mm: Scene 048 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for photo pose 2: alex & ben by snowman!. Scene 048 core action: Alex flashes a bright thumbs-up next to Dad Ben beside the complete 170 cm snowman, celebrating warm family teamwork. Scene 048 follow-through: Ben finishes \"Teamwork built this giant!\" cleanly and beams warmly matching photo pair 2 - Alex and Ben."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep49_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0354–0360 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Calm medium optical drift framing photo pose 3: fin & penguin high-five! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 049 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for photo pose 3: fin & penguin high-five!. Scene 049 core action: Fin gently taps his mint mitten against the baby penguin's cute little wing right in front of the complete 170 cm snowman. Scene 049 follow-through: Fin finishes \"High-five, little penguin!\" cleanly and beams warmly matching photo pair 3 - Fin and penguin. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"High-five, little penguin!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft mitten-wing pat, happy toddler laugh, penguin chirp. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching photo pair 3 - Fin and penguin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "76d0a2a1130fd1ad",
+    "dialogue": "High-five, little penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 049 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for photo pose 3: fin & penguin high-five!. Scene 049 core action: Fin gently taps his mint mitten against the baby penguin's cute little wing right in front of the complete 170 cm snowman. Scene 049 follow-through: Fin finishes \"High-five, little penguin!\" cleanly and beams warmly matching photo pair 3 - Fin and penguin."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep49_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0361–0367 | kb location: env_43_snowy_park_hill cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_emma_winter @char_fin_winter @env_43_snowy_park_hill; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on emma gives fin a warm hug Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 050 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma gives fin a warm hug. Scene 050 core action: Mom Emma kneels in the crisp white snow giving Fin a big warm hug as Fin giggles happily. Scene 050 follow-through: Emma finishes \"Cold day, warm teamwork!\" cleanly and beams warmly matching warm parent-child celebration. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Cold day, warm teamwork!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm affectionate hug, sweet toddler giggle. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching warm parent-child celebration. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2ff621edb14aa314",
+    "dialogue": "Cold day, warm teamwork!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 050 opening anticipation: Emma leans into the moment in env 43 snowy park hill preparing for emma gives fin a warm hug. Scene 050 core action: Mom Emma kneels in the crisp white snow giving Fin a big warm hug as Fin giggles happily. Scene 050 follow-through: Emma finishes \"Cold day, warm teamwork!\" cleanly and beams warmly matching warm parent-child celebration."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep49_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0368–0374 | kb location: env_43_snowy_park_hill cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_alex_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Steady eye-level hold framing Alex during alex parks the sled neatly Shot 1 (0s-6s): Medium Shot, 35mm: Scene 051 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex parks the sled neatly. Scene 051 core action: Alex pulls the tidy wooden sled (prop #8) smoothly onto the park trail edge, waving cheerfully. Scene 051 follow-through: Alex finishes \"Sled is ready to go home!\" cleanly and beams warmly matching sled ready for walk home. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Sled is ready to go home!\" (Alex speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft sled slide on snow, bright winter air. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching sled ready for walk home. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "59ed0a4a32960adf",
+    "dialogue": "Sled is ready to go home!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 051 opening anticipation: Alex leans into the moment in env 43 snowy park hill preparing for alex parks the sled neatly. Scene 051 core action: Alex pulls the tidy wooden sled (prop #8) smoothly onto the park trail edge, waving cheerfully. Scene 051 follow-through: Alex finishes \"Sled is ready to go home!\" cleanly and beams warmly matching sled ready for walk home."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep49_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0375–0381 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_ruby_winter @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Clearing Two-Shot, 28mm. Smooth lateral optical glide tracking Ruby across env 43 snowy park hill Shot 1 (0s-6s): Wide Clearing Two-Shot, 28mm: Scene 052 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for ruby waves goodbye to the snowman. Scene 052 core action: Ruby and Fin wave warmly at the complete 170 cm snowman standing proudly in the sunny clearing with its bright red hat and teal scarf. Scene 052 follow-through: Ruby finishes \"Bye-bye, Mr. Snowman!\" cleanly and beams warmly matching saying goodbye to snowman. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.1s): \"Bye-bye, Mr. Snowman!\" (Ruby speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm sibling farewell, crisp winter breeze. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching saying goodbye to snowman. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fd6b3b1fd7525a5e",
+    "dialogue": "Bye-bye, Mr. Snowman!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Clearing Two-Shot, 28mm: Scene 052 opening anticipation: Ruby leans into the moment in env 43 snowy park hill preparing for ruby waves goodbye to the snowman. Scene 052 core action: Ruby and Fin wave warmly at the complete 170 cm snowman standing proudly in the sunny clearing with its bright red hat and teal scarf. Scene 052 follow-through: Ruby finishes \"Bye-bye, Mr. Snowman!\" cleanly and beams warmly matching saying goodbye to snowman."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep49_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0382–0388 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_ben_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Subtle low-angle tilt-up highlighting ben checks the carrot one last time Shot 1 (0s-6s): Medium Shot, 35mm: Scene 053 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben checks the carrot one last time. Scene 053 core action: Dad Ben taps the brim of the snowman's red pom-pom hat lightly and grins, admiring the straight orange carrot nose. Scene 053 follow-through: Ben finishes \"Straight nose! Perfect hat!\" cleanly and beams warmly matching final snowman inspection. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Straight nose! Perfect hat!\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle knit tap, satisfied dad chuckle. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching final snowman inspection. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "76e775cc5e41aaae",
+    "dialogue": "Straight nose! Perfect hat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 053 opening anticipation: Ben leans into the moment in env 43 snowy park hill preparing for ben checks the carrot one last time. Scene 053 core action: Dad Ben taps the brim of the snowman's red pom-pom hat lightly and grins, admiring the straight orange carrot nose. Scene 053 follow-through: Ben finishes \"Straight nose! Perfect hat!\" cleanly and beams warmly matching final snowman inspection."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep49_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0389–0395 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @creature_penguin_ep49 @char_fin_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Calm medium optical drift framing penguin waves from the hill Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 054 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin waves from the hill. Scene 054 core action: The red-scarf baby penguin stands proudly beside the 170 cm snowman waving its little black wing as Fin waves back with a huge smile. Scene 054 follow-through: Fin finishes \"See you soon, penguin!\" cleanly and beams warmly matching penguin farewell beat. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"See you soon, penguin!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: sweet penguin chirp, cheerful toddler wave. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching penguin farewell beat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a3e958c50a6ed4ad",
+    "dialogue": "See you soon, penguin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 054 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for penguin waves from the hill. Scene 054 core action: The red-scarf baby penguin stands proudly beside the 170 cm snowman waving its little black wing as Fin waves back with a huge smile. Scene 054 follow-through: Fin finishes \"See you soon, penguin!\" cleanly and beams warmly matching penguin farewell beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep49_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0396–0402 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_fin_winter @creature_penguin_ep49 @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Gentle optical push-in focusing on button gag 1: penguin offers fin a tiny snowball! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 055 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for button gag 1: penguin offers fin a tiny snowball!. Scene 055 core action: BUTTON GAG BEAT 1: The baby penguin waddles up one last time and places a cute tiny 45 cm mini-snowman (prop #1, wearing a tiny teal scarf) right beside Fin's boots! Scene 055 follow-through: Fin finishes \"Ooh! A mini snowman?\" cleanly and beams warmly matching button gag - tiny mini-snowman prop #1 beside Fin. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Ooh! A mini snowman?\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow plop, amazed toddler giggle, cute penguin chirp. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching button gag - tiny mini-snowman prop #1 beside Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fbb230b7888e5861",
+    "dialogue": "Ooh! A mini snowman?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 055 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for button gag 1: penguin offers fin a tiny snowball!. Scene 055 core action: BUTTON GAG BEAT 1: The baby penguin waddles up one last time and places a cute tiny 45 cm mini-snowman (prop #1, wearing a tiny teal scarf) right beside Fin's boots! Scene 055 follow-through: Fin finishes \"Ooh! A mini snowman?\" cleanly and beams warmly matching button gag - tiny mini-snowman prop #1 beside Fin."
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep49_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0403–0409 | kb location: env_43_snowy_park_hill cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Medium Two-Shot, 35mm. Steady eye-level hold framing Fin during button gag 2: fin puts his own hat pom-pom close! Shot 1 (0s-6s): Low Medium Two-Shot, 35mm: Scene 056 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for button gag 2: fin puts his own hat pom-pom close!. Scene 056 core action: Fin pats the cute mini snowman's round snow head gently while Ruby laughs warmly remembering their big hat-tossing adventure. Scene 056 follow-through: Ruby finishes \"Put a tiny hat on top!\" cleanly and beams warmly matching callback to putting hat on top. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.5s): \"Put a tiny hat on top!\" (Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft snow pat, bright sibling laughter. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching callback to putting hat on top. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9bcb8c65ed48fd9a",
+    "dialogue": "Put a tiny hat on top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Medium Two-Shot, 35mm: Scene 056 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for button gag 2: fin puts his own hat pom-pom close!. Scene 056 core action: Fin pats the cute mini snowman's round snow head gently while Ruby laughs warmly remembering their big hat-tossing adventure. Scene 056 follow-through: Ruby finishes \"Put a tiny hat on top!\" cleanly and beams warmly matching callback to putting hat on top."
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep49_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0410–0416 | kb location: env_43_snowy_park_hill cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_fin_winter @char_ben_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 43 snowy park hill Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 057 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin shivers playfully & laughs. Scene 057 core action: Standing beside Dad Ben in the crisp sunlit snow, Fin gives a funny little happy shiver and beams at the viewer. Scene 057 follow-through: Fin finishes \"It is cold today! Hehe!\" cleanly and beams warmly matching warm cold-day callback. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"It is cold today! Hehe!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cute playful shiver, warm dad-and-toddler laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching warm cold-day callback. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "272cd5295a2665d3",
+    "dialogue": "It is cold today! Hehe!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 057 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for fin shivers playfully & laughs. Scene 057 core action: Standing beside Dad Ben in the crisp sunlit snow, Fin gives a funny little happy shiver and beams at the viewer. Scene 057 follow-through: Fin finishes \"It is cold today! Hehe!\" cleanly and beams warmly matching warm cold-day callback."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep49_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_49.md lines 0417–0423 | kb location: env_43_snowy_park_hill cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin_winter @char_ruby_winter @env_43_snowy_park_hill @props_ep49_grid @props_ep49_giant_snowman_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Closing Snowy Clearing Two-Shot, 28mm. Subtle low-angle tilt-up highlighting warm winter park wave outro Shot 1 (0s-6s): Wide Closing Snowy Clearing Two-Shot, 28mm: Scene 058 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for warm winter park wave outro. Scene 058 core action: Standing in front of the complete 170 cm giant snowman under the bright ~5500K winter sky, Fin and Ruby wave both mittens happily to say goodbye. Scene 058 follow-through: Fin finishes \"Bye-bye! Stay warm, friends!\" cleanly and beams warmly matching warm closing winter wave. Lighting: bright neutral ~5500K crisp winter park daylight, sparkling white snow with soft neutral shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Bye-bye! Stay warm, friends!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cheerful winter wave, bright crisp park ambience. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching warm closing winter wave. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ab50d124b29a8b32",
+    "dialogue": "Bye-bye! Stay warm, friends!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Closing Snowy Clearing Two-Shot, 28mm: Scene 058 opening anticipation: Fin leans into the moment in env 43 snowy park hill preparing for warm winter park wave outro. Scene 058 core action: Standing in front of the complete 170 cm giant snowman under the bright ~5500K winter sky, Fin and Ruby wave both mittens happily to say goodbye. Scene 058 follow-through: Fin finishes \"Bye-bye! Stay warm, friends!\" cleanly and beams warmly matching warm closing winter wave."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1560 @@
+{
+  "episode_id": "EP_47",
+  "generated_at": "2026-12-25T10:28:00+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep47_train_loaded_hats_ep47",
+        "tool_tag": "@props_ep47_train_loaded_hats_ep47",
+        "plain_name": "the loaded train wagon",
+        "source": "[VARIANT: rendered PASS 2026-12-25]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\props_ep47_train_loaded_hats_ep47.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_40_track_with_train_ep47",
+        "tool_tag": "@env_40_track_with_train_ep47",
+        "plain_name": "the track with the giant locomotive",
+        "source": "[VARIANT: rendered PASS 2026-12-25]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\env_40_track_with_train_ep47.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "char_fin_conductor_ep47",
+        "tool_tag": "@char_fin_conductor_ep47",
+        "plain_name": "Fin the little conductor",
+        "source": "[NEW: EP_47]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\char_fin_conductor_ep47.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep47_giant_locomotive_hero",
+        "tool_tag": "@props_ep47_giant_locomotive_hero",
+        "plain_name": "the giant foam locomotive",
+        "source": "[NEW: EP_47]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\props_ep47_giant_locomotive_hero.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_39_toy_train_station",
+        "tool_tag": "@env_39_toy_train_station",
+        "plain_name": "the toy train station",
+        "source": "[NEW: EP_47]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\env_39_toy_train_station.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep47_grid",
+        "tool_tag": "@props_ep47_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_47]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\props_ep47_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_40_miniature_countryside_track",
+        "tool_tag": "@env_40_miniature_countryside_track",
+        "plain_name": "the miniature countryside track",
+        "source": "[NEW: EP_47]",
+        "local_ref_path": "E:\\Finn\\EP_47\\refs\\env_40_miniature_countryside_track.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "010",
+        "024",
+        "028",
+        "030",
+        "034"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "056"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_alex",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "019",
+        "048",
+        "051"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "044",
+        "052",
+        "057"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "015",
+        "031",
+        "037"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "055",
+        "058"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "014",
+        "029"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "025",
+        "038"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_40_miniature_countryside_track",
+        "env_40_track_with_train_ep47",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "006",
+        "011"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "023",
+        "035"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "005",
+        "040"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_39_toy_train_station"
+      ],
+      "scene_ids": [
+        "017",
+        "039"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "env_39_toy_train_station",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "016",
+        "041"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "007",
+        "022"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "043",
+        "047"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "013",
+        "020"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "env_39_toy_train_station",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "042"
+      ]
+    },
+    {
+      "wave_index": 18,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "env_40_miniature_countryside_track",
+        "env_40_track_with_train_ep47",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "021"
+      ]
+    },
+    {
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "033"
+      ]
+    },
+    {
+      "wave_index": 20,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "045"
+      ]
+    },
+    {
+      "wave_index": 21,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "008"
+      ]
+    },
+    {
+      "wave_index": 22,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "env_40_miniature_countryside_track"
+      ],
+      "scene_ids": [
+        "050"
+      ]
+    },
+    {
+      "wave_index": 23,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "009"
+      ]
+    },
+    {
+      "wave_index": 24,
+      "shared_ingredients": [
+        "char_ben",
+        "env_39_toy_train_station"
+      ],
+      "scene_ids": [
+        "027"
+      ]
+    },
+    {
+      "wave_index": 25,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station"
+      ],
+      "scene_ids": [
+        "054"
+      ]
+    },
+    {
+      "wave_index": 26,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "018"
+      ]
+    },
+    {
+      "wave_index": 27,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_39_toy_train_station",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "046"
+      ]
+    },
+    {
+      "wave_index": 28,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "012"
+      ]
+    },
+    {
+      "wave_index": 29,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "env_39_toy_train_station",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "053"
+      ]
+    },
+    {
+      "wave_index": 30,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "env_40_miniature_countryside_track",
+        "env_40_track_with_train_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "props_ep47_grid"
+      ],
+      "scene_ids": [
+        "049"
+      ]
+    },
+    {
+      "wave_index": 31,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "env_40_miniature_countryside_track",
+        "env_40_track_with_train_ep47",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "032"
+      ]
+    },
+    {
+      "wave_index": 32,
+      "shared_ingredients": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid",
+        "props_ep47_train_loaded_hats_ep47"
+      ],
+      "scene_ids": [
+        "036"
+      ]
+    },
+    {
+      "wave_index": 33,
+      "shared_ingredients": [
+        "char_ruby",
+        "env_39_toy_train_station"
+      ],
+      "scene_ids": [
+        "026"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep47_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1775,
+      "prompt_sha256": "e655e969c87e9907",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). HOOK BEAT 1 (0.0s In-Media-Res): Wearing his navy gold-star conductor cap and red neckerchief, Fin taps the big chunky foam go-knob on the red-and-teal ride-on locomotive (110 cm tall) and grins as the soft wheels begin rolling slowly forward along the station rails. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — props_ep47_giant_locomotive_hero. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: clean · locomotive starts rolling slowly. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep47_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1850,
+      "prompt_sha256": "786b97b079be893c",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). The 110 cm red-and-teal foam locomotive and its empty red-and-cream wagon roll steadily past the station platform at a gentle walking pace while Fin and Alex blink in comic surprise. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — props_ep47_giant_locomotive_hero. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Station Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: locomotive rolling away at walking pace. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep47_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1658,
+      "prompt_sha256": "9a38221f586ca0f1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin trots two brisk steps beside the station platform holding a fan of cream-and-teal paper tickets (prop #8) in his right hand, calling cheerfully to the rolling locomotive. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #8 fan of cream-and-teal paper tickets. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Tracking Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin holding paper tickets beside station. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep47_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1786,
+      "prompt_sha256": "24519cecfba1c820",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Alex kneels beside the track curve pointing out that the soft foam locomotive rolls at a calm, easy walking speed toward the sunny garden doorway. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 5 (row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #8 paper tickets; red-and-teal locomotive rolling. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: locomotive heading slowly toward garden exit. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep47_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1848,
+      "prompt_sha256": "54bb204a3078f362",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). HOOK BEAT 3 (Lock-the-Exit): As the empty red-and-cream wagon glides past the low bench near the doorway, Emma's pastel-ribbon straw sunhat slips neatly off the bench edge and lands squarely inside the open wagon! Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 9 (row 3 col 3, trackside exit curve past red-and-white crossing post toward sunlit outdoor doorway). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-cream wagon catching straw sunhat. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Exit Curve Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: loaded stage 1 · straw sunhat inside red-cream wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep47_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_track_with_train_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1920,
+      "prompt_sha256": "303118280e8e10b7",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex, @props_ep47_train_loaded_hats_ep47, @env_40_track_with_train_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Stepping out onto the bright sunny straightaway track (keeping the locomotive strictly on the wide foreground straight rail, far from miniature cottages behind), Fin and Alex walk briskly alongside the rolling train. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 1 (row 1 col 1, wide sunny countryside straight foreground track with rolling green hills, pastel cottages, and blue sky). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-teal locomotive and wagon on straight track. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Eye-Level Wide Track Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: train on straight foreground outdoor track. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep47_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1885,
+      "prompt_sha256": "457f07b60038b29e",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). As the locomotive glides past a sunny meadow bench, Ruby's knitted pastel-pink scarf trails gently over the wagon rim and folds neatly right beside Emma's straw hat inside the red-and-cream wagon. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 2 (row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond in background). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-cream wagon holding straw hat and pink scarf. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: loaded stage 2 · straw hat + pink scarf in wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep47_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1700,
+      "prompt_sha256": "69c3dd0b3a890f29",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). Alex opens the colorful folded track map (prop #10) with both hands while Ruby leans in beside him, tracing the straight sunlit rail loop that curves back to the station. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 3 (row 1 col 3, sunlit straight track edge with green meadow grass, white fence backdrop, and bright sky). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #10 colorful folded paper track map. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Alex and Ruby reading track map. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep47_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1841,
+      "prompt_sha256": "ef7a6d9e5ea087c2",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Dad Ben bends to tie his sneaker beside the straight rail and his blue cap tilts off onto the soft pile of scarves inside the passing red-and-cream wagon, making Fin giggle. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 4 (row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-cream wagon loaded with family hats and scarves. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: loaded stage 3 · hat + pink scarf + blue cap in wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep47_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1609,
+      "prompt_sha256": "42a662e8fa92359a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). At the crossing post, Fin lifts the shiny brass hand bell (prop #9) in his right hand and rings it twice with a proud conductor grin, hoping the toy locomotive will hear him. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #9 shiny brass hand bell. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin ringing brass bell at crossing. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep47_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_track_with_train_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1871,
+      "prompt_sha256": "05c25259fe012232",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47, @env_40_track_with_train_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin watches the red-and-teal locomotive glide past on the straight foreground track with its red-and-cream wagon piled neatly with colorful hats and scarves. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 5 (row 2 col 2, medium open meadow view along straight track section keeping miniature bridge and tunnel strictly in distant background). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-cream wagon behind red locomotive. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Side Tracking Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: loaded train rolling steadily on straight track. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep47_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_emma",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1725,
+      "prompt_sha256": "d60be293591bb453",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_emma, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Ruby points joyfully at the passing red-and-cream wagon overflowing with Emma's straw hat, Ruby's pink scarf, and Ben's blue cap, while Emma laughs warmly. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 6 (row 2 col 3, reverse sunny meadow track view looking back toward the bright station garden path). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-cream wagon passing in foreground. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ruby and Emma laughing at hat train. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep47_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1707,
+      "prompt_sha256": "83655b43a3b02316",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin leans over to drop a spare green felt hat neatly onto the wagon pile so the train has a full rainbow hat collection, beaming like a playful little conductor. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 8 (row 3 col 2, low trackside angle focusing on clean foreground rails with pastel pond and hills far behind). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — fully loaded red-and-cream wagon with straw hat, pink scarf, blue cap, green hat. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Trackside Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: loaded stage 4 · full pile of hats and scarves. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep47_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1762,
+      "prompt_sha256": "5f33df87360e1301",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Back by the station booth, Alex holds out both wooden-handle signal flags—green flag (prop #6) in his left hand and red flag (prop #7) in his right—explaining that red means stop. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #6 green flag and prop #7 red signal flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Alex handing signal flags to Fin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep47_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1799,
+      "prompt_sha256": "6180fe93f477a7b2",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). NEAR-MISS CAMEO: Dad Ben steps up beside the red-and-white crossing post just as the loaded locomotive glides smoothly past his white sneakers without bumping a single thing. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded train passing red-and-white crossing post. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Crossing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: near-miss · train glides past Ben at crossing. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep47_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1867,
+      "prompt_sha256": "c3627d6066e35a84",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ruby, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). Fin marches onto the station platform waving his ticket fan high as the loaded locomotive rounds the clean indoor station curve at gentle walking pace. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #8 paper tickets; loaded train on station rails. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Station Platform Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: train rounding station curve. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep47_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_emma",
+        "env_39_toy_train_station"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1640,
+      "prompt_sha256": "6fc79e71361e1b2f",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_emma ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Ruby points up at the clean pastel-teal station roof clock while Emma nods calmly, reminding everyone to keep voices clear and steps slow. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 8 (row 3 col 2, close-up of pastel teal station roof clock face (hands only, zero letters) above curved track). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Upward Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: clock check at station. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep47_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_emma",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1814,
+      "prompt_sha256": "3df6bc3a5fe81f9f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_emma, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Emma crouches gently beside the slow-rolling wagon on the straight outdoor track, laughing as she spots her folded cream knit scarf tucked comfortably under her straw hat. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 9 (row 3 col 3, bright sunny trackside straightaway framing open sky and lush green park trees). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-cream wagon with cream scarf and straw hat. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Emma spotting cream scarf in loaded wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep47_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1503,
+      "prompt_sha256": "b2f91cefa8b11b6a",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Alex sets his folded track map neatly on the station bench and waves both hands toward the curved track, signaling the clear stopping spot in front of the ticket booth. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 3 (row 1 col 3, bright corner view of station platform leading toward sunny open doorway and garden light). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #10 folded track map on bench. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: station stopping spot marked. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep47_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1655,
+      "prompt_sha256": "94c95193b07d3807",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin cups both small hands around his mouth and makes a cheerful toot-toot train whistle sound as the red-and-teal locomotive rolls calmly past on the straight rail. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 4 (row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded train passing on straight track. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Close-Up, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin playing conductor whistle. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep47_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_track_with_train_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1738,
+      "prompt_sha256": "d069c78dfdfd6ca6",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex, @props_ep47_train_loaded_hats_ep47, @env_40_track_with_train_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Ben strolls easily alongside the red locomotive on the straight meadow rail, showing Alex that nobody needs to rush or run when a toy train moves gently. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 5 (row 2 col 2, medium open meadow view along straight track section keeping miniature bridge and tunnel strictly in distant background). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded train on straight foreground track. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ben walking calmly beside train. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep47_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1822,
+      "prompt_sha256": "2a92de1304246c23",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Ruby walks calmly beside the rolling red-and-cream wagon counting the straw hat, blue cap, green felt hat, and scarves piled high like a cozy parade float. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 2 (row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond in background). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-cream wagon full of hats and scarves. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ruby counting hats in wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep47_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1742,
+      "prompt_sha256": "c8d58976682bcdbc",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Emma plays along at the station platform, holding out one neat cream-and-teal paper ticket (prop #8) with her right hand for Conductor Fin to inspect. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #8 cream-and-teal paper ticket. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Emma handing ticket to Fin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep47_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1584,
+      "prompt_sha256": "a67d2c5c0de36459",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin takes the paper ticket with both small hands, gives it an official conductor nod, and tucks it neatly into his teal vest pocket with rosy cheeks. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #8 paper ticket. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Close-Up, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin tucking ticket in vest. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep47_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1891,
+      "prompt_sha256": "9f61285f798cfb2a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). CLIMAX HERO SHOT: The 110 cm red-and-teal foam locomotive pulling the overflowing red-and-cream hat wagon glides smoothly into the sunny station curve as Fin raises both flags excitedly. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-teal locomotive and hat wagon; green and red flags. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Master Station Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: loaded train entering station curve. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep47_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "env_39_toy_train_station"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1503,
+      "prompt_sha256": "61ee95c4c1298b4d",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). Ruby stands safely behind the station line cheering eagerly for the red signal flag to pause the train right in front of the pastel-teal station house. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 5 (row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ruby cheering from platform. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep47_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "env_39_toy_train_station"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1483,
+      "prompt_sha256": "cd56d84c561b0029",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Dad Ben crouches beside the track curve smiling warmly, ready to press the soft foam stop-knob on the locomotive the instant the little conductor gives the right flag signal. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ben ready beside platform rail. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep47_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1602,
+      "prompt_sha256": "4e7c2837c7736fb3",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin holds the green flag (prop #6) in his left hand and the red flag (prop #7) in his right hand, tilting his golden curls in a funny thinking pose. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #6 green flag and prop #7 red flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Close-Up, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin choosing between green and red flag. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep47_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1708,
+      "prompt_sha256": "9b707a6803e07832",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Alex smiles encouragingly and taps his own red-striped shoelace as a playful hint, letting Fin make the big conductor choice himself. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 5 (row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #6 green flag and prop #7 red flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Alex giving gentle color hint. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep47_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1588,
+      "prompt_sha256": "71bf2bc731f416a8",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Wrong-choice setup: Because green matches his frog romper, Fin beams proudly and raises the green wooden-handle flag (prop #6) high in his left hand! Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #6 green flag raised. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: wrong-choice setup · Fin raises green flag. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep47_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ben",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1866,
+      "prompt_sha256": "397f8fbb11b199f1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ben, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). DEAD-END 031: Fin waves the green flag enthusiastically; Ben grins and shrugs playfully as the loaded foam locomotive cruises smoothly right past the station platform for another slow lap! Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-teal train passing platform. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Station Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: dead-end 031 · train rolls past station on green flag. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep47_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_40_track_with_train_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1900,
+      "prompt_sha256": "9d80e9c9711d2bc3",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ruby, @props_ep47_train_loaded_hats_ep47, @env_40_track_with_train_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). DEAD-END 032: Out on the straight outdoor track, the loaded hat wagon rolls past Ruby and Fin again while the straw hat and pink scarf bob gently with the slow wheels. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 1 (row 1 col 1, wide sunny countryside straight foreground track with rolling green hills, pastel cottages, and blue sky). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-cream wagon on straight track. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Eye-Level Wide Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: dead-end 032 · hat train loops past on green signal. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep47_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1773,
+      "prompt_sha256": "ecc96165c844e5d1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). DEAD-END 033: Fin waves the green flag even faster with rosy cheeks, then stops and blinks as Alex points playfully at the red flag tucked in Fin's right hand. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 4 (row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #6 green flag and prop #7 red flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: dead-end 033 · Alex reminds Fin of red flag. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep47_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1614,
+      "prompt_sha256": "14011490c6c1375a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). DEAD-END 034 ENDS: Fin lowers the green flag cleanly, beams with a huge lightbulb grin, and lifts the bright red signal flag (prop #7) high in his right hand. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #7 red signal flag raised high. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Toddler-Eye Close Medium Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: dead-end resolved · Fin holds red flag high. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep47_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1756,
+      "prompt_sha256": "8703022ef0478ae9",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Emma kneels beside Fin on the station platform, holding up three fingers gently to practice the clear conductor rule: red flag to stop, wait for everyone, then green to go. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #7 red flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Emma practicing stop-wait-go with Fin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep47_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1702,
+      "prompt_sha256": "a37c43d91cd42e7a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). As the loaded locomotive curves smoothly back into the station, Fin plants both feet firmly on the platform and waves the red flag (prop #7) clearly in his right hand. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #7 red flag; loaded train approaching. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Platform Medium Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin signaling red stop flag cleanly. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep47_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1806,
+      "prompt_sha256": "2a028dd35eaadf39",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin_conductor_ep47, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Following Conductor Fin's red flag, Ben reaches down and taps the soft foam stop-knob on the red locomotive; the teal wheels slow smoothly and come to a gentle halt right by the station. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — loaded red-and-teal train stopped cleanly at platform. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: train stopped cleanly at station platform. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep47_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1789,
+      "prompt_sha256": "0d36ec854532c7c1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). The red-and-teal locomotive and its hat-filled red-and-cream wagon rest completely still beside the platform; Alex gives Fin a joyful low high-five. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked loaded train at station. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: train parked safely; celebratory high-five. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep47_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_emma",
+        "env_39_toy_train_station"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1606,
+      "prompt_sha256": "bb49cc5c433dd5e3",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_emma ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Ruby claps both hands enthusiastically while Emma nods warmly, ready to unload all the hats and scarves together. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 5 (row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ruby and Emma cheering. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep47_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_emma",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1798,
+      "prompt_sha256": "794beb0f66884f19",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_emma, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Fin reaches into the parked red-and-cream wagon with both small hands and lifts out Emma's straw sunhat, handing it politely to his smiling mom. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked wagon; straw sunhat handed to Emma. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: unloading stage 1 · straw hat returned to Emma. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep47_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "props_ep47_train_loaded_hats_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1787,
+      "prompt_sha256": "9d79cd217db661a4",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ruby, @props_ep47_train_loaded_hats_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). Fin hands Ruby her soft knitted pastel-pink scarf from the wagon; Ruby drapes it cheerfully over her arm and grins at her little brother. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked wagon; pink scarf returned. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: unloading stage 2 · pink scarf returned to Ruby. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep47_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ben",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1718,
+      "prompt_sha256": "b0c47f1efe01057f",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ben, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Alex lifts Ben's blue cap out of the wagon with his right hand and tosses it gently to Dad Ben, who catches it cleanly with a proud wink. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked red-and-cream wagon nearly empty. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Station Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: unloading stage 3 · blue cap returned to Ben. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep47_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1642,
+      "prompt_sha256": "c3364e6fee0ab187",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin pats the smooth rim of the now-empty red-and-cream wagon with both small hands, beaming proudly beside the red-and-teal locomotive. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — clean empty red-and-teal locomotive and red-cream wagon. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: wagon completely empty and clean. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep47_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ben",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1783,
+      "prompt_sha256": "c93836fe716157a5",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ben, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). With Dad Ben steadying the foam locomotive from the side, Fin steps safely into the cozy teal driver seat and places both small hands on the smooth steering wheel. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-teal locomotive with Fin seated inside. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin seated safely in locomotive driver seat. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep47_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1634,
+      "prompt_sha256": "6a104ec3b9b5d088",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). Alex plays station helper beside the platform, collecting Ruby's cream-and-teal paper ticket (prop #8) with a cheerful bow. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #8 cream-and-teal paper tickets. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: ticket boarding rehearsal. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep47_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_emma",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1695,
+      "prompt_sha256": "6310ad7908ee0d82",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_emma, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Emma steadies Ruby's hand as Ruby sits comfortably inside the clean red-and-cream passenger wagon, waving happily toward the front cabin. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 5 (row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-cream wagon with Ruby seated. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ruby seated safely in red-cream wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep47_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1613,
+      "prompt_sha256": "86dba04dd1e2f104",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Seated safely in the teal cabin seat, Fin glances back over his shoulder like a responsible little conductor to make sure his passengers are seated. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — locomotive cabin with Fin seated. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Close Medium Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: conductor safety check before go. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep47_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1467,
+      "prompt_sha256": "551286c783edb184",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Alex stands beside the station crossing post and waves the bright green flag (prop #6) smoothly in his right hand, signaling a calm slow departure. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 9 (row 3 col 3, trackside exit curve past red-and-white crossing post toward sunlit outdoor doorway). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #6 green signal flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: green departure signal given. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep47_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ruby",
+        "props_ep47_giant_locomotive_hero",
+        "env_40_track_with_train_ep47",
+        "env_40_miniature_countryside_track",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1919,
+      "prompt_sha256": "9b554ded327f3253",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ruby, @props_ep47_giant_locomotive_hero, @env_40_track_with_train_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers). Out on the bright straight meadow track, Fin steers the 110 cm red-and-teal locomotive at a gentle, cozy pace while Ruby waves joyfully from the red-and-cream wagon behind him. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 1 (row 1 col 1, wide sunny countryside straight foreground track with rolling green hills, pastel cottages, and blue sky). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-teal locomotive and red-cream wagon on straight track. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Straight Track Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: slow happy loop on straight foreground track. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep47_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_emma",
+        "env_40_miniature_countryside_track"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1613,
+      "prompt_sha256": "6e9987626a54ebce",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_emma ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Standing on the sunlit meadow grass wearing their returned blue cap and straw hat, Ben and Emma wave warmly as the slow toy train rolls past. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_40_miniature_countryside_track cell 3 (row 1 col 3, sunlit straight track edge with green meadow grass, white fence backdrop, and bright sky). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Ben and Emma waving with returned hats. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep47_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1476,
+      "prompt_sha256": "0358cd369cedf5d2",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Back at the pastel-teal station house, Alex rings the shiny brass hand bell (prop #9) twice to welcome the train home. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #9 shiny brass hand bell. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: arrival bell rung at station. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep47_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_ben",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1815,
+      "prompt_sha256": "e69837f63d0c00b3",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_ben, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Fin gently taps the foam stop-knob himself, bringing the red-and-teal locomotive to a smooth, spotless stop right in front of the station archway while Ben applauds. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked red-and-teal locomotive at station. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Station Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: perfect smooth station stop. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep47_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1740,
+      "prompt_sha256": "401c1dc640f4a548",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, pink daisy pinafore, pink-white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Ruby hops lightly out of the red-and-cream wagon onto the station floor and gives Conductor Fin a warm hug. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 4 (row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked locomotive and empty wagon. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: passengers disembarking happily. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep47_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1677,
+      "prompt_sha256": "bdb84d9b6598ecbe",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Emma crouches beside Fin smoothing his red neckerchief with a proud smile, celebrating how he mastered stop, wait, and go. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 5 (row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: lesson celebration at station. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep47_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1837,
+      "prompt_sha256": "480998c3134cf53a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). BUTTON GAG BEAT 1: Fin bows proudly to his family and his navy gold-star conductor cap tilts cleanly off his golden curls, landing right inside the red-and-cream wagon as the wheels nudge forward two inches! Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — red-and-cream wagon holding conductor cap. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: button gag · Fin conductor cap inside wagon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep47_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1576,
+      "prompt_sha256": "4ac72096875c40f9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Fin quickly grabs the red signal flag (prop #7) in his right hand and waves it with a hilarious wide-eyed grin, calling his own train to wait. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 6 (row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — prop #7 red signal flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Low Toddler-Eye Medium Close-Up, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: Fin waving red flag for his own cap. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep47_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin_conductor_ep47",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1744,
+      "prompt_sha256": "93463294e3c0f0e2",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin_conductor_ep47, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper). Dad Ben plucks the navy conductor cap from the wagon and sets it gently back on Fin's golden curls as both burst into warm laughter. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 2 (row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked red-and-teal locomotive. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: conductor cap returned to Fin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep47_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_fin_conductor_ep47",
+        "char_alex",
+        "props_ep47_giant_locomotive_hero",
+        "env_39_toy_train_station",
+        "props_ep47_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1863,
+      "prompt_sha256": "18209f55bc5d4e31",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_conductor_ep47, @char_alex, @props_ep47_giant_locomotive_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin the little conductor (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls, navy-blue conductor cap with gold star, teal vest, red neckerchief layered over his kelly-green frog romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Standing happily in front of the parked 110 cm red-and-teal locomotive at the sunlit station, Fin waves his green flag gently while Alex waves goodbye to the viewer. Locomotive lock: 110 cm soft foam red body, teal roof, 1 gold star on cream nose, teal funnel, steering wheel, red-and-cream wagon with teal wheels. **Environment:** @env_39_toy_train_station cell 1 (row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text). Single full frame, no 3x3 grid. **Props:** @props_ep47_grid — parked red-and-teal locomotive and wagon; prop #6 green flag. **Lighting:** bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast. **Camera:** Wide Establishing Closing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm conductor outfit, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, locomotive 110 cm); state: warm closing wave at station. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    }
+  ]
+}

@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep48_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0008–0014 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Medium Shot, 35mm. Steady eye-level hold framing Fin during hook beat 1: fin lifts the giant star cover! Shot 1 (0s-6s): Low Toddler-Eye Medium Shot, 35mm: Scene 001 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for hook beat 1: fin lifts the giant star cover!. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): Kneeling on the round teal rug in the sunny reading nook, Fin hooks both small hands under the heavy pastel-teal cover of the closed giant star book (prop #1, wordless cover with one yellow star) and flips it wide open. Scene 001 follow-through: Fin finishes \"Whoa! A giant book!\" cleanly and beams warmly matching clean - giant closed book flipped open. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Whoa! A giant book!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp heavy board flip, soft magical paper unfold rustle, toddler gasp. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching clean - giant closed book flipped open. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b83aaf2d2ff0ea14",
+    "dialogue": "Whoa! A giant book!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Medium Shot, 35mm: Scene 001 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for hook beat 1: fin lifts the giant star cover!. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): Kneeling on the round teal rug in the sunny reading nook, Fin hooks both small hands under the heavy pastel-teal cover of the closed giant star book (prop #1, wordless cover with one yellow star) and flips it wide open. Scene 001 follow-through: Fin finishes \"Whoa! A giant book!\" cleanly and beams warmly matching clean - giant closed book flipped open."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep48_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0015–0021 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Scene 002 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for hook beat 2: the 130cm castle rises tall!. Scene 002 core action: FRESH KEYFRAME REVEAL: The giant 130 cm tall pop-up storybook castle (2 cream towers with teal cone roofs and coral flags, 4 round windows, teal arched gate, coral drawbridge, 2 teal paper pines, zero text) stands towering taller than Ruby right in the center of the round teal rug. Scene 002 follow-through: Ruby finishes \"Look! A giant castle!\" cleanly and beams warmly matching castle open - 130cm pop-up castle standing on rug. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Look! A giant castle!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: crisp layered paper pop-up fan, amazed sibling gasp. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching castle open - 130cm pop-up castle standing on rug. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "98a888aaabafaedd",
+    "dialogue": "Look! A giant castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Scene 002 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for hook beat 2: the 130cm castle rises tall!. Scene 002 core action: FRESH KEYFRAME REVEAL: The giant 130 cm tall pop-up storybook castle (2 cream towers with teal cone roofs and coral flags, 4 round windows, teal arched gate, coral drawbridge, 2 teal paper pines, zero text) stands towering taller than Ruby right in the center of the round teal rug. Scene 002 follow-through: Ruby finishes \"Look! A giant castle!\" cleanly and beams warmly matching castle open - 130cm pop-up castle standing on rug."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep48_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0022–0028 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Subtle low-angle tilt-up highlighting fin cheers too loudly! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 003 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin cheers too loudly!. Scene 003 core action: Fin bounces excitedly shouting toward the castle towers, so Ruby raises one gentle index finger to her lips reminding him they are inside the cozy library. Scene 003 follow-through: Ruby finishes \"Shh! Please be quiet!\" cleanly and beams warmly matching library quiet reminder. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Shh! Please be quiet!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: excited toddler hop, gentle sister shush. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching library quiet reminder. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "70851ccbf9ad9da2",
+    "dialogue": "Shh! Please be quiet!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 003 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin cheers too loudly!. Scene 003 core action: Fin bounces excitedly shouting toward the castle towers, so Ruby raises one gentle index finger to her lips reminding him they are inside the cozy library. Scene 003 follow-through: Ruby finishes \"Shh! Please be quiet!\" cleanly and beams warmly matching library quiet reminder."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep48_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0029–0035 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Calm medium optical drift framing hook beat 3: mint plush dragon guards the gate! Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 004 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for hook beat 3: mint plush dragon guards the gate!. Scene 004 core action: HOOK BEAT 3 (Lock-the-Exit): Sitting squarely on the lowered coral paper drawbridge right in front of the teal castle gate, the mint plush dragon (45 cm, coral wings, friendly smile) tilts its head while Fin crouches nose-to-nose with it. Scene 004 follow-through: Fin finishes \"Ooh! A cute dragon!\" cleanly and beams warmly matching dragon guarding castle drawbridge. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Ooh! A cute dragon!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush plop on paper bridge, delighted toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dragon guarding castle drawbridge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "67ef8a0843374369",
+    "dialogue": "Ooh! A cute dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 004 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for hook beat 3: mint plush dragon guards the gate!. Scene 004 core action: HOOK BEAT 3 (Lock-the-Exit): Sitting squarely on the lowered coral paper drawbridge right in front of the teal castle gate, the mint plush dragon (45 cm, coral wings, friendly smile) tilts its head while Fin crouches nose-to-nose with it. Scene 004 follow-through: Fin finishes \"Ooh! A cute dragon!\" cleanly and beams warmly matching dragon guarding castle drawbridge."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep48_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0036–0042 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_ruby @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Gentle optical push-in focusing on ruby introduces the friendly dragon Shot 1 (0s-6s): Medium Shot, 35mm: Scene 005 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby introduces the friendly dragon. Scene 005 core action: Ruby gently pats the mint plush dragon's soft round head with her right hand, showing that the cozy story-corner dragon loves gentle hands and quiet voices. Scene 005 follow-through: Ruby finishes \"The dragon is friendly.\" cleanly and beams warmly matching Ruby showing dragon is friendly. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"The dragon is friendly.\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush pat, warm calm sister whisper. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby showing dragon is friendly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b3f39b9d18495c0e",
+    "dialogue": "The dragon is friendly.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 005 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby introduces the friendly dragon. Scene 005 core action: Ruby gently pats the mint plush dragon's soft round head with her right hand, showing that the cozy story-corner dragon loves gentle hands and quiet voices. Scene 005 follow-through: Ruby finishes \"The dragon is friendly.\" cleanly and beams warmly matching Ruby showing dragon is friendly."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep48_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0043–0049 | kb location: env_41_cozy_library_hall cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_emma @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Steady eye-level hold framing Emma during emma waves quietly from the archway Shot 1 (0s-6s): Medium Shot, 35mm: Scene 006 opening anticipation: Emma leans into the moment in env 41 cozy library hall preparing for emma waves quietly from the archway. Scene 006 core action: Standing at the warm wooden archway looking into the reading nook, Mom Emma smiles warmly and makes a soft patting motion with both hands before heading to pick up picture books. Scene 006 follow-through: Emma finishes \"Gentle hands, quiet voices!\" cleanly and beams warmly matching Emma checks reading nook calmly. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Gentle hands, quiet voices!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft quiet library ambience, warm mom whisper. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Emma checks reading nook calmly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f589f3e050940582",
+    "dialogue": "Gentle hands, quiet voices!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 006 opening anticipation: Emma leans into the moment in env 41 cozy library hall preparing for emma waves quietly from the archway. Scene 006 core action: Standing at the warm wooden archway looking into the reading nook, Mom Emma smiles warmly and makes a soft patting motion with both hands before heading to pick up picture books. Scene 006 follow-through: Emma finishes \"Gentle hands, quiet voices!\" cleanly and beams warmly matching Emma checks reading nook calmly."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep48_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0050–0056 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Rug-Level Medium Shot, 35mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Rug-Level Medium Shot, 35mm: Scene 007 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin places the coral cushion bridge!. Scene 007 core action: Fin slides the round coral plush cushion (prop #5) neatly up against the paper drawbridge edge with both hands so the mint dragon has an extra-soft royal carpet. Scene 007 follow-through: Fin finishes \"Soft bridge for dragon!\" cleanly and beams warmly matching coral cushion placed by drawbridge. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Soft bridge for dragon!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft fabric slide on rug, happy toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching coral cushion placed by drawbridge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9b2b0a357b609f2a",
+    "dialogue": "Soft bridge for dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Rug-Level Medium Shot, 35mm: Scene 007 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin places the coral cushion bridge!. Scene 007 core action: Fin slides the round coral plush cushion (prop #5) neatly up against the paper drawbridge edge with both hands so the mint dragon has an extra-soft royal carpet. Scene 007 follow-through: Fin finishes \"Soft bridge for dragon!\" cleanly and beams warmly matching coral cushion placed by drawbridge."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep48_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0057–0063 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting fin tries the yellow foam crown Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 008 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin tries the yellow foam crown. Scene 008 core action: Ruby sets the soft yellow foam crown (prop #6) gently on Fin's golden curls; Fin puffs out his cheeks and whispers proudly beside the tall castle towers. Scene 008 follow-through: Fin finishes \"I am the quiet king!\" cleanly and beams warmly matching Fin wearing yellow foam crown. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"I am the quiet king!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft foam pat, muffled sibling giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin wearing yellow foam crown. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f71c29cbbe41594f",
+    "dialogue": "I am the quiet king!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 008 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin tries the yellow foam crown. Scene 008 core action: Ruby sets the soft yellow foam crown (prop #6) gently on Fin's golden curls; Fin puffs out his cheeks and whispers proudly beside the tall castle towers. Scene 008 follow-through: Fin finishes \"I am the quiet king!\" cleanly and beams warmly matching Fin wearing yellow foam crown."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep48_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0064–0070 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Medium Two-Shot, 50mm. Calm medium optical drift framing the coral drawbridge wobbles! Shot 1 (0s-6s): Close Medium Two-Shot, 50mm: Scene 009 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for the coral drawbridge wobbles!. Scene 009 core action: When Fin leans a little too close to peek through the teal arched gate, the layered coral paper drawbridge wobbles gently; Ruby steadies the book edge with both hands. Scene 009 follow-through: Ruby finishes \"Careful! Soft paper bridge!\" cleanly and beams warmly matching drawbridge wobble stage 1. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Careful! Soft paper bridge!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: light paper creak wobble, gentle sister whisper. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching drawbridge wobble stage 1. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e3933d82a4601523",
+    "dialogue": "Careful! Soft paper bridge!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Medium Two-Shot, 50mm: Scene 009 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for the coral drawbridge wobbles!. Scene 009 core action: When Fin leans a little too close to peek through the teal arched gate, the layered coral paper drawbridge wobbles gently; Ruby steadies the book edge with both hands. Scene 009 follow-through: Ruby finishes \"Careful! Soft paper bridge!\" cleanly and beams warmly matching drawbridge wobble stage 1."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep48_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0071–0077 | kb location: env_41_cozy_library_hall cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_alex @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Tracking Shot, 35mm. Gentle optical push-in focusing on alex enters with wooden book easel Shot 1 (0s-6s): Medium Tracking Shot, 35mm: Scene 010 opening anticipation: Alex leans into the moment in env 41 cozy library hall preparing for alex enters with wooden book easel. Scene 010 core action: Walking softly through the sunlit library hall on tiptoe, Alex carries the smooth pastel wooden book easel (prop #7) with both hands toward the reading nook archway. Scene 010 follow-through: Alex finishes \"Look what I brought!\" cleanly and beams warmly matching Alex bringing wooden book easel. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Look what I brought!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: quiet tiptoe sneakers, soft wood tap. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Alex bringing wooden book easel. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4ad3d91c638f9ec2",
+    "dialogue": "Look what I brought!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Tracking Shot, 35mm: Scene 010 opening anticipation: Alex leans into the moment in env 41 cozy library hall preparing for alex enters with wooden book easel. Scene 010 core action: Walking softly through the sunlit library hall on tiptoe, Alex carries the smooth pastel wooden book easel (prop #7) with both hands toward the reading nook archway. Scene 010 follow-through: Alex finishes \"Look what I brought!\" cleanly and beams warmly matching Alex bringing wooden book easel."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep48_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0078–0084 | kb location: env_42_reading_nook_story_corner cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Archway Two-Shot, 28mm. Steady eye-level hold framing Alex during alex whispers at the tall castle Shot 1 (0s-6s): Wide Archway Two-Shot, 28mm: Scene 011 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex whispers at the tall castle. Scene 011 core action: Stepping through the wooden archway, Alex lowers his voice to an amazed whisper as he sees the 130 cm dual-tower pop-up castle standing grandly on the round teal rug. Scene 011 follow-through: Alex finishes \"Whoa! Taller than Ruby!\" cleanly and beams warmly matching Alex sees giant pop-up castle. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Whoa! Taller than Ruby!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: amazed quiet whisper, soft wood easel set down. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Alex sees giant pop-up castle. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ac17856f5c66e42f",
+    "dialogue": "Whoa! Taller than Ruby!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Archway Two-Shot, 28mm: Scene 011 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex whispers at the tall castle. Scene 011 core action: Stepping through the wooden archway, Alex lowers his voice to an amazed whisper as he sees the 130 cm dual-tower pop-up castle standing grandly on the round teal rug. Scene 011 follow-through: Alex finishes \"Whoa! Taller than Ruby!\" cleanly and beams warmly matching Alex sees giant pop-up castle."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep48_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0085–0091 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 012 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin gives the dragon a star bookmark. Scene 012 core action: Fin gently tucks the coral star ribbon bookmark (prop #8) beside the mint plush dragon's soft paw using his right hand, beaming warmly. Scene 012 follow-through: Fin finishes \"Star for friendly dragon!\" cleanly and beams warmly matching star bookmark placed beside dragon. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Star for friendly dragon!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft ribbon rustle, gentle toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching star bookmark placed beside dragon. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "6730b0c0f4492bfd",
+    "dialogue": "Star for friendly dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 012 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin gives the dragon a star bookmark. Scene 012 core action: Fin gently tucks the coral star ribbon bookmark (prop #8) beside the mint plush dragon's soft paw using his right hand, beaming warmly. Scene 012 follow-through: Fin finishes \"Star for friendly dragon!\" cleanly and beams warmly matching star bookmark placed beside dragon."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep48_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0092–0098 | kb location: env_42_reading_nook_story_corner cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_ben @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Subtle low-angle tilt-up highlighting ben clicks on the soft reading lamp Shot 1 (0s-6s): Medium Shot, 35mm: Scene 013 opening anticipation: Ben leans into the moment in env 42 reading nook story corner preparing for ben clicks on the soft reading lamp. Scene 013 core action: Dad Ben steps quietly into the reading nook and taps the chunky cream reading lamp (prop #9) on the low shelf with his right hand, adding a warm clean ~5500K glow beside the castle. Scene 013 follow-through: Ben finishes \"Cozy light for story time.\" cleanly and beams warmly matching reading lamp switched on. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Cozy light for story time.\" (Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft lamp click, calm warm dad whisper. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching reading lamp switched on. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "371044a1bcdd831a",
+    "dialogue": "Cozy light for story time.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 013 opening anticipation: Ben leans into the moment in env 42 reading nook story corner preparing for ben clicks on the soft reading lamp. Scene 013 core action: Dad Ben steps quietly into the reading nook and taps the chunky cream reading lamp (prop #9) on the low shelf with his right hand, adding a warm clean ~5500K glow beside the castle. Scene 013 follow-through: Ben finishes \"Cozy light for story time.\" cleanly and beams warmly matching reading lamp switched on."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep48_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0099–0105 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up, 50mm. Calm medium optical drift framing fin peeks around the teal pine tree Shot 1 (0s-6s): Medium Close-Up, 50mm: Scene 014 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin peeks around the teal pine tree. Scene 014 core action: Fin crouches beside one of the tall teal paper pine trees on the left side of the open book and whispers a tiny peek-a-boo without touching a single fragile fold. Scene 014 follow-through: Fin finishes \"Peek-a-boo, little castle!\" cleanly and beams warmly matching Fin peeking gently by paper pine. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Peek-a-boo, little castle!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: cute tiny toddler whisper, quiet cozy room tone. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin peeking gently by paper pine. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "36b4bf77dd1a21ff",
+    "dialogue": "Peek-a-boo, little castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up, 50mm: Scene 014 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin peeks around the teal pine tree. Scene 014 core action: Fin crouches beside one of the tall teal paper pine trees on the left side of the open book and whispers a tiny peek-a-boo without touching a single fragile fold. Scene 014 follow-through: Fin finishes \"Peek-a-boo, little castle!\" cleanly and beams warmly matching Fin peeking gently by paper pine."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep48_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0106–0112 | kb location: env_41_cozy_library_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_ben @char_emma @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on near-miss cameo: ben carries tall book stack! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 015 opening anticipation: Ben leans into the moment in env 41 cozy library hall preparing for near-miss cameo: ben carries tall book stack!. Scene 015 core action: NEAR-MISS CAMEO: Out in the library hall, Dad Ben balances a neat stack of four wordless pastel picture books (prop #10) in both hands as one book slides slightly; Emma steadies it with a quiet laugh. Scene 015 follow-through: Emma finishes \"Shh! Watch the book stack!\" cleanly and beams warmly matching near-miss - Ben steadies pastel book stack. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Shh! Watch the book stack!\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft book slide, muffled warm parent chuckle. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching near-miss - Ben steadies pastel book stack. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c896133fc65de38e",
+    "dialogue": "Shh! Watch the book stack!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 015 opening anticipation: Ben leans into the moment in env 41 cozy library hall preparing for near-miss cameo: ben carries tall book stack!. Scene 015 core action: NEAR-MISS CAMEO: Out in the library hall, Dad Ben balances a neat stack of four wordless pastel picture books (prop #10) in both hands as one book slides slightly; Emma steadies it with a quiet laugh. Scene 015 follow-through: Emma finishes \"Shh! Watch the book stack!\" cleanly and beams warmly matching near-miss - Ben steadies pastel book stack."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep48_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0113–0119 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_ruby @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Nook Two-Shot, 28mm. Steady eye-level hold framing Ruby during ruby sets cushion stepping stones Shot 1 (0s-6s): Wide Nook Two-Shot, 28mm: Scene 016 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby sets cushion stepping stones. Scene 016 core action: Ruby arranges the coral, yellow, and mint round floor cushions neatly around the teal rug edge so Fin can walk around the giant castle softly without shaking the book. Scene 016 follow-through: Ruby finishes \"Step softly on cushions!\" cleanly and beams warmly matching cushions arranged around teal rug. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Step softly on cushions!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft cushion pats, quiet toddler clap. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching cushions arranged around teal rug. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "85b8c6528ea42e02",
+    "dialogue": "Step softly on cushions!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Nook Two-Shot, 28mm: Scene 016 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby sets cushion stepping stones. Scene 016 core action: Ruby arranges the coral, yellow, and mint round floor cushions neatly around the teal rug edge so Fin can walk around the giant castle softly without shaking the book. Scene 016 follow-through: Ruby finishes \"Step softly on cushions!\" cleanly and beams warmly matching cushions arranged around teal rug."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep48_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0120–0126 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 017 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for dragon guarding the castle gate. Scene 017 core action: Fin sits cross-legged on the coral cushion smiling at the mint plush dragon perched proudly on the castle drawbridge, waving two tiny fingers in a gentle greeting. Scene 017 follow-through: Fin finishes \"The dragon is friendly!\" cleanly and beams warmly matching Fin greeting dragon gently. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"The dragon is friendly!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft fabric settle, warm quiet toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin greeting dragon gently. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ea0a415e8bc1250d",
+    "dialogue": "The dragon is friendly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 017 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for dragon guarding the castle gate. Scene 017 core action: Fin sits cross-legged on the coral cushion smiling at the mint plush dragon perched proudly on the castle drawbridge, waving two tiny fingers in a gentle greeting. Scene 017 follow-through: Fin finishes \"The dragon is friendly!\" cleanly and beams warmly matching Fin greeting dragon gently."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep48_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0127–0133 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting alex checks the paper hinge Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 018 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex checks the paper hinge. Scene 018 core action: Alex crouches gently near the coral-and-cream folded paper hills on the book edge, admiring how the thick sturdy panels stand upright when kept clean and flat. Scene 018 follow-through: Alex finishes \"These paper hills fold flat!\" cleanly and beams warmly matching Alex inspecting sturdy castle folds. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.0s): \"These paper hills fold flat!\" (Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: quiet fascinated brother whisper, gentle room tone. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Alex inspecting sturdy castle folds. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "26e62651f94b153d",
+    "dialogue": "These paper hills fold flat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 018 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex checks the paper hinge. Scene 018 core action: Alex crouches gently near the coral-and-cream folded paper hills on the book edge, admiring how the thick sturdy panels stand upright when kept clean and flat. Scene 018 follow-through: Alex finishes \"These paper hills fold flat!\" cleanly and beams warmly matching Alex inspecting sturdy castle folds."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep48_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0134–0140 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing fin points to the coral tower flags Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 019 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin points to the coral tower flags. Scene 019 core action: Fin stretches his right index finger skyward counting the two teal-cone towers topped with tiny coral flags rising 130 cm above the open pages. Scene 019 follow-through: Fin finishes \"Two tall castle towers!\" cleanly and beams warmly matching counting two castle towers. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Two tall castle towers!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft happy toddler whisper, gentle sister hum. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching counting two castle towers. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "682cf40da466099f",
+    "dialogue": "Two tall castle towers!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 019 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin points to the coral tower flags. Scene 019 core action: Fin stretches his right index finger skyward counting the two teal-cone towers topped with tiny coral flags rising 130 cm above the open pages. Scene 019 follow-through: Fin finishes \"Two tall castle towers!\" cleanly and beams warmly matching counting two castle towers."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep48_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0141–0147 | kb location: env_42_reading_nook_story_corner cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_emma @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Gentle optical push-in focusing on emma brings the story stack Shot 1 (0s-6s): Medium Shot, 35mm: Scene 020 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma brings the story stack. Scene 020 core action: Emma steps softly through the wooden archway and sets the stack of wordless pastel books (prop #10) neatly on the curved cream sofa bench. Scene 020 follow-through: Emma finishes \"Almost story time, everyone!\" cleanly and beams warmly matching Emma prepares story bench. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Almost story time, everyone!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft book stack set on cushion, gentle mom whisper. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Emma prepares story bench. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "2592173af9cc408e",
+    "dialogue": "Almost story time, everyone!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 020 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma brings the story stack. Scene 020 core action: Emma steps softly through the wooden archway and sets the stack of wordless pastel books (prop #10) neatly on the curved cream sofa bench. Scene 020 follow-through: Emma finishes \"Almost story time, everyone!\" cleanly and beams warmly matching Emma prepares story bench."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep48_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0153–0159 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_fin @char_alex @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Steady eye-level hold framing Fin during fin wears the crown like a tiny knight Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 021 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin wears the crown like a tiny knight. Scene 021 core action: Fin adjusts his soft yellow foam crown (prop #6) and tiptoes carefully along the teal rug while Alex gives him a funny silent storybook salute. Scene 021 follow-through: Alex finishes \"Quiet salute, little king!\" cleanly and beams warmly matching playful quiet king game. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Quiet salute, little king!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft tiptoe steps, muffled brother chuckle. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching playful quiet king game. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "eac86e9697e70cb6",
+    "dialogue": "Quiet salute, little king!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 021 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin wears the crown like a tiny knight. Scene 021 core action: Fin adjusts his soft yellow foam crown (prop #6) and tiptoes carefully along the teal rug while Alex gives him a funny silent storybook salute. Scene 021 follow-through: Alex finishes \"Quiet salute, little king!\" cleanly and beams warmly matching playful quiet king game."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep48_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0160–0166 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_ruby @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Ruby across env 42 reading nook story corner Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 022 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby whispers a castle story. Scene 022 core action: Ruby sits beside the open pop-up castle gesturing smoothly toward the teal arched door while Fin leans in with sparkling dark-brown eyes. Scene 022 follow-through: Ruby finishes \"Once upon a quiet day...\" cleanly and beams warmly matching Ruby starting whispered story. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Once upon a quiet day...\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm gentle story whisper, cozy library room tone. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby starting whispered story. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e5cc1e3a74a7341b",
+    "dialogue": "Once upon a quiet day...",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 022 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby whispers a castle story. Scene 022 core action: Ruby sits beside the open pop-up castle gesturing smoothly toward the teal arched door while Fin leans in with sparkling dark-brown eyes. Scene 022 follow-through: Ruby finishes \"Once upon a quiet day...\" cleanly and beams warmly matching Ruby starting whispered story."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep48_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0167–0173 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Medium Shot, 50mm. Subtle low-angle tilt-up highlighting fin giggles at the dragon's tiny wings Shot 1 (0s-6s): Close Medium Shot, 50mm: Scene 023 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin giggles at the dragon's tiny wings. Scene 023 core action: Fin taps one of the mint plush dragon's soft coral-orange wings with a single gentle fingertip, giggling softly so he does not disturb the cozy room. Scene 023 follow-through: Fin finishes \"Soft little orange wings!\" cleanly and beams warmly matching gentle touch on plush dragon wing. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Soft little orange wings!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: tiny soft plush tap, sweet quiet toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching gentle touch on plush dragon wing. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "145fb81ae6ef27f8",
+    "dialogue": "Soft little orange wings!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Medium Shot, 50mm: Scene 023 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin giggles at the dragon's tiny wings. Scene 023 core action: Fin taps one of the mint plush dragon's soft coral-orange wings with a single gentle fingertip, giggling softly so he does not disturb the cozy room. Scene 023 follow-through: Fin finishes \"Soft little orange wings!\" cleanly and beams warmly matching gentle touch on plush dragon wing."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep48_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0174–0180 | kb location: env_42_reading_nook_story_corner cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_ben @char_emma @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Calm medium optical drift framing ben admires the quiet teamwork Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 024 opening anticipation: Ben leans into the moment in env 42 reading nook story corner preparing for ben admires the quiet teamwork. Scene 024 core action: Standing softly near the arched doorway, Ben and Emma watch with warm smiles as the kids keep the giant pop-up castle spotless. Scene 024 follow-through: Ben finishes \"Look how gentle they are.\" cleanly and beams warmly matching parents proud of gentle play. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Look how gentle they are.\" (Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm quiet parent whisper, peaceful ambience. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching parents proud of gentle play. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "752faa838abbaf15",
+    "dialogue": "Look how gentle they are.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 024 opening anticipation: Ben leans into the moment in env 42 reading nook story corner preparing for ben admires the quiet teamwork. Scene 024 core action: Standing softly near the arched doorway, Ben and Emma watch with warm smiles as the kids keep the giant pop-up castle spotless. Scene 024 follow-through: Ben finishes \"Look how gentle they are.\" cleanly and beams warmly matching parents proud of gentle play."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep48_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0181–0187 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @creature_plush_dragon_ep48 @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Gentle optical push-in focusing on thumbnail climax: fin wants the dragon to fly! Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Scene 025 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for thumbnail climax: fin wants the dragon to fly!. Scene 025 core action: CLIMAX HERO SHOT: Excited by the story, Fin lifts the 45 cm mint plush dragon high above his head with both hands right beside the 130 cm pop-up castle towers, ready to make it swoop! Scene 025 follow-through: Fin finishes \"Dragon, fly up high!\" cleanly and beams warmly matching Fin lifting plush dragon beside tall castle. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Dragon, fly up high!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: excited toddler whisper-cheer, plush lift whoosh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin lifting plush dragon beside tall castle. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5996cb14a2c9d462",
+    "dialogue": "Dragon, fly up high!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Scene 025 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for thumbnail climax: fin wants the dragon to fly!. Scene 025 core action: CLIMAX HERO SHOT: Excited by the story, Fin lifts the 45 cm mint plush dragon high above his head with both hands right beside the 130 cm pop-up castle towers, ready to make it swoop! Scene 025 follow-through: Fin finishes \"Dragon, fly up high!\" cleanly and beams warmly matching Fin lifting plush dragon beside tall castle."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep48_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0188–0194 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_ruby @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @creature_plush_dragon_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Ruby during ruby reminds fin: please be quiet! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 026 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby reminds fin: please be quiet!. Scene 026 core action: Ruby holds both hands up softly as Fin bounces on the teal rug near the castle's left tower, reminding him to keep voices low and hands gentle. Scene 026 follow-through: Ruby finishes \"Please be quiet and gentle!\" cleanly and beams warmly matching Ruby reminding gentle play. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Please be quiet and gentle!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle sister whisper, soft rug bounce. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby reminding gentle play. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "20fb1e00a39818e8",
+    "dialogue": "Please be quiet and gentle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 026 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby reminds fin: please be quiet!. Scene 026 core action: Ruby holds both hands up softly as Fin bounces on the teal rug near the castle's left tower, reminding him to keep voices low and hands gentle. Scene 026 follow-through: Ruby finishes \"Please be quiet and gentle!\" cleanly and beams warmly matching Ruby reminding gentle play."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep48_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0195–0201 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_alex @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Medium Shot, 35mm. Smooth lateral optical glide tracking Alex across env 42 reading nook story corner Shot 1 (0s-6s): Low Eye-Level Medium Shot, 35mm: Scene 027 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex spots the wobbly drawbridge cushion. Scene 027 core action: Alex crouches pointing at the round coral cushion resting right beside the paper drawbridge edge, warning that stepping fast could tip the paper bridge. Scene 027 follow-through: Alex finishes \"Watch that coral cushion!\" cleanly and beams warmly matching warning about cushion beside drawbridge. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Watch that coral cushion!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft brother whisper, gentle room tone. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching warning about cushion beside drawbridge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fcfe07fab12d3c78",
+    "dialogue": "Watch that coral cushion!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Medium Shot, 35mm: Scene 027 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex spots the wobbly drawbridge cushion. Scene 027 core action: Alex crouches pointing at the round coral cushion resting right beside the paper drawbridge edge, warning that stepping fast could tip the paper bridge. Scene 027 follow-through: Alex finishes \"Watch that coral cushion!\" cleanly and beams warmly matching warning about cushion beside drawbridge."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep48_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0202–0208 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Subtle low-angle tilt-up highlighting fin gets a big bouncy idea! Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 028 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin gets a big bouncy idea!. Scene 028 core action: Wrong-choice setup: Fin grins mischievously, thinking a big dramatic dragon roar and a bouncy cushion hop will make the castle story even cooler! Scene 028 follow-through: Fin finishes \"Big roar! Big bounce!\" cleanly and beams warmly matching wrong-choice setup - Fin wants big bounce. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Big roar! Big bounce!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: playful toddler giggle, soft cushion pat. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice setup - Fin wants big bounce. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "207db00969f15082",
+    "dialogue": "Big roar! Big bounce!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 028 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin gets a big bouncy idea!. Scene 028 core action: Wrong-choice setup: Fin grins mischievously, thinking a big dramatic dragon roar and a bouncy cushion hop will make the castle story even cooler! Scene 028 follow-through: Fin finishes \"Big roar! Big bounce!\" cleanly and beams warmly matching wrong-choice setup - Fin wants big bounce."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep48_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0209–0215 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_ruby @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Calm medium optical drift framing ruby holds up one quiet finger Shot 1 (0s-6s): Medium Shot, 35mm: Scene 029 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby holds up one quiet finger. Scene 029 core action: Ruby shakes her head gently with a kind smile, whispering that loud roars and big hops shake delicate pop-up pages. Scene 029 follow-through: Ruby finishes \"Not loud in the library!\" cleanly and beams warmly matching Ruby warning before wrong-choice. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Not loud in the library!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: calm gentle sister whisper. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Ruby warning before wrong-choice. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dae33e6937dd1b62",
+    "dialogue": "Not loud in the library!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 029 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby holds up one quiet finger. Scene 029 core action: Ruby shakes her head gently with a kind smile, whispering that loud roars and big hops shake delicate pop-up pages. Scene 029 follow-through: Ruby finishes \"Not loud in the library!\" cleanly and beams warmly matching Ruby warning before wrong-choice."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep48_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0216–0222 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @creature_plush_dragon_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Rug-Level Two-Shot, 35mm. Gentle optical push-in focusing on fin steps onto the coral cushion! Shot 1 (0s-6s): Low Rug-Level Two-Shot, 35mm: Scene 030 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin steps onto the coral cushion!. Scene 030 core action: Fin steps both feet onto the round coral cushion and lets out a bouncy playful roar while waving the mint plush dragon overhead! Scene 030 follow-through: Fin finishes \"Tiny roar! Rawr!\" cleanly and beams warmly matching wrong-choice launch - Fin bounces on cushion. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Tiny roar! Rawr!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft cushion squish, cute muffled toddler rawr. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching wrong-choice launch - Fin bounces on cushion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5284a1fa260c97e9",
+    "dialogue": "Tiny roar! Rawr!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Rug-Level Two-Shot, 35mm: Scene 030 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin steps onto the coral cushion!. Scene 030 core action: Fin steps both feet onto the round coral cushion and lets out a bouncy playful roar while waving the mint plush dragon overhead! Scene 030 follow-through: Fin finishes \"Tiny roar! Rawr!\" cleanly and beams warmly matching wrong-choice launch - Fin bounces on cushion."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep48_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0223–0229 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Steady eye-level hold framing Fin during wrong-choice 1: cushion tips, drawbridge wobbles! Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Scene 031 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for wrong-choice 1: cushion tips, drawbridge wobbles!. Scene 031 core action: DEAD-END 031: The bouncy coral cushion slides softly across the teal rug; Fin lands safely on his bottom giggling while the paper drawbridge tilts slightly sideways and Ruby catches the edge! Scene 031 follow-through: Ruby finishes \"Whoa! The bridge wobbled!\" cleanly and beams warmly matching dead-end 031 - drawbridge tilts gently. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Whoa! The bridge wobbled!\" (Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush plop on rug, light paper tilt rustle. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end 031 - drawbridge tilts gently. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9a54b2d1020f97e3",
+    "dialogue": "Whoa! The bridge wobbled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Scene 031 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for wrong-choice 1: cushion tips, drawbridge wobbles!. Scene 031 core action: DEAD-END 031: The bouncy coral cushion slides softly across the teal rug; Fin lands safely on his bottom giggling while the paper drawbridge tilts slightly sideways and Ruby catches the edge! Scene 031 follow-through: Ruby finishes \"Whoa! The bridge wobbled!\" cleanly and beams warmly matching dead-end 031 - drawbridge tilts gently."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep48_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0230–0236 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @creature_plush_dragon_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 032 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for wrong-choice 2: yellow crown slides over eyes!. Scene 032 core action: DEAD-END 032: Fin's soft yellow foam crown (prop #6) slides comically down over his forehead as he sits safely on the teal rug hugging the mint plush dragon. Scene 032 follow-through: Fin finishes \"Oops! My crown slipped!\" cleanly and beams warmly matching dead-end 032 - yellow crown over Fin forehead. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Oops! My crown slipped!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: funny foam crown slide, sweet surprised toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end 032 - yellow crown over Fin forehead. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "78682c095e3b0d68",
+    "dialogue": "Oops! My crown slipped!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 032 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for wrong-choice 2: yellow crown slides over eyes!. Scene 032 core action: DEAD-END 032: Fin's soft yellow foam crown (prop #6) slides comically down over his forehead as he sits safely on the teal rug hugging the mint plush dragon. Scene 032 follow-through: Fin finishes \"Oops! My crown slipped!\" cleanly and beams warmly matching dead-end 032 - yellow crown over Fin forehead."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep48_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0237–0243 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting wrong-choice 3: paper pine tree leans! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 033 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for wrong-choice 3: paper pine tree leans!. Scene 033 core action: DEAD-END 033: Alex steps in softly to hold the leaning teal paper pine upright while Ruby keeps the coral drawbridge steady, showing that fast bouncing makes pop-up pages wobble. Scene 033 follow-through: Alex finishes \"Bouncing shakes the castle!\" cleanly and beams warmly matching dead-end 033 - Alex and Ruby steady paper castle. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Bouncing shakes the castle!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle paper straighten sound, calm brother whisper. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end 033 - Alex and Ruby steady paper castle. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bbf92a8ae85cb144",
+    "dialogue": "Bouncing shakes the castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 033 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for wrong-choice 3: paper pine tree leans!. Scene 033 core action: DEAD-END 033: Alex steps in softly to hold the leaning teal paper pine upright while Ruby keeps the coral drawbridge steady, showing that fast bouncing makes pop-up pages wobble. Scene 033 follow-through: Alex finishes \"Bouncing shakes the castle!\" cleanly and beams warmly matching dead-end 033 - Alex and Ruby steady paper castle."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep48_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0244–0250 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Calm medium optical drift framing wrong-choice 4: fin pushes crown up & whispers sorry Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 034 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for wrong-choice 4: fin pushes crown up & whispers sorry. Scene 034 core action: DEAD-END 034 ENDS: Fin pushes his yellow crown back up onto his golden curls with both small hands and whispers sincerely as Ruby smiles warmly. Scene 034 follow-through: Fin finishes \"Sorry! I will be gentle.\" cleanly and beams warmly matching dead-end resolved - Fin chooses gentle play. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Sorry! I will be gentle.\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft foam crown adjust, sincere quiet toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dead-end resolved - Fin chooses gentle play. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0ede9eb4a1bfc2fc",
+    "dialogue": "Sorry! I will be gentle.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 034 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for wrong-choice 4: fin pushes crown up & whispers sorry. Scene 034 core action: DEAD-END 034 ENDS: Fin pushes his yellow crown back up onto his golden curls with both small hands and whispers sincerely as Ruby smiles warmly. Scene 034 follow-through: Fin finishes \"Sorry! I will be gentle.\" cleanly and beams warmly matching dead-end resolved - Fin chooses gentle play."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep48_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0251–0257 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_emma @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on emma joins with soft whisper rule Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 035 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma joins with soft whisper rule. Scene 035 core action: Mom Emma kneels warmly on the teal rug beside Fin, smoothing the paper drawbridge flat again with calm slow hands. Scene 035 follow-through: Emma finishes \"Gentle hands keep books safe.\" cleanly and beams warmly matching Emma smoothing paper drawbridge. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Gentle hands keep books safe.\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft paper smooth sound, affectionate mom whisper. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Emma smoothing paper drawbridge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "030ec88d665d3e21",
+    "dialogue": "Gentle hands keep books safe.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 035 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma joins with soft whisper rule. Scene 035 core action: Mom Emma kneels warmly on the teal rug beside Fin, smoothing the paper drawbridge flat again with calm slow hands. Scene 035 follow-through: Emma finishes \"Gentle hands keep books safe.\" cleanly and beams warmly matching Emma smoothing paper drawbridge."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep48_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0258–0264 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Steady eye-level hold framing Fin during fin smooths the coral drawbridge Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 036 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin smooths the coral drawbridge. Scene 036 core action: Fin rests both small palms gently along the coral paper drawbridge edge, making sure it sits straight and smooth between the two tall cream towers. Scene 036 follow-through: Fin finishes \"Nice and flat, castle!\" cleanly and beams warmly matching drawbridge neatly restored. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Nice and flat, castle!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: delicate palm pat on smooth cardstock, proud toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching drawbridge neatly restored. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5486b4fea2550f7f",
+    "dialogue": "Nice and flat, castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 036 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin smooths the coral drawbridge. Scene 036 core action: Fin rests both small palms gently along the coral paper drawbridge edge, making sure it sits straight and smooth between the two tall cream towers. Scene 036 follow-through: Fin finishes \"Nice and flat, castle!\" cleanly and beams warmly matching drawbridge neatly restored."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep48_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0265–0271 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Medium Shot, 35mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Eye-Level Medium Shot, 35mm: Scene 037 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for dragon sits gently on the cushion. Scene 037 core action: Fin places the mint plush dragon gently onto the round coral cushion right beside the drawbridge, proving how kind and calm his hands can be. Scene 037 follow-through: Fin finishes \"Sit softly, friendly dragon!\" cleanly and beams warmly matching dragon seated calmly on coral cushion. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Sit softly, friendly dragon!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush settle on cushion, proud toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dragon seated calmly on coral cushion. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3dd6e746930a4c6c",
+    "dialogue": "Sit softly, friendly dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Medium Shot, 35mm: Scene 037 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for dragon sits gently on the cushion. Scene 037 core action: Fin places the mint plush dragon gently onto the round coral cushion right beside the drawbridge, proving how kind and calm his hands can be. Scene 037 follow-through: Fin finishes \"Sit softly, friendly dragon!\" cleanly and beams warmly matching dragon seated calmly on coral cushion."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep48_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0272–0278 | kb location: env_42_reading_nook_story_corner cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_alex @char_ben @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting alex props the wooden easel nearby Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 038 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex props the wooden easel nearby. Scene 038 core action: Alex sets the smooth pastel wooden easel (prop #7) neatly beside the low shelf with a wordless picture book resting on it while Dad Ben gives a quiet thumbs-up. Scene 038 follow-through: Alex finishes \"Story corner is ready!\" cleanly and beams warmly matching easel ready for whispered story time. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Story corner is ready!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft wood settle, approving quiet dad chuckle. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching easel ready for whispered story time. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5182790dc2642d97",
+    "dialogue": "Story corner is ready!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 038 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex props the wooden easel nearby. Scene 038 core action: Alex sets the smooth pastel wooden easel (prop #7) neatly beside the low shelf with a wordless picture book resting on it while Dad Ben gives a quiet thumbs-up. Scene 038 follow-through: Alex finishes \"Story corner is ready!\" cleanly and beams warmly matching easel ready for whispered story time."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep48_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0279–0285 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_ruby @char_emma @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Calm medium optical drift framing ruby invites everyone to whisper story time Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Scene 039 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby invites everyone to whisper story time. Scene 039 core action: Ruby pats the round floor cushions happily while Emma opens a wordless pastel storybook on the curved cream sofa bench. Scene 039 follow-through: Ruby finishes \"Time for our quiet story!\" cleanly and beams warmly matching cozy quiet story time begins. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Time for our quiet story!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft cushion pat, gentle page turn. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching cozy quiet story time begins. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "06ed79f1bc6cc7c3",
+    "dialogue": "Time for our quiet story!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Scene 039 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby invites everyone to whisper story time. Scene 039 core action: Ruby pats the round floor cushions happily while Emma opens a wordless pastel storybook on the curved cream sofa bench. Scene 039 follow-through: Ruby finishes \"Time for our quiet story!\" cleanly and beams warmly matching cozy quiet story time begins."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep48_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0291–0297 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_emma @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on emma whispers the dragon tale Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 040 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma whispers the dragon tale. Scene 040 core action: Emma reads softly from the wordless picture book while Fin sits calmly on the yellow floor cushion resting his chin on both hands, eyes wide with wonder. Scene 040 follow-through: Emma finishes \"The dragon loves quiet friends.\" cleanly and beams warmly matching whispered story time in progress. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"The dragon loves quiet friends.\" (Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soothing warm mom story whisper, peaceful ambience. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching whispered story time in progress. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a196c873f438fe16",
+    "dialogue": "The dragon loves quiet friends.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 040 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma whispers the dragon tale. Scene 040 core action: Emma reads softly from the wordless picture book while Fin sits calmly on the yellow floor cushion resting his chin on both hands, eyes wide with wonder. Scene 040 follow-through: Emma finishes \"The dragon loves quiet friends.\" cleanly and beams warmly matching whispered story time in progress."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep48_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0298–0304 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_ruby @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Steady eye-level hold framing Ruby during ruby moves the dragon slowly along the bridge Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 041 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby moves the dragon slowly along the bridge. Scene 041 core action: Ruby glides the mint plush dragon smoothly across the coral paper drawbridge without shaking a single tower, bringing the whispered story to life. Scene 041 follow-through: Ruby finishes \"Walk gently across the bridge!\" cleanly and beams warmly matching dragon gently crossing castle drawbridge. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Walk gently across the bridge!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: feather-light plush slide, delighted soft sister voice. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dragon gently crossing castle drawbridge. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3364338c3e5e0d78",
+    "dialogue": "Walk gently across the bridge!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 041 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby moves the dragon slowly along the bridge. Scene 041 core action: Ruby glides the mint plush dragon smoothly across the coral paper drawbridge without shaking a single tower, bringing the whispered story to life. Scene 041 follow-through: Ruby finishes \"Walk gently across the bridge!\" cleanly and beams warmly matching dragon gently crossing castle drawbridge."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep48_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0305–0311 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_fin @char_alex @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 042 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin whispers along with the story. Scene 042 core action: Fin leans toward Alex and whispers the magic line with a sweet proud smile, keeping his voice library-soft. Scene 042 follow-through: Fin finishes \"The dragon is friendly!\" cleanly and beams warmly matching Fin speaking softly in library. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"The dragon is friendly!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: sweet quiet toddler whisper, warm brother grin. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin speaking softly in library. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "8f7c2b530259768c",
+    "dialogue": "The dragon is friendly!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 042 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin whispers along with the story. Scene 042 core action: Fin leans toward Alex and whispers the magic line with a sweet proud smile, keeping his voice library-soft. Scene 042 follow-through: Fin finishes \"The dragon is friendly!\" cleanly and beams warmly matching Fin speaking softly in library."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep48_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0312–0318 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_ben @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle low-angle tilt-up highlighting ben hands fin the star bookmark Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 043 opening anticipation: Ben leans into the moment in env 42 reading nook story corner preparing for ben hands fin the star bookmark. Scene 043 core action: As the story finishes, Dad Ben hands Fin the coral star ribbon bookmark (prop #8) with his right hand so they can mark their favorite castle page neatly. Scene 043 follow-through: Ben finishes \"Save our page, Fin!\" cleanly and beams warmly matching bookmark handed to Fin. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Save our page, Fin!\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft ribbon pass, warm quiet dad voice. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching bookmark handed to Fin. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "504d0cf36cfc4f8a",
+    "dialogue": "Save our page, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 043 opening anticipation: Ben leans into the moment in env 42 reading nook story corner preparing for ben hands fin the star bookmark. Scene 043 core action: As the story finishes, Dad Ben hands Fin the coral star ribbon bookmark (prop #8) with his right hand so they can mark their favorite castle page neatly. Scene 043 follow-through: Ben finishes \"Save our page, Fin!\" cleanly and beams warmly matching bookmark handed to Fin."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep48_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0319–0325 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_fin @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Close-Up Medium Shot, 50mm. Calm medium optical drift framing fin places the bookmark gently Shot 1 (0s-6s): Close-Up Medium Shot, 50mm: Scene 044 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin places the bookmark gently. Scene 044 core action: Fin lays the coral star bookmark smoothly on the cream page margin beside the coral paper hills with careful slow fingers. Scene 044 follow-through: Fin finishes \"Gentle hands! Right here!\" cleanly and beams warmly matching star bookmark placed neatly. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Gentle hands! Right here!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: delicate ribbon pat on paper, proud toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching star bookmark placed neatly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f10d92c52a4c0cfb",
+    "dialogue": "Gentle hands! Right here!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close-Up Medium Shot, 50mm: Scene 044 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin places the bookmark gently. Scene 044 core action: Fin lays the coral star bookmark smoothly on the cream page margin beside the coral paper hills with careful slow fingers. Scene 044 follow-through: Fin finishes \"Gentle hands! Right here!\" cleanly and beams warmly matching star bookmark placed neatly."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep48_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0326–0332 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_ruby @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Gentle optical push-in focusing on ruby lifts the plush dragon off the bridge Shot 1 (0s-6s): Medium Shot, 35mm: Scene 045 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby lifts the plush dragon off the bridge. Scene 045 core action: Ruby lifts the mint plush dragon gently off the drawbridge and cradles it safely against her pink pinafore so the giant pop-up book is clear to close. Scene 045 follow-through: Ruby finishes \"Time to fold the castle!\" cleanly and beams warmly matching dragon lifted clear of castle book. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Time to fold the castle!\" (Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush hug, calm sister whisper. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching dragon lifted clear of castle book. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fb043c85e25898f4",
+    "dialogue": "Time to fold the castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 045 opening anticipation: Ruby leans into the moment in env 42 reading nook story corner preparing for ruby lifts the plush dragon off the bridge. Scene 045 core action: Ruby lifts the mint plush dragon gently off the drawbridge and cradles it safely against her pink pinafore so the giant pop-up book is clear to close. Scene 045 follow-through: Ruby finishes \"Time to fold the castle!\" cleanly and beams warmly matching dragon lifted clear of castle book."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep48_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0333–0339 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_emma @char_ben @env_42_reading_nook_story_corner @props_ep48_grid @props_ep48_popup_castle_hero @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Nook Two-Shot, 28mm. Steady eye-level hold framing Emma during emma and ben guide the giant cover Shot 1 (0s-6s): Wide Nook Two-Shot, 28mm: Scene 046 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma and ben guide the giant cover. Scene 046 core action: Kneeling on opposite sides of the round teal rug, Emma and Ben lift the thick pastel edges gently together to begin folding the 130 cm pop-up castle smoothly. Scene 046 follow-through: Emma finishes \"Close the book slowly.\" cleanly and beams warmly matching parents beginning gentle book fold. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Close the book slowly.\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: smooth crisp paper fold, calm synchronized parent motion. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching parents beginning gentle book fold. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "96980c0c4155db16",
+    "dialogue": "Close the book slowly.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Nook Two-Shot, 28mm: Scene 046 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma and ben guide the giant cover. Scene 046 core action: Kneeling on opposite sides of the round teal rug, Emma and Ben lift the thick pastel edges gently together to begin folding the 130 cm pop-up castle smoothly. Scene 046 follow-through: Emma finishes \"Close the book slowly.\" cleanly and beams warmly matching parents beginning gentle book fold."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep48_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0340–0346 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 047 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for clean fresh keyframe: giant book closed flat!. Scene 047 core action: FRESH KEYFRAME STATE: The giant teal star book (prop #1) now rests completely closed and spotless on the round teal rug; Fin pats the yellow star on the cover softly. Scene 047 follow-through: Fin finishes \"All folded! Safe and neat!\" cleanly and beams warmly matching giant book cleanly closed flat. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"All folded! Safe and neat!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft board pat, happy quiet toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching giant book cleanly closed flat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "999e5063bd25432e",
+    "dialogue": "All folded! Safe and neat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 047 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for clean fresh keyframe: giant book closed flat!. Scene 047 core action: FRESH KEYFRAME STATE: The giant teal star book (prop #1) now rests completely closed and spotless on the round teal rug; Fin pats the yellow star on the cover softly. Scene 047 follow-through: Fin finishes \"All folded! Safe and neat!\" cleanly and beams warmly matching giant book cleanly closed flat."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep48_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0347–0353 | kb location: env_41_cozy_library_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_alex @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Subtle low-angle tilt-up highlighting alex returns the wooden easel Shot 1 (0s-6s): Medium Shot, 35mm: Scene 048 opening anticipation: Alex leans into the moment in env 41 cozy library hall preparing for alex returns the wooden easel. Scene 048 core action: Alex tiptoes into the bright library hall and sets the pastel wooden easel (prop #7) neatly beside the wordless book cart without making a sound. Scene 048 follow-through: Alex finishes \"Back on the shelf, quiet!\" cleanly and beams warmly matching easel returned neatly. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.0s): \"Back on the shelf, quiet!\" (Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: gentle wood set down, quiet tiptoe steps. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching easel returned neatly. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9f9f9a802a683247",
+    "dialogue": "Back on the shelf, quiet!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 048 opening anticipation: Alex leans into the moment in env 41 cozy library hall preparing for alex returns the wooden easel. Scene 048 core action: Alex tiptoes into the bright library hall and sets the pastel wooden easel (prop #7) neatly beside the wordless book cart without making a sound. Scene 048 follow-through: Alex finishes \"Back on the shelf, quiet!\" cleanly and beams warmly matching easel returned neatly."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep48_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0354–0360 | kb location: env_41_cozy_library_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_ben @char_fin @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Library Hall Two-Shot, 28mm. Calm medium optical drift framing ben carries the giant star book to display Shot 1 (0s-6s): Wide Library Hall Two-Shot, 28mm: Scene 049 opening anticipation: Ben leans into the moment in env 41 cozy library hall preparing for ben carries the giant star book to display. Scene 049 core action: Dad Ben carries the closed giant teal star book (prop #1) carefully under his right arm back toward the sunny display table while Fin tiptoes proudly beside him. Scene 049 follow-through: Ben finishes \"Great quiet library day!\" cleanly and beams warmly matching giant book carried back to display table. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Great quiet library day!\" (Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft tiptoe footsteps, warm quiet dad whisper. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching giant book carried back to display table. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c005bae0d43c1657",
+    "dialogue": "Great quiet library day!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Library Hall Two-Shot, 28mm: Scene 049 opening anticipation: Ben leans into the moment in env 41 cozy library hall preparing for ben carries the giant star book to display. Scene 049 core action: Dad Ben carries the closed giant teal star book (prop #1) carefully under his right arm back toward the sunny display table while Fin tiptoes proudly beside him. Scene 049 follow-through: Ben finishes \"Great quiet library day!\" cleanly and beams warmly matching giant book carried back to display table."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep48_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0361–0367 | kb location: env_42_reading_nook_story_corner cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_emma @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on emma straightens the pastel books Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 050 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma straightens the pastel books. Scene 050 core action: Emma stacks the wordless pastel books (prop #10) neatly on the low shelf while Ruby fluffs the coral, yellow, and mint floor cushions back around the round teal rug. Scene 050 follow-through: Emma finishes \"So clean and cozy!\" cleanly and beams warmly matching reading nook completely tidy. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"So clean and cozy!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft cushion fluff, quiet neat book stack. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching reading nook completely tidy. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fecf6bcede271dba",
+    "dialogue": "So clean and cozy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 050 opening anticipation: Emma leans into the moment in env 42 reading nook story corner preparing for emma straightens the pastel books. Scene 050 core action: Emma stacks the wordless pastel books (prop #10) neatly on the low shelf while Ruby fluffs the coral, yellow, and mint floor cushions back around the round teal rug. Scene 050 follow-through: Emma finishes \"So clean and cozy!\" cleanly and beams warmly matching reading nook completely tidy."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep48_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0368–0374 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady eye-level hold framing Fin during fin gives the yellow crown back Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 051 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin gives the yellow crown back. Scene 051 core action: Fin lifts the soft yellow foam crown (prop #6) off his golden curls with both hands and places it neatly into Ruby's hands with a gentle whisper. Scene 051 follow-through: Fin finishes \"Here is the crown, Ruby!\" cleanly and beams warmly matching yellow crown tidied away. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Here is the crown, Ruby!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft foam pass, sweet quiet sibling laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching yellow crown tidied away. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "701374f4533201ab",
+    "dialogue": "Here is the crown, Ruby!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 051 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin gives the yellow crown back. Scene 051 core action: Fin lifts the soft yellow foam crown (prop #6) off his golden curls with both hands and places it neatly into Ruby's hands with a gentle whisper. Scene 051 follow-through: Fin finishes \"Here is the crown, Ruby!\" cleanly and beams warmly matching yellow crown tidied away."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep48_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0375–0381 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Medium Shot, 50mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Low Close Medium Shot, 50mm: Scene 052 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin hugs the mint plush dragon. Scene 052 core action: Fin gives the soft mint plush dragon one last gentle squeeze on the round teal rug before setting it neatly on the curved cream sofa. Scene 052 follow-through: Fin finishes \"Bye-bye, friendly dragon!\" cleanly and beams warmly matching Fin saying goodbye to plush dragon. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Bye-bye, friendly dragon!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft plush hug, sweet toddler whisper. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin saying goodbye to plush dragon. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "d67fd3be6f5d6918",
+    "dialogue": "Bye-bye, friendly dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Medium Shot, 50mm: Scene 052 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin hugs the mint plush dragon. Scene 052 core action: Fin gives the soft mint plush dragon one last gentle squeeze on the round teal rug before setting it neatly on the curved cream sofa. Scene 052 follow-through: Fin finishes \"Bye-bye, friendly dragon!\" cleanly and beams warmly matching Fin saying goodbye to plush dragon."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep48_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0382–0388 | kb location: env_42_reading_nook_story_corner cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_alex @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Shot, 35mm. Subtle low-angle tilt-up highlighting alex turns off the cozy lamp Shot 1 (0s-6s): Medium Shot, 35mm: Scene 053 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex turns off the cozy lamp. Scene 053 core action: Alex gently taps the cream reading lamp (prop #9) switch with his right hand and flashes a proud quiet smile toward the tidy reading nook. Scene 053 follow-through: Alex finishes \"Lamp off! All tidy!\" cleanly and beams warmly matching reading lamp switched off. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Lamp off! All tidy!\" (Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft lamp click off, quiet library ambience. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching reading lamp switched off. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "282016c94f3dc236",
+    "dialogue": "Lamp off! All tidy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Shot, 35mm: Scene 053 opening anticipation: Alex leans into the moment in env 42 reading nook story corner preparing for alex turns off the cozy lamp. Scene 053 core action: Alex gently taps the cream reading lamp (prop #9) switch with his right hand and flashes a proud quiet smile toward the tidy reading nook. Scene 053 follow-through: Alex finishes \"Lamp off! All tidy!\" cleanly and beams warmly matching reading lamp switched off."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep48_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0389–0395 | kb location: env_41_cozy_library_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_ben @char_emma @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Library Hall Two-Shot, 28mm. Calm medium optical drift framing ben & emma share a proud whisper Shot 1 (0s-6s): Wide Library Hall Two-Shot, 28mm: Scene 054 opening anticipation: Ben leans into the moment in env 41 cozy library hall preparing for ben & emma share a proud whisper. Scene 054 core action: Standing by the sunlit library table with the closed giant star book, Emma and Ben beam warmly at how gently the kids took care of the library. Scene 054 follow-through: Emma finishes \"Quiet voices, happy stories!\" cleanly and beams warmly matching parents celebrating gentle library manners. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Quiet voices, happy stories!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: warm gentle parent whisper, peaceful sunlit hall. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching parents celebrating gentle library manners. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b53872aac7014877",
+    "dialogue": "Quiet voices, happy stories!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Library Hall Two-Shot, 28mm: Scene 054 opening anticipation: Ben leans into the moment in env 41 cozy library hall preparing for ben & emma share a proud whisper. Scene 054 core action: Standing by the sunlit library table with the closed giant star book, Emma and Ben beam warmly at how gently the kids took care of the library. Scene 054 follow-through: Emma finishes \"Quiet voices, happy stories!\" cleanly and beams warmly matching parents celebrating gentle library manners."
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep48_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0396–0402 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle optical push-in focusing on button gag 1: dragon holding a tiny book! Shot 1 (0s-6s): Medium Two-Shot, 35mm: Scene 055 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for button gag 1: dragon holding a tiny book!. Scene 055 core action: BUTTON GAG BEAT 1: Peeking back through the reading nook, Fin spots the mint plush dragon sitting upright on the cream sofa holding a tiny wordless teal book in its paws like a serious little reader! Scene 055 follow-through: Fin finishes \"Look! Dragon is reading!\" cleanly and beams warmly matching button gag - plush dragon holding tiny book. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Look! Dragon is reading!\" (Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: funny tiny gasp, sweet muffled toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching button gag - plush dragon holding tiny book. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "93073c88448751f9",
+    "dialogue": "Look! Dragon is reading!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Scene 055 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for button gag 1: dragon holding a tiny book!. Scene 055 core action: BUTTON GAG BEAT 1: Peeking back through the reading nook, Fin spots the mint plush dragon sitting upright on the cream sofa holding a tiny wordless teal book in its paws like a serious little reader! Scene 055 follow-through: Fin finishes \"Look! Dragon is reading!\" cleanly and beams warmly matching button gag - plush dragon holding tiny book."
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep48_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0403–0409 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_fin @char_ruby @env_42_reading_nook_story_corner @creature_plush_dragon_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Steady eye-level hold framing Fin during button gag 2: fin shushes the plush dragon! Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Scene 056 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for button gag 2: fin shushes the plush dragon!. Scene 056 core action: Fin raises one tiny index finger to his rosy lips and solemnly shushes the smiling mint plush dragon, making Ruby cover her mouth laughing silently. Scene 056 follow-through: Fin finishes \"Shh! Please be quiet, dragon!\" cleanly and beams warmly matching Fin playfully shushing plush dragon. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Shh! Please be quiet, dragon!\" (Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed.) Audio & Voice: adorable toddler shush, silent sister giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching Fin playfully shushing plush dragon. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "34951303f77bdc41",
+    "dialogue": "Shh! Please be quiet, dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Scene 056 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for button gag 2: fin shushes the plush dragon!. Scene 056 core action: Fin raises one tiny index finger to his rosy lips and solemnly shushes the smiling mint plush dragon, making Ruby cover her mouth laughing silently. Scene 056 follow-through: Fin finishes \"Shh! Please be quiet, dragon!\" cleanly and beams warmly matching Fin playfully shushing plush dragon."
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep48_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0410–0416 | kb location: env_42_reading_nook_story_corner cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_fin @char_emma @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway Two-Shot, 35mm. Smooth lateral optical glide tracking Fin across env 42 reading nook story corner Shot 1 (0s-6s): Medium Archway Two-Shot, 35mm: Scene 057 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin blows a quiet kiss to the nook. Scene 057 core action: Standing at the warm wooden archway holding Mom Emma's hand, Fin blows a soft gentle goodbye kiss toward the cozy reading nook. Scene 057 follow-through: Emma finishes \"Sweet quiet goodbye, Fin!\" cleanly and beams warmly matching quiet archway farewell. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–2.5s): \"Sweet quiet goodbye, Fin!\" (Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft sweet kiss sound, warm mom whisper. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching quiet archway farewell. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f4ed6cfafc895197",
+    "dialogue": "Sweet quiet goodbye, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway Two-Shot, 35mm: Scene 057 opening anticipation: Fin leans into the moment in env 42 reading nook story corner preparing for fin blows a quiet kiss to the nook. Scene 057 core action: Standing at the warm wooden archway holding Mom Emma's hand, Fin blows a soft gentle goodbye kiss toward the cozy reading nook. Scene 057 follow-through: Emma finishes \"Sweet quiet goodbye, Fin!\" cleanly and beams warmly matching quiet archway farewell."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep48_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0417–0423 | kb location: env_41_cozy_library_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin @char_ruby @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Closing Library Two-Shot, 28mm. Subtle low-angle tilt-up highlighting warm whisper wave outro Shot 1 (0s-6s): Wide Closing Library Two-Shot, 28mm: Scene 058 opening anticipation: Fin leans into the moment in env 41 cozy library hall preparing for warm whisper wave outro. Scene 058 core action: In the bright sunlit library hall beside the closed giant teal star book, Fin gives a gentle slow wave and Ruby smiles with a playful quiet-finger wave to the viewer. Scene 058 follow-through: Fin finishes \"Shh! Bye-bye, friends!\" cleanly and beams warmly matching warm closing wave in library hall. Lighting: bright neutral ~5500K sunlit library daylight, crisp clean soft shadows, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.1s): \"Shh! Bye-bye, friends!\" (Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed.) Audio & Voice: soft happy whisper wave, warm bright sunlit ambience. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music. End Frame: At 6s, characters hold a clear warm expressive closing pose matching warm closing wave in library hall. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "bb46865efda7e854",
+    "dialogue": "Shh! Bye-bye, friends!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Closing Library Two-Shot, 28mm: Scene 058 opening anticipation: Fin leans into the moment in env 41 cozy library hall preparing for warm whisper wave outro. Scene 058 core action: In the bright sunlit library hall beside the closed giant teal star book, Fin gives a gentle slow wave and Ruby smiles with a playful quiet-finger wave to the viewer. Scene 058 follow-through: Fin finishes \"Shh! Bye-bye, friends!\" cleanly and beams warmly matching warm closing wave in library hall."
+      }
+    ]
+  }
+]
