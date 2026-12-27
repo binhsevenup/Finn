@@ -78,7 +78,10 @@ def test_closed_legacy_excluded_and_include_legacy_flag(tmp_path: Path) -> None:
         assert f"EP_{leg:02d}" not in txt_def or "EP_26–EP_40" in txt_def
     data_def = json.loads(js_def.read_text(encoding="utf-8"))
     active_ids = [e["episode_id"] for e in data_def["episodes"]]
-    assert active_ids == ["EP_41", "EP_42", "EP_43", "EP_44", "EP_45"]
+    for n in range(41, 46):
+        assert f"EP_{n:02d}" in active_ids
+    for leg in range(26, 41):
+        assert f"EP_{leg:02d}" not in active_ids
     assert "legacy_episodes" not in data_def
 
     md_leg = tmp_path / "status_leg.md"

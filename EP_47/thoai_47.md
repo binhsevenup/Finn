@@ -1,117 +1,117 @@
 # EP_47 — THOẠI TIẾNG ANH (001–058)
 
-001 | Fin: Whoa! My giant train!
+001 | Fin: Super fast train! Zoom!
 
-002 | Alex: Hey! Wait for the driver!
+002 | Alex: Oh no! The chimney snapped off!
 
-003 | Fin: Stop! Wait for me!
+003 | Ruby: Two wheels popped off! Broken tracks!
 
-004 | Alex: The train is going slowly.
+004 | Ben: Whoa! Our train is in pieces!
 
-005 | Emma: Oh! My straw hat!
+005 | Emma: All aboard in five minutes!
 
-006 | Fin: Come back, little train!
+006 | Fin: Found a wheel! I fix it fast!
 
-007 | Ruby: Hey! My pink scarf!
+007 | Ruby: Wait! You skipped the wooden peg!
 
-008 | Alex: Look at our track map!
+008 | Alex: Whoa! It is wobbling sideways!
 
-009 | Ben: Whoa! My blue cap too!
+009 | Ben: Slow down! Look at all these parts!
 
-010 | Fin: Ding-a-ling! Slow down!
+010 | Fin: Uh-oh! Where is the wooden peg?
 
-011 | Fin: The train is going slowly!
+011 | Alex: Push the tracks together! Hurry!
 
-012 | Ruby: Look, Mom! A hat train!
+012 | Ben: Careful... hey, this track bends weird!
 
-013 | Fin: Oops! My green hat too!
+013 | Ruby: Whoa! The crossing post tipped!
 
-014 | Alex: Use the red flag, Fin!
+014 | Alex: The rails popped apart again!
 
-015 | Ben: Careful, Captain Fin!
+015 | Emma: Ready for boarding, everyone?
 
-016 | Fin: Stop! Wait for me!
+016 | Fin: Toot-toot! Wait two minutes, Mommy!
 
-017 | Ruby: Time for our train stop!
+017 | Emma: Okay! Three minutes till departure!
 
-018 | Emma: Even my cream scarf is riding!
+018 | Ben: Quick tape fix... hope it holds!
 
-019 | Alex: Ready at the station!
+019 | Ruby: Higher and higher! Hurry!
 
-020 | Fin: Toot-toot! Go slowly!
+020 | Fin: Whoa! It broke again!
 
-021 | Ben: It rolls at walking speed.
+021 | Fin: I went too fast... I broke our train.
 
-022 | Ruby: One, two, three, four hats!
+022 | Ben: No shortcuts! Check the plan first!
 
-023 | Emma: Here is my train ticket!
+023 | Fin: Check every part carefully!
 
-024 | Fin: Ticket checked! Thank you!
+024 | Ruby: Rails here! Wheels and chimney here!
 
-025 | Alex: Here comes our hat train!
+025 | Fin: Nothing on the rails! Clear!
 
-026 | Ruby: Wave the stop flag!
+026 | Alex: Match the pegs! Click—locked!
 
-027 | Ben: Tell me when to stop!
+027 | Fin: Click! Straight track is strong!
 
-028 | Fin: Green flag or red flag?
+028 | Ruby: Crossing post standing straight!
 
-029 | Alex: Remember which color means stop!
+029 | Ben: Wheel straight—now push the peg!
 
-030 | Fin: I like green! Green flag!
+030 | Alex: Spin test! Smooth and straight!
 
-031 | Ben: Oops! Green means go!
+031 | Ruby: Bye-bye, messy tape! Fix it right!
 
-032 | Ruby: Green makes it keep going!
+032 | Fin: Twist, click! Chimney is strong!
 
-033 | Alex: Try the other color, Captain!
+033 | Ben: All four wheels right on the track!
 
-034 | Fin: Aha! Red flag means stop!
+034 | Ruby: Heavy boxes low, soft hats on top!
 
-035 | Emma: Red is stop. Wait. Go!
+035 | Fin: Not too fast! Slow and safe!
 
-036 | Fin: Stop! Wait for me!
+036 | Ben: Slow and steady keeps it safe!
 
-037 | Ben: Good signal! Train stopping!
+037 | Alex: Zero wobble! Smooth as silk!
 
-038 | Alex: You stopped the train, Fin!
+038 | Fin: Choo-choo! All wheels strong!
 
-039 | Ruby: Yay! Best little conductor!
+039 | Ben: Perfect smooth stop, Conductor Fin!
 
-040 | Fin: Here is your hat, Mommy!
+040 | Emma: Right on time! What a shiny train!
 
-041 | Ruby: Thank you, Conductor Fin!
+041 | Fin: I went too fast... we fixed it!
 
-042 | Ben: My cap! Nice teamwork!
+042 | Emma: Super strong repair! Well done!
 
-043 | Fin: All clean! Ready to ride!
+043 | Fin: Ticket please! Slow train today!
 
-044 | Fin: I am the driver now!
+044 | Alex: All tracks locked! Ready to roll!
 
-045 | Alex: Tickets, please! Step aboard!
+045 | Fin: Choo-choo! Slow and steady!
 
-046 | Ruby: Wait for me! I am in!
+046 | Ruby: Look! Not one hat fell off!
 
-047 | Fin: Everyone ready? Hold on!
+047 | Ben: Not a single gap! Great job!
 
-048 | Alex: Green flag! Go slowly!
+048 | Fin: Stop! Station reached safely!
 
-049 | Fin: The train is going slowly!
+049 | Alex: Tools tidy for next time!
 
-050 | Emma: Look at our happy train!
+050 | Fin: Good chimney! Stay right there!
 
-051 | Alex: Ding-a-ling! Station stop!
+051 | Emma: Best train engineers ever!
 
-052 | Fin: Stop! Right at the station!
+052 | Ruby: Check every part—every time!
 
-053 | Ruby: That was the best ride!
+053 | Fin: Locked tight! No falling off!
 
-054 | Emma: Stop, wait, and go slowly!
+054 | Fin: Toot-toot! Slow and steady!
 
-055 | Alex: Uh-oh! Your cap is riding!
+055 | Ben: Wait... is that a train wheel?!
 
-056 | Fin: Stop! Wait for my hat!
+056 | Alex: Haha! Just my mini toy car!
 
-057 | Ben: Got it, Captain Fin!
+057 | Emma: Best little conductor ever, Fin!
 
-058 | Fin: Toot-toot! Bye-bye, friends!
+058 | Fin: Bye-bye, friends! Slow and steady!

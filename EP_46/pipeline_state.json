@@ -6,7 +6,7 @@
   "scene_count": 54,
   "cast_mode": "FULL_FAMILY",
   "raw_concept": "Fin and the Giant Jellyfish",
-  "current_phase": "PHASE_3_PROMPTS_READY",
+  "current_phase": "PHASE_4_IMAGES_RENDERED",
   "checkpoints": {
     "checkpoint_1_idea_and_refs_approved": true,
     "checkpoint_2_kb_approved": false,
@@ -24,13 +24,9 @@
     "image": "image_46.md",
     "video": "video_46.md",
     "thoai": "thoai_46.md",
-    "direct_video": "direct_video_46.md",
     "edit_plan": "edit_plan.json",
-    "storyboard_sheet": "storyboard_sheet_46.md",
-    "storyboard_video": "storyboard_video_46.md",
     "continuity_ledger": "continuity_ledger_46.md",
     "lessons": "lessons_46.md",
-    "overview_report": "overview_46.html",
     "video_seedance": "video_prompts_seedance_46.md",
     "youtube_pack": "youtube_pack_46.md"
   },
@@ -48,40 +44,59 @@
     "note": "Checkpoint 1 refs approved by user 2026-12-25.",
     "reviewed_ids": []
   },
+  "anchors": {
+    "expected": 58,
+    "present": 58,
+    "dir": "image",
+    "independent_generation": true
+  },
   "last_audit": {
     "kb": {
       "passed": true,
-      "checked_at": "2026-12-25T10:20:39+07:00",
+      "checked_at": "2026-12-27T09:02:56+07:00",
       "skill_version": "7.8"
     },
     "edit_plan": {
       "passed": true,
-      "checked_at": "2026-12-25T10:20:39+07:00",
+      "checked_at": "2026-12-27T09:02:56+07:00",
       "skill_version": "7.8"
     },
     "continuity_ledger": {
       "passed": true,
-      "checked_at": "2026-12-25T10:20:39+07:00",
+      "checked_at": "2026-12-27T09:02:56+07:00",
       "skill_version": "7.8"
     },
     "image": {
       "passed": true,
-      "checked_at": "2026-12-25T10:23:52+07:00",
+      "checked_at": "2026-12-27T09:02:56+07:00",
       "skill_version": "7.8"
     },
     "video": {
       "passed": true,
-      "checked_at": "2026-12-25T10:23:52+07:00",
+      "checked_at": "2026-12-27T09:02:57+07:00",
       "skill_version": "7.8"
     },
     "video_seedance": {
       "passed": true,
-      "checked_at": "2026-12-25T10:23:53+07:00",
+      "checked_at": "2026-12-27T09:02:57+07:00",
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-25T10:23:53+07:00",
-  "phase_entered_at": "2026-12-25T10:23:53+07:00",
+  "updated_at": "2026-12-27T09:26:38+07:00",
+  "human_checkpoints": {
+    "idea_and_refs_approved": true,
+    "idea_and_refs_approved_by": "user",
+    "idea_and_refs_approved_at": "2026-12-25",
+    "kb_approved": false,
+    "prompts_approved": false,
+    "qc_approved": false,
+    "master_approved": false,
+    "publish_approved": false,
+    "qc_approved_by": null,
+    "qc_approved_at": null,
+    "reviewed_ids": []
+  },
+  "phase_entered_at": "2026-12-26T15:41:36+07:00",
   "phase_entered_at_estimated": false,
   "delivery_mode": "flow_clips",
   "expected_units": {
@@ -151,8 +166,8 @@
     ]
   },
   "disk_facts": {
-    "phase_from_disk": "PHASE_3_PROMPTS_READY",
-    "effective_phase": "PHASE_3_PROMPTS_READY",
+    "phase_from_disk": "PHASE_4_IMAGES_RENDERED",
+    "effective_phase": "PHASE_4_IMAGES_RENDERED",
     "delivery_mode": "flow_clips",
     "expected_units": {
       "source": "edit_plan.json",
@@ -231,8 +246,8 @@
       ],
       "contact_sheet": "contact_sheet_stale",
       "contact_sheet_file": "refs_contact_sheet_46.jpg",
-      "visual_truth": "unapproved_file",
-      "checkpoint_1_status": "incomplete_refs"
+      "visual_truth": "approved",
+      "checkpoint_1_status": "approved"
     },
     "has": {
       "refs": true,
@@ -244,29 +259,8 @@
       "render_manifest": false
     },
     "expected_scenes": 58,
-    "images_on_disk": 0,
-    "missing_images": [
-      "001",
-      "002",
-      "003",
-      "004",
-      "005",
-      "006",
-      "007",
-      "008",
-      "009",
-      "010",
-      "011",
-      "012",
-      "013",
-      "014",
-      "015",
-      "016",
-      "017",
-      "018",
-      "019",
-      "020"
-    ],
+    "images_on_disk": 58,
+    "missing_images": [],
     "expected_clips": 58,
     "provisional_macro_clips": null,
     "videos_on_disk": 0,
@@ -298,16 +292,18 @@
     ],
     "qc_rows": 0,
     "integrity_warnings": [],
-    "stale_warnings": [],
-    "newest_media": "refs/env_38_starfish_hall_giant_jellyfish_ep46.png",
+    "stale_warnings": [
+      "STALE_STATE: newest media 'image/002.jpg' is newer than last disk_sync"
+    ],
+    "newest_media": "image/002.jpg",
     "owner": "agent",
     "blocker": null,
-    "next_action": "Render images (0/58) and videos (0/58)",
-    "synced_at": "2026-12-25T10:23:53+07:00"
+    "next_action": "Render remaining videos (0/58)",
+    "synced_at": "2026-12-27T09:26:38+07:00"
   },
   "disk_sync": {
-    "phase_from_disk": "PHASE_3_PROMPTS_READY",
-    "effective_phase": "PHASE_3_PROMPTS_READY",
+    "phase_from_disk": "PHASE_4_IMAGES_RENDERED",
+    "effective_phase": "PHASE_4_IMAGES_RENDERED",
     "delivery_mode": "flow_clips",
     "expected_units": {
       "source": "edit_plan.json",
@@ -386,8 +382,8 @@
       ],
       "contact_sheet": "contact_sheet_stale",
       "contact_sheet_file": "refs_contact_sheet_46.jpg",
-      "visual_truth": "unapproved_file",
-      "checkpoint_1_status": "incomplete_refs"
+      "visual_truth": "approved",
+      "checkpoint_1_status": "approved"
     },
     "has": {
       "refs": true,
@@ -399,29 +395,8 @@
       "render_manifest": false
     },
     "expected_scenes": 58,
-    "images_on_disk": 0,
-    "missing_images": [
-      "001",
-      "002",
-      "003",
-      "004",
-      "005",
-      "006",
-      "007",
-      "008",
-      "009",
-      "010",
-      "011",
-      "012",
-      "013",
-      "014",
-      "015",
-      "016",
-      "017",
-      "018",
-      "019",
-      "020"
-    ],
+    "images_on_disk": 58,
+    "missing_images": [],
     "expected_clips": 58,
     "provisional_macro_clips": null,
     "videos_on_disk": 0,
@@ -453,23 +428,14 @@
     ],
     "qc_rows": 0,
     "integrity_warnings": [],
-    "stale_warnings": [],
-    "newest_media": "refs/env_38_starfish_hall_giant_jellyfish_ep46.png",
+    "stale_warnings": [
+      "STALE_STATE: newest media 'image/002.jpg' is newer than last disk_sync"
+    ],
+    "newest_media": "image/002.jpg",
     "owner": "agent",
     "blocker": null,
-    "next_action": "Render images (0/58) and videos (0/58)",
-    "synced_at": "2026-12-25T10:23:53+07:00"
-  },
-  "human_checkpoints": {
-    "idea_and_refs_approved": false,
-    "kb_approved": false,
-    "prompts_approved": false,
-    "qc_approved": false,
-    "master_approved": false,
-    "publish_approved": false,
-    "qc_approved_by": null,
-    "qc_approved_at": null,
-    "reviewed_ids": []
+    "next_action": "Render remaining videos (0/58)",
+    "synced_at": "2026-12-27T09:26:38+07:00"
   },
   "master": {
     "ready": false,
@@ -488,5 +454,5 @@
   "queue_status": "queued (waiting for EP_41)",
   "owner": "agent",
   "blocker": null,
-  "next_action": "Render images (0/58) and videos (0/58)"
+  "next_action": "Render remaining videos (0/58)"
 }

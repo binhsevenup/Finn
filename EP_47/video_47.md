@@ -12,21 +12,21 @@
   ],
   "kb_trace": "KB re-read: kb_47.md lines 0008–0014 | kb location: env_39_toy_train_station cell 2",
   "camera": {
-    "framing": "Low Toddler-Eye Medium Shot, 35mm",
-    "movement": "Steady eye-level hold framing Fin during hook beat 1: fin taps the go button!",
+    "framing": "Low Toddler-Eye Dynamic Shot, 35mm",
+    "movement": "Steady eye-level hold framing Fin during hook 0.0s: fin pushes speed lever to max & piles obstacles!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 001 (Hook Beat 1: Fin Taps the Go Button!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 001 (Hook 0.0s: Fin Pushes Speed Lever to Max & Piles Obstacles!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth foreground track with yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center beside red locomotive)",
-    "opening_frame": "At 0s, matching production still 001.jpg: HOOK BEAT 1 (0.0s In-Media-Res): Wearing his navy gold-star conductor cap and red neckerchief, Fin taps the big chunky foam go-knob on the red-and-teal ride-on locomotive (110 cm tall) and grins as the soft wheels begin rolling slowly forward along the station rails."
+    "cast_positions": "Fin (85 cm, Screen-Left shoving red speed lever forward)",
+    "opening_frame": "At 0s, matching production still 001.jpg: HOOK BEAT 1 (0.0s MISTAKE): Grinning wildly, Fin shoves the big red speed lever on the 110 cm red-and-teal foam locomotive all the way to MAX while extra wooden track blocks and hats are piled right on the rails ahead!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Toddler-Eye Medium Shot, 35mm",
-      "action": "Scene 001 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for hook beat 1: fin taps the go button!. Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): Wearing his navy gold-star conductor cap and red neckerchief, Fin taps the big chunky foam go-knob on the red-and-teal ride-on locomotive (110 cm tall) and grins as the soft wheels begin rolling slowly forward along the station rails. Scene 001 follow-through: Fin finishes \"Whoa! My giant train!\" cleanly and beams warmly matching clean - locomotive starts rolling slowly.",
+      "framing": "Low Toddler-Eye Dynamic Shot, 35mm",
+      "action": "Scene 001 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for hook 0.0s: fin pushes speed lever to max & piles obstacles!. Scene 001 core action: HOOK BEAT 1 (0.0s MISTAKE): Grinning wildly, Fin shoves the big red speed lever on the 110 cm red-and-teal foam locomotive all the way to MAX while extra wooden track blocks and hats are piled right on the rails ahead! Scene 001 follow-through: Fin finishes \"Super fast train! Zoom!\" cleanly and beams warmly matching disaster 0.0s - Fin cranks locomotive to max speed toward blocked rails.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin"
@@ -36,30 +36,30 @@
       "environment_reference": "env_39_toy_train_station cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Whoa! My giant train!\"",
+    "speech": "Fin (0.5s–2.5s): \"Super fast train! Zoom!\"",
     "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft foam click, gentle toy wheel hum, cheerful station bell. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "loud lever clunk, revving toy motor hum, thrilled toddler shout. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching clean - locomotive starts rolling slowly.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster 0.0s - Fin cranks locomotive to max speed toward blocked rails.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 001 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for hook beat 1: fin taps the go button!."
+      "action": "Scene 001 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for hook 0.0s: fin pushes speed lever to max & piles obstacles!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 001 core action: HOOK BEAT 1 (0.0s In-Media-Res): Wearing his navy gold-star conductor cap and red neckerchief, Fin taps the big chunky foam go-knob on the red-and-teal ride-on locomotive (110 cm tall) and grins as the soft wheels begin rolling slowly forward along the station rails."
+      "action": "Scene 001 core action: HOOK BEAT 1 (0.0s MISTAKE): Grinning wildly, Fin shoves the big red speed lever on the 110 cm red-and-teal foam locomotive all the way to MAX while extra wooden track blocks and hats are piled right on the rails ahead!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 001 follow-through: Fin finishes \"Whoa! My giant train!\" cleanly and beams warmly matching clean - locomotive starts rolling slowly."
+      "action": "Scene 001 follow-through: Fin finishes \"Super fast train! Zoom!\" cleanly and beams warmly matching disaster 0.0s - Fin cranks locomotive to max speed toward blocked rails."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -70,29 +70,29 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @002 @char_fin_conductor_ep47 @char_alex @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @002 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0015–0021 | kb location: env_39_toy_train_station cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0015–0021 | kb location: env_40_miniature_countryside_track cell 1",
   "camera": {
-    "framing": "Wide Station Two-Shot, 28mm",
-    "movement": "Smooth lateral optical glide tracking Fin across env 39 toy train station",
+    "framing": "Wide Countryside Track Dynamic Two-Shot, 28mm",
+    "movement": "Smooth lateral optical glide tracking Fin across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 002 (All Aboard Without the Driver!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 002 (Hook Beat 2: CRASH-DERAIL! Chimney Snaps Off!): row 1 col 1, wide sunny countryside straight foreground track with padded foam bumper at end, rolling green hills far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left stepping back) and Alex (130 cm, Screen-Right blinking wide)",
-    "opening_frame": "At 0s, matching production still 002.jpg: The 110 cm red-and-teal foam locomotive and its empty red-and-cream wagon roll steadily past the station platform at a gentle walking pace while Fin and Alex blink in comic surprise."
+    "cast_positions": "Fin (85 cm, Screen-Left jumping back gasping) and Alex (130 cm, Screen-Right hands on head)",
+    "opening_frame": "At 0s, matching production still 002.jpg: HOOK BEAT 2 (REAL BREAKAGE): The giant 110 cm red-and-teal locomotive hits the piled blocks—CLUNK-BONK! It derails sideways off the wooden rails, its chunky black-and-gold chimney snaps clean off tumbling onto the grass, and luggage boxes scatter everywhere!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Station Two-Shot, 28mm",
-      "action": "Scene 002 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for all aboard without the driver!. Scene 002 core action: The 110 cm red-and-teal foam locomotive and its empty red-and-cream wagon roll steadily past the station platform at a gentle walking pace while Fin and Alex blink in comic surprise. Scene 002 follow-through: Alex finishes \"Hey! Wait for the driver!\" cleanly and beams warmly matching locomotive rolling away at walking pace.",
+      "framing": "Wide Countryside Track Dynamic Two-Shot, 28mm",
+      "action": "Scene 002 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for hook beat 2: crash-derail! chimney snaps off!. Scene 002 core action: HOOK BEAT 2 (REAL BREAKAGE): The giant 110 cm red-and-teal locomotive hits the piled blocks—CLUNK-BONK! It derails sideways off the wooden rails, its chunky black-and-gold chimney snaps clean off tumbling onto the grass, and luggage boxes scatter everywhere! Scene 002 follow-through: Alex finishes \"Oh no! The chimney snapped off!\" cleanly and beams warmly matching disaster stage 1 - locomotive derailed + chimney broken off.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin",
@@ -100,33 +100,33 @@
       ],
       "background_only": [],
       "image_anchor": "002.jpg",
-      "environment_reference": "env_39_toy_train_station cell 1"
+      "environment_reference": "env_40_miniature_countryside_track cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Hey! Wait for the driver!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.5s): \"Oh no! The chimney snapped off!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "steady rubber wheels rolling on wood rails, surprised brother gasp. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "big hollow foam derail clunk, chimney pop-off thud, scattering boxes. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching locomotive rolling away at walking pace.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster stage 1 - locomotive derailed + chimney broken off.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 002 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for all aboard without the driver!."
+      "action": "Scene 002 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for hook beat 2: crash-derail! chimney snaps off!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 002 core action: The 110 cm red-and-teal foam locomotive and its empty red-and-cream wagon roll steadily past the station platform at a gentle walking pace while Fin and Alex blink in comic surprise."
+      "action": "Scene 002 core action: HOOK BEAT 2 (REAL BREAKAGE): The giant 110 cm red-and-teal locomotive hits the piled blocks—CLUNK-BONK! It derails sideways off the wooden rails, its chunky black-and-gold chimney snaps clean off tumbling onto the grass, and luggage boxes scatter everywhere!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 002 follow-through: Alex finishes \"Hey! Wait for the driver!\" cleanly and beams warmly matching locomotive rolling away at walking pace."
+      "action": "Scene 002 follow-through: Alex finishes \"Oh no! The chimney snapped off!\" cleanly and beams warmly matching disaster stage 1 - locomotive derailed + chimney broken off."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -137,63 +137,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @003 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @003 @char_ruby @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
-    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0022–0028 | kb location: env_39_toy_train_station cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0022–0028 | kb location: env_40_miniature_countryside_track cell 4",
   "camera": {
-    "framing": "Medium Tracking Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting fin waves his ticket stack",
+    "framing": "Low Trackside Dynamic Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting hook beat 3: two red wheels pop off & track unlinks!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 003 (Fin Waves His Ticket Stack): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 003 (Hook Beat 3: Two Red Wheels Pop Off & Track Unlinks!): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left holding paper tickets)",
-    "opening_frame": "At 0s, matching production still 003.jpg: Fin trots two brisk steps beside the station platform holding a fan of cream-and-teal paper tickets (prop #8) in his right hand, calling cheerfully to the rolling locomotive."
+    "cast_positions": "Ruby (115 cm, Screen-Left pointing at rolling red wheels) and Fin (85 cm, Screen-Right eyes huge)",
+    "opening_frame": "At 0s, matching production still 003.jpg: HOOK BEAT 3 (FULL BREAKAGE): Two chunky red foam-and-wood train wheels pop clean off the locomotive's side axles and roll down the green grass, while four wooden track sections snap apart in zigzag pieces!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Tracking Shot, 35mm",
-      "action": "Scene 003 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin waves his ticket stack. Scene 003 core action: Fin trots two brisk steps beside the station platform holding a fan of cream-and-teal paper tickets (prop #8) in his right hand, calling cheerfully to the rolling locomotive. Scene 003 follow-through: Fin finishes \"Stop! Wait for me!\" cleanly and beams warmly matching Fin holding paper tickets beside station.",
+      "framing": "Low Trackside Dynamic Two-Shot, 35mm",
+      "action": "Scene 003 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for hook beat 3: two red wheels pop off & track unlinks!. Scene 003 core action: HOOK BEAT 3 (FULL BREAKAGE): Two chunky red foam-and-wood train wheels pop clean off the locomotive's side axles and roll down the green grass, while four wooden track sections snap apart in zigzag pieces! Scene 003 follow-through: Ruby finishes \"Two wheels popped off! Broken tracks!\" cleanly and beams warmly matching disaster stage 2 - 2 red wheels detached + 4 track sections unlinked.",
       "transition_out": "end of clip",
       "readable_characters": [
+        "Ruby",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "003.jpg",
-      "environment_reference": "env_39_toy_train_station cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Stop! Wait for me!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–3.5s): \"Two wheels popped off! Broken tracks!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "light footsteps, paper ticket flutter, gentle toy train chug. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "double wheel pop-off clatter, wooden track pieces clacking apart, shocked sister gasp. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin holding paper tickets beside station.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster stage 2 - 2 red wheels detached + 4 track sections unlinked.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 003 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin waves his ticket stack."
+      "action": "Scene 003 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for hook beat 3: two red wheels pop off & track unlinks!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 003 core action: Fin trots two brisk steps beside the station platform holding a fan of cream-and-teal paper tickets (prop #8) in his right hand, calling cheerfully to the rolling locomotive."
+      "action": "Scene 003 core action: HOOK BEAT 3 (FULL BREAKAGE): Two chunky red foam-and-wood train wheels pop clean off the locomotive's side axles and roll down the green grass, while four wooden track sections snap apart in zigzag pieces!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 003 follow-through: Fin finishes \"Stop! Wait for me!\" cleanly and beams warmly matching Fin holding paper tickets beside station."
+      "action": "Scene 003 follow-through: Ruby finishes \"Two wheels popped off! Broken tracks!\" cleanly and beams warmly matching disaster stage 2 - 2 red wheels detached + 4 track sections unlinked."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -204,63 +204,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @004 @char_alex @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @004 @char_ben @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0029–0035 | kb location: env_39_toy_train_station cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0029–0035 | kb location: env_40_miniature_countryside_track cell 7",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing the train is going slowly",
+    "framing": "High Overview Two-Shot, 28mm",
+    "movement": "Calm medium optical drift framing hook beat 4: total train wreck before family ride!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 004 (The Train Is Going Slowly): row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk."
+    "true_background": "Scene 004 (Hook Beat 4: Total Train Wreck Before Family Ride!): row 3 col 1, high cheerful sunlit overview of straight foreground track and green park."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Right pointing) and Fin (85 cm, Screen-Left nodding)",
-    "opening_frame": "At 0s, matching production still 004.jpg: Alex kneels beside the track curve pointing out that the soft foam locomotive rolls at a calm, easy walking speed toward the sunny garden doorway."
+    "cast_positions": "Ben (180 cm, Screen-Left hands on hips staring) and Alex (130 cm, Screen-Right holding loose chimney)",
+    "opening_frame": "At 0s, matching production still 004.jpg: HOOK BEAT 4 (STAKES LOCK): Elevated view of the real train-wreck disaster: tilted wheelless 110 cm locomotive off the rails, snapped-off chimney in Alex's hands, detached red wheels in the grass, scattered hats, and broken track sections!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 004 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for the train is going slowly. Scene 004 core action: Alex kneels beside the track curve pointing out that the soft foam locomotive rolls at a calm, easy walking speed toward the sunny garden doorway. Scene 004 follow-through: Alex finishes \"The train is going slowly.\" cleanly and beams warmly matching locomotive heading slowly toward garden exit.",
+      "framing": "High Overview Two-Shot, 28mm",
+      "action": "Scene 004 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for hook beat 4: total train wreck before family ride!. Scene 004 core action: HOOK BEAT 4 (STAKES LOCK): Elevated view of the real train-wreck disaster: tilted wheelless 110 cm locomotive off the rails, snapped-off chimney in Alex's hands, detached red wheels in the grass, scattered hats, and broken track sections! Scene 004 follow-through: Ben finishes \"Whoa! Our train is in pieces!\" cleanly and beams warmly matching disaster locked - derailed wheelless locomotive + broken tracks.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex",
-        "Fin"
+        "Ben",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "004.jpg",
-      "environment_reference": "env_39_toy_train_station cell 5"
+      "environment_reference": "env_40_miniature_countryside_track cell 7"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"The train is going slowly.\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Whoa! Our train is in pieces!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "calm wooden rail roll, reassuring brother chuckle. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "creaky wheel spin stop, stunned dad sigh. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching locomotive heading slowly toward garden exit.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster locked - derailed wheelless locomotive + broken tracks.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 004 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for the train is going slowly."
+      "action": "Scene 004 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for hook beat 4: total train wreck before family ride!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 004 core action: Alex kneels beside the track curve pointing out that the soft foam locomotive rolls at a calm, easy walking speed toward the sunny garden doorway."
+      "action": "Scene 004 core action: HOOK BEAT 4 (STAKES LOCK): Elevated view of the real train-wreck disaster: tilted wheelless 110 cm locomotive off the rails, snapped-off chimney in Alex's hands, detached red wheels in the grass, scattered hats, and broken track sections!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 004 follow-through: Alex finishes \"The train is going slowly.\" cleanly and beams warmly matching locomotive heading slowly toward garden exit."
+      "action": "Scene 004 follow-through: Ben finishes \"Whoa! Our train is in pieces!\" cleanly and beams warmly matching disaster locked - derailed wheelless locomotive + broken tracks."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -271,63 +271,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @005 @char_emma @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @005 @char_emma @env_39_toy_train_station",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_alex",
     "char_ruby",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0036–0042 | kb location: env_39_toy_train_station cell 9",
+  "kb_trace": "KB re-read: kb_47.md lines 0036–0042 | kb location: env_39_toy_train_station cell 3",
   "camera": {
-    "framing": "Wide Exit Curve Two-Shot, 28mm",
-    "movement": "Gentle optical push-in focusing on hook beat 3: emma's sunhat drops in!",
+    "framing": "Medium Station Shot, 35mm",
+    "movement": "Gentle optical push-in focusing on emma calls from station: train parade soon!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 005 (Hook Beat 3: Emma's Sunhat Drops In!): row 3 col 3, trackside exit curve past red-and-white crossing post toward sunlit outdoor doorway."
+    "true_background": "Scene 005 (Emma Calls From Station: Train Parade Soon!): row 1 col 3, bright corner view of station platform with snack table near padded foam bumper at track end."
   },
   "subjects_and_staging": {
-    "cast_positions": "Emma (167 cm, Screen-Right gasping warmly) and Fin (85 cm, Screen-Left eyes wide)",
-    "opening_frame": "At 0s, matching production still 005.jpg: HOOK BEAT 3 (Lock-the-Exit): As the empty red-and-cream wagon glides past the low bench near the doorway, Emma's pastel-ribbon straw sunhat slips neatly off the bench edge and lands squarely inside the open wagon!"
+    "cast_positions": "Emma (167 cm, Screen-Center arranging picnic snacks)",
+    "opening_frame": "At 0s, matching production still 005.jpg: Back at the pastel teal station platform, Mom Emma sets out the picnic snacks and calls cheerfully for the family train ride—not knowing the locomotive is completely broken outside!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Exit Curve Two-Shot, 28mm",
-      "action": "Scene 005 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for hook beat 3: emma's sunhat drops in!. Scene 005 core action: HOOK BEAT 3 (Lock-the-Exit): As the empty red-and-cream wagon glides past the low bench near the doorway, Emma's pastel-ribbon straw sunhat slips neatly off the bench edge and lands squarely inside the open wagon! Scene 005 follow-through: Emma finishes \"Oh! My straw hat!\" cleanly and beams warmly matching loaded stage 1 - straw sunhat inside red-cream wagon.",
+      "framing": "Medium Station Shot, 35mm",
+      "action": "Scene 005 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma calls from station: train parade soon!. Scene 005 core action: Back at the pastel teal station platform, Mom Emma sets out the picnic snacks and calls cheerfully for the family train ride—not knowing the locomotive is completely broken outside! Scene 005 follow-through: Emma finishes \"All aboard in five minutes!\" cleanly and beams warmly matching ticking clock - Emma expecting train ride in 5 minutes.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Emma",
-        "Fin"
+        "Emma"
       ],
       "background_only": [],
       "image_anchor": "005.jpg",
-      "environment_reference": "env_39_toy_train_station cell 9"
+      "environment_reference": "env_39_toy_train_station cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Emma (0.5s–2.5s): \"Oh! My straw hat!\"",
-    "lip_sync": "Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–3.0s): \"All aboard in five minutes!\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft straw hat plop into wagon, warm surprised mom laugh. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
+    "on_set_sound": "cheerful station bell ding, warm mom call. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching loaded stage 1 - straw sunhat inside red-cream wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching ticking clock - Emma expecting train ride in 5 minutes.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 005 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for hook beat 3: emma's sunhat drops in!."
+      "action": "Scene 005 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma calls from station: train parade soon!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 005 core action: HOOK BEAT 3 (Lock-the-Exit): As the empty red-and-cream wagon glides past the low bench near the doorway, Emma's pastel-ribbon straw sunhat slips neatly off the bench edge and lands squarely inside the open wagon!"
+      "action": "Scene 005 core action: Back at the pastel teal station platform, Mom Emma sets out the picnic snacks and calls cheerfully for the family train ride—not knowing the locomotive is completely broken outside!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 005 follow-through: Emma finishes \"Oh! My straw hat!\" cleanly and beams warmly matching loaded stage 1 - straw sunhat inside red-cream wagon."
+      "action": "Scene 005 follow-through: Emma finishes \"All aboard in five minutes!\" cleanly and beams warmly matching ticking clock - Emma expecting train ride in 5 minutes."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -338,63 +338,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @006 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47 @env_40_track_with_train_ep47",
+  "references": " @006 @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
+    "char_alex",
     "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0043–0049 | kb location: env_40_miniature_countryside_track cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0043–0049 | kb location: env_40_miniature_countryside_track cell 3",
   "camera": {
-    "framing": "Low Eye-Level Wide Track Shot, 28mm",
-    "movement": "Steady eye-level hold framing Fin during entering the sunny straight track",
+    "framing": "Low Toddler-Eye Medium Shot, 35mm",
+    "movement": "Steady eye-level hold framing Fin during failed fix 1a: fin fetches both loose red wheels!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 006 (Entering the Sunny Straight Track): row 1 col 1, wide sunny countryside straight foreground track with rolling green hills, pastel cottages, and blue sky."
+    "true_background": "Scene 006 (Failed Fix 1A: Fin Fetches Both Loose Red Wheels!): row 1 col 3, sunlit straight track edge with green meadow grass and bright sky."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left beside foreground track) and Alex (130 cm, Screen-Right walking calmly)",
-    "opening_frame": "At 0s, matching production still 006.jpg: Stepping out onto the bright sunny straightaway track (keeping the locomotive strictly on the wide foreground straight rail, far from miniature cottages behind), Fin and Alex walk briskly alongside the rolling train."
+    "cast_positions": "Fin (85 cm, Screen-Center lugging chunky red train wheel)",
+    "opening_frame": "At 0s, matching production still 006.jpg: Determined to hide his mistake fast, Fin grabs one big red detached train wheel from the meadow grass and hurries back toward the tilted locomotive!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Eye-Level Wide Track Shot, 28mm",
-      "action": "Scene 006 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for entering the sunny straight track. Scene 006 core action: Stepping out onto the bright sunny straightaway track (keeping the locomotive strictly on the wide foreground straight rail, far from miniature cottages behind), Fin and Alex walk briskly alongside the rolling train. Scene 006 follow-through: Fin finishes \"Come back, little train!\" cleanly and beams warmly matching train on straight foreground outdoor track.",
+      "framing": "Low Toddler-Eye Medium Shot, 35mm",
+      "action": "Scene 006 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1a: fin fetches both loose red wheels!. Scene 006 core action: Determined to hide his mistake fast, Fin grabs one big red detached train wheel from the meadow grass and hurries back toward the tilted locomotive! Scene 006 follow-through: Fin finishes \"Found a wheel! I fix it fast!\" cleanly and beams warmly matching failed fix 1 - Fin retrieving detached red wheels.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Alex"
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "006.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 1"
+      "environment_reference": "env_40_miniature_countryside_track cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Come back, little train!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–4.0s): \"Found a wheel! I fix it fast!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "bright outdoor park breeze, soft wheel roll on rails. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "grass rustle, eager hurried toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching train on straight foreground outdoor track.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching failed fix 1 - Fin retrieving detached red wheels.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 006 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for entering the sunny straight track."
+      "action": "Scene 006 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1a: fin fetches both loose red wheels!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 006 core action: Stepping out onto the bright sunny straightaway track (keeping the locomotive strictly on the wide foreground straight rail, far from miniature cottages behind), Fin and Alex walk briskly alongside the rolling train."
+      "action": "Scene 006 core action: Determined to hide his mistake fast, Fin grabs one big red detached train wheel from the meadow grass and hurries back toward the tilted locomotive!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 006 follow-through: Fin finishes \"Come back, little train!\" cleanly and beams warmly matching train on straight foreground outdoor track."
+      "action": "Scene 006 follow-through: Fin finishes \"Found a wheel! I fix it fast!\" cleanly and beams warmly matching failed fix 1 - Fin retrieving detached red wheels."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -405,63 +405,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @007 @char_ruby @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @007 @char_fin_conductor_ep47 @char_ruby @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0050–0056 | kb location: env_40_miniature_countryside_track cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0050–0056 | kb location: env_40_miniature_countryside_track cell 8",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ruby across env 40 miniature countryside track",
+    "framing": "Close Low Two-Shot, 50mm",
+    "movement": "Smooth lateral optical glide tracking Fin across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 007 (Ruby's Pink Scarf Slides In!): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond in background."
+    "true_background": "Scene 007 (Failed Fix 1B: Fin Pushes Wheel On Crooked Without Pin!): row 3 col 2, low trackside angle focusing on clean straight foreground rails with pastel pond far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Right by meadow bench) and Fin (85 cm, Screen-Left pointing)",
-    "opening_frame": "At 0s, matching production still 007.jpg: As the locomotive glides past a sunny meadow bench, Ruby's knitted pastel-pink scarf trails gently over the wagon rim and folds neatly right beside Emma's straw hat inside the red-and-cream wagon."
+    "cast_positions": "Fin (85 cm, Screen-Left jamming red wheel crooked on axle) and Ruby (115 cm, Screen-Right squinting worried)",
+    "opening_frame": "At 0s, matching production still 007.jpg: Skipping the locking axle peg, Fin jams both red wheels crookedly onto the locomotive's side shafts and shoves the detached chimney loosely on top!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 007 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby's pink scarf slides in!. Scene 007 core action: As the locomotive glides past a sunny meadow bench, Ruby's knitted pastel-pink scarf trails gently over the wagon rim and folds neatly right beside Emma's straw hat inside the red-and-cream wagon. Scene 007 follow-through: Ruby finishes \"Hey! My pink scarf!\" cleanly and beams warmly matching loaded stage 2 - straw hat + pink scarf in wagon.",
+      "framing": "Close Low Two-Shot, 50mm",
+      "action": "Scene 007 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1b: fin pushes wheel on crooked without pin!. Scene 007 core action: Skipping the locking axle peg, Fin jams both red wheels crookedly onto the locomotive's side shafts and shoves the detached chimney loosely on top! Scene 007 follow-through: Ruby finishes \"Wait! You skipped the wooden peg!\" cleanly and beams warmly matching failed fix 1 - wheels mounted crooked without locking pegs.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby",
-        "Fin"
+        "Fin",
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "007.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 2"
+      "environment_reference": "env_40_miniature_countryside_track cell 8"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–2.5s): \"Hey! My pink scarf!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–3.5s): \"Wait! You skipped the wooden peg!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft knit fabric swoosh, amused sister squeak. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "wobbly wheel clunk, worried sister warning. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching loaded stage 2 - straw hat + pink scarf in wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching failed fix 1 - wheels mounted crooked without locking pegs.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 007 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby's pink scarf slides in!."
+      "action": "Scene 007 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1b: fin pushes wheel on crooked without pin!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 007 core action: As the locomotive glides past a sunny meadow bench, Ruby's knitted pastel-pink scarf trails gently over the wagon rim and folds neatly right beside Emma's straw hat inside the red-and-cream wagon."
+      "action": "Scene 007 core action: Skipping the locking axle peg, Fin jams both red wheels crookedly onto the locomotive's side shafts and shoves the detached chimney loosely on top!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 007 follow-through: Ruby finishes \"Hey! My pink scarf!\" cleanly and beams warmly matching loaded stage 2 - straw hat + pink scarf in wagon."
+      "action": "Scene 007 follow-through: Ruby finishes \"Wait! You skipped the wooden peg!\" cleanly and beams warmly matching failed fix 1 - wheels mounted crooked without locking pegs."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -472,63 +472,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @008 @char_alex @char_ruby @env_40_miniature_countryside_track @props_ep47_grid",
+  "references": " @008 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
+    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0057–0063 | kb location: env_40_miniature_countryside_track cell 3",
+  "kb_trace": "KB re-read: kb_47.md lines 0057–0063 | kb location: env_40_miniature_countryside_track cell 2",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting alex checks the folding map",
+    "movement": "Subtle low-angle tilt-up highlighting failed fix 1c: crooked train wobbles & drops chimney!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 008 (Alex Checks the Folding Map): row 1 col 3, sunlit straight track edge with green meadow grass, white fence backdrop, and bright sky."
+    "true_background": "Scene 008 (Failed Fix 1C: Crooked Train Wobbles & Drops Chimney!): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond far in background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Left holding map) and Ruby (115 cm, Screen-Right peeking over)",
-    "opening_frame": "At 0s, matching production still 008.jpg: Alex opens the colorful folded track map (prop #10) with both hands while Ruby leans in beside him, tracing the straight sunlit rail loop that curves back to the station."
+    "cast_positions": "Fin (85 cm, Screen-Left pushing tilted locomotive) and Alex (130 cm, Screen-Right catching falling chimney)",
+    "opening_frame": "At 0s, matching production still 008.jpg: Fin gives the locomotive a fast push—CLANK-WOBBLE! The crooked wheels sway sideways, both wheels pop right off again, and the loose chimney tumbles straight into a pile of straw hats!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 008 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for alex checks the folding map. Scene 008 core action: Alex opens the colorful folded track map (prop #10) with both hands while Ruby leans in beside him, tracing the straight sunlit rail loop that curves back to the station. Scene 008 follow-through: Alex finishes \"Look at our track map!\" cleanly and beams warmly matching Alex and Ruby reading track map.",
+      "action": "Scene 008 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1c: crooked train wobbles & drops chimney!. Scene 008 core action: Fin gives the locomotive a fast push—CLANK-WOBBLE! The crooked wheels sway sideways, both wheels pop right off again, and the loose chimney tumbles straight into a pile of straw hats! Scene 008 follow-through: Alex finishes \"Whoa! It is wobbling sideways!\" cleanly and beams warmly matching disaster escalates - crooked wheels pop off again + chimney falls in hats.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex",
-        "Ruby"
+        "Fin",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "008.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 3"
+      "environment_reference": "env_40_miniature_countryside_track cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Look at our track map!\"",
+    "speech": "Alex (0.5s–3.0s): \"Whoa! It is wobbling sideways!\"",
     "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp paper map unfold, gentle outdoor breeze. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "comical wobbly wheel rattle, clonk-bonk wheel pop, chimney plop into hats. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Alex and Ruby reading track map.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster escalates - crooked wheels pop off again + chimney falls in hats.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 008 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for alex checks the folding map."
+      "action": "Scene 008 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1c: crooked train wobbles & drops chimney!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 008 core action: Alex opens the colorful folded track map (prop #10) with both hands while Ruby leans in beside him, tracing the straight sunlit rail loop that curves back to the station."
+      "action": "Scene 008 core action: Fin gives the locomotive a fast push—CLANK-WOBBLE! The crooked wheels sway sideways, both wheels pop right off again, and the loose chimney tumbles straight into a pile of straw hats!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 008 follow-through: Alex finishes \"Look at our track map!\" cleanly and beams warmly matching Alex and Ruby reading track map."
+      "action": "Scene 008 follow-through: Alex finishes \"Whoa! It is wobbling sideways!\" cleanly and beams warmly matching disaster escalates - crooked wheels pop off again + chimney falls in hats."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -539,63 +539,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @009 @char_ben @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @009 @char_ruby @char_ben @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_alex",
-    "char_ruby",
     "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0064–0070 | kb location: env_40_miniature_countryside_track cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0064–0070 | kb location: env_40_miniature_countryside_track cell 5",
   "camera": {
-    "framing": "Low Eye-Level Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing ben's blue cap joins the ride!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Calm medium optical drift framing failed fix 1d: hats & luggage spill out of wagon!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 009 (Ben's Blue Cap Joins the Ride!): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
+    "true_background": "Scene 009 (Failed Fix 1D: Hats & Luggage Spill Out of Wagon!): row 2 col 2, medium open meadow view along straight track section keeping miniature bridge strictly in distant background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Right leaning over) and Fin (85 cm, Screen-Left giggling)",
-    "opening_frame": "At 0s, matching production still 009.jpg: Dad Ben bends to tie his sneaker beside the straight rail and his blue cap tilts off onto the soft pile of scarves inside the passing red-and-cream wagon, making Fin giggle."
+    "cast_positions": "Ruby (115 cm, Screen-Left gathering scattered hats) and Ben (180 cm, Screen-Right picking up tipped luggage box)",
+    "opening_frame": "At 0s, matching production still 009.jpg: The bumpy wobble tips the open red-and-cream wagon behind the engine, spilling straw hats, blue caps, and pastel luggage boxes across the grass!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Eye-Level Two-Shot, 35mm",
-      "action": "Scene 009 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben's blue cap joins the ride!. Scene 009 core action: Dad Ben bends to tie his sneaker beside the straight rail and his blue cap tilts off onto the soft pile of scarves inside the passing red-and-cream wagon, making Fin giggle. Scene 009 follow-through: Ben finishes \"Whoa! My blue cap too!\" cleanly and beams warmly matching loaded stage 3 - hat + pink scarf + blue cap in wagon.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 009 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for failed fix 1d: hats & luggage spill out of wagon!. Scene 009 core action: The bumpy wobble tips the open red-and-cream wagon behind the engine, spilling straw hats, blue caps, and pastel luggage boxes across the grass! Scene 009 follow-through: Ben finishes \"Slow down! Look at all these parts!\" cleanly and beams warmly matching mess escalates - wagon cargo spilled across meadow grass.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben",
-        "Fin"
+        "Ruby",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "009.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 5"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–3.0s): \"Whoa! My blue cap too!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–4.0s): \"Slow down! Look at all these parts!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "gentle cap plop, warm dad chuckle, toddler giggle. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "hollow luggage tumble, rustling hats, calm dad groan. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching loaded stage 3 - hat + pink scarf + blue cap in wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching mess escalates - wagon cargo spilled across meadow grass.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 009 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben's blue cap joins the ride!."
+      "action": "Scene 009 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for failed fix 1d: hats & luggage spill out of wagon!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 009 core action: Dad Ben bends to tie his sneaker beside the straight rail and his blue cap tilts off onto the soft pile of scarves inside the passing red-and-cream wagon, making Fin giggle."
+      "action": "Scene 009 core action: The bumpy wobble tips the open red-and-cream wagon behind the engine, spilling straw hats, blue caps, and pastel luggage boxes across the grass!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 009 follow-through: Ben finishes \"Whoa! My blue cap too!\" cleanly and beams warmly matching loaded stage 3 - hat + pink scarf + blue cap in wagon."
+      "action": "Scene 009 follow-through: Ben finishes \"Slow down! Look at all these parts!\" cleanly and beams warmly matching mess escalates - wagon cargo spilled across meadow grass."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -606,63 +606,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @010 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @010 @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0071–0077 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0071–0077 | kb location: env_40_miniature_countryside_track cell 8",
   "camera": {
-    "framing": "Low Toddler-Eye Medium Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on fin rings the brass station bell",
+    "framing": "Low Close Grass Shot, 50mm",
+    "movement": "Gentle optical push-in focusing on failed fix 1e: fin drops one axle peg in the grass!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 010 (Fin Rings the Brass Station Bell): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 010 (Failed Fix 1E: Fin Drops One Axle Peg in the Grass!): row 3 col 2, low trackside angle focusing on clean straight foreground rails with pastel pond far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center shaking brass bell)",
-    "opening_frame": "At 0s, matching production still 010.jpg: At the crossing post, Fin lifts the shiny brass hand bell (prop #9) in his right hand and rings it twice with a proud conductor grin, hoping the toy locomotive will hear him."
+    "cast_positions": "Fin (85 cm, Screen-Center crawling searching grass)",
+    "opening_frame": "At 0s, matching production still 010.jpg: Searching on hands and knees in the soft green grass, Fin realizes one chunky yellow wooden locking peg rolled under a loose track piece!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Toddler-Eye Medium Shot, 35mm",
-      "action": "Scene 010 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin rings the brass station bell. Scene 010 core action: At the crossing post, Fin lifts the shiny brass hand bell (prop #9) in his right hand and rings it twice with a proud conductor grin, hoping the toy locomotive will hear him. Scene 010 follow-through: Fin finishes \"Ding-a-ling! Slow down!\" cleanly and beams warmly matching Fin ringing brass bell at crossing.",
+      "framing": "Low Close Grass Shot, 50mm",
+      "action": "Scene 010 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1e: fin drops one axle peg in the grass!. Scene 010 core action: Searching on hands and knees in the soft green grass, Fin realizes one chunky yellow wooden locking peg rolled under a loose track piece! Scene 010 follow-through: Fin finishes \"Uh-oh! Where is the wooden peg?\" cleanly and beams warmly matching missing locking peg lost under track.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "010.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_40_miniature_countryside_track cell 8"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.1s): \"Ding-a-ling! Slow down!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.5s): \"Uh-oh! Where is the wooden peg?\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "bright brass bell ding-a-ling, playful toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "grass rustling, anxious toddler murmur. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin ringing brass bell at crossing.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching missing locking peg lost under track.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 010 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin rings the brass station bell."
+      "action": "Scene 010 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 1e: fin drops one axle peg in the grass!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 010 core action: At the crossing post, Fin lifts the shiny brass hand bell (prop #9) in his right hand and rings it twice with a proud conductor grin, hoping the toy locomotive will hear him."
+      "action": "Scene 010 core action: Searching on hands and knees in the soft green grass, Fin realizes one chunky yellow wooden locking peg rolled under a loose track piece!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 010 follow-through: Fin finishes \"Ding-a-ling! Slow down!\" cleanly and beams warmly matching Fin ringing brass bell at crossing."
+      "action": "Scene 010 follow-through: Fin finishes \"Uh-oh! Where is the wooden peg?\" cleanly and beams warmly matching missing locking peg lost under track."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -673,29 +673,29 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @011 @char_alex @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47 @env_40_track_with_train_ep47",
+  "references": " @011 @char_alex @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
     "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0078–0084 | kb location: env_40_miniature_countryside_track cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0078–0084 | kb location: env_40_miniature_countryside_track cell 1",
   "camera": {
-    "framing": "Side Tracking Two-Shot, 35mm",
-    "movement": "Steady eye-level hold framing Alex during the train keeps chugging calmly",
+    "framing": "Wide Track Two-Shot, 28mm",
+    "movement": "Steady eye-level hold framing Alex during failed fix 2a: alex & fin snap track pieces wrong way!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 011 (The Train Keeps Chugging Calmly): row 2 col 2, medium open meadow view along straight track section keeping miniature bridge and tunnel strictly in distant background."
+    "true_background": "Scene 011 (Failed Fix 2A: Alex & Fin Snap Track Pieces Wrong Way!): row 1 col 1, wide sunny countryside straight foreground track with padded foam bumper at end, rolling green hills far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Left) and Fin (85 cm, Screen-Right)",
-    "opening_frame": "At 0s, matching production still 011.jpg: Fin watches the red-and-teal locomotive glide past on the straight foreground track with its red-and-cream wagon piled neatly with colorful hats and scarves."
+    "cast_positions": "Alex (130 cm, Screen-Left forcing curved rail backwards) and Fin (85 cm, Screen-Right jamming straight rail crooked)",
+    "opening_frame": "At 0s, matching production still 011.jpg: Racing the clock, Alex and Fin snap the four broken wooden track sections back together WITHOUT checking the curve direction—creating a hilarious zigzag S-kink in the middle of the rails!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Side Tracking Two-Shot, 35mm",
-      "action": "Scene 011 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for the train keeps chugging calmly. Scene 011 core action: Fin watches the red-and-teal locomotive glide past on the straight foreground track with its red-and-cream wagon piled neatly with colorful hats and scarves. Scene 011 follow-through: Fin finishes \"The train is going slowly!\" cleanly and beams warmly matching loaded train rolling steadily on straight track.",
+      "framing": "Wide Track Two-Shot, 28mm",
+      "action": "Scene 011 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for failed fix 2a: alex & fin snap track pieces wrong way!. Scene 011 core action: Racing the clock, Alex and Fin snap the four broken wooden track sections back together WITHOUT checking the curve direction—creating a hilarious zigzag S-kink in the middle of the rails! Scene 011 follow-through: Alex finishes \"Push the tracks together! Hurry!\" cleanly and beams warmly matching failed fix 2 - wooden track assembled in crooked zigzag kink.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Alex",
@@ -703,33 +703,33 @@
       ],
       "background_only": [],
       "image_anchor": "011.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 5"
+      "environment_reference": "env_40_miniature_countryside_track cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"The train is going slowly!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.0s): \"Push the tracks together! Hurry!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "steady rhythmic wheel roll, sunny park ambience. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "clack-clack wooden rail snap, hurried brother voice. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching loaded train rolling steadily on straight track.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching failed fix 2 - wooden track assembled in crooked zigzag kink.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 011 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for the train keeps chugging calmly."
+      "action": "Scene 011 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for failed fix 2a: alex & fin snap track pieces wrong way!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 011 core action: Fin watches the red-and-teal locomotive glide past on the straight foreground track with its red-and-cream wagon piled neatly with colorful hats and scarves."
+      "action": "Scene 011 core action: Racing the clock, Alex and Fin snap the four broken wooden track sections back together WITHOUT checking the curve direction—creating a hilarious zigzag S-kink in the middle of the rails!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 011 follow-through: Fin finishes \"The train is going slowly!\" cleanly and beams warmly matching loaded train rolling steadily on straight track."
+      "action": "Scene 011 follow-through: Alex finishes \"Push the tracks together! Hurry!\" cleanly and beams warmly matching failed fix 2 - wooden track assembled in crooked zigzag kink."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -740,63 +740,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @012 @char_ruby @char_emma @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @012 @char_ben @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
-    "char_alex",
-    "char_ben"
+    "char_ruby",
+    "char_emma"
   ],
   "kb_trace": "KB re-read: kb_47.md lines 0085–0091 | kb location: env_40_miniature_countryside_track cell 6",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ruby across env 40 miniature countryside track",
+    "movement": "Smooth lateral optical glide tracking Ben across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 012 (Ruby Waves From the Meadow Edge): row 2 col 3, reverse sunny meadow track view looking back toward the bright station garden path."
+    "true_background": "Scene 012 (Failed Fix 2B: Pushing the Train Onto Zigzag Rails!): row 2 col 3, reverse sunny meadow track view looking back toward bright station doorway."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Left waving) and Emma (167 cm, Screen-Right smiling)",
-    "opening_frame": "At 0s, matching production still 012.jpg: Ruby points joyfully at the passing red-and-cream wagon overflowing with Emma's straw hat, Ruby's pink scarf, and Ben's blue cap, while Emma laughs warmly."
+    "cast_positions": "Ben (180 cm, Screen-Left guiding heavy front engine) and Alex (130 cm, Screen-Right pushing rear wagon)",
+    "opening_frame": "At 0s, matching production still 012.jpg: Dad Ben and Alex lift the 110 cm locomotive back onto the crooked rails—its front wheels wedge tightly against the mismatched wooden joint!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 012 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby waves from the meadow edge. Scene 012 core action: Ruby points joyfully at the passing red-and-cream wagon overflowing with Emma's straw hat, Ruby's pink scarf, and Ben's blue cap, while Emma laughs warmly. Scene 012 follow-through: Ruby finishes \"Look, Mom! A hat train!\" cleanly and beams warmly matching Ruby and Emma laughing at hat train.",
+      "action": "Scene 012 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for failed fix 2b: pushing the train onto zigzag rails!. Scene 012 core action: Dad Ben and Alex lift the 110 cm locomotive back onto the crooked rails—its front wheels wedge tightly against the mismatched wooden joint! Scene 012 follow-through: Ben finishes \"Careful... hey, this track bends weird!\" cleanly and beams warmly matching failed fix 2 - locomotive wedged on crooked track joint.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby",
-        "Emma"
+        "Ben",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "012.jpg",
       "environment_reference": "env_40_miniature_countryside_track cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–3.0s): \"Look, Mom! A hat train!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Careful... hey, this track bends weird!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "warm mom laugh, cheerful sister giggle, gentle breeze. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "wood-on-wood scrape squeak, puzzled dad voice. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ruby and Emma laughing at hat train.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching failed fix 2 - locomotive wedged on crooked track joint.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 012 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby waves from the meadow edge."
+      "action": "Scene 012 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for failed fix 2b: pushing the train onto zigzag rails!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 012 core action: Ruby points joyfully at the passing red-and-cream wagon overflowing with Emma's straw hat, Ruby's pink scarf, and Ben's blue cap, while Emma laughs warmly."
+      "action": "Scene 012 core action: Dad Ben and Alex lift the 110 cm locomotive back onto the crooked rails—its front wheels wedge tightly against the mismatched wooden joint!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 012 follow-through: Ruby finishes \"Look, Mom! A hat train!\" cleanly and beams warmly matching Ruby and Emma laughing at hat train."
+      "action": "Scene 012 follow-through: Ben finishes \"Careful... hey, this track bends weird!\" cleanly and beams warmly matching failed fix 2 - locomotive wedged on crooked track joint."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -807,63 +807,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @013 @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @013 @char_fin_conductor_ep47 @char_ruby @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
-    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0092–0098 | kb location: env_40_miniature_countryside_track cell 8",
+  "kb_trace": "KB re-read: kb_47.md lines 0092–0098 | kb location: env_39_toy_train_station cell 9",
   "camera": {
-    "framing": "Low Trackside Medium Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting fin drops his conductor cap in!",
+    "framing": "Medium Trackside Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting failed fix 2c: front bumper tips the red-white crossing post!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 013 (Fin Drops His Conductor Cap In!): row 3 col 2, low trackside angle focusing on clean foreground rails with pastel pond and hills far behind."
+    "true_background": "Scene 013 (Failed Fix 2C: Front Bumper Tips the Red-White Crossing Post!): row 3 col 3, trackside exit straightaway past red-and-white crossing post toward sunlit outdoor straight rails."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center reaching playfully)",
-    "opening_frame": "At 0s, matching production still 013.jpg: Fin leans over to drop a spare green felt hat neatly onto the wagon pile so the train has a full rainbow hat collection, beaming like a playful little conductor."
+    "cast_positions": "Fin (85 cm, Screen-Left gasping) and Ruby (115 cm, Screen-Right catching tilting crossing post)",
+    "opening_frame": "At 0s, matching production still 013.jpg: As the locomotive noses off the crooked track joint, its front foam bumper nudges the lightweight red-and-white crossing post—tipping it sideways right into Ruby's arms!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Trackside Medium Shot, 35mm",
-      "action": "Scene 013 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin drops his conductor cap in!. Scene 013 core action: Fin leans over to drop a spare green felt hat neatly onto the wagon pile so the train has a full rainbow hat collection, beaming like a playful little conductor. Scene 013 follow-through: Fin finishes \"Oops! My green hat too!\" cleanly and beams warmly matching loaded stage 4 - full pile of hats and scarves.",
+      "framing": "Medium Trackside Two-Shot, 35mm",
+      "action": "Scene 013 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for failed fix 2c: front bumper tips the red-white crossing post!. Scene 013 core action: As the locomotive noses off the crooked track joint, its front foam bumper nudges the lightweight red-and-white crossing post—tipping it sideways right into Ruby's arms! Scene 013 follow-through: Ruby finishes \"Whoa! The crossing post tipped!\" cleanly and beams warmly matching disaster escalates - red-white crossing post tipped over.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Fin",
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "013.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 8"
+      "environment_reference": "env_39_toy_train_station cell 9"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"Oops! My green hat too!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–3.0s): \"Whoa! The crossing post tipped!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft felt hat pat, happy toddler chuckle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "hollow wood post tip-thump, startled sister catch. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching loaded stage 4 - full pile of hats and scarves.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster escalates - red-white crossing post tipped over.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 013 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin drops his conductor cap in!."
+      "action": "Scene 013 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for failed fix 2c: front bumper tips the red-white crossing post!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 013 core action: Fin leans over to drop a spare green felt hat neatly onto the wagon pile so the train has a full rainbow hat collection, beaming like a playful little conductor."
+      "action": "Scene 013 core action: As the locomotive noses off the crooked track joint, its front foam bumper nudges the lightweight red-and-white crossing post—tipping it sideways right into Ruby's arms!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 013 follow-through: Fin finishes \"Oops! My green hat too!\" cleanly and beams warmly matching loaded stage 4 - full pile of hats and scarves."
+      "action": "Scene 013 follow-through: Ruby finishes \"Whoa! The crossing post tipped!\" cleanly and beams warmly matching disaster escalates - red-white crossing post tipped over."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -874,63 +874,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @014 @char_alex @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @014 @char_alex @char_ben @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0099–0105 | kb location: env_39_toy_train_station cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0099–0105 | kb location: env_40_miniature_countryside_track cell 4",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing alex points to the station flag",
+    "framing": "Low Side Two-Shot, 35mm",
+    "movement": "Calm medium optical drift framing failed fix 2d: track joint pops apart again!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 014 (Alex Points to the Station Flag): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 014 (Failed Fix 2D: Track Joint Pops Apart Again!): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Right holding flags) and Fin (85 cm, Screen-Left eyes wide)",
-    "opening_frame": "At 0s, matching production still 014.jpg: Back by the station booth, Alex holds out both wooden-handle signal flags—green flag (prop #6) in his left hand and red flag (prop #7) in his right—explaining that red means stop."
+    "cast_positions": "Alex (130 cm, Screen-Left staring at sprung track) and Ben (180 cm, Screen-Right adjusting glasses)",
+    "opening_frame": "At 0s, matching production still 014.jpg: Under the locomotive's weight, the forced zigzag wooden rail joint pops clean apart with a loud CLACK—dropping the engine's nose back onto the grass!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 014 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex points to the station flag. Scene 014 core action: Back by the station booth, Alex holds out both wooden-handle signal flags—green flag (prop #6) in his left hand and red flag (prop #7) in his right—explaining that red means stop. Scene 014 follow-through: Alex finishes \"Use the red flag, Fin!\" cleanly and beams warmly matching Alex handing signal flags to Fin.",
+      "framing": "Low Side Two-Shot, 35mm",
+      "action": "Scene 014 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for failed fix 2d: track joint pops apart again!. Scene 014 core action: Under the locomotive's weight, the forced zigzag wooden rail joint pops clean apart with a loud CLACK—dropping the engine's nose back onto the grass! Scene 014 follow-through: Alex finishes \"The rails popped apart again!\" cleanly and beams warmly matching disaster escalates - tracks popped apart again, engine nose down.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Alex",
-        "Fin"
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "014.jpg",
-      "environment_reference": "env_39_toy_train_station cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Use the red flag, Fin!\"",
+    "speech": "Alex (0.5s–3.0s): \"The rails popped apart again!\"",
     "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp cloth flag rustle, clear encouraging brother tone. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "loud wooden rail snap-apart, heavy soft nose thump. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Alex handing signal flags to Fin.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching disaster escalates - tracks popped apart again, engine nose down.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 014 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex points to the station flag."
+      "action": "Scene 014 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for failed fix 2d: track joint pops apart again!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 014 core action: Back by the station booth, Alex holds out both wooden-handle signal flags—green flag (prop #6) in his left hand and red flag (prop #7) in his right—explaining that red means stop."
+      "action": "Scene 014 core action: Under the locomotive's weight, the forced zigzag wooden rail joint pops clean apart with a loud CLACK—dropping the engine's nose back onto the grass!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 014 follow-through: Alex finishes \"Use the red flag, Fin!\" cleanly and beams warmly matching Alex handing signal flags to Fin."
+      "action": "Scene 014 follow-through: Alex finishes \"The rails popped apart again!\" cleanly and beams warmly matching disaster escalates - tracks popped apart again, engine nose down."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -941,63 +941,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @015 @char_ben @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @015 @char_emma @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_alex",
     "char_ruby",
-    "char_emma"
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0106–0112 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0106–0112 | kb location: env_39_toy_train_station cell 9",
   "camera": {
-    "framing": "Wide Crossing Two-Shot, 28mm",
-    "movement": "Gentle optical push-in focusing on near-miss cameo: ben steps by the crossing!",
+    "framing": "Medium Doorway Shot, 35mm",
+    "movement": "Gentle optical push-in focusing on near-miss 1: emma steps to the station doorway!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 015 (Near-Miss Cameo: Ben Steps by the Crossing!): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 015 (Near-Miss 1: Emma Steps to the Station Doorway!): row 3 col 3, trackside exit straightaway past red-and-white crossing post toward sunlit outdoor straight rails."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Right beside crossing sign) and Fin (85 cm, Screen-Left holding flags)",
-    "opening_frame": "At 0s, matching production still 015.jpg: NEAR-MISS CAMEO: Dad Ben steps up beside the red-and-white crossing post just as the loaded locomotive glides smoothly past his white sneakers without bumping a single thing."
+    "cast_positions": "Emma (167 cm, Screen-Center peering down outdoor rails)",
+    "opening_frame": "At 0s, matching production still 015.jpg: NEAR-MISS: Mom Emma steps to the sunny station exit holding her straw hat, looking down the track toward the countryside bend!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Crossing Two-Shot, 28mm",
-      "action": "Scene 015 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for near-miss cameo: ben steps by the crossing!. Scene 015 core action: NEAR-MISS CAMEO: Dad Ben steps up beside the red-and-white crossing post just as the loaded locomotive glides smoothly past his white sneakers without bumping a single thing. Scene 015 follow-through: Ben finishes \"Careful, Captain Fin!\" cleanly and beams warmly matching near-miss - train glides past Ben at crossing.",
+      "framing": "Medium Doorway Shot, 35mm",
+      "action": "Scene 015 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for near-miss 1: emma steps to the station doorway!. Scene 015 core action: NEAR-MISS: Mom Emma steps to the sunny station exit holding her straw hat, looking down the track toward the countryside bend! Scene 015 follow-through: Emma finishes \"Ready for boarding, everyone?\" cleanly and beams warmly matching near-miss - Emma peeking out from station.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben",
-        "Fin"
+        "Emma"
       ],
       "background_only": [],
       "image_anchor": "015.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_39_toy_train_station cell 9"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–2.1s): \"Careful, Captain Fin!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–2.5s): \"Ready for boarding, everyone?\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft wheel hum passing shoes, warm dad chuckle. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "station bell chime, cheerful mom voice. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching near-miss - train glides past Ben at crossing.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching near-miss - Emma peeking out from station.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 015 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for near-miss cameo: ben steps by the crossing!."
+      "action": "Scene 015 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for near-miss 1: emma steps to the station doorway!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 015 core action: NEAR-MISS CAMEO: Dad Ben steps up beside the red-and-white crossing post just as the loaded locomotive glides smoothly past his white sneakers without bumping a single thing."
+      "action": "Scene 015 core action: NEAR-MISS: Mom Emma steps to the sunny station exit holding her straw hat, looking down the track toward the countryside bend!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 015 follow-through: Ben finishes \"Careful, Captain Fin!\" cleanly and beams warmly matching near-miss - train glides past Ben at crossing."
+      "action": "Scene 015 follow-through: Emma finishes \"Ready for boarding, everyone?\" cleanly and beams warmly matching near-miss - Emma peeking out from station."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1008,63 +1008,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @016 @char_fin_conductor_ep47 @char_ruby @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @016 @char_ben @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
-    "char_emma",
-    "char_ben"
+    "char_ruby",
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0113–0119 | kb location: env_39_toy_train_station cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0113–0119 | kb location: env_40_miniature_countryside_track cell 6",
   "camera": {
-    "framing": "Wide Station Platform Two-Shot, 28mm",
-    "movement": "Steady eye-level hold framing Fin during wait for me at the station!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Steady eye-level hold framing Ben during near-miss 2: ben & kids stand in front of broken engine!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 016 (Wait For Me at the Station!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 016 (Near-Miss 2: Ben & Kids Stand in Front of Broken Engine!): row 2 col 3, reverse sunny meadow track view looking back toward bright station doorway."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left stepping forward) and Ruby (115 cm, Screen-Right cheering)",
-    "opening_frame": "At 0s, matching production still 016.jpg: Fin marches onto the station platform waving his ticket fan high as the loaded locomotive rounds the clean indoor station curve at gentle walking pace."
+    "cast_positions": "Ben (180 cm, Screen-Right standing wide blocking broken wheels) and Fin (85 cm, Screen-Left saluting awkwardly holding chimney)",
+    "opening_frame": "At 0s, matching production still 016.jpg: Standing right in front of the tilted wheelless locomotive to block the view, Fin gives a goofy conductor salute while hiding the broken-off chimney behind his vest!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Station Platform Two-Shot, 28mm",
-      "action": "Scene 016 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wait for me at the station!. Scene 016 core action: Fin marches onto the station platform waving his ticket fan high as the loaded locomotive rounds the clean indoor station curve at gentle walking pace. Scene 016 follow-through: Fin finishes \"Stop! Wait for me!\" cleanly and beams warmly matching train rounding station curve.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 016 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for near-miss 2: ben & kids stand in front of broken engine!. Scene 016 core action: Standing right in front of the tilted wheelless locomotive to block the view, Fin gives a goofy conductor salute while hiding the broken-off chimney behind his vest! Scene 016 follow-through: Fin finishes \"Toot-toot! Wait two minutes, Mommy!\" cleanly and beams warmly matching near-miss - hiding broken locomotive and chimney behind backs.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Ruby"
+        "Ben",
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "016.jpg",
-      "environment_reference": "env_39_toy_train_station cell 1"
+      "environment_reference": "env_40_miniature_countryside_track cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Stop! Wait for me!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Toot-toot! Wait two minutes, Mommy!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "playful toddler footsteps, gentle wheel roll. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "nervous cute toot-toot, awkward dad cough. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching train rounding station curve.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching near-miss - hiding broken locomotive and chimney behind backs.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 016 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wait for me at the station!."
+      "action": "Scene 016 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for near-miss 2: ben & kids stand in front of broken engine!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 016 core action: Fin marches onto the station platform waving his ticket fan high as the loaded locomotive rounds the clean indoor station curve at gentle walking pace."
+      "action": "Scene 016 core action: Standing right in front of the tilted wheelless locomotive to block the view, Fin gives a goofy conductor salute while hiding the broken-off chimney behind his vest!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 016 follow-through: Fin finishes \"Stop! Wait for me!\" cleanly and beams warmly matching train rounding station curve."
+      "action": "Scene 016 follow-through: Fin finishes \"Toot-toot! Wait two minutes, Mommy!\" cleanly and beams warmly matching near-miss - hiding broken locomotive and chimney behind backs."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1075,63 +1075,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @017 @char_ruby @char_emma @env_39_toy_train_station",
+  "references": " @017 @char_emma @env_39_toy_train_station",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
     "char_alex",
+    "char_ruby",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0120–0126 | kb location: env_39_toy_train_station cell 8",
+  "kb_trace": "KB re-read: kb_47.md lines 0120–0126 | kb location: env_39_toy_train_station cell 3",
   "camera": {
-    "framing": "Medium Upward Two-Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ruby across env 39 toy train station",
+    "framing": "Medium Station Corner Shot, 35mm",
+    "movement": "Smooth lateral optical glide tracking Emma across env 39 toy train station",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 017 (Ruby Checks the Station Clock): row 3 col 2, close-up of pastel teal station roof clock face (hands only, zero letters) above curved track."
+    "true_background": "Scene 017 (Near-Miss 3: Emma Goes Back to Pour Lemonade!): row 1 col 3, bright corner view of station platform with snack table near padded foam bumper at track end."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Left looking up) and Emma (167 cm, Screen-Right smiling)",
-    "opening_frame": "At 0s, matching production still 017.jpg: Ruby points up at the clean pastel-teal station roof clock while Emma nods calmly, reminding everyone to keep voices clear and steps slow."
+    "cast_positions": "Emma (167 cm, Screen-Center walking back to snack table)",
+    "opening_frame": "At 0s, matching production still 017.jpg: Laughing warmly, Mom Emma turns back to the station snack table to pour lemonade—leaving just THREE MINUTES to repair the whole train and track!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Upward Two-Shot, 35mm",
-      "action": "Scene 017 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby checks the station clock. Scene 017 core action: Ruby points up at the clean pastel-teal station roof clock while Emma nods calmly, reminding everyone to keep voices clear and steps slow. Scene 017 follow-through: Ruby finishes \"Time for our train stop!\" cleanly and beams warmly matching clock check at station.",
+      "framing": "Medium Station Corner Shot, 35mm",
+      "action": "Scene 017 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for near-miss 3: emma goes back to pour lemonade!. Scene 017 core action: Laughing warmly, Mom Emma turns back to the station snack table to pour lemonade—leaving just THREE MINUTES to repair the whole train and track! Scene 017 follow-through: Emma finishes \"Okay! Three minutes till departure!\" cleanly and beams warmly matching ticking clock - 3 minutes left.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby",
         "Emma"
       ],
       "background_only": [],
       "image_anchor": "017.jpg",
-      "environment_reference": "env_39_toy_train_station cell 8"
+      "environment_reference": "env_39_toy_train_station cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–3.0s): \"Time for our train stop!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–3.0s): \"Okay! Three minutes till departure!\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "gentle clock tick, warm station ambience. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "receding footsteps, ticking clock chime. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching clock check at station.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching ticking clock - 3 minutes left.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 017 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby checks the station clock."
+      "action": "Scene 017 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for near-miss 3: emma goes back to pour lemonade!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 017 core action: Ruby points up at the clean pastel-teal station roof clock while Emma nods calmly, reminding everyone to keep voices clear and steps slow."
+      "action": "Scene 017 core action: Laughing warmly, Mom Emma turns back to the station snack table to pour lemonade—leaving just THREE MINUTES to repair the whole train and track!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 017 follow-through: Ruby finishes \"Time for our train stop!\" cleanly and beams warmly matching clock check at station."
+      "action": "Scene 017 follow-through: Emma finishes \"Okay! Three minutes till departure!\" cleanly and beams warmly matching ticking clock - 3 minutes left."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1142,63 +1142,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @018 @char_fin_conductor_ep47 @char_emma @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @018 @char_ben @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0127–0133 | kb location: env_40_miniature_countryside_track cell 9",
+  "kb_trace": "KB re-read: kb_47.md lines 0127–0133 | kb location: env_40_miniature_countryside_track cell 2",
   "camera": {
-    "framing": "Low Eye-Level Two-Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting fin inspects the cream scarf",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting failed fix 3a: wrapping chimney with weak paper tape!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 018 (Fin Inspects the Cream Scarf): row 3 col 3, bright sunny trackside straightaway framing open sky and lush green park trees."
+    "true_background": "Scene 018 (Failed Fix 3A: Wrapping Chimney With Weak Paper Tape!): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond far in background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left beside wagon) and Emma (167 cm, Screen-Right crouching)",
-    "opening_frame": "At 0s, matching production still 018.jpg: Emma crouches gently beside the slow-rolling wagon on the straight outdoor track, laughing as she spots her folded cream knit scarf tucked comfortably under her straw hat."
+    "cast_positions": "Ben (180 cm, Screen-Left wrapping thin tape around chimney) and Fin (85 cm, Screen-Right patting chimney)",
+    "opening_frame": "At 0s, matching production still 018.jpg: Trying a shortcut, Dad Ben wraps thin paper tape around the snapped-off chimney base instead of snapping its wooden dowel socket back in!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Eye-Level Two-Shot, 35mm",
-      "action": "Scene 018 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin inspects the cream scarf. Scene 018 core action: Emma crouches gently beside the slow-rolling wagon on the straight outdoor track, laughing as she spots her folded cream knit scarf tucked comfortably under her straw hat. Scene 018 follow-through: Emma finishes \"Even my cream scarf is riding!\" cleanly and beams warmly matching Emma spotting cream scarf in loaded wagon.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 018 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for failed fix 3a: wrapping chimney with weak paper tape!. Scene 018 core action: Trying a shortcut, Dad Ben wraps thin paper tape around the snapped-off chimney base instead of snapping its wooden dowel socket back in! Scene 018 follow-through: Ben finishes \"Quick tape fix... hope it holds!\" cleanly and beams warmly matching failed fix 3 - weak paper tape wrapped around chimney.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Emma"
+        "Ben",
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "018.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 9"
+      "environment_reference": "env_40_miniature_countryside_track cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Emma (0.5s–3.5s): \"Even my cream scarf is riding!\"",
-    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Quick tape fix... hope it holds!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "warm mom laugh, soft rolling wheels. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
+    "on_set_sound": "tape rip sound, hopeful dad voice. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Emma spotting cream scarf in loaded wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching failed fix 3 - weak paper tape wrapped around chimney.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 018 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin inspects the cream scarf."
+      "action": "Scene 018 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for failed fix 3a: wrapping chimney with weak paper tape!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 018 core action: Emma crouches gently beside the slow-rolling wagon on the straight outdoor track, laughing as she spots her folded cream knit scarf tucked comfortably under her straw hat."
+      "action": "Scene 018 core action: Trying a shortcut, Dad Ben wraps thin paper tape around the snapped-off chimney base instead of snapping its wooden dowel socket back in!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 018 follow-through: Emma finishes \"Even my cream scarf is riding!\" cleanly and beams warmly matching Emma spotting cream scarf in loaded wagon."
+      "action": "Scene 018 follow-through: Ben finishes \"Quick tape fix... hope it holds!\" cleanly and beams warmly matching failed fix 3 - weak paper tape wrapped around chimney."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1209,63 +1209,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @019 @char_alex @env_39_toy_train_station @props_ep47_grid",
+  "references": " @019 @char_alex @char_ruby @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
-    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0134–0140 | kb location: env_39_toy_train_station cell 3",
+  "kb_trace": "KB re-read: kb_47.md lines 0134–0140 | kb location: env_40_miniature_countryside_track cell 5",
   "camera": {
-    "framing": "Medium Shot, 35mm",
-    "movement": "Calm medium optical drift framing alex sets up the station cone",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Calm medium optical drift framing failed fix 3b: piling all boxes & hats back too fast!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 019 (Alex Sets Up the Station Cone): row 1 col 3, bright corner view of station platform leading toward sunny open doorway and garden light."
+    "true_background": "Scene 019 (Failed Fix 3B: Piling All Boxes & Hats Back Too Fast!): row 2 col 2, medium open meadow view along straight track section keeping miniature bridge strictly in distant background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Center crouching)",
-    "opening_frame": "At 0s, matching production still 019.jpg: Alex sets his folded track map neatly on the station bench and waves both hands toward the curved track, signaling the clear stopping spot in front of the ticket booth."
+    "cast_positions": "Alex (130 cm, Screen-Left tossing hats high in wagon) and Ruby (115 cm, Screen-Right stacking boxes crooked)",
+    "opening_frame": "At 0s, matching production still 019.jpg: Alex and Ruby toss every hat and luggage box back into the red-and-cream wagon in a towering crooked stack without balancing the weight!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Shot, 35mm",
-      "action": "Scene 019 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex sets up the station cone. Scene 019 core action: Alex sets his folded track map neatly on the station bench and waves both hands toward the curved track, signaling the clear stopping spot in front of the ticket booth. Scene 019 follow-through: Alex finishes \"Ready at the station!\" cleanly and beams warmly matching station stopping spot marked.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 019 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for failed fix 3b: piling all boxes & hats back too fast!. Scene 019 core action: Alex and Ruby toss every hat and luggage box back into the red-and-cream wagon in a towering crooked stack without balancing the weight! Scene 019 follow-through: Ruby finishes \"Higher and higher! Hurry!\" cleanly and beams warmly matching failed fix 3 - wagon overloaded crookedly.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex"
+        "Alex",
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "019.jpg",
-      "environment_reference": "env_39_toy_train_station cell 3"
+      "environment_reference": "env_40_miniature_countryside_track cell 5"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–2.5s): \"Ready at the station!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–2.5s): \"Higher and higher! Hurry!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft paper pat on bench, energetic brother voice. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "box thumps, wobbling cargo creak. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching station stopping spot marked.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching failed fix 3 - wagon overloaded crookedly.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 019 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex sets up the station cone."
+      "action": "Scene 019 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for failed fix 3b: piling all boxes & hats back too fast!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 019 core action: Alex sets his folded track map neatly on the station bench and waves both hands toward the curved track, signaling the clear stopping spot in front of the ticket booth."
+      "action": "Scene 019 core action: Alex and Ruby toss every hat and luggage box back into the red-and-cream wagon in a towering crooked stack without balancing the weight!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 019 follow-through: Alex finishes \"Ready at the station!\" cleanly and beams warmly matching station stopping spot marked."
+      "action": "Scene 019 follow-through: Ruby finishes \"Higher and higher! Hurry!\" cleanly and beams warmly matching failed fix 3 - wagon overloaded crookedly."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1276,63 +1276,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @020 @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @020 @char_fin_conductor_ep47 @char_ben @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0141–0147 | kb location: env_40_miniature_countryside_track cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0141–0147 | kb location: env_40_miniature_countryside_track cell 1",
   "camera": {
-    "framing": "Medium Close-Up, 50mm",
-    "movement": "Gentle optical push-in focusing on fin blows a playful whistle sound",
+    "framing": "Wide Hero Disaster Two-Shot, 28mm",
+    "movement": "Gentle optical push-in focusing on failed fix 3c: test push—clank! chimney & cargo topple!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 020 (Fin Blows a Playful Whistle Sound): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
+    "true_background": "Scene 020 (Failed Fix 3C: Test Push—CLANK! Chimney & Cargo Topple!): row 1 col 1, wide sunny countryside straight foreground track with padded foam bumper at end, rolling green hills far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center cupping hands)",
-    "opening_frame": "At 0s, matching production still 020.jpg: Fin cups both small hands around his mouth and makes a cheerful toot-toot train whistle sound as the red-and-teal locomotive rolls calmly past on the straight rail."
+    "cast_positions": "Fin (85 cm, Screen-Left gasping wide-eyed) and Ben (180 cm, Screen-Right dodging wobbling chimney)",
+    "opening_frame": "At 0s, matching production still 020.jpg: PEAK DISASTER CLIMAX: One small bump on the loose rail—SNAP! The thin paper tape tears, the chimney flops sideways off the engine, the crooked front wheel pops loose, and the overloaded wagon spills hats across the track!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Close-Up, 50mm",
-      "action": "Scene 020 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin blows a playful whistle sound. Scene 020 core action: Fin cups both small hands around his mouth and makes a cheerful toot-toot train whistle sound as the red-and-teal locomotive rolls calmly past on the straight rail. Scene 020 follow-through: Fin finishes \"Toot-toot! Go slowly!\" cleanly and beams warmly matching Fin playing conductor whistle.",
+      "framing": "Wide Hero Disaster Two-Shot, 28mm",
+      "action": "Scene 020 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 3c: test push—clank! chimney & cargo topple!. Scene 020 core action: PEAK DISASTER CLIMAX: One small bump on the loose rail—SNAP! The thin paper tape tears, the chimney flops sideways off the engine, the crooked front wheel pops loose, and the overloaded wagon spills hats across the track! Scene 020 follow-through: Fin finishes \"Whoa! It broke again!\" cleanly and beams warmly matching peak disaster - shortcut repair collapses completely.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Fin",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "020.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.1s): \"Toot-toot! Go slowly!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–2.5s): \"Whoa! It broke again!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "cute toddler toot-toot whistle, soft wheel roll. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "tape snap, hollow chimney clonk, wheel roll clatter, hat tumble. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin playing conductor whistle.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching peak disaster - shortcut repair collapses completely.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 020 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin blows a playful whistle sound."
+      "action": "Scene 020 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for failed fix 3c: test push—clank! chimney & cargo topple!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 020 core action: Fin cups both small hands around his mouth and makes a cheerful toot-toot train whistle sound as the red-and-teal locomotive rolls calmly past on the straight rail."
+      "action": "Scene 020 core action: PEAK DISASTER CLIMAX: One small bump on the loose rail—SNAP! The thin paper tape tears, the chimney flops sideways off the engine, the crooked front wheel pops loose, and the overloaded wagon spills hats across the track!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 020 follow-through: Fin finishes \"Toot-toot! Go slowly!\" cleanly and beams warmly matching Fin playing conductor whistle."
+      "action": "Scene 020 follow-through: Fin finishes \"Whoa! It broke again!\" cleanly and beams warmly matching peak disaster - shortcut repair collapses completely."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1343,63 +1343,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @021 @char_ben @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47 @env_40_track_with_train_ep47",
+  "references": " @021 @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
+    "char_alex",
     "char_ruby",
-    "char_emma"
+    "char_emma",
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0153–0159 | kb location: env_40_miniature_countryside_track cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0153–0159 | kb location: env_40_miniature_countryside_track cell 8",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Steady eye-level hold framing Ben during ben measures the slow pace",
+    "framing": "Low Toddler-Eye Close Shot, 50mm",
+    "movement": "Steady eye-level hold framing Fin during fin's conductor cap slips over his eyes!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 021 (Ben Measures the Slow Pace): row 2 col 2, medium open meadow view along straight track section keeping miniature bridge and tunnel strictly in distant background."
+    "true_background": "Scene 021 (Fin's Conductor Cap Slips Over His Eyes!): row 3 col 2, low trackside angle focusing on clean straight foreground rails with pastel pond far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Left walking calmly) and Alex (130 cm, Screen-Right grinning)",
-    "opening_frame": "At 0s, matching production still 021.jpg: Ben strolls easily alongside the red locomotive on the straight meadow rail, showing Alex that nobody needs to rush or run when a toy train moves gently."
+    "cast_positions": "Fin (85 cm, Screen-Center sitting sadly with cap tilted)",
+    "opening_frame": "At 0s, matching production still 021.jpg: Sitting on the grass beside the detached red wheel and broken chimney, Fin pushes his tilted navy conductor cap up and looks honestly sad about his speed-lever mistake."
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 021 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben measures the slow pace. Scene 021 core action: Ben strolls easily alongside the red locomotive on the straight meadow rail, showing Alex that nobody needs to rush or run when a toy train moves gently. Scene 021 follow-through: Ben finishes \"It rolls at walking speed.\" cleanly and beams warmly matching Ben walking calmly beside train.",
+      "framing": "Low Toddler-Eye Close Shot, 50mm",
+      "action": "Scene 021 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin's conductor cap slips over his eyes!. Scene 021 core action: Sitting on the grass beside the detached red wheel and broken chimney, Fin pushes his tilted navy conductor cap up and looks honestly sad about his speed-lever mistake. Scene 021 follow-through: Fin finishes \"I went too fast... I broke our train.\" cleanly and beams warmly matching emotional low point - Fin owns derailment mistake.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben",
-        "Alex"
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "021.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 5"
+      "environment_reference": "env_40_miniature_countryside_track cell 8"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–3.0s): \"It rolls at walking speed.\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–4.4s): \"I went too fast... I broke our train.\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=4.4s then closes lips warmly (1.6s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "calm sneaker footsteps on grass, gentle rail hum. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "quiet meadow breeze, honest sad toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ben walking calmly beside train.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching emotional low point - Fin owns derailment mistake.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 021 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben measures the slow pace."
+      "action": "Scene 021 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for fin's conductor cap slips over his eyes!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 021 core action: Ben strolls easily alongside the red locomotive on the straight meadow rail, showing Alex that nobody needs to rush or run when a toy train moves gently."
+      "action": "Scene 021 core action: Sitting on the grass beside the detached red wheel and broken chimney, Fin pushes his tilted navy conductor cap up and looks honestly sad about his speed-lever mistake."
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 021 follow-through: Ben finishes \"It rolls at walking speed.\" cleanly and beams warmly matching Ben walking calmly beside train."
+      "action": "Scene 021 follow-through: Fin finishes \"I went too fast... I broke our train.\" cleanly and beams warmly matching emotional low point - Fin owns derailment mistake."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1410,63 +1410,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @022 @char_ruby @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @022 @char_ben @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
     "char_alex",
-    "char_emma",
-    "char_ben"
+    "char_ruby",
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0160–0166 | kb location: env_40_miniature_countryside_track cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0160–0166 | kb location: env_39_toy_train_station cell 4",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ruby across env 40 miniature countryside track",
+    "movement": "Smooth lateral optical glide tracking Ben across env 39 toy train station",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 022 (Ruby Counts the Hats in the Wagon): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond in background."
+    "true_background": "Scene 022 (Ben Pulls Out the Track Blueprint Card!): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and bright yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Right counting on fingers) and Fin (85 cm, Screen-Left watching)",
-    "opening_frame": "At 0s, matching production still 022.jpg: Ruby walks calmly beside the rolling red-and-cream wagon counting the straw hat, blue cap, green felt hat, and scarves piled high like a cozy parade float."
+    "cast_positions": "Ben (180 cm, Screen-Left unfolding simple picture diagram) and Fin (85 cm, Screen-Right leaning in curious)",
+    "opening_frame": "At 0s, matching production still 022.jpg: Dad Ben pulls out the simple wordless picture track diagram from the ticket booth—showing straight rails first, locked wheel pegs second, and snapped chimney dowel third!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 022 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby counts the hats in the wagon. Scene 022 core action: Ruby walks calmly beside the rolling red-and-cream wagon counting the straw hat, blue cap, green felt hat, and scarves piled high like a cozy parade float. Scene 022 follow-through: Ruby finishes \"One, two, three, four hats!\" cleanly and beams warmly matching Ruby counting hats in wagon.",
+      "action": "Scene 022 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben pulls out the track blueprint card!. Scene 022 core action: Dad Ben pulls out the simple wordless picture track diagram from the ticket booth—showing straight rails first, locked wheel pegs second, and snapped chimney dowel third! Scene 022 follow-through: Ben finishes \"No shortcuts! Check the plan first!\" cleanly and beams warmly matching turning point - real step-by-step repair plan.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby",
+        "Ben",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "022.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 2"
+      "environment_reference": "env_39_toy_train_station cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–3.0s): \"One, two, three, four hats!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"No shortcuts! Check the plan first!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "cheerful finger counting, soft wheel rhythm. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "crisp paper unfold, calm reassuring dad voice. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ruby counting hats in wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching turning point - real step-by-step repair plan.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 022 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby counts the hats in the wagon."
+      "action": "Scene 022 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben pulls out the track blueprint card!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 022 core action: Ruby walks calmly beside the rolling red-and-cream wagon counting the straw hat, blue cap, green felt hat, and scarves piled high like a cozy parade float."
+      "action": "Scene 022 core action: Dad Ben pulls out the simple wordless picture track diagram from the ticket booth—showing straight rails first, locked wheel pegs second, and snapped chimney dowel third!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 022 follow-through: Ruby finishes \"One, two, three, four hats!\" cleanly and beams warmly matching Ruby counting hats in wagon."
+      "action": "Scene 022 follow-through: Ben finishes \"No shortcuts! Check the plan first!\" cleanly and beams warmly matching turning point - real step-by-step repair plan."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1477,63 +1477,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @023 @char_emma @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @023 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
-    "char_alex",
     "char_ruby",
+    "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0167–0173 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0167–0173 | kb location: env_40_miniature_countryside_track cell 3",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting emma holds out the ticket stub",
+    "movement": "Subtle low-angle tilt-up highlighting teach beat 1: 'check every part carefully!'",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 023 (Emma Holds Out the Ticket Stub): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 023 (Teach Beat 1: 'Check every part carefully!'): row 1 col 3, sunlit straight track edge with green meadow grass and bright sky."
   },
   "subjects_and_staging": {
-    "cast_positions": "Emma (167 cm, Screen-Right holding ticket) and Fin (85 cm, Screen-Left beaming)",
-    "opening_frame": "At 0s, matching production still 023.jpg: Emma plays along at the station platform, holding out one neat cream-and-teal paper ticket (prop #8) with her right hand for Conductor Fin to inspect."
+    "cast_positions": "Fin (85 cm, Screen-Left holding yellow wooden peg up) and Alex (130 cm, Screen-Right holding second peg)",
+    "opening_frame": "At 0s, matching production still 023.jpg: Searching calmly together, Fin finds the missing yellow wooden axle peg in the grass and holds it up beaming beside Alex!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 023 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma holds out the ticket stub. Scene 023 core action: Emma plays along at the station platform, holding out one neat cream-and-teal paper ticket (prop #8) with her right hand for Conductor Fin to inspect. Scene 023 follow-through: Emma finishes \"Here is my train ticket!\" cleanly and beams warmly matching Emma handing ticket to Fin.",
+      "action": "Scene 023 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for teach beat 1: 'check every part carefully!'. Scene 023 core action: Searching calmly together, Fin finds the missing yellow wooden axle peg in the grass and holds it up beaming beside Alex! Scene 023 follow-through: Fin finishes \"Check every part carefully!\" cleanly and beams warmly matching lesson 1 - check every part carefully; missing peg found.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Emma",
-        "Fin"
+        "Fin",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "023.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_40_miniature_countryside_track cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Emma (0.5s–3.0s): \"Here is my train ticket!\"",
-    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–2.5s): \"Check every part carefully!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp paper ticket pass, warm mom smile. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
+    "on_set_sound": "happy discovery gasp, proud brother voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Emma handing ticket to Fin.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching lesson 1 - check every part carefully; missing peg found.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 023 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma holds out the ticket stub."
+      "action": "Scene 023 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for teach beat 1: 'check every part carefully!'."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 023 core action: Emma plays along at the station platform, holding out one neat cream-and-teal paper ticket (prop #8) with her right hand for Conductor Fin to inspect."
+      "action": "Scene 023 core action: Searching calmly together, Fin finds the missing yellow wooden axle peg in the grass and holds it up beaming beside Alex!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 023 follow-through: Emma finishes \"Here is my train ticket!\" cleanly and beams warmly matching Emma handing ticket to Fin."
+      "action": "Scene 023 follow-through: Fin finishes \"Check every part carefully!\" cleanly and beams warmly matching lesson 1 - check every part carefully; missing peg found."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1544,63 +1544,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @024 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @024 @char_ruby @char_alex @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
-    "char_alex",
-    "char_ruby",
+    "char_fin_conductor_ep47",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0174–0180 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0174–0180 | kb location: env_40_miniature_countryside_track cell 1",
   "camera": {
-    "framing": "Medium Close-Up, 50mm",
-    "movement": "Calm medium optical drift framing fin punches the air ticket!",
+    "framing": "Wide Track Two-Shot, 28mm",
+    "movement": "Calm medium optical drift framing sorting all broken pieces into neat rows!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 024 (Fin Punches the Air Ticket!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 024 (Sorting All Broken Pieces Into Neat Rows!): row 1 col 1, wide sunny countryside straight foreground track with padded foam bumper at end, rolling green hills far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center holding ticket)",
-    "opening_frame": "At 0s, matching production still 024.jpg: Fin takes the paper ticket with both small hands, gives it an official conductor nod, and tucks it neatly into his teal vest pocket with rosy cheeks."
+    "cast_positions": "Ruby (115 cm, Screen-Left lining up wooden track pieces) and Alex (130 cm, Screen-Right lining up wheels and chimney)",
+    "opening_frame": "At 0s, matching production still 024.jpg: Ruby and Alex lay all four unlinked wooden track pieces, two red wheels, two yellow pegs, and the chimney in clean organized rows on the grass!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Close-Up, 50mm",
-      "action": "Scene 024 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin punches the air ticket!. Scene 024 core action: Fin takes the paper ticket with both small hands, gives it an official conductor nod, and tucks it neatly into his teal vest pocket with rosy cheeks. Scene 024 follow-through: Fin finishes \"Ticket checked! Thank you!\" cleanly and beams warmly matching Fin tucking ticket in vest.",
+      "framing": "Wide Track Two-Shot, 28mm",
+      "action": "Scene 024 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for sorting all broken pieces into neat rows!. Scene 024 core action: Ruby and Alex lay all four unlinked wooden track pieces, two red wheels, two yellow pegs, and the chimney in clean organized rows on the grass! Scene 024 follow-through: Ruby finishes \"Rails here! Wheels and chimney here!\" cleanly and beams warmly matching repair progress 15% - all broken parts sorted cleanly.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Ruby",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "024.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_40_miniature_countryside_track cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Ticket checked! Thank you!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–3.5s): \"Rails here! Wheels and chimney here!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft paper tuck, proud toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "neat wood taps, calm organized teamwork. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin tucking ticket in vest.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 15% - all broken parts sorted cleanly.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 024 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin punches the air ticket!."
+      "action": "Scene 024 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for sorting all broken pieces into neat rows!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 024 core action: Fin takes the paper ticket with both small hands, gives it an official conductor nod, and tucks it neatly into his teal vest pocket with rosy cheeks."
+      "action": "Scene 024 core action: Ruby and Alex lay all four unlinked wooden track pieces, two red wheels, two yellow pegs, and the chimney in clean organized rows on the grass!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 024 follow-through: Fin finishes \"Ticket checked! Thank you!\" cleanly and beams warmly matching Fin tucking ticket in vest."
+      "action": "Scene 024 follow-through: Ruby finishes \"Rails here! Wheels and chimney here!\" cleanly and beams warmly matching repair progress 15% - all broken parts sorted cleanly."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1611,63 +1611,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @025 @char_fin_conductor_ep47 @char_alex @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @025 @char_fin_conductor_ep47 @char_ruby @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
-    "char_ruby",
+    "char_alex",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0181–0187 | kb location: env_39_toy_train_station cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0181–0187 | kb location: env_40_miniature_countryside_track cell 2",
   "camera": {
-    "framing": "Wide Master Station Two-Shot, 28mm",
-    "movement": "Gentle optical push-in focusing on thumbnail climax: full hat train approaches station!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Gentle optical push-in focusing on repair step 1a: clearing all clutter off the track bed!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 025 (Thumbnail Climax: Full Hat Train Approaches Station!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 025 (Repair Step 1A: Clearing All Clutter Off the Track Bed!): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond far in background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left holding both flags) and Alex (130 cm, Screen-Right pointing)",
-    "opening_frame": "At 0s, matching production still 025.jpg: CLIMAX HERO SHOT: The 110 cm red-and-teal foam locomotive pulling the overflowing red-and-cream hat wagon glides smoothly into the sunny station curve as Fin raises both flags excitedly."
+    "cast_positions": "Fin (85 cm, Screen-Left moving stray hat off track) and Ruby (115 cm, Screen-Right sweeping grass clear)",
+    "opening_frame": "At 0s, matching production still 025.jpg: Remembering his mistake, Fin carefully clears every stray hat, ticket, and box completely off the rail path so nothing can derail the train again!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Master Station Two-Shot, 28mm",
-      "action": "Scene 025 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for thumbnail climax: full hat train approaches station!. Scene 025 core action: CLIMAX HERO SHOT: The 110 cm red-and-teal foam locomotive pulling the overflowing red-and-cream hat wagon glides smoothly into the sunny station curve as Fin raises both flags excitedly. Scene 025 follow-through: Alex finishes \"Here comes our hat train!\" cleanly and beams warmly matching loaded train entering station curve.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 025 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for repair step 1a: clearing all clutter off the track bed!. Scene 025 core action: Remembering his mistake, Fin carefully clears every stray hat, ticket, and box completely off the rail path so nothing can derail the train again! Scene 025 follow-through: Fin finishes \"Nothing on the rails! Clear!\" cleanly and beams warmly matching repair progress 22% - track bed 100% cleared of obstacles.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin",
-        "Alex"
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "025.jpg",
-      "environment_reference": "env_39_toy_train_station cell 1"
+      "environment_reference": "env_40_miniature_countryside_track cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Here comes our hat train!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Nothing on the rails! Clear!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "cheerful rolling wheels, excited brother call. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "soft grass brush, determined toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching loaded train entering station curve.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 22% - track bed 100% cleared of obstacles.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 025 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for thumbnail climax: full hat train approaches station!."
+      "action": "Scene 025 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for repair step 1a: clearing all clutter off the track bed!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 025 core action: CLIMAX HERO SHOT: The 110 cm red-and-teal foam locomotive pulling the overflowing red-and-cream hat wagon glides smoothly into the sunny station curve as Fin raises both flags excitedly."
+      "action": "Scene 025 core action: Remembering his mistake, Fin carefully clears every stray hat, ticket, and box completely off the rail path so nothing can derail the train again!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 025 follow-through: Alex finishes \"Here comes our hat train!\" cleanly and beams warmly matching loaded train entering station curve."
+      "action": "Scene 025 follow-through: Fin finishes \"Nothing on the rails! Clear!\" cleanly and beams warmly matching repair progress 22% - track bed 100% cleared of obstacles."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1678,63 +1678,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @026 @char_ruby @env_39_toy_train_station",
+  "references": " @026 @char_alex @char_ben @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
-    "char_alex",
-    "char_emma",
-    "char_ben"
+    "char_ruby",
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0188–0194 | kb location: env_39_toy_train_station cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0188–0194 | kb location: env_40_miniature_countryside_track cell 8",
   "camera": {
-    "framing": "Medium Shot, 35mm",
-    "movement": "Steady eye-level hold framing Ruby during ruby calls from the platform",
+    "framing": "Low Close Track Shot, 50mm",
+    "movement": "Steady eye-level hold framing Alex during repair step 1b: matching rail tongue-and-groove joints!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 026 (Ruby Calls From the Platform): row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk."
+    "true_background": "Scene 026 (Repair Step 1B: Matching Rail Tongue-and-Groove Joints!): row 3 col 2, low trackside angle focusing on clean straight foreground rails with pastel pond far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Center hands cupped)",
-    "opening_frame": "At 0s, matching production still 026.jpg: Ruby stands safely behind the station line cheering eagerly for the red signal flag to pause the train right in front of the pastel-teal station house."
+    "cast_positions": "Alex (130 cm, Screen-Left aligning wooden rail peg) and Ben (180 cm, Screen-Right pressing joint flush)",
+    "opening_frame": "At 0s, matching production still 026.jpg: Checking the straight alignment carefully, Alex and Dad Ben slide the first two wooden track sections together—CLICK! Completely flat and flush!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Shot, 35mm",
-      "action": "Scene 026 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby calls from the platform. Scene 026 core action: Ruby stands safely behind the station line cheering eagerly for the red signal flag to pause the train right in front of the pastel-teal station house. Scene 026 follow-through: Ruby finishes \"Wave the stop flag!\" cleanly and beams warmly matching Ruby cheering from platform.",
+      "framing": "Low Close Track Shot, 50mm",
+      "action": "Scene 026 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for repair step 1b: matching rail tongue-and-groove joints!. Scene 026 core action: Checking the straight alignment carefully, Alex and Dad Ben slide the first two wooden track sections together—CLICK! Completely flat and flush! Scene 026 follow-through: Alex finishes \"Match the pegs! Click—locked!\" cleanly and beams warmly matching repair progress 32% - first two track joints locked flush.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby"
+        "Alex",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "026.jpg",
-      "environment_reference": "env_39_toy_train_station cell 5"
+      "environment_reference": "env_40_miniature_countryside_track cell 8"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–2.5s): \"Wave the stop flag!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.0s): \"Match the pegs! Click—locked!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "bright sister cheer, gentle station echo. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "crisp solid wood click-lock, satisfied brother cheer. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ruby cheering from platform.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 32% - first two track joints locked flush.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 026 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby calls from the platform."
+      "action": "Scene 026 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for repair step 1b: matching rail tongue-and-groove joints!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 026 core action: Ruby stands safely behind the station line cheering eagerly for the red signal flag to pause the train right in front of the pastel-teal station house."
+      "action": "Scene 026 core action: Checking the straight alignment carefully, Alex and Dad Ben slide the first two wooden track sections together—CLICK! Completely flat and flush!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 026 follow-through: Ruby finishes \"Wave the stop flag!\" cleanly and beams warmly matching Ruby cheering from platform."
+      "action": "Scene 026 follow-through: Alex finishes \"Match the pegs! Click—locked!\" cleanly and beams warmly matching repair progress 32% - first two track joints locked flush."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1745,63 +1745,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @027 @char_ben @env_39_toy_train_station",
+  "references": " @027 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
-    "char_alex",
     "char_ruby",
-    "char_emma"
+    "char_emma",
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0195–0201 | kb location: env_39_toy_train_station cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0195–0201 | kb location: env_40_miniature_countryside_track cell 4",
   "camera": {
-    "framing": "Medium Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ben across env 39 toy train station",
+    "framing": "Low Side Two-Shot, 35mm",
+    "movement": "Smooth lateral optical glide tracking Fin across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 027 (Ben Waits by the Red Brake Knob): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 027 (Repair Step 1C: Fin Locks the Final Straight Rail!): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Right crouching near rail)",
-    "opening_frame": "At 0s, matching production still 027.jpg: Dad Ben crouches beside the track curve smiling warmly, ready to press the soft foam stop-knob on the locomotive the instant the little conductor gives the right flag signal."
+    "cast_positions": "Fin (85 cm, Screen-Left tapping final rail joint down) and Alex (130 cm, Screen-Right cheering thumbs-up)",
+    "opening_frame": "At 0s, matching production still 027.jpg: Fin presses the fourth wooden rail section firmly into its slot until it clicks flat—the entire straight countryside track is unbroken and level again!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Shot, 35mm",
-      "action": "Scene 027 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben waits by the red brake knob. Scene 027 core action: Dad Ben crouches beside the track curve smiling warmly, ready to press the soft foam stop-knob on the locomotive the instant the little conductor gives the right flag signal. Scene 027 follow-through: Ben finishes \"Tell me when to stop!\" cleanly and beams warmly matching Ben ready beside platform rail.",
+      "framing": "Low Side Two-Shot, 35mm",
+      "action": "Scene 027 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for repair step 1c: fin locks the final straight rail!. Scene 027 core action: Fin presses the fourth wooden rail section firmly into its slot until it clicks flat—the entire straight countryside track is unbroken and level again! Scene 027 follow-through: Fin finishes \"Click! Straight track is strong!\" cleanly and beams warmly matching repair progress 42% - full straight wooden track rebuilt.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben"
+        "Fin",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "027.jpg",
-      "environment_reference": "env_39_toy_train_station cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–3.0s): \"Tell me when to stop!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Click! Straight track is strong!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "warm reassuring dad voice, soft wheel approach. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "solid wooden click, proud toddler laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ben ready beside platform rail.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 42% - full straight wooden track rebuilt.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 027 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben waits by the red brake knob."
+      "action": "Scene 027 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for repair step 1c: fin locks the final straight rail!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 027 core action: Dad Ben crouches beside the track curve smiling warmly, ready to press the soft foam stop-knob on the locomotive the instant the little conductor gives the right flag signal."
+      "action": "Scene 027 core action: Fin presses the fourth wooden rail section firmly into its slot until it clicks flat—the entire straight countryside track is unbroken and level again!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 027 follow-through: Ben finishes \"Tell me when to stop!\" cleanly and beams warmly matching Ben ready beside platform rail."
+      "action": "Scene 027 follow-through: Fin finishes \"Click! Straight track is strong!\" cleanly and beams warmly matching repair progress 42% - full straight wooden track rebuilt."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1812,63 +1812,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @028 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @028 @char_ruby @char_ben @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_alex",
-    "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0202–0208 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0202–0208 | kb location: env_39_toy_train_station cell 9",
   "camera": {
-    "framing": "Low Toddler-Eye Medium Close-Up, 50mm",
-    "movement": "Subtle low-angle tilt-up highlighting fin looks at green vs red flag",
+    "framing": "Medium Trackside Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting repair step 1d: resetting the red-white crossing post!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 028 (Fin Looks at Green vs Red Flag): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 028 (Repair Step 1D: Resetting the Red-White Crossing Post!): row 3 col 3, trackside exit straightaway past red-and-white crossing post toward sunlit outdoor straight rails."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center comparing flags)",
-    "opening_frame": "At 0s, matching production still 028.jpg: Fin holds the green flag (prop #6) in his left hand and the red flag (prop #7) in his right hand, tilting his golden curls in a funny thinking pose."
+    "cast_positions": "Ruby (115 cm, Screen-Left steadying crossing post) and Ben (180 cm, Screen-Right twisting base tight)",
+    "opening_frame": "At 0s, matching production still 028.jpg: Ruby and Dad Ben set the red-and-white crossing post upright into its weighted base and twist it snug so it stands tall beside the rails!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Toddler-Eye Medium Close-Up, 50mm",
-      "action": "Scene 028 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin looks at green vs red flag. Scene 028 core action: Fin holds the green flag (prop #6) in his left hand and the red flag (prop #7) in his right hand, tilting his golden curls in a funny thinking pose. Scene 028 follow-through: Fin finishes \"Green flag or red flag?\" cleanly and beams warmly matching Fin choosing between green and red flag.",
+      "framing": "Medium Trackside Two-Shot, 35mm",
+      "action": "Scene 028 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for repair step 1d: resetting the red-white crossing post!. Scene 028 core action: Ruby and Dad Ben set the red-and-white crossing post upright into its weighted base and twist it snug so it stands tall beside the rails! Scene 028 follow-through: Ruby finishes \"Crossing post standing straight!\" cleanly and beams warmly matching repair progress 48% - crossing post upright and secure.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Ruby",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "028.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_39_toy_train_station cell 9"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"Green flag or red flag?\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–2.5s): \"Crossing post standing straight!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft cloth rustle, cute toddler thinking hum. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "wooden twist-snug click, cheerful sister voice. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin choosing between green and red flag.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 48% - crossing post upright and secure.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 028 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin looks at green vs red flag."
+      "action": "Scene 028 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for repair step 1d: resetting the red-white crossing post!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 028 core action: Fin holds the green flag (prop #6) in his left hand and the red flag (prop #7) in his right hand, tilting his golden curls in a funny thinking pose."
+      "action": "Scene 028 core action: Ruby and Dad Ben set the red-and-white crossing post upright into its weighted base and twist it snug so it stands tall beside the rails!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 028 follow-through: Fin finishes \"Green flag or red flag?\" cleanly and beams warmly matching Fin choosing between green and red flag."
+      "action": "Scene 028 follow-through: Ruby finishes \"Crossing post standing straight!\" cleanly and beams warmly matching repair progress 48% - crossing post upright and secure."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1879,63 +1879,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @029 @char_alex @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @029 @char_ben @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
+    "char_alex",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0209–0215 | kb location: env_39_toy_train_station cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0209–0215 | kb location: env_40_miniature_countryside_track cell 8",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing alex hints gently",
+    "framing": "Close Low Two-Shot, 50mm",
+    "movement": "Calm medium optical drift framing repair step 2a: mounting front red wheel with locking peg!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 029 (Alex Hints Gently): row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk."
+    "true_background": "Scene 029 (Repair Step 2A: Mounting Front Red Wheel With Locking Peg!): row 3 col 2, low trackside angle focusing on clean straight foreground rails with pastel pond far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Right pointing gently) and Fin (85 cm, Screen-Left grinning)",
-    "opening_frame": "At 0s, matching production still 029.jpg: Alex smiles encouragingly and taps his own red-striped shoelace as a playful hint, letting Fin make the big conductor choice himself."
+    "cast_positions": "Ben (180 cm, Screen-Left holding front red wheel straight) and Fin (85 cm, Screen-Right pushing yellow locking peg in)",
+    "opening_frame": "At 0s, matching production still 029.jpg: Dad Ben holds the first chunky red wheel flush on the locomotive's front axle while Fin pushes the yellow wooden locking peg firmly in—CLICK! Zero wobble!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 029 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex hints gently. Scene 029 core action: Alex smiles encouragingly and taps his own red-striped shoelace as a playful hint, letting Fin make the big conductor choice himself. Scene 029 follow-through: Alex finishes \"Remember which color means stop!\" cleanly and beams warmly matching Alex giving gentle color hint.",
+      "framing": "Close Low Two-Shot, 50mm",
+      "action": "Scene 029 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for repair step 2a: mounting front red wheel with locking peg!. Scene 029 core action: Dad Ben holds the first chunky red wheel flush on the locomotive's front axle while Fin pushes the yellow wooden locking peg firmly in—CLICK! Zero wobble! Scene 029 follow-through: Ben finishes \"Wheel straight—now push the peg!\" cleanly and beams warmly matching repair progress 58% - front red wheel locked tight with peg.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex",
+        "Ben",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "029.jpg",
-      "environment_reference": "env_39_toy_train_station cell 5"
+      "environment_reference": "env_40_miniature_countryside_track cell 8"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Remember which color means stop!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Wheel straight—now push the peg!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "playful brother chuckle, soft rail hum. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "crisp wooden peg snap-lock, delighted toddler cheer. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Alex giving gentle color hint.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 58% - front red wheel locked tight with peg.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 029 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex hints gently."
+      "action": "Scene 029 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for repair step 2a: mounting front red wheel with locking peg!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 029 core action: Alex smiles encouragingly and taps his own red-striped shoelace as a playful hint, letting Fin make the big conductor choice himself."
+      "action": "Scene 029 core action: Dad Ben holds the first chunky red wheel flush on the locomotive's front axle while Fin pushes the yellow wooden locking peg firmly in—CLICK! Zero wobble!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 029 follow-through: Alex finishes \"Remember which color means stop!\" cleanly and beams warmly matching Alex giving gentle color hint."
+      "action": "Scene 029 follow-through: Ben finishes \"Wheel straight—now push the peg!\" cleanly and beams warmly matching repair progress 58% - front red wheel locked tight with peg."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -1946,63 +1946,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @030 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @030 @char_alex @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_alex",
     "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0216–0222 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0216–0222 | kb location: env_40_miniature_countryside_track cell 4",
   "camera": {
-    "framing": "Low Toddler-Eye Medium Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on fin picks his favorite color: green!",
+    "framing": "Low Side Two-Shot, 35mm",
+    "movement": "Gentle optical push-in focusing on repair step 2b: mounting rear red wheel & spin test!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 030 (Fin Picks His Favorite Color: Green!): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 030 (Repair Step 2B: Mounting Rear Red Wheel & Spin Test!): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center lifting green flag)",
-    "opening_frame": "At 0s, matching production still 030.jpg: Wrong-choice setup: Because green matches his frog romper, Fin beams proudly and raises the green wooden-handle flag (prop #6) high in his left hand!"
+    "cast_positions": "Alex (130 cm, Screen-Left locking second red wheel) and Fin (85 cm, Screen-Right spinning wheel smoothly)",
+    "opening_frame": "At 0s, matching production still 030.jpg: Alex locks the second red wheel with its yellow peg; Fin gives it a gentle spin and it rotates smoothly with zero wobble!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Toddler-Eye Medium Shot, 35mm",
-      "action": "Scene 030 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin picks his favorite color: green!. Scene 030 core action: Wrong-choice setup: Because green matches his frog romper, Fin beams proudly and raises the green wooden-handle flag (prop #6) high in his left hand! Scene 030 follow-through: Fin finishes \"I like green! Green flag!\" cleanly and beams warmly matching wrong-choice setup - Fin raises green flag.",
+      "framing": "Low Side Two-Shot, 35mm",
+      "action": "Scene 030 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for repair step 2b: mounting rear red wheel & spin test!. Scene 030 core action: Alex locks the second red wheel with its yellow peg; Fin gives it a gentle spin and it rotates smoothly with zero wobble! Scene 030 follow-through: Alex finishes \"Spin test! Smooth and straight!\" cleanly and beams warmly matching repair progress 68% - both red wheels locked and spinning smoothly.",
       "transition_out": "end of clip",
       "readable_characters": [
+        "Alex",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "030.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_40_miniature_countryside_track cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"I like green! Green flag!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.0s): \"Spin test! Smooth and straight!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "cheerful flag swish, proud toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "smooth quiet wheel spin, triumphant sibling grins. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching wrong-choice setup - Fin raises green flag.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 68% - both red wheels locked and spinning smoothly.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 030 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin picks his favorite color: green!."
+      "action": "Scene 030 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for repair step 2b: mounting rear red wheel & spin test!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 030 core action: Wrong-choice setup: Because green matches his frog romper, Fin beams proudly and raises the green wooden-handle flag (prop #6) high in his left hand!"
+      "action": "Scene 030 core action: Alex locks the second red wheel with its yellow peg; Fin gives it a gentle spin and it rotates smoothly with zero wobble!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 030 follow-through: Fin finishes \"I like green! Green flag!\" cleanly and beams warmly matching wrong-choice setup - Fin raises green flag."
+      "action": "Scene 030 follow-through: Alex finishes \"Spin test! Smooth and straight!\" cleanly and beams warmly matching repair progress 68% - both red wheels locked and spinning smoothly."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2013,63 +2013,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @031 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @031 @char_ruby @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
     "char_alex",
-    "char_ruby",
-    "char_emma"
+    "char_emma",
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0223–0229 | kb location: env_39_toy_train_station cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0223–0229 | kb location: env_40_miniature_countryside_track cell 2",
   "camera": {
-    "framing": "Wide Station Two-Shot, 28mm",
-    "movement": "Steady eye-level hold framing Fin during wrong-choice 1: green means go!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Steady eye-level hold framing Ruby during repair step 3a: peeling off the messy paper tape!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 031 (Wrong-Choice 1: Green Means GO!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 031 (Repair Step 3A: Peeling Off the Messy Paper Tape!): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond far in background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left waving green flag) and Ben (180 cm, Screen-Right shrugging playfully)",
-    "opening_frame": "At 0s, matching production still 031.jpg: DEAD-END 031: Fin waves the green flag enthusiastically; Ben grins and shrugs playfully as the loaded foam locomotive cruises smoothly right past the station platform for another slow lap!"
+    "cast_positions": "Ruby (115 cm, Screen-Left peeling messy paper tape off chimney) and Fin (85 cm, Screen-Right holding chimney steady)",
+    "opening_frame": "At 0s, matching production still 031.jpg: Ruby peels all the crumpled shortcut paper tape cleanly off the chimney base, revealing the clean round wooden dowel peg underneath!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Station Two-Shot, 28mm",
-      "action": "Scene 031 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wrong-choice 1: green means go!. Scene 031 core action: DEAD-END 031: Fin waves the green flag enthusiastically; Ben grins and shrugs playfully as the loaded foam locomotive cruises smoothly right past the station platform for another slow lap! Scene 031 follow-through: Ben finishes \"Oops! Green means go!\" cleanly and beams warmly matching dead-end 031 - train rolls past station on green flag.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 031 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for repair step 3a: peeling off the messy paper tape!. Scene 031 core action: Ruby peels all the crumpled shortcut paper tape cleanly off the chimney base, revealing the clean round wooden dowel peg underneath! Scene 031 follow-through: Ruby finishes \"Bye-bye, messy tape! Fix it right!\" cleanly and beams warmly matching repair progress 74% - chimney base cleaned of shortcut tape.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Ben"
+        "Ruby",
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "031.jpg",
-      "environment_reference": "env_39_toy_train_station cell 1"
+      "environment_reference": "env_40_miniature_countryside_track cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–2.5s): \"Oops! Green means go!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–3.5s): \"Bye-bye, messy tape! Fix it right!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "playful flag wave, gentle train wheel roll passing by. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "clean tape peel, determined sister voice. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching dead-end 031 - train rolls past station on green flag.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 74% - chimney base cleaned of shortcut tape.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 031 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wrong-choice 1: green means go!."
+      "action": "Scene 031 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for repair step 3a: peeling off the messy paper tape!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 031 core action: DEAD-END 031: Fin waves the green flag enthusiastically; Ben grins and shrugs playfully as the loaded foam locomotive cruises smoothly right past the station platform for another slow lap!"
+      "action": "Scene 031 core action: Ruby peels all the crumpled shortcut paper tape cleanly off the chimney base, revealing the clean round wooden dowel peg underneath!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 031 follow-through: Ben finishes \"Oops! Green means go!\" cleanly and beams warmly matching dead-end 031 - train rolls past station on green flag."
+      "action": "Scene 031 follow-through: Ruby finishes \"Bye-bye, messy tape! Fix it right!\" cleanly and beams warmly matching repair progress 74% - chimney base cleaned of shortcut tape."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2080,63 +2080,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @032 @char_fin_conductor_ep47 @char_ruby @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47 @env_40_track_with_train_ep47",
+  "references": " @032 @char_ben @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
-    "char_emma",
-    "char_ben"
+    "char_ruby",
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0230–0236 | kb location: env_40_miniature_countryside_track cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0230–0236 | kb location: env_40_miniature_countryside_track cell 6",
   "camera": {
-    "framing": "Low Eye-Level Wide Two-Shot, 28mm",
-    "movement": "Smooth lateral optical glide tracking Fin across env 40 miniature countryside track",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Smooth lateral optical glide tracking Ben across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 032 (Wrong-Choice 2: Hats Bounce Along!): row 1 col 1, wide sunny countryside straight foreground track with rolling green hills, pastel cottages, and blue sky."
+    "true_background": "Scene 032 (Repair Step 3B: Twisting Chimney Dowel Tight Into Boiler!): row 2 col 3, reverse sunny meadow track view looking back toward bright station doorway."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left blinking) and Ruby (115 cm, Screen-Right laughing)",
-    "opening_frame": "At 0s, matching production still 032.jpg: DEAD-END 032: Out on the straight outdoor track, the loaded hat wagon rolls past Ruby and Fin again while the straw hat and pink scarf bob gently with the slow wheels."
+    "cast_positions": "Ben (180 cm, Screen-Right aligning chimney dowel into socket) and Fin (85 cm, Screen-Left twisting chimney snug)",
+    "opening_frame": "At 0s, matching production still 032.jpg: Dad Ben lines up the chimney's wooden dowel straight into the top socket of the 110 cm red-and-teal locomotive while Fin twists it—CLICK-LOCK! Rock solid!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Eye-Level Wide Two-Shot, 28mm",
-      "action": "Scene 032 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for wrong-choice 2: hats bounce along!. Scene 032 core action: DEAD-END 032: Out on the straight outdoor track, the loaded hat wagon rolls past Ruby and Fin again while the straw hat and pink scarf bob gently with the slow wheels. Scene 032 follow-through: Ruby finishes \"Green makes it keep going!\" cleanly and beams warmly matching dead-end 032 - hat train loops past on green signal.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 032 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for repair step 3b: twisting chimney dowel tight into boiler!. Scene 032 core action: Dad Ben lines up the chimney's wooden dowel straight into the top socket of the 110 cm red-and-teal locomotive while Fin twists it—CLICK-LOCK! Rock solid! Scene 032 follow-through: Fin finishes \"Twist, click! Chimney is strong!\" cleanly and beams warmly matching repair progress 82% - chimney locked rock-solid onto locomotive.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Ruby"
+        "Ben",
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "032.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 1"
+      "environment_reference": "env_40_miniature_countryside_track cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–3.0s): \"Green makes it keep going!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Twist, click! Chimney is strong!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft hat bounce, cheerful sister laugh. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "solid wooden twist-click, thrilled toddler cheer. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching dead-end 032 - hat train loops past on green signal.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 82% - chimney locked rock-solid onto locomotive.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 032 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for wrong-choice 2: hats bounce along!."
+      "action": "Scene 032 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for repair step 3b: twisting chimney dowel tight into boiler!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 032 core action: DEAD-END 032: Out on the straight outdoor track, the loaded hat wagon rolls past Ruby and Fin again while the straw hat and pink scarf bob gently with the slow wheels."
+      "action": "Scene 032 core action: Dad Ben lines up the chimney's wooden dowel straight into the top socket of the 110 cm red-and-teal locomotive while Fin twists it—CLICK-LOCK! Rock solid!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 032 follow-through: Ruby finishes \"Green makes it keep going!\" cleanly and beams warmly matching dead-end 032 - hat train loops past on green signal."
+      "action": "Scene 032 follow-through: Fin finishes \"Twist, click! Chimney is strong!\" cleanly and beams warmly matching repair progress 82% - chimney locked rock-solid onto locomotive."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2147,63 +2147,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @033 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid",
+  "references": " @033 @char_ben @char_alex @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero @env_40_track_with_train_ep47",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0237–0243 | kb location: env_40_miniature_countryside_track cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0237–0243 | kb location: env_40_miniature_countryside_track cell 1",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting wrong-choice 3: fin rings bell & waves green",
+    "framing": "Wide Countryside Track Two-Shot, 28mm",
+    "movement": "Subtle low-angle tilt-up highlighting repair step 4a: setting restored locomotive back on rails!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 033 (Wrong-Choice 3: Fin Rings Bell & Waves Green): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
+    "true_background": "Scene 033 (Repair Step 4A: Setting Restored Locomotive Back on Rails!): row 1 col 1, wide sunny countryside straight foreground track with padded foam bumper at end, rolling green hills far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left waving green) and Alex (130 cm, Screen-Right giggling)",
-    "opening_frame": "At 0s, matching production still 033.jpg: DEAD-END 033: Fin waves the green flag even faster with rosy cheeks, then stops and blinks as Alex points playfully at the red flag tucked in Fin's right hand."
+    "cast_positions": "Ben (180 cm, Screen-Left setting engine wheels on rails) and Alex (130 cm, Screen-Right coupling red-cream wagon)",
+    "opening_frame": "At 0s, matching production still 033.jpg: Dad Ben and Alex lower the restored 110 cm locomotive gently onto the rebuilt straight wooden rails—every wheel sits perfectly aligned inside the track grooves!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 033 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for wrong-choice 3: fin rings bell & waves green. Scene 033 core action: DEAD-END 033: Fin waves the green flag even faster with rosy cheeks, then stops and blinks as Alex points playfully at the red flag tucked in Fin's right hand. Scene 033 follow-through: Alex finishes \"Try the other color, Captain!\" cleanly and beams warmly matching dead-end 033 - Alex reminds Fin of red flag.",
+      "framing": "Wide Countryside Track Two-Shot, 28mm",
+      "action": "Scene 033 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for repair step 4a: setting restored locomotive back on rails!. Scene 033 core action: Dad Ben and Alex lower the restored 110 cm locomotive gently onto the rebuilt straight wooden rails—every wheel sits perfectly aligned inside the track grooves! Scene 033 follow-through: Ben finishes \"All four wheels right on the track!\" cleanly and beams warmly matching repair progress 88% - restored locomotive aligned on straight rails.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
+        "Ben",
         "Alex"
       ],
       "background_only": [],
       "image_anchor": "033.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Try the other color, Captain!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–4.0s): \"All four wheels right on the track!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "brisk cloth swish, warm brother laugh. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "gentle solid wheel settle onto rails, relieved dad smile. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching dead-end 033 - Alex reminds Fin of red flag.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 88% - restored locomotive aligned on straight rails.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 033 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for wrong-choice 3: fin rings bell & waves green."
+      "action": "Scene 033 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for repair step 4a: setting restored locomotive back on rails!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 033 core action: DEAD-END 033: Fin waves the green flag even faster with rosy cheeks, then stops and blinks as Alex points playfully at the red flag tucked in Fin's right hand."
+      "action": "Scene 033 core action: Dad Ben and Alex lower the restored 110 cm locomotive gently onto the rebuilt straight wooden rails—every wheel sits perfectly aligned inside the track grooves!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 033 follow-through: Alex finishes \"Try the other color, Captain!\" cleanly and beams warmly matching dead-end 033 - Alex reminds Fin of red flag."
+      "action": "Scene 033 follow-through: Ben finishes \"All four wheels right on the track!\" cleanly and beams warmly matching repair progress 88% - restored locomotive aligned on straight rails."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2214,63 +2214,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @034 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @034 @char_ruby @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
     "char_alex",
-    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0244–0250 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0244–0250 | kb location: env_40_miniature_countryside_track cell 5",
   "camera": {
-    "framing": "Low Toddler-Eye Close Medium Shot, 50mm",
-    "movement": "Calm medium optical drift framing wrong-choice 4: aha! red means stop!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Calm medium optical drift framing repair step 4b: loading hats & boxes low and balanced!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 034 (Wrong-Choice 4: Aha! Red Means Stop!): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 034 (Repair Step 4B: Loading Hats & Boxes Low and Balanced!): row 2 col 2, medium open meadow view along straight track section keeping miniature bridge strictly in distant background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center switching flags)",
-    "opening_frame": "At 0s, matching production still 034.jpg: DEAD-END 034 ENDS: Fin lowers the green flag cleanly, beams with a huge lightbulb grin, and lifts the bright red signal flag (prop #7) high in his right hand."
+    "cast_positions": "Ruby (115 cm, Screen-Left placing flat boxes low in wagon) and Fin (85 cm, Screen-Right tucking hats neatly on top)",
+    "opening_frame": "At 0s, matching production still 034.jpg: Learning from the spill, Ruby and Fin pack the pastel luggage boxes flat on the wagon floor and nestle the hats neatly inside so nothing can tip!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Toddler-Eye Close Medium Shot, 50mm",
-      "action": "Scene 034 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wrong-choice 4: aha! red means stop!. Scene 034 core action: DEAD-END 034 ENDS: Fin lowers the green flag cleanly, beams with a huge lightbulb grin, and lifts the bright red signal flag (prop #7) high in his right hand. Scene 034 follow-through: Fin finishes \"Aha! Red flag means stop!\" cleanly and beams warmly matching dead-end resolved - Fin holds red flag high.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 034 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for repair step 4b: loading hats & boxes low and balanced!. Scene 034 core action: Learning from the spill, Ruby and Fin pack the pastel luggage boxes flat on the wagon floor and nestle the hats neatly inside so nothing can tip! Scene 034 follow-through: Ruby finishes \"Heavy boxes low, soft hats on top!\" cleanly and beams warmly matching repair progress 92% - wagon cargo packed low and balanced.",
       "transition_out": "end of clip",
       "readable_characters": [
+        "Ruby",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "034.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_40_miniature_countryside_track cell 5"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"Aha! Red flag means stop!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–4.0s): \"Heavy boxes low, soft hats on top!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp red flag pop, delighted toddler aha. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "neat soft placement, proud teamwork voices. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching dead-end resolved - Fin holds red flag high.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 92% - wagon cargo packed low and balanced.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 034 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wrong-choice 4: aha! red means stop!."
+      "action": "Scene 034 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for repair step 4b: loading hats & boxes low and balanced!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 034 core action: DEAD-END 034 ENDS: Fin lowers the green flag cleanly, beams with a huge lightbulb grin, and lifts the bright red signal flag (prop #7) high in his right hand."
+      "action": "Scene 034 core action: Learning from the spill, Ruby and Fin pack the pastel luggage boxes flat on the wagon floor and nestle the hats neatly inside so nothing can tip!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 034 follow-through: Fin finishes \"Aha! Red flag means stop!\" cleanly and beams warmly matching dead-end resolved - Fin holds red flag high."
+      "action": "Scene 034 follow-through: Ruby finishes \"Heavy boxes low, soft hats on top!\" cleanly and beams warmly matching repair progress 92% - wagon cargo packed low and balanced."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2281,63 +2281,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @035 @char_emma @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @035 @char_fin_conductor_ep47 @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
+    "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0251–0257 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0251–0257 | kb location: env_40_miniature_countryside_track cell 8",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on emma teaches the three magic words",
+    "framing": "Low Close Shot, 50mm",
+    "movement": "Gentle optical push-in focusing on repair step 5a: setting speed lever to slow green!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 035 (Emma Teaches the Three Magic Words): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 035 (Repair Step 5A: Setting Speed Lever to SLOW Green!): row 3 col 2, low trackside angle focusing on clean straight foreground rails with pastel pond far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Emma (167 cm, Screen-Right kneeling) and Fin (85 cm, Screen-Left listening)",
-    "opening_frame": "At 0s, matching production still 035.jpg: Emma kneels beside Fin on the station platform, holding up three fingers gently to practice the clear conductor rule: red flag to stop, wait for everyone, then green to go."
+    "cast_positions": "Fin (85 cm, Screen-Center clicking speed lever gently to slow)",
+    "opening_frame": "At 0s, matching production still 035.jpg: Standing safely behind the rail edge, Fin clicks the red speed lever gently into the SLOW notch—no more reckless max-speed crashes!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 035 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma teaches the three magic words. Scene 035 core action: Emma kneels beside Fin on the station platform, holding up three fingers gently to practice the clear conductor rule: red flag to stop, wait for everyone, then green to go. Scene 035 follow-through: Emma finishes \"Red is stop. Wait. Go!\" cleanly and beams warmly matching Emma practicing stop-wait-go with Fin.",
+      "framing": "Low Close Shot, 50mm",
+      "action": "Scene 035 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for repair step 5a: setting speed lever to slow green!. Scene 035 core action: Standing safely behind the rail edge, Fin clicks the red speed lever gently into the SLOW notch—no more reckless max-speed crashes! Scene 035 follow-through: Fin finishes \"Not too fast! Slow and safe!\" cleanly and beams warmly matching repair progress 95% - speed lever set to slow safe setting.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Emma",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "035.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_40_miniature_countryside_track cell 8"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Emma (0.5s–3.0s): \"Red is stop. Wait. Go!\"",
-    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.5s): \"Not too fast! Slow and safe!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "warm reassuring mom voice, quiet station room tone. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
+    "on_set_sound": "gentle precise lever click, proud wise toddler voice. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Emma practicing stop-wait-go with Fin.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair progress 95% - speed lever set to slow safe setting.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 035 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma teaches the three magic words."
+      "action": "Scene 035 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for repair step 5a: setting speed lever to slow green!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 035 core action: Emma kneels beside Fin on the station platform, holding up three fingers gently to practice the clear conductor rule: red flag to stop, wait for everyone, then green to go."
+      "action": "Scene 035 core action: Standing safely behind the rail edge, Fin clicks the red speed lever gently into the SLOW notch—no more reckless max-speed crashes!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 035 follow-through: Emma finishes \"Red is stop. Wait. Go!\" cleanly and beams warmly matching Emma practicing stop-wait-go with Fin."
+      "action": "Scene 035 follow-through: Fin finishes \"Not too fast! Slow and safe!\" cleanly and beams warmly matching repair progress 95% - speed lever set to slow safe setting."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2348,63 +2348,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @036 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @036 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0258–0264 | kb location: env_39_toy_train_station cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0258–0264 | kb location: env_39_toy_train_station cell 6",
   "camera": {
-    "framing": "Wide Platform Medium Shot, 28mm",
-    "movement": "Steady eye-level hold framing Fin during fin plants both feet & waves red!",
+    "framing": "Low Toddler-Eye Two-Shot, 35mm",
+    "movement": "Steady eye-level hold framing Fin during teach beat 2: 'slow and steady keeps it safe!'",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 036 (Fin Plants Both Feet & Waves Red!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 036 (Teach Beat 2: 'Slow and steady keeps it safe!'): row 2 col 3, low toddler-eye view strictly behind bright yellow safety line beside red-and-white crossing post."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center waving red flag)",
-    "opening_frame": "At 0s, matching production still 036.jpg: As the loaded locomotive curves smoothly back into the station, Fin plants both feet firmly on the platform and waves the red flag (prop #7) clearly in his right hand."
+    "cast_positions": "Fin (85 cm, Screen-Left behind yellow line beaming) and Ben (180 cm, Screen-Right giving thumbs-up)",
+    "opening_frame": "At 0s, matching production still 036.jpg: Standing behind the bright yellow safety line, Dad Ben and Fin watch the restored locomotive roll smoothly forward at a gentle steady pace!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Platform Medium Shot, 28mm",
-      "action": "Scene 036 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin plants both feet & waves red!. Scene 036 core action: As the loaded locomotive curves smoothly back into the station, Fin plants both feet firmly on the platform and waves the red flag (prop #7) clearly in his right hand. Scene 036 follow-through: Fin finishes \"Stop! Wait for me!\" cleanly and beams warmly matching Fin signaling red stop flag cleanly.",
+      "framing": "Low Toddler-Eye Two-Shot, 35mm",
+      "action": "Scene 036 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for teach beat 2: 'slow and steady keeps it safe!'. Scene 036 core action: Standing behind the bright yellow safety line, Dad Ben and Fin watch the restored locomotive roll smoothly forward at a gentle steady pace! Scene 036 follow-through: Ben finishes \"Slow and steady keeps it safe!\" cleanly and beams warmly matching lesson 2 - slow and steady keeps it safe.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Fin",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "036.jpg",
-      "environment_reference": "env_39_toy_train_station cell 1"
+      "environment_reference": "env_39_toy_train_station cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Stop! Wait for me!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Slow and steady keeps it safe!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp red flag wave, confident toddler call. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "gentle rhythmic chug-chug wheels, warm proud dad voice. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin signaling red stop flag cleanly.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching lesson 2 - slow and steady keeps it safe.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 036 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin plants both feet & waves red!."
+      "action": "Scene 036 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for teach beat 2: 'slow and steady keeps it safe!'."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 036 core action: As the loaded locomotive curves smoothly back into the station, Fin plants both feet firmly on the platform and waves the red flag (prop #7) clearly in his right hand."
+      "action": "Scene 036 core action: Standing behind the bright yellow safety line, Dad Ben and Fin watch the restored locomotive roll smoothly forward at a gentle steady pace!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 036 follow-through: Fin finishes \"Stop! Wait for me!\" cleanly and beams warmly matching Fin signaling red stop flag cleanly."
+      "action": "Scene 036 follow-through: Ben finishes \"Slow and steady keeps it safe!\" cleanly and beams warmly matching lesson 2 - slow and steady keeps it safe."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2415,63 +2415,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @037 @char_ben @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @037 @char_alex @char_ruby @env_40_miniature_countryside_track @props_ep47_grid @env_40_track_with_train_ep47",
   "offscreen_entities": [
-    "char_alex",
-    "char_ruby",
-    "char_emma"
+    "char_fin_conductor_ep47",
+    "char_emma",
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0265–0271 | kb location: env_39_toy_train_station cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0265–0271 | kb location: env_40_miniature_countryside_track cell 2",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ben across env 39 toy train station",
+    "movement": "Smooth lateral optical glide tracking Alex across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 037 (Ben Presses the Soft Stop Knob!): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 037 (Test Run 1: Crossing the Repaired Rail Joint Smoothly!): row 1 col 2, straight foreground track section overlooking green rolling hills and miniature pond far in background."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Right tapping knob) and Fin (85 cm, Screen-Left cheering)",
-    "opening_frame": "At 0s, matching production still 037.jpg: Following Conductor Fin's red flag, Ben reaches down and taps the soft foam stop-knob on the red locomotive; the teal wheels slow smoothly and come to a gentle halt right by the station."
+    "cast_positions": "Alex (130 cm, Screen-Left watching rail joint closely) and Ruby (115 cm, Screen-Right cheering clapping)",
+    "opening_frame": "At 0s, matching production still 037.jpg: The restored 110 cm locomotive glides effortlessly right across the four repaired wooden rail joints—zero clunk, zero wobble, chimney standing proud!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 037 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben presses the soft stop knob!. Scene 037 core action: Following Conductor Fin's red flag, Ben reaches down and taps the soft foam stop-knob on the red locomotive; the teal wheels slow smoothly and come to a gentle halt right by the station. Scene 037 follow-through: Ben finishes \"Good signal! Train stopping!\" cleanly and beams warmly matching train stopped cleanly at station platform.",
+      "action": "Scene 037 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for test run 1: crossing the repaired rail joint smoothly!. Scene 037 core action: The restored 110 cm locomotive glides effortlessly right across the four repaired wooden rail joints—zero clunk, zero wobble, chimney standing proud! Scene 037 follow-through: Alex finishes \"Zero wobble! Smooth as silk!\" cleanly and beams warmly matching test run 1 passed - smooth crossing over repaired joints.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben",
-        "Fin"
+        "Alex",
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "037.jpg",
-      "environment_reference": "env_39_toy_train_station cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–2.5s): \"Good signal! Train stopping!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.0s): \"Zero wobble! Smooth as silk!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft foam button click, smooth gentle brake sigh. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "smooth quiet rubber-on-wood glide, joyful sibling cheers. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching train stopped cleanly at station platform.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching test run 1 passed - smooth crossing over repaired joints.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 037 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben presses the soft stop knob!."
+      "action": "Scene 037 opening anticipation: Alex leans into the moment in env 40 miniature countryside track preparing for test run 1: crossing the repaired rail joint smoothly!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 037 core action: Following Conductor Fin's red flag, Ben reaches down and taps the soft foam stop-knob on the red locomotive; the teal wheels slow smoothly and come to a gentle halt right by the station."
+      "action": "Scene 037 core action: The restored 110 cm locomotive glides effortlessly right across the four repaired wooden rail joints—zero clunk, zero wobble, chimney standing proud!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 037 follow-through: Ben finishes \"Good signal! Train stopping!\" cleanly and beams warmly matching train stopped cleanly at station platform."
+      "action": "Scene 037 follow-through: Alex finishes \"Zero wobble! Smooth as silk!\" cleanly and beams warmly matching test run 1 passed - smooth crossing over repaired joints."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2482,63 +2482,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @038 @char_fin_conductor_ep47 @char_alex @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @038 @char_fin_conductor_ep47 @char_ruby @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_ruby",
+    "char_alex",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0272–0278 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0272–0278 | kb location: env_39_toy_train_station cell 9",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting all wheels stopped safely",
+    "framing": "Medium Trackside Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting test run 2: passing the upright crossing post!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 038 (All Wheels Stopped Safely): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 038 (Test Run 2: Passing the Upright Crossing Post!): row 3 col 3, trackside exit straightaway past red-and-white crossing post toward sunlit outdoor straight rails."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left patting locomotive) and Alex (130 cm, Screen-Right high-fiving)",
-    "opening_frame": "At 0s, matching production still 038.jpg: The red-and-teal locomotive and its hat-filled red-and-cream wagon rest completely still beside the platform; Alex gives Fin a joyful low high-five."
+    "cast_positions": "Fin (85 cm, Screen-Left waving green flag behind yellow line) and Ruby (115 cm, Screen-Right smiling)",
+    "opening_frame": "At 0s, matching production still 038.jpg: Fin waves his green station flag from safely behind the yellow line as the repaired locomotive rolls cleanly past the upright red-and-white crossing post into the station!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 038 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for all wheels stopped safely. Scene 038 core action: The red-and-teal locomotive and its hat-filled red-and-cream wagon rest completely still beside the platform; Alex gives Fin a joyful low high-five. Scene 038 follow-through: Alex finishes \"You stopped the train, Fin!\" cleanly and beams warmly matching train parked safely; celebratory high-five.",
+      "framing": "Medium Trackside Two-Shot, 35mm",
+      "action": "Scene 038 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for test run 2: passing the upright crossing post!. Scene 038 core action: Fin waves his green station flag from safely behind the yellow line as the repaired locomotive rolls cleanly past the upright red-and-white crossing post into the station! Scene 038 follow-through: Fin finishes \"Choo-choo! All wheels strong!\" cleanly and beams warmly matching test run 2 passed - train enters station smoothly.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin",
-        "Alex"
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "038.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_39_toy_train_station cell 9"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"You stopped the train, Fin!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–2.5s): \"Choo-choo! All wheels strong!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "cheerful palm high-five, proud brother cheer. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "cheerful toy train whistle toot, happy toddler cheer. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching train parked safely; celebratory high-five.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching test run 2 passed - train enters station smoothly.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 038 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for all wheels stopped safely."
+      "action": "Scene 038 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for test run 2: passing the upright crossing post!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 038 core action: The red-and-teal locomotive and its hat-filled red-and-cream wagon rest completely still beside the platform; Alex gives Fin a joyful low high-five."
+      "action": "Scene 038 core action: Fin waves his green station flag from safely behind the yellow line as the repaired locomotive rolls cleanly past the upright red-and-white crossing post into the station!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 038 follow-through: Alex finishes \"You stopped the train, Fin!\" cleanly and beams warmly matching train parked safely; celebratory high-five."
+      "action": "Scene 038 follow-through: Fin finishes \"Choo-choo! All wheels strong!\" cleanly and beams warmly matching test run 2 passed - train enters station smoothly."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2549,63 +2549,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @039 @char_ruby @char_emma @env_39_toy_train_station",
+  "references": " @039 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
     "char_alex",
-    "char_ben"
+    "char_ruby",
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0279–0285 | kb location: env_39_toy_train_station cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0279–0285 | kb location: env_39_toy_train_station cell 1",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing ruby claps for the conductor",
+    "framing": "Wide Station Platform Two-Shot, 28mm",
+    "movement": "Calm medium optical drift framing test run 3: gentle stop at the padded foam bumper!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 039 (Ruby Claps for the Conductor): row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk."
+    "true_background": "Scene 039 (Test Run 3: Gentle Stop at the Padded Foam Bumper!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, bright yellow safety line behind rails, padded foam end bumpers, zero text."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Left clapping) and Emma (167 cm, Screen-Right smiling)",
-    "opening_frame": "At 0s, matching production still 039.jpg: Ruby claps both hands enthusiastically while Emma nods warmly, ready to unload all the hats and scarves together."
+    "cast_positions": "Fin (85 cm, Screen-Left cheering behind yellow line) and Ben (180 cm, Screen-Right clapping proudly)",
+    "opening_frame": "At 0s, matching production still 039.jpg: The restored 110 cm red-and-teal locomotive rolls calmly up to the padded foam end bumper and stops gently without spilling a single hat!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 039 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby claps for the conductor. Scene 039 core action: Ruby claps both hands enthusiastically while Emma nods warmly, ready to unload all the hats and scarves together. Scene 039 follow-through: Ruby finishes \"Yay! Best little conductor!\" cleanly and beams warmly matching Ruby and Emma cheering.",
+      "framing": "Wide Station Platform Two-Shot, 28mm",
+      "action": "Scene 039 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for test run 3: gentle stop at the padded foam bumper!. Scene 039 core action: The restored 110 cm red-and-teal locomotive rolls calmly up to the padded foam end bumper and stops gently without spilling a single hat! Scene 039 follow-through: Ben finishes \"Perfect smooth stop, Conductor Fin!\" cleanly and beams warmly matching test run 3 passed - perfect gentle stop at station.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby",
-        "Emma"
+        "Fin",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "039.jpg",
-      "environment_reference": "env_39_toy_train_station cell 5"
+      "environment_reference": "env_39_toy_train_station cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–2.5s): \"Yay! Best little conductor!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.0s): \"Perfect smooth stop, Conductor Fin!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "happy clapping, warm family laughter. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "soft gentle bumper tap, joyful dad applause. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ruby and Emma cheering.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching test run 3 passed - perfect gentle stop at station.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 039 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby claps for the conductor."
+      "action": "Scene 039 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for test run 3: gentle stop at the padded foam bumper!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 039 core action: Ruby claps both hands enthusiastically while Emma nods warmly, ready to unload all the hats and scarves together."
+      "action": "Scene 039 core action: The restored 110 cm red-and-teal locomotive rolls calmly up to the padded foam end bumper and stops gently without spilling a single hat!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 039 follow-through: Ruby finishes \"Yay! Best little conductor!\" cleanly and beams warmly matching Ruby and Emma cheering."
+      "action": "Scene 039 follow-through: Ben finishes \"Perfect smooth stop, Conductor Fin!\" cleanly and beams warmly matching test run 3 passed - perfect gentle stop at station."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2616,63 +2616,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @040 @char_fin_conductor_ep47 @char_emma @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @040 @char_emma @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0291–0297 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0291–0297 | kb location: env_39_toy_train_station cell 3",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on emma gets her straw hat back",
+    "framing": "Wide Corner Two-Shot, 28mm",
+    "movement": "Gentle optical push-in focusing on emma arrives with lemonade—train ready on time!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 040 (Emma Gets Her Straw Hat Back): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 040 (Emma Arrives With Lemonade—Train Ready on Time!): row 1 col 3, bright corner view of station platform with snack table near padded foam bumper at track end."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left handing straw hat) and Emma (167 cm, Screen-Right smiling)",
-    "opening_frame": "At 0s, matching production still 040.jpg: Fin reaches into the parked red-and-cream wagon with both small hands and lifts out Emma's straw sunhat, handing it politely to his smiling mom."
+    "cast_positions": "Emma (167 cm, Screen-Right smiling amazed) and Fin (85 cm, Screen-Left beaming proud)",
+    "opening_frame": "At 0s, matching production still 040.jpg: Mom Emma steps onto the platform with lemonade just as the restored train pulls up neatly—every wheel locked, chimney straight, and hats tidy!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 040 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for emma gets her straw hat back. Scene 040 core action: Fin reaches into the parked red-and-cream wagon with both small hands and lifts out Emma's straw sunhat, handing it politely to his smiling mom. Scene 040 follow-through: Fin finishes \"Here is your hat, Mommy!\" cleanly and beams warmly matching unloading stage 1 - straw hat returned to Emma.",
+      "framing": "Wide Corner Two-Shot, 28mm",
+      "action": "Scene 040 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma arrives with lemonade—train ready on time!. Scene 040 core action: Mom Emma steps onto the platform with lemonade just as the restored train pulls up neatly—every wheel locked, chimney straight, and hats tidy! Scene 040 follow-through: Emma finishes \"Right on time! What a shiny train!\" cleanly and beams warmly matching beat the 5-min clock - train 100% restored on time.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Emma"
+        "Emma",
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "040.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_39_toy_train_station cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"Here is your hat, Mommy!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–4.0s): \"Right on time! What a shiny train!\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft straw hat lift, warm mom thank-you laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "bright station bell, delighted warm mom praise. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching unloading stage 1 - straw hat returned to Emma.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching beat the 5-min clock - train 100% restored on time.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 040 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for emma gets her straw hat back."
+      "action": "Scene 040 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma arrives with lemonade—train ready on time!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 040 core action: Fin reaches into the parked red-and-cream wagon with both small hands and lifts out Emma's straw sunhat, handing it politely to his smiling mom."
+      "action": "Scene 040 core action: Mom Emma steps onto the platform with lemonade just as the restored train pulls up neatly—every wheel locked, chimney straight, and hats tidy!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 040 follow-through: Fin finishes \"Here is your hat, Mommy!\" cleanly and beams warmly matching unloading stage 1 - straw hat returned to Emma."
+      "action": "Scene 040 follow-through: Emma finishes \"Right on time! What a shiny train!\" cleanly and beams warmly matching beat the 5-min clock - train 100% restored on time."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2683,63 +2683,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @041 @char_fin_conductor_ep47 @char_ruby @env_39_toy_train_station @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
+  "references": " @041 @char_fin_conductor_ep47 @char_emma @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
-    "char_emma",
+    "char_ruby",
     "char_ben"
   ],
   "kb_trace": "KB re-read: kb_47.md lines 0298–0304 | kb location: env_39_toy_train_station cell 4",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Steady eye-level hold framing Fin during ruby gets her pink scarf back",
+    "movement": "Steady eye-level hold framing Fin during fin confesses honestly about the crash!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 041 (Ruby Gets Her Pink Scarf Back): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 041 (Fin Confesses Honestly About the Crash!): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and bright yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left handing scarf) and Ruby (115 cm, Screen-Right hugging scarf)",
-    "opening_frame": "At 0s, matching production still 041.jpg: Fin hands Ruby her soft knitted pastel-pink scarf from the wagon; Ruby drapes it cheerfully over her arm and grins at her little brother."
+    "cast_positions": "Fin (85 cm, Screen-Left pointing honestly at speed lever) and Emma (167 cm, Screen-Right kneeling listening warmly)",
+    "opening_frame": "At 0s, matching production still 041.jpg: Standing proudly in his conductor cap, Fin honestly tells Mom Emma how he pushed the speed lever too fast, broke the wheels and chimney, and fixed every piece step by step!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 041 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for ruby gets her pink scarf back. Scene 041 core action: Fin hands Ruby her soft knitted pastel-pink scarf from the wagon; Ruby drapes it cheerfully over her arm and grins at her little brother. Scene 041 follow-through: Ruby finishes \"Thank you, Conductor Fin!\" cleanly and beams warmly matching unloading stage 2 - pink scarf returned to Ruby.",
+      "action": "Scene 041 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin confesses honestly about the crash!. Scene 041 core action: Standing proudly in his conductor cap, Fin honestly tells Mom Emma how he pushed the speed lever too fast, broke the wheels and chimney, and fixed every piece step by step! Scene 041 follow-through: Fin finishes \"I went too fast... we fixed it!\" cleanly and beams warmly matching honesty payoff - Fin owns crash and full repair.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin",
-        "Ruby"
+        "Emma"
       ],
       "background_only": [],
       "image_anchor": "041.jpg",
       "environment_reference": "env_39_toy_train_station cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–2.5s): \"Thank you, Conductor Fin!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–4.0s): \"I went too fast... we fixed it!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=4.0s then closes lips warmly (2.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft knit rustle, warm sister laugh. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "earnest honest toddler voice, warm proud mom smile. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching unloading stage 2 - pink scarf returned to Ruby.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching honesty payoff - Fin owns crash and full repair.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 041 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for ruby gets her pink scarf back."
+      "action": "Scene 041 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin confesses honestly about the crash!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 041 core action: Fin hands Ruby her soft knitted pastel-pink scarf from the wagon; Ruby drapes it cheerfully over her arm and grins at her little brother."
+      "action": "Scene 041 core action: Standing proudly in his conductor cap, Fin honestly tells Mom Emma how he pushed the speed lever too fast, broke the wheels and chimney, and fixed every piece step by step!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 041 follow-through: Ruby finishes \"Thank you, Conductor Fin!\" cleanly and beams warmly matching unloading stage 2 - pink scarf returned to Ruby."
+      "action": "Scene 041 follow-through: Fin finishes \"I went too fast... we fixed it!\" cleanly and beams warmly matching honesty payoff - Fin owns crash and full repair."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2750,63 +2750,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @042 @char_alex @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @042 @char_emma @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
-    "char_ruby",
-    "char_emma"
+    "char_alex",
+    "char_ruby"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0305–0311 | kb location: env_39_toy_train_station cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0305–0311 | kb location: env_39_toy_train_station cell 2",
   "camera": {
-    "framing": "Wide Station Two-Shot, 28mm",
-    "movement": "Smooth lateral optical glide tracking Alex across env 39 toy train station",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Smooth lateral optical glide tracking Emma across env 39 toy train station",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 042 (Ben Gets His Blue Cap Back): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 042 (Emma Checks the Locked Wheel Pegs & Chimney!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth foreground track with yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Left handing blue cap) and Ben (180 cm, Screen-Right smiling)",
-    "opening_frame": "At 0s, matching production still 042.jpg: Alex lifts Ben's blue cap out of the wagon with his right hand and tosses it gently to Dad Ben, who catches it cleanly with a proud wink."
+    "cast_positions": "Emma (167 cm, Screen-Left admiring neat locked wheels) and Ben (180 cm, Screen-Right grinning proudly)",
+    "opening_frame": "At 0s, matching production still 042.jpg: Mom Emma gently tests the locked red wheels and sturdy chimney, praising Dad Ben and the kids for doing a real repair with zero shortcuts!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Station Two-Shot, 28mm",
-      "action": "Scene 042 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for ben gets his blue cap back. Scene 042 core action: Alex lifts Ben's blue cap out of the wagon with his right hand and tosses it gently to Dad Ben, who catches it cleanly with a proud wink. Scene 042 follow-through: Ben finishes \"My cap! Nice teamwork!\" cleanly and beams warmly matching unloading stage 3 - blue cap returned to Ben.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 042 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma checks the locked wheel pegs & chimney!. Scene 042 core action: Mom Emma gently tests the locked red wheels and sturdy chimney, praising Dad Ben and the kids for doing a real repair with zero shortcuts! Scene 042 follow-through: Emma finishes \"Super strong repair! Well done!\" cleanly and beams warmly matching Emma approves quality repair.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex",
+        "Emma",
         "Ben"
       ],
       "background_only": [],
       "image_anchor": "042.jpg",
-      "environment_reference": "env_39_toy_train_station cell 1"
+      "environment_reference": "env_39_toy_train_station cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–2.5s): \"My cap! Nice teamwork!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–3.0s): \"Super strong repair! Well done!\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "light cap catch, warm dad chuckle. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "gentle tap on sturdy chimney, warm parent laughter. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching unloading stage 3 - blue cap returned to Ben.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Emma approves quality repair.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 042 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for ben gets his blue cap back."
+      "action": "Scene 042 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma checks the locked wheel pegs & chimney!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 042 core action: Alex lifts Ben's blue cap out of the wagon with his right hand and tosses it gently to Dad Ben, who catches it cleanly with a proud wink."
+      "action": "Scene 042 core action: Mom Emma gently tests the locked red wheels and sturdy chimney, praising Dad Ben and the kids for doing a real repair with zero shortcuts!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 042 follow-through: Ben finishes \"My cap! Nice teamwork!\" cleanly and beams warmly matching unloading stage 3 - blue cap returned to Ben."
+      "action": "Scene 042 follow-through: Emma finishes \"Super strong repair! Well done!\" cleanly and beams warmly matching Emma approves quality repair."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2817,63 +2817,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @043 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @043 @char_fin_conductor_ep47 @char_ruby @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
     "char_alex",
-    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0312–0318 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0312–0318 | kb location: env_39_toy_train_station cell 5",
   "camera": {
-    "framing": "Medium Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting wagon clean and ready!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting fin hands out real paper tickets!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 043 (Wagon Clean and Ready!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 043 (Fin Hands Out Real Paper Tickets!): row 2 col 2, center reverse view looking across station track toward pastel station facade and ticket kiosk."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center patting empty wagon)",
-    "opening_frame": "At 0s, matching production still 043.jpg: Fin pats the smooth rim of the now-empty red-and-cream wagon with both small hands, beaming proudly beside the red-and-teal locomotive."
+    "cast_positions": "Fin (85 cm, Screen-Left handing cream paper ticket) and Ruby (115 cm, Screen-Right curtsying giggling)",
+    "opening_frame": "At 0s, matching production still 043.jpg: Beaming behind the yellow line, Conductor Fin hands out cream-and-teal paper tickets (prop #8) to Ruby, promising a smooth slow ride!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Shot, 35mm",
-      "action": "Scene 043 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wagon clean and ready!. Scene 043 core action: Fin pats the smooth rim of the now-empty red-and-cream wagon with both small hands, beaming proudly beside the red-and-teal locomotive. Scene 043 follow-through: Fin finishes \"All clean! Ready to ride!\" cleanly and beams warmly matching wagon completely empty and clean.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 043 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin hands out real paper tickets!. Scene 043 core action: Beaming behind the yellow line, Conductor Fin hands out cream-and-teal paper tickets (prop #8) to Ruby, promising a smooth slow ride! Scene 043 follow-through: Fin finishes \"Ticket please! Slow train today!\" cleanly and beams warmly matching ticket boarding - slow ride promised.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Fin",
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "043.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_39_toy_train_station cell 5"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"All clean! Ready to ride!\"",
+    "speech": "Fin (0.5s–3.0s): \"Ticket please! Slow train today!\"",
     "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft foam pat, happy toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "crisp paper ticket handoff, cheerful giggles. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching wagon completely empty and clean.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching ticket boarding - slow ride promised.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 043 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for wagon clean and ready!."
+      "action": "Scene 043 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin hands out real paper tickets!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 043 core action: Fin pats the smooth rim of the now-empty red-and-cream wagon with both small hands, beaming proudly beside the red-and-teal locomotive."
+      "action": "Scene 043 core action: Beaming behind the yellow line, Conductor Fin hands out cream-and-teal paper tickets (prop #8) to Ruby, promising a smooth slow ride!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 043 follow-through: Fin finishes \"All clean! Ready to ride!\" cleanly and beams warmly matching wagon completely empty and clean."
+      "action": "Scene 043 follow-through: Fin finishes \"Ticket please! Slow train today!\" cleanly and beams warmly matching ticket boarding - slow ride promised."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2884,63 +2884,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @044 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @044 @char_alex @char_ben @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
-    "char_alex",
+    "char_fin_conductor_ep47",
     "char_ruby",
     "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0319–0325 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0319–0325 | kb location: env_39_toy_train_station cell 4",
   "camera": {
-    "framing": "Low Eye-Level Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing fin climbs into the driver seat",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Calm medium optical drift framing alex punches tickets with a grin!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 044 (Fin Climbs Into the Driver Seat): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 044 (Alex Punches Tickets With a Grin!): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and bright yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center sitting in teal seat) and Ben (180 cm, Screen-Right steadying side)",
-    "opening_frame": "At 0s, matching production still 044.jpg: With Dad Ben steadying the foam locomotive from the side, Fin steps safely into the cozy teal driver seat and places both small hands on the smooth steering wheel."
+    "cast_positions": "Alex (130 cm, Screen-Left showing ticket proudly) and Ben (180 cm, Screen-Right laughing)",
+    "opening_frame": "At 0s, matching production still 044.jpg: Alex holds up his paper ticket beside Dad Ben, proud of rebuilding the whole straight countryside railway!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Eye-Level Two-Shot, 35mm",
-      "action": "Scene 044 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin climbs into the driver seat. Scene 044 core action: With Dad Ben steadying the foam locomotive from the side, Fin steps safely into the cozy teal driver seat and places both small hands on the smooth steering wheel. Scene 044 follow-through: Fin finishes \"I am the driver now!\" cleanly and beams warmly matching Fin seated safely in locomotive driver seat.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 044 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex punches tickets with a grin!. Scene 044 core action: Alex holds up his paper ticket beside Dad Ben, proud of rebuilding the whole straight countryside railway! Scene 044 follow-through: Alex finishes \"All tracks locked! Ready to roll!\" cleanly and beams warmly matching Alex celebrates rebuilt railway.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
+        "Alex",
         "Ben"
       ],
       "background_only": [],
       "image_anchor": "044.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_39_toy_train_station cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"I am the driver now!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.5s): \"All tracks locked! Ready to roll!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft foam seat squish, excited toddler cheer. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "happy sibling chuckle, warm station ambience. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin seated safely in locomotive driver seat.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Alex celebrates rebuilt railway.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 044 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin climbs into the driver seat."
+      "action": "Scene 044 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex punches tickets with a grin!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 044 core action: With Dad Ben steadying the foam locomotive from the side, Fin steps safely into the cozy teal driver seat and places both small hands on the smooth steering wheel."
+      "action": "Scene 044 core action: Alex holds up his paper ticket beside Dad Ben, proud of rebuilding the whole straight countryside railway!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 044 follow-through: Fin finishes \"I am the driver now!\" cleanly and beams warmly matching Fin seated safely in locomotive driver seat."
+      "action": "Scene 044 follow-through: Alex finishes \"All tracks locked! Ready to roll!\" cleanly and beams warmly matching Alex celebrates rebuilt railway."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -2951,63 +2951,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @045 @char_alex @char_ruby @env_39_toy_train_station @props_ep47_grid",
+  "references": " @045 @char_fin_conductor_ep47 @char_alex @env_40_miniature_countryside_track @props_ep47_grid @env_40_track_with_train_ep47",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
+    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0326–0332 | kb location: env_39_toy_train_station cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0326–0332 | kb location: env_40_miniature_countryside_track cell 1",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on alex checks every ticket",
+    "framing": "Wide Countryside Two-Shot, 28mm",
+    "movement": "Gentle optical push-in focusing on all aboard for the smooth countryside parade!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 045 (Alex Checks Every Ticket): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 045 (All Aboard for the Smooth Countryside Parade!): row 1 col 1, wide sunny countryside straight foreground track with padded foam bumper at end, rolling green hills far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Left holding tickets) and Ruby (115 cm, Screen-Right handing ticket)",
-    "opening_frame": "At 0s, matching production still 045.jpg: Alex plays station helper beside the platform, collecting Ruby's cream-and-teal paper ticket (prop #8) with a cheerful bow."
+    "cast_positions": "Fin (85 cm, Screen-Left walking calmly beside slow train) and Alex (130 cm, Screen-Right smiling)",
+    "opening_frame": "At 0s, matching production still 045.jpg: Walking calmly alongside the smooth straight countryside track, Fin and Alex guide the repaired locomotive carrying everyone's neatly stacked hats!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 045 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex checks every ticket. Scene 045 core action: Alex plays station helper beside the platform, collecting Ruby's cream-and-teal paper ticket (prop #8) with a cheerful bow. Scene 045 follow-through: Alex finishes \"Tickets, please! Step aboard!\" cleanly and beams warmly matching ticket boarding rehearsal.",
+      "framing": "Wide Countryside Two-Shot, 28mm",
+      "action": "Scene 045 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for all aboard for the smooth countryside parade!. Scene 045 core action: Walking calmly alongside the smooth straight countryside track, Fin and Alex guide the repaired locomotive carrying everyone's neatly stacked hats! Scene 045 follow-through: Fin finishes \"Choo-choo! Slow and steady!\" cleanly and beams warmly matching smooth parade run on rebuilt track.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex",
-        "Ruby"
+        "Fin",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "045.jpg",
-      "environment_reference": "env_39_toy_train_station cell 4"
+      "environment_reference": "env_40_miniature_countryside_track cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–2.5s): \"Tickets, please! Step aboard!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–2.5s): \"Choo-choo! Slow and steady!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp paper ticket pass, sibling giggles. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "gentle rhythmic chug-chug, sunny birdsong. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching ticket boarding rehearsal.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching smooth parade run on rebuilt track.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 045 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex checks every ticket."
+      "action": "Scene 045 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for all aboard for the smooth countryside parade!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 045 core action: Alex plays station helper beside the platform, collecting Ruby's cream-and-teal paper ticket (prop #8) with a cheerful bow."
+      "action": "Scene 045 core action: Walking calmly alongside the smooth straight countryside track, Fin and Alex guide the repaired locomotive carrying everyone's neatly stacked hats!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 045 follow-through: Alex finishes \"Tickets, please! Step aboard!\" cleanly and beams warmly matching ticket boarding rehearsal."
+      "action": "Scene 045 follow-through: Fin finishes \"Choo-choo! Slow and steady!\" cleanly and beams warmly matching smooth parade run on rebuilt track."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3018,29 +3018,29 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @046 @char_ruby @char_emma @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @046 @char_ruby @char_emma @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_train_loaded_hats_ep47",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
     "char_alex",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0333–0339 | kb location: env_39_toy_train_station cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0333–0339 | kb location: env_40_miniature_countryside_track cell 3",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Steady eye-level hold framing Ruby during ruby steps into the red wagon",
+    "movement": "Steady eye-level hold framing Ruby during ruby waves beside the rolling meadow!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 046 (Ruby Steps Into the Red Wagon): row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk."
+    "true_background": "Scene 046 (Ruby Waves Beside the Rolling Meadow!): row 1 col 3, sunlit straight track edge with green meadow grass and bright sky."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Left sitting in wagon) and Emma (167 cm, Screen-Right helping)",
-    "opening_frame": "At 0s, matching production still 046.jpg: Emma steadies Ruby's hand as Ruby sits comfortably inside the clean red-and-cream passenger wagon, waving happily toward the front cabin."
+    "cast_positions": "Ruby (115 cm, Screen-Left waving happily) and Emma (167 cm, Screen-Right smiling in straw hat)",
+    "opening_frame": "At 0s, matching production still 046.jpg: Mom Emma wears her straw sunhat smiling as Ruby cheers—not a single box or hat wobbles on the smooth repaired rails!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 046 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby steps into the red wagon. Scene 046 core action: Emma steadies Ruby's hand as Ruby sits comfortably inside the clean red-and-cream passenger wagon, waving happily toward the front cabin. Scene 046 follow-through: Ruby finishes \"Wait for me! I am in!\" cleanly and beams warmly matching Ruby seated safely in red-cream wagon.",
+      "action": "Scene 046 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby waves beside the rolling meadow!. Scene 046 core action: Mom Emma wears her straw sunhat smiling as Ruby cheers—not a single box or hat wobbles on the smooth repaired rails! Scene 046 follow-through: Ruby finishes \"Look! Not one hat fell off!\" cleanly and beams warmly matching balanced cargo holds perfectly.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Ruby",
@@ -3048,33 +3048,33 @@
       ],
       "background_only": [],
       "image_anchor": "046.jpg",
-      "environment_reference": "env_39_toy_train_station cell 5"
+      "environment_reference": "env_40_miniature_countryside_track cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–3.5s): \"Wait for me! I am in!\"",
+    "speech": "Ruby (0.5s–3.5s): \"Look! Not one hat fell off!\"",
     "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft wagon cushion settle, cheerful sister voice. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "cheerful sister laugh, gentle breeze. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ruby seated safely in red-cream wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching balanced cargo holds perfectly.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 046 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby steps into the red wagon."
+      "action": "Scene 046 opening anticipation: Ruby leans into the moment in env 40 miniature countryside track preparing for ruby waves beside the rolling meadow!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 046 core action: Emma steadies Ruby's hand as Ruby sits comfortably inside the clean red-and-cream passenger wagon, waving happily toward the front cabin."
+      "action": "Scene 046 core action: Mom Emma wears her straw sunhat smiling as Ruby cheers—not a single box or hat wobbles on the smooth repaired rails!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 046 follow-through: Ruby finishes \"Wait for me! I am in!\" cleanly and beams warmly matching Ruby seated safely in red-cream wagon."
+      "action": "Scene 046 follow-through: Ruby finishes \"Look! Not one hat fell off!\" cleanly and beams warmly matching balanced cargo holds perfectly."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3085,63 +3085,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @047 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @047 @char_ben @env_40_miniature_countryside_track @props_ep47_grid",
   "offscreen_entities": [
+    "char_fin_conductor_ep47",
     "char_alex",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0340–0346 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0340–0346 | kb location: env_40_miniature_countryside_track cell 4",
   "camera": {
-    "framing": "Low Close Medium Shot, 50mm",
-    "movement": "Smooth lateral optical glide tracking Fin across env 39 toy train station",
+    "framing": "Low Side Medium Shot, 35mm",
+    "movement": "Smooth lateral optical glide tracking Ben across env 40 miniature countryside track",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 047 (Fin Checks Before Starting): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 047 (Ben Checks the Straight Track Alignment!): row 2 col 1, low eye-level side angle along straight outdoor track with soft green grass and pastel cottages far behind."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center looking back)",
-    "opening_frame": "At 0s, matching production still 047.jpg: Seated safely in the teal cabin seat, Fin glances back over his shoulder like a responsible little conductor to make sure his passengers are seated."
+    "cast_positions": "Ben (180 cm, Screen-Center crouching smiling at flush rails)",
+    "opening_frame": "At 0s, matching production still 047.jpg: Crouching beside the sunlit grass, Dad Ben smiles proudly at the four wooden rail joints staying 100% locked flat!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Close Medium Shot, 50mm",
-      "action": "Scene 047 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin checks before starting. Scene 047 core action: Seated safely in the teal cabin seat, Fin glances back over his shoulder like a responsible little conductor to make sure his passengers are seated. Scene 047 follow-through: Fin finishes \"Everyone ready? Hold on!\" cleanly and beams warmly matching conductor safety check before go.",
+      "framing": "Low Side Medium Shot, 35mm",
+      "action": "Scene 047 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben checks the straight track alignment!. Scene 047 core action: Crouching beside the sunlit grass, Dad Ben smiles proudly at the four wooden rail joints staying 100% locked flat! Scene 047 follow-through: Ben finishes \"Not a single gap! Great job!\" cleanly and beams warmly matching rebuilt rails holding 100% solid.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin"
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "047.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_40_miniature_countryside_track cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.5s): \"Everyone ready? Hold on!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Not a single gap! Great job!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "gentle toddler voice, calm station ambience. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "proud dad nod, peaceful meadow ambience. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching conductor safety check before go.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching rebuilt rails holding 100% solid.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 047 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin checks before starting."
+      "action": "Scene 047 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben checks the straight track alignment!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 047 core action: Seated safely in the teal cabin seat, Fin glances back over his shoulder like a responsible little conductor to make sure his passengers are seated."
+      "action": "Scene 047 core action: Crouching beside the sunlit grass, Dad Ben smiles proudly at the four wooden rail joints staying 100% locked flat!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 047 follow-through: Fin finishes \"Everyone ready? Hold on!\" cleanly and beams warmly matching conductor safety check before go."
+      "action": "Scene 047 follow-through: Ben finishes \"Not a single gap! Great job!\" cleanly and beams warmly matching rebuilt rails holding 100% solid."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3152,63 +3152,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @048 @char_alex @env_39_toy_train_station @props_ep47_grid",
+  "references": " @048 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
+    "char_alex",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0347–0353 | kb location: env_39_toy_train_station cell 9",
+  "kb_trace": "KB re-read: kb_47.md lines 0347–0353 | kb location: env_39_toy_train_station cell 2",
   "camera": {
-    "framing": "Medium Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting alex waves the green go flag!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting parking the restored train at the station!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 048 (Alex Waves the Green Go Flag!): row 3 col 3, trackside exit curve past red-and-white crossing post toward sunlit outdoor doorway."
+    "true_background": "Scene 048 (Parking the Restored Train at the Station!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth foreground track with yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Center waving green flag)",
-    "opening_frame": "At 0s, matching production still 048.jpg: Alex stands beside the station crossing post and waves the bright green flag (prop #6) smoothly in his right hand, signaling a calm slow departure."
+    "cast_positions": "Fin (85 cm, Screen-Left pulling speed lever to STOP) and Ben (180 cm, Screen-Right applauding)",
+    "opening_frame": "At 0s, matching production still 048.jpg: Back at the pastel teal station house, Conductor Fin clicks the speed lever gently to STOP—a flawless trip from start to finish!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Shot, 35mm",
-      "action": "Scene 048 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex waves the green go flag!. Scene 048 core action: Alex stands beside the station crossing post and waves the bright green flag (prop #6) smoothly in his right hand, signaling a calm slow departure. Scene 048 follow-through: Alex finishes \"Green flag! Go slowly!\" cleanly and beams warmly matching green departure signal given.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 048 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for parking the restored train at the station!. Scene 048 core action: Back at the pastel teal station house, Conductor Fin clicks the speed lever gently to STOP—a flawless trip from start to finish! Scene 048 follow-through: Fin finishes \"Stop! Station reached safely!\" cleanly and beams warmly matching flawless slow trip completed.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex"
+        "Fin",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "048.jpg",
-      "environment_reference": "env_39_toy_train_station cell 9"
+      "environment_reference": "env_39_toy_train_station cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–2.5s): \"Green flag! Go slowly!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–2.5s): \"Stop! Station reached safely!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp green flag swish, cheerful brother call. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "crisp lever stop click, warm applause. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching green departure signal given.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching flawless slow trip completed.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 048 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex waves the green go flag!."
+      "action": "Scene 048 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for parking the restored train at the station!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 048 core action: Alex stands beside the station crossing post and waves the bright green flag (prop #6) smoothly in his right hand, signaling a calm slow departure."
+      "action": "Scene 048 core action: Back at the pastel teal station house, Conductor Fin clicks the speed lever gently to STOP—a flawless trip from start to finish!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 048 follow-through: Alex finishes \"Green flag! Go slowly!\" cleanly and beams warmly matching green departure signal given."
+      "action": "Scene 048 follow-through: Fin finishes \"Stop! Station reached safely!\" cleanly and beams warmly matching flawless slow trip completed."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3219,63 +3219,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @049 @char_fin_conductor_ep47 @char_ruby @env_40_miniature_countryside_track @props_ep47_grid @props_ep47_giant_locomotive_hero @env_40_track_with_train_ep47",
+  "references": " @049 @char_alex @char_ruby @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
-    "char_alex",
+    "char_fin_conductor_ep47",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0354–0360 | kb location: env_40_miniature_countryside_track cell 1",
+  "kb_trace": "KB re-read: kb_47.md lines 0354–0360 | kb location: env_39_toy_train_station cell 5",
   "camera": {
-    "framing": "Wide Straight Track Two-Shot, 28mm",
-    "movement": "Calm medium optical drift framing slow happy loop along the meadow!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Calm medium optical drift framing packing tools & blueprint card away!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 049 (Slow Happy Loop Along the Meadow!): row 1 col 1, wide sunny countryside straight foreground track with rolling green hills, pastel cottages, and blue sky."
+    "true_background": "Scene 049 (Packing Tools & Blueprint Card Away!): row 2 col 2, center reverse view looking across station track toward pastel station facade and ticket kiosk."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left steering locomotive) and Ruby (115 cm, Screen-Right waving in wagon)",
-    "opening_frame": "At 0s, matching production still 049.jpg: Out on the bright straight meadow track, Fin steers the 110 cm red-and-teal locomotive at a gentle, cozy pace while Ruby waves joyfully from the red-and-cream wagon behind him."
+    "cast_positions": "Alex (130 cm, Screen-Left tucking diagram card in booth) and Ruby (115 cm, Screen-Right tidying spare pegs)",
+    "opening_frame": "At 0s, matching production still 049.jpg: Alex folds the track diagram neatly into the ticket booth while Ruby puts the spare wooden pegs safely away."
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Straight Track Two-Shot, 28mm",
-      "action": "Scene 049 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for slow happy loop along the meadow!. Scene 049 core action: Out on the bright straight meadow track, Fin steers the 110 cm red-and-teal locomotive at a gentle, cozy pace while Ruby waves joyfully from the red-and-cream wagon behind him. Scene 049 follow-through: Fin finishes \"The train is going slowly!\" cleanly and beams warmly matching slow happy loop on straight foreground track.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 049 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for packing tools & blueprint card away!. Scene 049 core action: Alex folds the track diagram neatly into the ticket booth while Ruby puts the spare wooden pegs safely away. Scene 049 follow-through: Alex finishes \"Tools tidy for next time!\" cleanly and beams warmly matching repair tools tidied neatly.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
+        "Alex",
         "Ruby"
       ],
       "background_only": [],
       "image_anchor": "049.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 1"
+      "environment_reference": "env_39_toy_train_station cell 5"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"The train is going slowly!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.0s): \"Tools tidy for next time!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "gentle rhythmic wheel roll, sunny park breeze, happy laughter. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "neat paper fold, soft wood clink. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching slow happy loop on straight foreground track.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching repair tools tidied neatly.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 049 opening anticipation: Fin leans into the moment in env 40 miniature countryside track preparing for slow happy loop along the meadow!."
+      "action": "Scene 049 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for packing tools & blueprint card away!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 049 core action: Out on the bright straight meadow track, Fin steers the 110 cm red-and-teal locomotive at a gentle, cozy pace while Ruby waves joyfully from the red-and-cream wagon behind him."
+      "action": "Scene 049 core action: Alex folds the track diagram neatly into the ticket booth while Ruby puts the spare wooden pegs safely away."
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 049 follow-through: Fin finishes \"The train is going slowly!\" cleanly and beams warmly matching slow happy loop on straight foreground track."
+      "action": "Scene 049 follow-through: Alex finishes \"Tools tidy for next time!\" cleanly and beams warmly matching repair tools tidied neatly."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3286,63 +3286,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @050 @char_ben @char_emma @env_40_miniature_countryside_track",
+  "references": " @050 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_fin_conductor_ep47",
     "char_alex",
-    "char_ruby"
+    "char_ruby",
+    "char_emma",
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0361–0367 | kb location: env_40_miniature_countryside_track cell 3",
+  "kb_trace": "KB re-read: kb_47.md lines 0361–0367 | kb location: env_39_toy_train_station cell 6",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on ben & emma wave from the grass",
+    "framing": "Low Toddler-Eye Shot, 35mm",
+    "movement": "Gentle optical push-in focusing on fin polishes the sturdy chimney!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 050 (Ben & Emma Wave From the Grass): row 1 col 3, sunlit straight track edge with green meadow grass, white fence backdrop, and bright sky."
+    "true_background": "Scene 050 (Fin Polishes the Sturdy Chimney!): row 2 col 3, low toddler-eye view strictly behind bright yellow safety line beside red-and-white crossing post."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Left waving) and Emma (167 cm, Screen-Right waving)",
-    "opening_frame": "At 0s, matching production still 050.jpg: Standing on the sunlit meadow grass wearing their returned blue cap and straw hat, Ben and Emma wave warmly as the slow toy train rolls past."
+    "cast_positions": "Fin (85 cm, Screen-Center patting sturdy chimney proudly)",
+    "opening_frame": "At 0s, matching production still 050.jpg: Fin pats the firmly locked black-and-gold chimney with a triumphant grin—zero wobble, zero tape!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 050 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben & emma wave from the grass. Scene 050 core action: Standing on the sunlit meadow grass wearing their returned blue cap and straw hat, Ben and Emma wave warmly as the slow toy train rolls past. Scene 050 follow-through: Emma finishes \"Look at our happy train!\" cleanly and beams warmly matching Ben and Emma waving with returned hats.",
+      "framing": "Low Toddler-Eye Shot, 35mm",
+      "action": "Scene 050 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin polishes the sturdy chimney!. Scene 050 core action: Fin pats the firmly locked black-and-gold chimney with a triumphant grin—zero wobble, zero tape! Scene 050 follow-through: Fin finishes \"Good chimney! Stay right there!\" cleanly and beams warmly matching Fin proud of solid chimney repair.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben",
-        "Emma"
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "050.jpg",
-      "environment_reference": "env_40_miniature_countryside_track cell 3"
+      "environment_reference": "env_39_toy_train_station cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Emma (0.5s–3.0s): \"Look at our happy train!\"",
-    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Good chimney! Stay right there!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "warm parent laughter, sunny breeze. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
+    "on_set_sound": "solid hollow tap, proud toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Ben and Emma waving with returned hats.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin proud of solid chimney repair.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 050 opening anticipation: Ben leans into the moment in env 40 miniature countryside track preparing for ben & emma wave from the grass."
+      "action": "Scene 050 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin polishes the sturdy chimney!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 050 core action: Standing on the sunlit meadow grass wearing their returned blue cap and straw hat, Ben and Emma wave warmly as the slow toy train rolls past."
+      "action": "Scene 050 core action: Fin pats the firmly locked black-and-gold chimney with a triumphant grin—zero wobble, zero tape!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 050 follow-through: Emma finishes \"Look at our happy train!\" cleanly and beams warmly matching Ben and Emma waving with returned hats."
+      "action": "Scene 050 follow-through: Fin finishes \"Good chimney! Stay right there!\" cleanly and beams warmly matching Fin proud of solid chimney repair."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3353,63 +3353,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @051 @char_alex @env_39_toy_train_station @props_ep47_grid",
+  "references": " @051 @char_emma @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_fin_conductor_ep47",
-    "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_alex",
+    "char_ruby"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0368–0374 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0368–0374 | kb location: env_39_toy_train_station cell 3",
   "camera": {
-    "framing": "Medium Shot, 35mm",
-    "movement": "Steady eye-level hold framing Alex during alex rings the arrival bell",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Steady eye-level hold framing Emma during snack table picnic by the safe train!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 051 (Alex Rings the Arrival Bell): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 051 (Snack Table Picnic by the Safe Train!): row 1 col 3, bright corner view of station platform with snack table near padded foam bumper at track end."
   },
   "subjects_and_staging": {
-    "cast_positions": "Alex (130 cm, Screen-Center ringing brass bell)",
-    "opening_frame": "At 0s, matching production still 051.jpg: Back at the pastel-teal station house, Alex rings the shiny brass hand bell (prop #9) twice to welcome the train home."
+    "cast_positions": "Emma (167 cm, Screen-Left handing fruit cup) and Ben (180 cm, Screen-Right smiling warmly)",
+    "opening_frame": "At 0s, matching production still 051.jpg: Beside the spotless station platform, Emma and Ben laugh warmly celebrating the kids' real mechanical rescue!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Shot, 35mm",
-      "action": "Scene 051 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex rings the arrival bell. Scene 051 core action: Back at the pastel-teal station house, Alex rings the shiny brass hand bell (prop #9) twice to welcome the train home. Scene 051 follow-through: Alex finishes \"Ding-a-ling! Station stop!\" cleanly and beams warmly matching arrival bell rung at station.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 051 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for snack table picnic by the safe train!. Scene 051 core action: Beside the spotless station platform, Emma and Ben laugh warmly celebrating the kids' real mechanical rescue! Scene 051 follow-through: Emma finishes \"Best train engineers ever!\" cleanly and beams warmly matching parents celebrating engineers.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Alex"
+        "Emma",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "051.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_39_toy_train_station cell 3"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–2.1s): \"Ding-a-ling! Station stop!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–2.5s): \"Best train engineers ever!\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "bright brass bell ding-a-ling, cheerful echo. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "warm parent laughter, peaceful sunlit station. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching arrival bell rung at station.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching parents celebrating engineers.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 051 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for alex rings the arrival bell."
+      "action": "Scene 051 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for snack table picnic by the safe train!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 051 core action: Back at the pastel-teal station house, Alex rings the shiny brass hand bell (prop #9) twice to welcome the train home."
+      "action": "Scene 051 core action: Beside the spotless station platform, Emma and Ben laugh warmly celebrating the kids' real mechanical rescue!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 051 follow-through: Alex finishes \"Ding-a-ling! Station stop!\" cleanly and beams warmly matching arrival bell rung at station."
+      "action": "Scene 051 follow-through: Emma finishes \"Best train engineers ever!\" cleanly and beams warmly matching parents celebrating engineers."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3420,63 +3420,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @052 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @052 @char_alex @char_ruby @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_alex",
-    "char_ruby",
-    "char_emma"
+    "char_fin_conductor_ep47",
+    "char_emma",
+    "char_ben"
   ],
   "kb_trace": "KB re-read: kb_47.md lines 0375–0381 | kb location: env_39_toy_train_station cell 1",
   "camera": {
     "framing": "Wide Station Two-Shot, 28mm",
-    "movement": "Smooth lateral optical glide tracking Fin across env 39 toy train station",
+    "movement": "Smooth lateral optical glide tracking Alex across env 39 toy train station",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 052 (Smooth Stop Right on the Mark!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 052 (Sibling High-Five Behind the Yellow Line!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, bright yellow safety line behind rails, padded foam end bumpers, zero text."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left tapping stop knob) and Ben (180 cm, Screen-Right applauding)",
-    "opening_frame": "At 0s, matching production still 052.jpg: Fin gently taps the foam stop-knob himself, bringing the red-and-teal locomotive to a smooth, spotless stop right in front of the station archway while Ben applauds."
+    "cast_positions": "Alex (130 cm, Screen-Left giving high-five) and Ruby (115 cm, Screen-Right beaming)",
+    "opening_frame": "At 0s, matching production still 052.jpg: Standing cleanly behind the bright yellow safety line, Alex and Ruby high-five beside the shiny repaired train!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Wide Station Two-Shot, 28mm",
-      "action": "Scene 052 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for smooth stop right on the mark!. Scene 052 core action: Fin gently taps the foam stop-knob himself, bringing the red-and-teal locomotive to a smooth, spotless stop right in front of the station archway while Ben applauds. Scene 052 follow-through: Fin finishes \"Stop! Right at the station!\" cleanly and beams warmly matching perfect smooth station stop.",
+      "action": "Scene 052 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for sibling high-five behind the yellow line!. Scene 052 core action: Standing cleanly behind the bright yellow safety line, Alex and Ruby high-five beside the shiny repaired train! Scene 052 follow-through: Ruby finishes \"Check every part—every time!\" cleanly and beams warmly matching siblings celebrate lesson.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Ben"
+        "Alex",
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "052.jpg",
       "environment_reference": "env_39_toy_train_station cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"Stop! Right at the station!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ruby (0.5s–3.0s): \"Check every part—every time!\"",
+    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft foam click, gentle brake halt, proud dad clap. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "crisp happy high-five, cheerful laughter. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching perfect smooth station stop.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching siblings celebrate lesson.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 052 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for smooth stop right on the mark!."
+      "action": "Scene 052 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for sibling high-five behind the yellow line!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 052 core action: Fin gently taps the foam stop-knob himself, bringing the red-and-teal locomotive to a smooth, spotless stop right in front of the station archway while Ben applauds."
+      "action": "Scene 052 core action: Standing cleanly behind the bright yellow safety line, Alex and Ruby high-five beside the shiny repaired train!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 052 follow-through: Fin finishes \"Stop! Right at the station!\" cleanly and beams warmly matching perfect smooth station stop."
+      "action": "Scene 052 follow-through: Ruby finishes \"Check every part—every time!\" cleanly and beams warmly matching siblings celebrate lesson."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3487,63 +3487,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @053 @char_ruby @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @053 @char_fin_conductor_ep47 @char_alex @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_alex",
+    "char_ruby",
     "char_emma",
     "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0382–0388 | kb location: env_39_toy_train_station cell 4",
+  "kb_trace": "KB re-read: kb_47.md lines 0382–0388 | kb location: env_39_toy_train_station cell 6",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Subtle low-angle tilt-up highlighting ruby steps out beaming",
+    "framing": "Low Eye-Level Two-Shot, 35mm",
+    "movement": "Subtle low-angle tilt-up highlighting fin shows off his locked red wheels!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 053 (Ruby Steps Out Beaming): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and curved rails."
+    "true_background": "Scene 053 (Fin Shows Off His Locked Red Wheels!): row 2 col 3, low toddler-eye view strictly behind bright yellow safety line beside red-and-white crossing post."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ruby (115 cm, Screen-Right stepping out) and Fin (85 cm, Screen-Left grinning)",
-    "opening_frame": "At 0s, matching production still 053.jpg: Ruby hops lightly out of the red-and-cream wagon onto the station floor and gives Conductor Fin a warm hug."
+    "cast_positions": "Fin (85 cm, Screen-Left pointing proudly at yellow locking peg) and Alex (130 cm, Screen-Right nodding)",
+    "opening_frame": "At 0s, matching production still 053.jpg: Fin points proudly to the snug yellow locking peg holding the red wheel straight on the axle!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 053 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby steps out beaming. Scene 053 core action: Ruby hops lightly out of the red-and-cream wagon onto the station floor and gives Conductor Fin a warm hug. Scene 053 follow-through: Ruby finishes \"That was the best ride!\" cleanly and beams warmly matching passengers disembarking happily.",
+      "framing": "Low Eye-Level Two-Shot, 35mm",
+      "action": "Scene 053 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin shows off his locked red wheels!. Scene 053 core action: Fin points proudly to the snug yellow locking peg holding the red wheel straight on the axle! Scene 053 follow-through: Fin finishes \"Locked tight! No falling off!\" cleanly and beams warmly matching wheel lock pride callback.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ruby",
-        "Fin"
+        "Fin",
+        "Alex"
       ],
       "background_only": [],
       "image_anchor": "053.jpg",
-      "environment_reference": "env_39_toy_train_station cell 4"
+      "environment_reference": "env_39_toy_train_station cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ruby (0.5s–3.0s): \"That was the best ride!\"",
-    "lip_sync": "Ruby speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Locked tight! No falling off!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "soft sneaker landing, warm sister giggle. Ruby voice: Clear medium-high US young girl voice (warm, patient, encouraging big-sister tone with gentle cheerful inflection and clear A1-A2 pacing). No background music."
+    "on_set_sound": "proud toddler voice, supportive brother laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching passengers disembarking happily.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching wheel lock pride callback.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 053 opening anticipation: Ruby leans into the moment in env 39 toy train station preparing for ruby steps out beaming."
+      "action": "Scene 053 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for fin shows off his locked red wheels!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 053 core action: Ruby hops lightly out of the red-and-cream wagon onto the station floor and gives Conductor Fin a warm hug."
+      "action": "Scene 053 core action: Fin points proudly to the snug yellow locking peg holding the red wheel straight on the axle!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 053 follow-through: Ruby finishes \"That was the best ride!\" cleanly and beams warmly matching passengers disembarking happily."
+      "action": "Scene 053 follow-through: Fin finishes \"Locked tight! No falling off!\" cleanly and beams warmly matching wheel lock pride callback."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3554,63 +3554,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @054 @char_emma @char_fin_conductor_ep47 @env_39_toy_train_station",
+  "references": " @054 @char_fin_conductor_ep47 @char_ben @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0389–0395 | kb location: env_39_toy_train_station cell 5",
+  "kb_trace": "KB re-read: kb_47.md lines 0389–0395 | kb location: env_39_toy_train_station cell 2",
   "camera": {
     "framing": "Medium Two-Shot, 35mm",
-    "movement": "Calm medium optical drift framing emma praises stop, wait, go",
+    "movement": "Calm medium optical drift framing one gentle whistle toot!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 054 (Emma Praises Stop, Wait, Go): row 2 col 2, center reverse view looking across track loop toward pastel station facade and ticket kiosk."
+    "true_background": "Scene 054 (One Gentle Whistle Toot!): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth foreground track with yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Emma (167 cm, Screen-Right crouching) and Fin (85 cm, Screen-Left proud)",
-    "opening_frame": "At 0s, matching production still 054.jpg: Emma crouches beside Fin smoothing his red neckerchief with a proud smile, celebrating how he mastered stop, wait, and go."
+    "cast_positions": "Fin (85 cm, Screen-Left blowing wooden train whistle gently) and Ben (180 cm, Screen-Right grinning)",
+    "opening_frame": "At 0s, matching production still 054.jpg: Conductor Fin blows one gentle cheerful wooden train whistle toot beside Dad Ben!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
       "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 054 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma praises stop, wait, go. Scene 054 core action: Emma crouches beside Fin smoothing his red neckerchief with a proud smile, celebrating how he mastered stop, wait, and go. Scene 054 follow-through: Emma finishes \"Stop, wait, and go slowly!\" cleanly and beams warmly matching lesson celebration at station.",
+      "action": "Scene 054 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for one gentle whistle toot!. Scene 054 core action: Conductor Fin blows one gentle cheerful wooden train whistle toot beside Dad Ben! Scene 054 follow-through: Fin finishes \"Toot-toot! Slow and steady!\" cleanly and beams warmly matching gentle whistle celebration.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Emma",
-        "Fin"
+        "Fin",
+        "Ben"
       ],
       "background_only": [],
       "image_anchor": "054.jpg",
-      "environment_reference": "env_39_toy_train_station cell 5"
+      "environment_reference": "env_39_toy_train_station cell 2"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Emma (0.5s–3.0s): \"Stop, wait, and go slowly!\"",
-    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–2.5s): \"Toot-toot! Slow and steady!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "warm mom voice, gentle proud toddler giggle. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
+    "on_set_sound": "sweet wooden train whistle toot, happy laugh. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching lesson celebration at station.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching gentle whistle celebration.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 054 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for emma praises stop, wait, go."
+      "action": "Scene 054 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for one gentle whistle toot!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 054 core action: Emma crouches beside Fin smoothing his red neckerchief with a proud smile, celebrating how he mastered stop, wait, and go."
+      "action": "Scene 054 core action: Conductor Fin blows one gentle cheerful wooden train whistle toot beside Dad Ben!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 054 follow-through: Emma finishes \"Stop, wait, and go slowly!\" cleanly and beams warmly matching lesson celebration at station."
+      "action": "Scene 054 follow-through: Fin finishes \"Toot-toot! Slow and steady!\" cleanly and beams warmly matching gentle whistle celebration."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3621,63 +3621,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @055 @char_fin_conductor_ep47 @char_alex @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @055 @char_ben @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
+    "char_alex",
     "char_ruby",
-    "char_emma",
-    "char_ben"
+    "char_emma"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0396–0402 | kb location: env_39_toy_train_station cell 6",
+  "kb_trace": "KB re-read: kb_47.md lines 0396–0402 | kb location: env_39_toy_train_station cell 4",
   "camera": {
-    "framing": "Low Eye-Level Two-Shot, 35mm",
-    "movement": "Gentle optical push-in focusing on button gag 1: fin's cap drops in the wagon!",
+    "framing": "Medium Two-Shot, 35mm",
+    "movement": "Gentle optical push-in focusing on button gag 1: one spare toy wheel rolls past ben's shoe!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 055 (Button Gag 1: Fin's Cap Drops in the Wagon!): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 055 (Button Gag 1: One Spare Toy Wheel Rolls Past Ben's Shoe!): row 2 col 1, side angle along station track platform showing pastel teal ticket booth and bright yellow safety line."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left reaching up) and Alex (130 cm, Screen-Right pointing laughing)",
-    "opening_frame": "At 0s, matching production still 055.jpg: BUTTON GAG BEAT 1: Fin bows proudly to his family and his navy gold-star conductor cap tilts cleanly off his golden curls, landing right inside the red-and-cream wagon as the wheels nudge forward two inches!"
+    "cast_positions": "Ben (180 cm, Screen-Right freezing wide-eyed at tiny rolling wheel) and Fin (85 cm, Screen-Left blinking startled)",
+    "opening_frame": "At 0s, matching production still 055.jpg: BUTTON GAG: Just as everyone relaxes, one tiny miniature toy wheel rolls smoothly across the platform and bumps Dad Ben's white sneaker—making Ben and Fin freeze in hilarious panic!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Eye-Level Two-Shot, 35mm",
-      "action": "Scene 055 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for button gag 1: fin's cap drops in the wagon!. Scene 055 core action: BUTTON GAG BEAT 1: Fin bows proudly to his family and his navy gold-star conductor cap tilts cleanly off his golden curls, landing right inside the red-and-cream wagon as the wheels nudge forward two inches! Scene 055 follow-through: Alex finishes \"Uh-oh! Your cap is riding!\" cleanly and beams warmly matching button gag - Fin conductor cap inside wagon.",
+      "framing": "Medium Two-Shot, 35mm",
+      "action": "Scene 055 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for button gag 1: one spare toy wheel rolls past ben's shoe!. Scene 055 core action: BUTTON GAG: Just as everyone relaxes, one tiny miniature toy wheel rolls smoothly across the platform and bumps Dad Ben's white sneaker—making Ben and Fin freeze in hilarious panic! Scene 055 follow-through: Ben finishes \"Wait... is that a train wheel?!\" cleanly and beams warmly matching button gag - tiny spare wheel rolls past Ben shoe.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Fin",
-        "Alex"
+        "Ben",
+        "Fin"
       ],
       "background_only": [],
       "image_anchor": "055.jpg",
-      "environment_reference": "env_39_toy_train_station cell 6"
+      "environment_reference": "env_39_toy_train_station cell 4"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Alex (0.5s–3.0s): \"Uh-oh! Your cap is riding!\"",
-    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Ben (0.5s–3.5s): \"Wait... is that a train wheel?!\"",
+    "lip_sync": "Ben speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "light cap plop, comical tiny wheel creak, brother laugh. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
+    "on_set_sound": "tiny plastic wheel roll-clack, comical double-take gasp. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching button gag - Fin conductor cap inside wagon.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching button gag - tiny spare wheel rolls past Ben shoe.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 055 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for button gag 1: fin's cap drops in the wagon!."
+      "action": "Scene 055 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for button gag 1: one spare toy wheel rolls past ben's shoe!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 055 core action: BUTTON GAG BEAT 1: Fin bows proudly to his family and his navy gold-star conductor cap tilts cleanly off his golden curls, landing right inside the red-and-cream wagon as the wheels nudge forward two inches!"
+      "action": "Scene 055 core action: BUTTON GAG: Just as everyone relaxes, one tiny miniature toy wheel rolls smoothly across the platform and bumps Dad Ben's white sneaker—making Ben and Fin freeze in hilarious panic!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 055 follow-through: Alex finishes \"Uh-oh! Your cap is riding!\" cleanly and beams warmly matching button gag - Fin conductor cap inside wagon."
+      "action": "Scene 055 follow-through: Ben finishes \"Wait... is that a train wheel?!\" cleanly and beams warmly matching button gag - tiny spare wheel rolls past Ben shoe."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3688,32 +3688,32 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @056 @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
+  "references": " @056 @char_alex @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid",
   "offscreen_entities": [
-    "char_alex",
     "char_ruby",
     "char_emma",
     "char_ben"
   ],
   "kb_trace": "KB re-read: kb_47.md lines 0403–0409 | kb location: env_39_toy_train_station cell 6",
   "camera": {
-    "framing": "Low Toddler-Eye Medium Close-Up, 50mm",
-    "movement": "Steady eye-level hold framing Fin during button gag 2: fin waves the red flag fast!",
+    "framing": "Low Eye-Level Two-Shot, 35mm",
+    "movement": "Steady eye-level hold framing Alex during button gag 2: it's just alex's mini pocket car!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 056 (Button Gag 2: Fin Waves the Red Flag Fast!): row 2 col 3, low toddler-eye view beside red-and-white crossing sign post and curved foreground rails."
+    "true_background": "Scene 056 (Button Gag 2: It's Just Alex's Mini Pocket Car!): row 2 col 3, low toddler-eye view strictly behind bright yellow safety line beside red-and-white crossing post."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Center waving red flag)",
-    "opening_frame": "At 0s, matching production still 056.jpg: Fin quickly grabs the red signal flag (prop #7) in his right hand and waves it with a hilarious wide-eyed grin, calling his own train to wait."
+    "cast_positions": "Alex (130 cm, Screen-Right holding up tiny mini toy car laughing) and Fin (85 cm, Screen-Left laughing relieved)",
+    "opening_frame": "At 0s, matching production still 056.jpg: Alex holds up a tiny pocket-sized toy car missing one little wheel—making Fin and Dad Ben burst out laughing in huge relief that the giant locomotive is 100% solid!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Low Toddler-Eye Medium Close-Up, 50mm",
-      "action": "Scene 056 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for button gag 2: fin waves the red flag fast!. Scene 056 core action: Fin quickly grabs the red signal flag (prop #7) in his right hand and waves it with a hilarious wide-eyed grin, calling his own train to wait. Scene 056 follow-through: Fin finishes \"Stop! Wait for my hat!\" cleanly and beams warmly matching Fin waving red flag for his own cap.",
+      "framing": "Low Eye-Level Two-Shot, 35mm",
+      "action": "Scene 056 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for button gag 2: it's just alex's mini pocket car!. Scene 056 core action: Alex holds up a tiny pocket-sized toy car missing one little wheel—making Fin and Dad Ben burst out laughing in huge relief that the giant locomotive is 100% solid! Scene 056 follow-through: Alex finishes \"Haha! Just my mini toy car!\" cleanly and beams warmly matching button gag payoff - giant train still 100% intact.",
       "transition_out": "end of clip",
       "readable_characters": [
+        "Alex",
         "Fin"
       ],
       "background_only": [],
@@ -3721,30 +3721,30 @@
       "environment_reference": "env_39_toy_train_station cell 6"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–3.0s): \"Stop! Wait for my hat!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
+    "speech": "Alex (0.5s–3.5s): \"Haha! Just my mini toy car!\"",
+    "lip_sync": "Alex speaks clearly from t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "crisp red flag wave, funny toddler giggle. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "joyful family laughter, playful relief sigh. Alex voice: Lively medium-high US boy voice (playful, energetic, supportive older-brother cadence with clear A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching Fin waving red flag for his own cap.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching button gag payoff - giant train still 100% intact.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 056 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for button gag 2: fin waves the red flag fast!."
+      "action": "Scene 056 opening anticipation: Alex leans into the moment in env 39 toy train station preparing for button gag 2: it's just alex's mini pocket car!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 056 core action: Fin quickly grabs the red signal flag (prop #7) in his right hand and waves it with a hilarious wide-eyed grin, calling his own train to wait."
+      "action": "Scene 056 core action: Alex holds up a tiny pocket-sized toy car missing one little wheel—making Fin and Dad Ben burst out laughing in huge relief that the giant locomotive is 100% solid!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 056 follow-through: Fin finishes \"Stop! Wait for my hat!\" cleanly and beams warmly matching Fin waving red flag for his own cap."
+      "action": "Scene 056 follow-through: Alex finishes \"Haha! Just my mini toy car!\" cleanly and beams warmly matching button gag payoff - giant train still 100% intact."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3755,63 +3755,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @057 @char_ben @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @057 @char_emma @char_fin_conductor_ep47 @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
     "char_alex",
     "char_ruby",
-    "char_emma"
+    "char_ben"
   ],
-  "kb_trace": "KB re-read: kb_47.md lines 0410–0416 | kb location: env_39_toy_train_station cell 2",
+  "kb_trace": "KB re-read: kb_47.md lines 0410–0416 | kb location: env_39_toy_train_station cell 1",
   "camera": {
-    "framing": "Medium Two-Shot, 35mm",
-    "movement": "Smooth lateral optical glide tracking Ben across env 39 toy train station",
+    "framing": "Wide Station Two-Shot, 28mm",
+    "movement": "Smooth lateral optical glide tracking Emma across env 39 toy train station",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 057 (Ben Places the Cap Back on Fin): row 1 col 2, straight-on view of pastel teal-roof station house, arched clock gable without text, smooth track curve in foreground."
+    "true_background": "Scene 057 (Final Clip Part 1: Warm Proud Hug at the Station!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, bright yellow safety line behind rails, padded foam end bumpers, zero text."
   },
   "subjects_and_staging": {
-    "cast_positions": "Ben (180 cm, Screen-Right kneeling) and Fin (85 cm, Screen-Left laughing)",
-    "opening_frame": "At 0s, matching production still 057.jpg: Dad Ben plucks the navy conductor cap from the wagon and sets it gently back on Fin's golden curls as both burst into warm laughter."
+    "cast_positions": "Emma (167 cm, Screen-Right kneeling hugging Conductor Fin) and Fin (85 cm, Screen-Left beaming rosy cheeks)",
+    "opening_frame": "At 0s, matching production still 057.jpg: FINAL WARM MOMENT: Mom Emma kneels beside the restored 110 cm red-and-teal locomotive giving Conductor Fin a big warm hug!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Medium Two-Shot, 35mm",
-      "action": "Scene 057 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben places the cap back on fin. Scene 057 core action: Dad Ben plucks the navy conductor cap from the wagon and sets it gently back on Fin's golden curls as both burst into warm laughter. Scene 057 follow-through: Ben finishes \"Got it, Captain Fin!\" cleanly and beams warmly matching conductor cap returned to Fin.",
+      "framing": "Wide Station Two-Shot, 28mm",
+      "action": "Scene 057 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for final clip part 1: warm proud hug at the station!. Scene 057 core action: FINAL WARM MOMENT: Mom Emma kneels beside the restored 110 cm red-and-teal locomotive giving Conductor Fin a big warm hug! Scene 057 follow-through: Emma finishes \"Best little conductor ever, Fin!\" cleanly and beams warmly matching final clip - warm family hug at station.",
       "transition_out": "end of clip",
       "readable_characters": [
-        "Ben",
+        "Emma",
         "Fin"
       ],
       "background_only": [],
       "image_anchor": "057.jpg",
-      "environment_reference": "env_39_toy_train_station cell 2"
+      "environment_reference": "env_39_toy_train_station cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Ben (0.5s–2.5s): \"Got it, Captain Fin!\"",
-    "lip_sync": "Ben speaks clearly from t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); non-speaking characters keep lips closed."
+    "speech": "Emma (0.5s–3.0s): \"Best little conductor ever, Fin!\"",
+    "lip_sync": "Emma speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "gentle cap pat, warm dad-and-toddler laugh. Ben voice: Warm resonant US dad baritone (gentle, good-humored, steady reassuring guidance with clear slow A1-A2 pacing). No background music."
+    "on_set_sound": "warm affectionate hug, happy toddler giggle. Emma voice: Warm medium-register US mom voice (affectionate, calm, reassuring melody with clear slow A1-A2 enunciation). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching conductor cap returned to Fin.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching final clip - warm family hug at station.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 057 opening anticipation: Ben leans into the moment in env 39 toy train station preparing for ben places the cap back on fin."
+      "action": "Scene 057 opening anticipation: Emma leans into the moment in env 39 toy train station preparing for final clip part 1: warm proud hug at the station!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 057 core action: Dad Ben plucks the navy conductor cap from the wagon and sets it gently back on Fin's golden curls as both burst into warm laughter."
+      "action": "Scene 057 core action: FINAL WARM MOMENT: Mom Emma kneels beside the restored 110 cm red-and-teal locomotive giving Conductor Fin a big warm hug!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 057 follow-through: Ben finishes \"Got it, Captain Fin!\" cleanly and beams warmly matching conductor cap returned to Fin."
+      "action": "Scene 057 follow-through: Emma finishes \"Best little conductor ever, Fin!\" cleanly and beams warmly matching final clip - warm family hug at station."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"
@@ -3822,63 +3822,63 @@
   "scene_type": "REAL",
   "video_mode": "start_frame",
   "duration": "6 seconds",
-  "references": " @058 @char_fin_conductor_ep47 @char_alex @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
+  "references": " @058 @char_fin_conductor_ep47 @char_ruby @env_39_toy_train_station @props_ep47_grid @props_ep47_giant_locomotive_hero",
   "offscreen_entities": [
-    "char_ruby",
+    "char_alex",
     "char_emma",
     "char_ben"
   ],
   "kb_trace": "KB re-read: kb_47.md lines 0417–0423 | kb location: env_39_toy_train_station cell 1",
   "camera": {
-    "framing": "Wide Establishing Closing Two-Shot, 28mm",
-    "movement": "Subtle low-angle tilt-up highlighting warm station wave outro",
+    "framing": "Wide Closing Station Two-Shot, 28mm",
+    "movement": "Subtle low-angle tilt-up highlighting final clip part 2: conductor fin waves goodbye!",
     "lens": "35mm stylized cinema lens",
-    "true_background": "Scene 058 (Warm Station Wave Outro): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, curved wooden-and-steel track loop, clean light floor, zero text."
+    "true_background": "Scene 058 (Final Clip Part 2: Conductor Fin Waves Goodbye!): row 1 col 1, wide sunny toy train station room with pastel cream-and-teal station house, bright yellow safety line behind rails, padded foam end bumpers, zero text."
   },
   "subjects_and_staging": {
-    "cast_positions": "Fin (85 cm, Screen-Left waving green flag) and Alex (130 cm, Screen-Right waving hand)",
-    "opening_frame": "At 0s, matching production still 058.jpg: Standing happily in front of the parked 110 cm red-and-teal locomotive at the sunlit station, Fin waves his green flag gently while Alex waves goodbye to the viewer."
+    "cast_positions": "Fin (85 cm, Screen-Left tipping conductor cap and waving to camera) and Ruby (115 cm, Screen-Right waving happily)",
+    "opening_frame": "At 0s, matching production still 058.jpg: FINAL GOODBYE: Standing in front of the shiny repaired locomotive at the sunny station, Conductor Fin and Ruby wave a big cheerful goodbye straight to the audience!"
   },
   "shots": [
     {
       "start": 0,
       "end": 6,
-      "framing": "Wide Establishing Closing Two-Shot, 28mm",
-      "action": "Scene 058 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for warm station wave outro. Scene 058 core action: Standing happily in front of the parked 110 cm red-and-teal locomotive at the sunlit station, Fin waves his green flag gently while Alex waves goodbye to the viewer. Scene 058 follow-through: Fin finishes \"Toot-toot! Bye-bye, friends!\" cleanly and beams warmly matching warm closing wave at station.",
+      "framing": "Wide Closing Station Two-Shot, 28mm",
+      "action": "Scene 058 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for final clip part 2: conductor fin waves goodbye!. Scene 058 core action: FINAL GOODBYE: Standing in front of the shiny repaired locomotive at the sunny station, Conductor Fin and Ruby wave a big cheerful goodbye straight to the audience! Scene 058 follow-through: Fin finishes \"Bye-bye, friends! Slow and steady!\" cleanly and beams warmly matching final clip - waving goodbye to audience.",
       "transition_out": "end of clip",
       "readable_characters": [
         "Fin",
-        "Alex"
+        "Ruby"
       ],
       "background_only": [],
       "image_anchor": "058.jpg",
       "environment_reference": "env_39_toy_train_station cell 1"
     }
   ],
-  "lighting_lock": "bright neutral ~5500K sunny daylight, clean soft shadows, zero yellow cast",
+  "lighting_lock": "bright neutral ~5500K sunny station and countryside daylight, vibrant pastel colors, zero yellow cast",
   "dialogue": {
-    "speech": "Fin (0.5s–2.1s): \"Toot-toot! Bye-bye, friends!\"",
-    "lip_sync": "Fin speaks clearly from t=0.5s to t=2.1s then closes lips warmly (3.9s tail margin); non-speaking characters keep lips closed."
+    "speech": "Fin (0.5s–3.0s): \"Bye-bye, friends! Slow and steady!\"",
+    "lip_sync": "Fin speaks clearly from t=0.5s to t=3.0s then closes lips warmly (3.0s tail margin); non-speaking characters keep lips closed."
   },
   "audio": {
-    "on_set_sound": "cheerful toot-toot, warm bright station ambience. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
+    "on_set_sound": "cheerful farewell toot and wave, sunny station ambience. Fin voice: Bright high-register US toddler boy voice (curious, bouncy, earnest enthusiasm with expressive gasps and clear real-time A1-A2 pacing). No background music."
   },
-  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching warm closing wave at station.",
+  "end_frame": "At 6s, characters hold a clear warm expressive closing pose matching final clip - waving goodbye to audience.",
   "timed_beats": [
     {
       "start": 0.0,
       "end": 1.8,
-      "action": "Scene 058 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for warm station wave outro."
+      "action": "Scene 058 opening anticipation: Fin leans into the moment in env 39 toy train station preparing for final clip part 2: conductor fin waves goodbye!."
     },
     {
       "start": 1.8,
       "end": 4.2,
-      "action": "Scene 058 core action: Standing happily in front of the parked 110 cm red-and-teal locomotive at the sunlit station, Fin waves his green flag gently while Alex waves goodbye to the viewer."
+      "action": "Scene 058 core action: FINAL GOODBYE: Standing in front of the shiny repaired locomotive at the sunny station, Conductor Fin and Ruby wave a big cheerful goodbye straight to the audience!"
     },
     {
       "start": 4.2,
       "end": 6.0,
-      "action": "Scene 058 follow-through: Fin finishes \"Toot-toot! Bye-bye, friends!\" cleanly and beams warmly matching warm closing wave at station."
+      "action": "Scene 058 follow-through: Fin finishes \"Bye-bye, friends! Slow and steady!\" cleanly and beams warmly matching final clip - waving goodbye to audience."
     }
   ],
   "negative_prompt": "photorealistic live-action human, 2D anime, wipes, dissolves, morphing, tripod, camera rig, film crew, panel borders, split screen, storyboard grid, lip movement when silent, cut-off final words, Vietnamese text, watermark"

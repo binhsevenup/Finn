@@ -1,117 +1,117 @@
 # EP_48 — THOẠI TIẾNG ANH (001–058)
 
-001 | Fin: Whoa! A giant book!
+001 | Fin: I am the king inside the castle!
 
-002 | Ruby: Look! A giant castle!
+002 | Ruby: Oh no! You crushed the castle flat!
 
-003 | Ruby: Shh! Please be quiet!
+003 | Fin: Uh-oh... the tower roof came off!
 
-004 | Fin: Ooh! A cute dragon!
+004 | Ben: Whoa! The whole castle is crumpled!
 
-005 | Ruby: The dragon is friendly.
+005 | Emma: Storytime in five minutes, everyone!
 
-006 | Emma: Gentle hands, quiet voices!
+006 | Fin: Stand up, castle! Stand up!
 
-007 | Fin: Soft bridge for dragon!
+007 | Alex: Wait! That spire is upside down!
 
-008 | Fin: I am the quiet king!
+008 | Ruby: Oh no! The bridge will not stay!
 
-009 | Ruby: Careful! Soft paper bridge!
+009 | Alex: Tape everything fast! Hurry!
 
-010 | Alex: Look what I brought!
+010 | Fin: Hey! The dragon is stuck to me!
 
-011 | Alex: Whoa! Taller than Ruby!
+011 | Ben: Whoa! Gently—do not pull the tape!
 
-012 | Fin: Star for friendly dragon!
+012 | Ben: Tape is on everything except the castle!
 
-013 | Ben: Cozy light for story time.
+013 | Emma: Almost ready for the castle story?
 
-014 | Fin: Peek-a-boo, little castle!
+014 | Ruby: Yes! Just fluffing cushions, Mommy!
 
-015 | Emma: Shh! Watch the book stack!
+015 | Emma: Okay! Three minutes till storytime!
 
-016 | Ruby: Step softly on cushions!
+016 | Alex: Prop it up with cushions and books!
 
-017 | Fin: The dragon is friendly!
+017 | Ruby: Uh-oh! It is tilting sideways!
 
-018 | Alex: These paper hills fold flat!
+018 | Ben: Timber! Down it goes again!
 
-019 | Fin: Two tall castle towers!
+019 | Fin: Sorry, dragon... I crushed your house.
 
-020 | Emma: Almost story time, everyone!
+020 | Ben: Do not prop it—brace it strong inside!
 
-021 | Alex: Quiet salute, little king!
+021 | Fin: Fix the base before the top!
 
-022 | Ruby: Once upon a quiet day...
+022 | Alex: Old messy tape off! Clean pieces!
 
-023 | Fin: Soft little orange wings!
+023 | Ben: Press nice and flat! Smooth base!
 
-024 | Ben: Look how gentle they are.
+024 | Alex: Edges together—splint behind!
 
-025 | Fin: Dragon, fly up high!
+025 | Fin: Short strip! Press smooth!
 
-026 | Ruby: Please be quiet and gentle!
+026 | Ruby: Wall two is straight and strong!
 
-027 | Alex: Watch that coral cushion!
+027 | Fin: Whoa! It stands up by itself!
 
-028 | Fin: Big roar! Big bounce!
+028 | Ben: Strong hinge underneath—fold gently!
 
-029 | Ruby: Not loud in the library!
+029 | Fin: Open... close! Smooth bridge!
 
-030 | Fin: Tiny roar! Rawr!
+030 | Ruby: Tab in slot! Roof one locked!
 
-031 | Ruby: Whoa! The bridge wobbled!
+031 | Alex: Roof two on! Hand me the flag!
 
-032 | Fin: Oops! My crown slipped!
+032 | Fin: Star lock ready! Castle is tall!
 
-033 | Alex: Bouncing shakes the castle!
+033 | Fin: Look, dragon! No climbing on paper!
 
-034 | Fin: Sorry! I will be gentle.
+034 | Alex: Books stacked! Cushions in a circle!
 
-035 | Emma: Gentle hands keep books safe.
+035 | Ben: Zero mess left! Right on time!
 
-036 | Fin: Nice and flat, castle!
+036 | Fin: Be gentle with paper books!
 
-037 | Fin: Sit softly, friendly dragon!
+037 | Alex: Not a single wobble! Super strong!
 
-038 | Alex: Story corner is ready!
+038 | Emma: Oh, wow! The castle looks magical!
 
-039 | Ruby: Time for our quiet story!
+039 | Fin: I climbed and crushed it... we braced it!
 
-040 | Emma: The dragon loves quiet friends.
+040 | Emma: You braced it stronger than before!
 
-041 | Ruby: Walk gently across the bridge!
+041 | Emma: Once upon a time in a strong castle...
 
-042 | Fin: The dragon is friendly!
+042 | Fin: Hop, hop, gentle dragon!
 
-043 | Ben: Save our page, Fin!
+043 | Alex: Look how gentle he is now!
 
-044 | Fin: Gentle hands! Right here!
+044 | Ben: Master castle builder, Fin!
 
-045 | Ruby: Time to fold the castle!
+045 | Fin: Turn slowly... the end!
 
-046 | Emma: Close the book slowly.
+046 | Ben: Fold along the lines—easy does it!
 
-047 | Fin: All folded! Safe and neat!
+047 | Fin: Gold star lock! Safe inside!
 
-048 | Alex: Back on the shelf, quiet!
+048 | Ben: Safe on the library shelf!
 
-049 | Ben: Great quiet library day!
+049 | Ruby: Every book tidy and safe!
 
-050 | Emma: So clean and cozy!
+050 | Fin: Your castle is strong now, dragon!
 
-051 | Fin: Here is the crown, Ruby!
+051 | Emma: Fix the base, fix it right!
 
-052 | Fin: Bye-bye, friendly dragon!
+052 | Alex: Shh—quiet high-five, builder!
 
-053 | Alex: Lamp off! All tidy!
+053 | Ruby: Best quiet rescue ever!
 
-054 | Emma: Quiet voices, happy stories!
+054 | Fin: Gentle feet! Gentle hands!
 
-055 | Fin: Look! Dragon is reading!
+055 | Fin: Shh! Daddy has castle tape!
 
-056 | Fin: Shh! Please be quiet, dragon!
+056 | Ben: Haha! Gentle hands, Fin!
 
-057 | Emma: Sweet quiet goodbye, Fin!
+057 | Emma: So proud of our gentle builder!
 
-058 | Fin: Shh! Bye-bye, friends!
+058 | Fin: Bye-bye, friends! Be gentle!

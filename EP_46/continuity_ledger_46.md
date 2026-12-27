@@ -4,61 +4,61 @@ Một dòng cho mỗi cảnh kb (001–058). Dùng '—' khi không có gì. Cou
 
 | ID | Cast, position & direction | Props + hand | Wardrobe state | Body marks + side | Count real/visible | Change + cause |
 | --- | --- | --- | --- | --- | --- | --- |
-| 001 | fin (85 cm, Screen-Center on the mint play mat, green frog romper) | giant jellyfish prop #2 (both arms) | clean canon outfits | — | 1/1 | Hook 0.0s: Fin hugs giant jellyfish |
-| 002 | fin (85 cm, Screen-Left beside the jellyfish) và ruby (115 cm, Screen-Right, pink daisy pinafore, bow on anatomical left) | giant jellyfish prop #2 (standing) | clean canon outfits | — | 2/2 | GR-01 first use: bigger than me |
-| 003 | ben (180 cm, Screen-Right, sage polo, round black glasses) và fin (85 cm, Screen-Left holding two ribbons) | giant jellyfish prop #2 (Ben both hands) | clean canon outfits | — | 2/2 | First tangle: ribbon on Ben glasses |
-| 004 | emma (167 cm, Screen-Right, cream cardigan) và fin (85 cm, Screen-Left reaching up) | bubble wand prop #5 (Emma right hand) | clean canon outfits | — | 2/2 | Three bubbles introduced |
-| 005 | fin (85 cm, Screen-Center spinning) và ruby (115 cm, Screen-Right) | giant jellyfish ribbons (Fin both hands) | clean canon outfits | — | 2/2 | Tangle spreads to Ruby bow |
-| 006 | ruby (115 cm, Screen-Right holding her bow) và fin (85 cm, Screen-Left frozen mid-step) | ribbon loop on Ruby bow | clean canon outfits | — | 2/2 | GR-02 first use: move slowly |
-| 007 | alex (130 cm, Screen-Left, denim jacket, green dino tee) và fin (85 cm, Screen-Right) | toy submarine prop #6 (Alex right hand) | clean canon outfits | — | 2/2 | Ribbon drapes submarine |
-| 008 | fin (85 cm, Screen-Center at the tunnel glass) và sea_turtle (45 cm, behind glass) | — (turtle behind glass) | clean canon outfits | — | 1/1 | Turtle friend introduced |
-| 009 | fin (85 cm, Screen-Left pulling) và ben (180 cm, Screen-Right holding dome) | knotted jellyfish prop #3 (Fin pulling) | clean canon outfits | — | 2/2 | Wrong tactic 1: pulling tightens knot |
-| 010 | fin (85 cm, Screen-Center crawling on mat) và ruby (115 cm, Screen-Right holding ribbons up) | ribbons arch (Ruby both hands) | clean canon outfits | — | 2/2 | Fin crawls under, ankle loop remains |
-| 011 | emma (167 cm, Screen-Right kneeling) và fin (85 cm, Screen-Left pointing) | magnifier prop #8 (Emma right hand) | clean canon outfits | — | 2/2 | Knot structure revealed |
-| 012 | fin (85 cm, Screen-Center) và alex (130 cm, Screen-Left) | — (bubble pops on dome) | clean canon outfits | — | 2/2 | Bubble pop freeze gag |
-| 013 | alex (130 cm, Screen-Center stepping back) và ruby (115 cm, Screen-Right) | cushion prop #7 (under Alex heel) | clean canon outfits | — | 2/2 | Near-miss: Alex wobbles on cushion |
-| 014 | fin (85 cm, Screen-Center) và ben (180 cm, Screen-Right kneeling) | bucket prop #9 (on Fin head) | clean canon outfits | — | 2/2 | Bucket helmet gag |
-| 015 | ruby (115 cm, Screen-Center) và emma (167 cm, Screen-Right) | ribbon (Emma holding, Ruby unwinding) | clean canon outfits | — | 2/2 | First success: bow freed slowly |
-| 016 | ben (180 cm, Screen-Left) và fin (85 cm, Screen-Right pushing cushion) | cushion prop #7 (Fin pushing) | clean canon outfits | — | 2/2 | Cushion catches leaning jellyfish |
-| 017 | alex (130 cm, Screen-Left sitting) và fin (85 cm, Screen-Right leaning in) | picture book prop #10 (Alex both hands) | clean canon outfits | — | 2/2 | Counting ribbons from picture |
-| 018 | fin (85 cm, Screen-Left) và ruby (115 cm, Screen-Right) | giant jellyfish prop #3 (leaning) | clean canon outfits | — | 2/2 | GR-01 callback |
-| 019 | emma (167 cm, Screen-Right) và ben (180 cm, Screen-Left) | jellyfish prop #3 (Ben lifting) | clean canon outfits | — | 2/2 | Parents linked by ribbons |
-| 020 | fin (85 cm, Screen-Center front) và ruby (115 cm, Screen-Right) | ribbon chain (Fin front) | clean canon outfits | — | 2/2 | Family chain ready to move |
-| 021 | emma (167 cm, Screen-Right) và alex (130 cm, Screen-Left holding a loop) | ribbon loops (Alex holding) | clean canon outfits | — | 2/2 | Chain counted, nobody left out |
-| 022 | fin (85 cm, Screen-Center leading) và ben (180 cm, Screen-Right carrying dome) | jellyfish prop #3 (Ben carrying) | clean canon outfits | — | 2/2 | Chain enters tunnel |
-| 023 | fin (85 cm, Screen-Left hurrying) và ruby (115 cm, Screen-Right leaning back) | ribbon chain (stretched) | clean canon outfits | — | 2/2 | Fin hurries, chain wobbles |
-| 024 | fin (85 cm, Screen-Left) và emma (167 cm, Screen-Right) | — (clapping chant) | clean canon outfits | — | 2/2 | Slow together chant works |
-| 025 | alex (130 cm, Screen-Center) và fin (85 cm, Screen-Left) | submarine prop #6 (Alex rolling) | clean canon outfits | — | 2/2 | Submarine guides chain |
-| 026 | emma (167 cm, Screen-Right) và ruby (115 cm, Screen-Left) | bubble wand prop #5 (Emma) | clean canon outfits | — | 2/2 | Bubble trail pacing |
-| 027 | fin (85 cm, Screen-Center at porthole) và sea_turtle (45 cm, behind glass) | — (porthole glass) | clean canon outfits | — | 1/1 | Turtle nose boop |
-| 028 | ben (180 cm, Screen-Center limbo-bending) và fin (85 cm, Screen-Right watching) | ribbon across walkway | clean canon outfits | — | 2/2 | Ben limbo gag |
-| 029 | emma (167 cm, Screen-Center) và ruby (115 cm, Screen-Left holding ribbon low) | ribbon low (Ruby holding) | clean canon outfits | — | 2/2 | Emma steps over ribbon |
-| 030 | fin (85 cm, Screen-Center) và alex (130 cm, Screen-Right kneeling) | knotted ribbons (around Fin waist) | clean canon outfits | — | 2/2 | Knot becomes Fin belt |
-| 031 | fin (85 cm, Screen-Center) và ben (180 cm, Screen-Right) | ribbon belt (Fin waist) | clean canon outfits | — | 2/2 | Wrong choice announced |
-| 032 | fin (85 cm, Screen-Center spinning) và ruby (115 cm, Screen-Right stepping back) | spinning ribbons | clean canon outfits | — | 2/2 | Spin adds a loop |
-| 033 | fin (85 cm, Screen-Left dizzy) và emma (167 cm, Screen-Right reaching) | knotted belt (tighter) | clean canon outfits | — | 2/2 | Spin tightens knot |
-| 034 | alex (130 cm, Screen-Left sitting) và ruby (115 cm, Screen-Right sitting) | jellyfish on cushion prop #7 | clean canon outfits | — | 2/2 | Everyone sits, fast failed |
-| 035 | emma (167 cm, Screen-Right) và fin (85 cm, Screen-Left) | — (breathing) | clean canon outfits | — | 2/2 | Calm reset |
-| 036 | ben (180 cm, Screen-Center) và fin (85 cm, Screen-Left looking up) | jellyfish prop #3 (Ben overhead) | clean canon outfits | — | 2/2 | Dome lifted, knot visible |
-| 037 | ruby (115 cm, Screen-Left) và alex (130 cm, Screen-Right) | ribbon loop (Ruby unwinding) | clean canon outfits | — | 2/2 | Alex freed slowly |
-| 038 | alex (130 cm, Screen-Left) và emma (167 cm, Screen-Right) | ribbon loop (Alex sliding) | clean canon outfits | — | 2/2 | Emma freed |
-| 039 | fin (85 cm, Screen-Center) và ben (180 cm, Screen-Right holding dome) | ribbon belt (slipping off) | clean canon outfits | — | 2/2 | Fin freed last |
-| 040 | fin (85 cm, Screen-Left) và ruby (115 cm, Screen-Right) | giant jellyfish prop #2 (gentle hug) | clean canon outfits | — | 2/2 | Jellyfish free, together win |
-| 041 | alex (130 cm, Screen-Left) và fin (85 cm, Screen-Right saluting) | submarine prop #6 (Alex rolling) | clean canon outfits | — | 2/2 | Victory circle after untangle |
-| 042 | emma (167 cm, Screen-Right sitting) và fin (85 cm, Screen-Left leaning on dome) | picture book prop #10 (Emma) | clean canon outfits | — | 2/2 | Reading cushion calm |
-| 043 | ruby (115 cm, Screen-Center) và fin (85 cm, Screen-Left hugging plush turtle) | plush turtle prop #4 (Fin hugging) | clean canon outfits | — | 2/2 | Turtle story, slow swim |
-| 044 | alex (130 cm, Screen-Left) và fin (85 cm, Screen-Right) | submarine prop #6 (parked) | clean canon outfits | — | 2/2 | Submarine parked clean |
-| 045 | emma (167 cm, Screen-Right) và ruby (115 cm, Screen-Left) | bubble wand prop #5 (Emma) | clean canon outfits | — | 2/2 | Bubble caught gently |
-| 046 | ben (180 cm, Screen-Left) và fin (85 cm, Screen-Right handing wand) | bucket prop #9 (Ben holding) | clean canon outfits | — | 2/2 | Tidy-up together |
-| 047 | fin (85 cm, Screen-Center) và sea_turtle (45 cm, behind glass) | magnifier prop #8 (Fin both hands) | clean canon outfits | — | 1/1 | Magnifier turtle gag |
-| 048 | fin (85 cm, Screen-Left waving) và ruby (115 cm, Screen-Right waving) | — (waving) | clean canon outfits | — | 2/2 | Turtle farewell |
-| 049 | fin (85 cm, Screen-Center front) và ben (180 cm, Screen-Right carrying jellyfish) | jellyfish prop #2 (Ben carrying) | clean canon outfits | — | 2/2 | Untangled slow walk |
-| 050 | fin (85 cm, Screen-Left) và emma (167 cm, Screen-Right) | one ribbon (Fin right hand) | clean canon outfits | — | 2/2 | Gentle hands learned |
-| 051 | ruby (115 cm, Screen-Right) và fin (85 cm, Screen-Left holding small jellyfish) | small jellyfish prop #1 (Fin both hands) | clean canon outfits | — | 2/2 | Small vs big callback |
-| 052 | ben (180 cm, Screen-Right kneeling) và fin (85 cm, Screen-Left) | giant jellyfish prop #2 (Fin patting) | clean canon outfits | — | 2/2 | Moral: move slowly together |
-| 053 | fin (85 cm, Screen-Center) và ruby (115 cm, Screen-Right) | small jellyfish prop #1 (hugging) | clean canon outfits | — | 2/2 | Button gag nose ribbon |
-| 054 | ruby (115 cm, Screen-Center) và fin (85 cm, Screen-Left) | ribbon (Ruby lifting off) | clean canon outfits | — | 2/2 | Bow callback, slow success |
-| 055 | ben (180 cm, Screen-Right) và fin (85 cm, Screen-Left pointing) | ribbon on Ben glasses | clean canon outfits | — | 2/2 | Glasses callback |
-| 056 | emma (167 cm, Screen-Right) và alex (130 cm, Screen-Left) | — (bubble on Emma nose) | clean canon outfits | — | 2/2 | Bubble nose gag |
-| 057 | fin (85 cm, Screen-Center) và ruby (115 cm, Screen-Right) | — (waving) | clean canon outfits | — | 2/2 | GR-02 outro wave |
-| 058 | fin (85 cm, Screen-Left holding small jellyfish) và ben (180 cm, Screen-Right beside giant jellyfish) | small jellyfish prop #1 (Fin) + giant prop #2 | clean canon outfits | — | 2/2 | Outro wave |
+| 001 | Fin (85 cm, Screen-Left tipping bubble bottle into touch pool) | bubble bottle (Fin both hands pouring) | all clean | — | 1/1 | disaster 0.0s · soap bottle emptied + 140cm jellyfish dunked in pool |
+| 002 | Fin (85 cm, Screen-Left knee-deep in white foam gasping) and Ruby (115 cm, Screen-Right hands on cheeks shocked) | — (stowed) | all clean | — | 2/2 | disaster stage 1 · white foam flood across mint play mat |
+| 003 | Fin (85 cm, Screen-Left yanking soaked tentacle hard) and Ben (180 cm, Screen-Right lunging wide-eyed) | wet plush tentacle (Fin both hands pulling) | all clean | — | 2/2 | disaster stage 2 · jellyfish belly seam ripped open + cotton stuffing spilling |
+| 004 | Ben (180 cm, Screen-Left hands on head staring at mess) and Alex (130 cm, Screen-Right blinking in disbelief) | — (stowed) | all clean | — | 2/2 | disaster locked · deflated ripped jellyfish + cotton stuffing + foam flood |
+| 005 | Emma (167 cm, Screen-Center checking watch in tunnel) | — (stowed) | all clean | — | 1/1 | ticking clock · Emma outside unaware of disaster |
+| 006 | Fin (85 cm, Screen-Left shoving soapy cotton into rip) and Ruby (115 cm, Screen-Right shaking head) | wet foamy cotton clumps (Fin both hands) | all clean | — | 2/2 | failed fix 1 · wet foamy cotton shoved into torn jellyfish |
+| 007 | Alex (130 cm, Screen-Left dropping paper towels on foam) and Fin (85 cm, Screen-Right stomping towels) | soggy paper towels (Alex both hands) | all clean | — | 2/2 | failed fix 1 · thin paper towels dissolve into soggy wads in foam |
+| 008 | Ben (180 cm, Screen-Right sitting plop on foam mat) and Fin (85 cm, Screen-Left wide-eyed) | — (stowed) | all clean | — | 2/2 | disaster escalates · foam and cotton stuck on Ben's glasses and shirt |
+| 009 | Ruby (115 cm, Screen-Left scooping foam with blue bucket) and Ben (180 cm, Screen-Right wiping foam off glasses) | prop #9 blue bucket overflowing with foam (Ruby both hands) | all clean | — | 2/2 | bucket overflowing with white foam while pool still bubbles |
+| 010 | Fin (85 cm, Screen-Center covered in foam dots and cotton fluff) | — (stowed) | all clean | — | 1/1 | mess progression · Fin covered in soap foam and cotton fluff |
+| 011 | Alex (130 cm, Screen-Left peering past archway) and the baby sea turtle (45 cm, Screen-Right swimming behind glass blinking) | — (stowed) | all clean | — | 1/1 | foam creeping toward ocean tunnel doorway |
+| 012 | Alex (130 cm, Screen-Left setting teal submarine in foam) and Fin (85 cm, Screen-Right cheering) | prop #6 teal toy submarine (Alex both hands) | all clean | — | 2/2 | failed fix 2 · toy submarine deployed as foam bulldozer |
+| 013 | Alex (130 cm, Screen-Left ducking foam spray) and Ruby (115 cm, Screen-Right shielding pink bow) | prop #6 teal toy submarine spinning in foam (stowed) | all clean | — | 2/2 | disaster escalates · foam wave splashes higher onto shelf and Alex |
+| 014 | Fin (85 cm, Screen-Left flapping small cushion) and Ben (180 cm, Screen-Right waving arms stop) | coral cushion (Fin both hands flapping) | all clean | — | 2/2 | disaster escalates · cotton stuffing storm flying through starfish hall |
+| 015 | Ben (180 cm, Screen-Left staring at waist-high foam pile) and Ruby (115 cm, Screen-Right eyes huge) | — (stowed) | all clean | — | 2/2 | peak foam mess · tall white foam mountain burying torn jellyfish |
+| 016 | Emma (167 cm, Screen-Center pausing outside archway) | — (stowed) | all clean | — | 1/1 | near-miss · Emma at archway, sightline blocked |
+| 017 | Ben (180 cm, Screen-Right holding up soggy dome with foam on beard) and Fin (85 cm, Screen-Left hiding foam bucket) | soggy 140 cm jellyfish dome (Ben both hands); blue bucket (Fin behind back) | all clean | — | 2/2 | near-miss · Ben foam beard cover-up |
+| 018 | Emma (167 cm, Screen-Center turning down tunnel) | — (stowed) | all clean | — | 1/1 | ticking clock · 3 minutes left before Emma returns with camera |
+| 019 | Ben (180 cm, Screen-Left lifting dripping jellyfish) and Alex (130 cm, Screen-Right holding blue bucket underneath) | soaked 140 cm jellyfish (Ben both hands lifting) | all clean | — | 2/2 | failed fix 3 · waterlogged jellyfish pouring water from tentacles |
+| 020 | Fin (85 cm, Screen-Left cramming foam and wet fluff into belly) and Ruby (115 cm, Screen-Right gasping) | wet cotton clumps (Fin both hands) | all clean | — | 2/2 | failed fix 3 · jellyfish stuffed with wet lumpy cotton and foam |
+| 021 | Ruby (115 cm, Screen-Right pressing tiny sticker over wet seam) and Fin (85 cm, Screen-Left watching closely) | craft tape strips (Ruby both hands) | all clean | — | 2/2 | failed fix 3 · dry tape fails on wet plush seam |
+| 022 | Fin (85 cm, Screen-Left jumping back gasping) and Ben (180 cm, Screen-Right catching dripping dome) | — (stowed) | all clean | — | 2/2 | peak disaster · jellyfish completely slumped open + foam and cotton everywhere |
+| 023 | Alex (130 cm, Screen-Center pulling foamy submarine out) | prop #6 foam-covered submarine (both hands) | all clean | — | 1/1 | mess peak · submarine covered in foam |
+| 024 | Fin (85 cm, Screen-Center shoulders slumped beside torn jellyfish) | — (stowed) | all clean | — | 1/1 | emotional low point · Fin admits mistake |
+| 025 | Ben (180 cm, Screen-Right kneeling wiping foam off chin) and Fin (85 cm, Screen-Left looking up) | — (stowed) | all clean | — | 2/2 | turning point · Ben shifts from panic to step-by-step repair |
+| 026 | Alex (130 cm, Screen-Left pointing at pool drain rim) and Ruby (115 cm, Screen-Right nodding) | — (stowed) | all clean | — | 2/2 | repair step 1 planned · clear foam from touch pool |
+| 027 | Ben (180 cm, Screen-Left holding thick beach towels) and Fin (85 cm, Screen-Right eyes lighting up) | thick dry cotton towels (Ben both hands) | all clean | — | 2/2 | repair step 2 planned · dry towels ready for jellyfish |
+| 028 | Fin (85 cm, Screen-Left holding clean bucket firmly) and Ruby (115 cm, Screen-Right holding dry towel) | prop #9 blue bucket (Fin both hands); dry towel (Ruby both hands) | all clean | — | 2/2 | lesson 1 · clean up step by step |
+| 029 | Fin (85 cm, Screen-Left lifting full bucket carefully) and Alex (130 cm, Screen-Right steadying bucket rim) | prop #9 foam-filled blue bucket (both hands each) | all clean | — | 2/2 | Fin practices slow steady foam scooping |
+| 030 | Fin (85 cm, Screen-Left grinning at turtle) and the baby sea turtle (45 cm, Screen-Right flapping flippers happily) | dry folded towel (Fin both hands) | all clean | — | 1/1 | turtle cheering repair progress |
+| 031 | Alex (130 cm, Screen-Left scooping big foam mounds) and Ruby (115 cm, Screen-Right holding bucket steady) | prop #9 blue bucket (Ruby both hands) | all clean | — | 2/2 | repair progress 25% · foam mountain shrinking, mint mat emerging |
+| 032 | Fin (85 cm, Screen-Center gathering clean cotton tufts into basket) | white cotton tufts (left hand); prop #8 plastic magnifier (right hand) | all clean | — | 1/1 | repair progress 35% · stray cotton tufts gathered |
+| 033 | Ben (180 cm, Screen-Left wrapping jellyfish in big towel) and Fin (85 cm, Screen-Right pressing down hard with both palms) | thick beach towel wrapped around jellyfish (both hands pressing) | all clean | — | 2/2 | repair progress 45% · jellyfish pressed dry in thick towels |
+| 034 | Ruby (115 cm, Screen-Left towel-drying mint tentacles) and Ben (180 cm, Screen-Right drying lavender tentacles) | dry towel on plush tentacle (both hands each) | all clean | — | 2/2 | repair progress 55% · all 8 tentacles dry and clean |
+| 035 | Alex (130 cm, Screen-Left wiping pool rim clean) and Fin (85 cm, Screen-Right polishing white rim) | dry towel (both hands each) | all clean | — | 2/2 | repair progress 65% · touch pool rim spotless and foam-free |
+| 036 | Ruby (115 cm, Screen-Left skating gently on dry towels) and Alex (130 cm, Screen-Right wiping mat dry) | large dry towels (both hands each) | all clean | — | 2/2 | repair progress 75% · mint play mat completely dry and clean |
+| 037 | Fin (85 cm, Screen-Left fluffing clean dry white cotton) and Ben (180 cm, Screen-Right holding open dry jellyfish belly) | fluffy dry white cotton (Fin both hands) | all clean | — | 2/2 | repair progress 82% · dry cotton stuffed evenly into jellyfish dome |
+| 038 | Ben (180 cm, Screen-Left patting dome round) and Ruby (115 cm, Screen-Right smoothing 11 mint spots) | 140 cm jellyfish dome (both hands patting) | all clean | — | 2/2 | repair progress 88% · 140cm jellyfish dome plump and round |
+| 039 | Ben (180 cm, Screen-Right pressing neat pink fabric patch tape) and Fin (85 cm, Screen-Left smoothing patch edge proudly) | pastel-pink fabric patch (Ben both hands); Fin palms pressing | all clean | — | 2/2 | repair progress 94% · belly seam cleanly sealed with pink fabric patch |
+| 040 | Ben (180 cm, Screen-Right setting restored jellyfish upright) and Fin (85 cm, Screen-Left clapping cheering) | 140 cm restored jellyfish (Ben both hands) | all clean | — | 2/2 | repair progress 98% · 140cm jellyfish restored upright beside pool |
+| 041 | Alex (130 cm, Screen-Left drying teal submarine) and Ruby (115 cm, Screen-Right stacking coral cushions) | prop #6 clean teal toy submarine (Alex both hands) | all clean | — | 2/2 | props tidied · submarine and coral cushions spotless |
+| 042 | Ben (180 cm, Screen-Right polishing clean glasses) and Fin (85 cm, Screen-Left patting clean green romper) | clean dry cloth (Ben both hands) | all clean | — | 2/2 | wardrobe 100% clean · zero foam or cotton left |
+| 043 | Fin (85 cm, Screen-Left handing bubble bottle to Ruby) and Ruby (115 cm, Screen-Right closing cap tightly) | capped bubble bottle (Ruby both hands) | all clean | — | 2/2 | bubble bottle capped safely on shelf |
+| 044 | Fin (85 cm, Screen-Center peering through mint magnifier) | prop #8 plastic magnifier (right hand) | all clean | — | 1/1 | final inspection passed · starfish hall 100% spotless |
+| 045 | Fin (85 cm, Screen-Left gently patting pink dome) and Alex (130 cm, Screen-Right smiling thumbs-up) | 140 cm restored jellyfish dome (Fin right hand patting) | all clean | — | 2/2 | repair test passed · jellyfish dry and sturdy |
+| 046 | Emma (167 cm, Screen-Right stepping through archway with camera) and Fin (85 cm, Screen-Left beaming proudly) | — (stowed) | all clean | — | 2/2 | Emma arrives · hall 100% restored in time |
+| 047 | Fin (85 cm, Screen-Left pointing at pink fabric patch honestly) and Emma (167 cm, Screen-Right kneeling listening warmly) | — (stowed) | all clean | — | 2/2 | honesty payoff · Fin owns mistake and repair |
+| 048 | Emma (167 cm, Screen-Left admiring neat pink patch) and Ben (180 cm, Screen-Right grinning proudly) | — (stowed) | all clean | — | 2/2 | Emma praises repair teamwork |
+| 049 | Fin (85 cm, Screen-Left beaming proud) and Ben (180 cm, Screen-Right giving gentle fist bump) | — (stowed) | all clean | — | 2/2 | lesson 2 · fix your mistake together |
+| 050 | Ruby (115 cm, Screen-Left giving high-five) and Alex (130 cm, Screen-Right grinning) | — (stowed) | all clean | — | 2/2 | siblings celebrate successful repair |
+| 051 | Fin (85 cm, Screen-Left hugging small dry 40cm jellyfish) and Ruby (115 cm, Screen-Right patting 140cm jellyfish) | prop #1 small 40cm plush jellyfish (Fin both hands) | all clean | — | 2/2 | small and giant jellyfish both dry and safe |
+| 052 | Fin (85 cm, Screen-Left walking happily) and Ben (180 cm, Screen-Right holding Fin hand) | — (stowed) | all clean | — | 2/2 | walking out through ocean tunnel |
+| 053 | Fin (85 cm, Screen-Left waving by glass) and the baby sea turtle (45 cm, Screen-Right swimming smoothly waving flipper) | — (stowed) | all clean | — | 1/1 | turtle approves cleanup |
+| 054 | Alex (130 cm, Screen-Left grinning carrying clean submarine) and Ruby (115 cm, Screen-Right laughing) | prop #6 clean teal toy submarine (Alex both hands) | all clean | — | 2/2 | siblings laughing in tunnel |
+| 055 | Ben (180 cm, Screen-Right blinking cross-eyed at 1 tiny bubble) and Fin (85 cm, Screen-Left pointing giggling) | — (stowed) | all clean | — | 2/2 | button gag · one last tiny bubble pops on Ben glasses |
+| 056 | Fin (85 cm, Screen-Left holding up tiny dry cloth) and Ben (180 cm, Screen-Right leaning down laughing) | small dry cloth (Fin right hand) | all clean | — | 2/2 | button gag payoff · repair captain Fin |
+| 057 | Emma (167 cm, Screen-Right kneeling hugging Fin warmly) and Fin (85 cm, Screen-Left beaming rosy cheeks) | — (stowed) | all clean | — | 2/2 | final clip · warm family hug |
+| 058 | Fin (85 cm, Screen-Left waving big to camera) and Ruby (115 cm, Screen-Right waving happily) | — (stowed) | all clean | — | 2/2 | final clip · waving goodbye to audience |

@@ -1,35 +1,26 @@
 # EP_48 — YOUTUBE & LIVE-TEACHER ESL PACKAGING (`FIN'S WONDER WORLD` · `@FinsWonderWorld8888`)
 
 ## 1. Title Options (A/B Test)
-1. **Primary:** `Fin Opened a GIANT Pop-Up Castle Book! A Friendly Mint Dragon Guarded the Gate! | Slow English Story`
-2. **Curiosity:** `Please Be Quiet! Fin's Giant Library Castle Adventure | Learn English A1–A2`
-3. **Pedagogy:** `The Dragon Is Friendly! Gentle Hands & Quiet Voices With Fin | 3D Family Animation`
+1. **Primary:** `Fin Crushed the GIANT 130cm Pop-Up Castle Flat! Torn Walls & Tape Chaos! | Slow English Story (A1–A2)`
+2. **Curiosity:** `Smashed Paper Castle Disaster! Can Fin Rebuild It Before Library Storytime? | Learn English`
+3. **Pedagogy:** `Fix the Base Before the Top! Fin's Library Castle Repair | 3D Family Comedy`
 
 ## 2. Thumbnail Prompt (`16:9` · Zero Text)
 ```text
-High-end 3D stylized family animated movie thumbnail, 16:9 widescreen, bright ~5500K cozy sunlit library reading nook, zero text overlays. Center: the GIANT 130 cm open pop-up paper castle (2 cream towers with teal cone roofs and coral flags, 4 round windows, teal arched gate, lowered coral drawbridge, 2 teal paper pines, zero printed text) resting on a round teal rug. Foreground left: Fin (85 cm curly golden-blonde toddler boy, green frog romper, wearing a soft yellow foam crown) smiling wide holding one tiny finger to his lips in a cute shush pose. Foreground center-right: cute 45 cm mint-green plush dragon with tiny coral-orange wings sitting cheerfully on the drawbridge while Ruby (115 cm, pink daisy pinafore, pink bow on anatomical left) peeks warmly behind the castle. Zero text, zero watermark.
+High-end 3D stylized family animated movie thumbnail, 16:9 widescreen, bright ~5500K cozy library reading nook daylight, zero text overlays. Center: GIANT 130 cm pastel pop-up paper castle crushed flat on the round teal rug with two ripped cardboard tower walls, detached pink turret spires, and tangled pastel masking tape! Foreground left: Fin (85 cm curly blonde toddler boy, green frog romper) gasping wide-eyed holding a detached pink paper spire with masking tape looped on his wrist and a cute mint plush dragon. Foreground right: Ruby (115 cm, pink daisy pinafore) hands on cheeks in shock. Zero text, zero watermark.
 ```
 
 ## 3. YouTube Community Poll
-**Question:** *Fin found a GIANT pop-up castle in the quiet library! How should Fin play with the castle?*
-- **A)** Bounce super loudly on the cushion! 🔊
-- **B)** Use gentle hands and a quiet whisper voice! 🤫
-- **C)** Hide under the coral drawbridge! 🏰
-- **D)** Give the friendly dragon a yellow crown! 👑
+**Question:** *Uh-oh! Fin tried to sit inside the GIANT 130 cm pop-up paper castle and crushed it completely flat! How should they rebuild it?*
+- **A)** Prop the torn walls up with soft cushions! 🛋️
+- **B)** Flatten the base, brace the torn walls inside with cardboard splints, and tape neatly! 🏰
+- **C)** Wrap giant tape loops around everything fast! 🧻
+- **D)** Yank the crumpled walls straight up! 💥
 
 ## 4. SEO Description (A1–A2 Slow English)
-Shh! Welcome to the cozy library in **Fin's Wonder World**! When Fin flips open a giant teal star book, a **130 cm Pop-Up Castle** rises taller than Ruby—and a friendly mint plush dragon guards the coral drawbridge! After one bouncy cushion wobble makes Fin's yellow crown slip over his eyes, Fin learns why **quiet voices and gentle hands** keep giant storybooks safe!
+A REAL paper-castle disaster hits **Fin's Wonder World**! When Fin climbs onto the **GIANT 130 cm pop-up castle** in the library reading nook, it collapses completely flat—ripping two tower walls, bending the drawbridge, and scattering paper spires everywhere! Watch Fin and his family fail three hilarious ways (including taping Fin to a plush dragon!) before learning to **fix the base before the top** and **be gentle with paper books**!
 
-**Today's Slow English Phrases (A1–A2):**
-- `Please be quiet.` *(Polite library manners)*
-- `The dragon is friendly.` *(Describing characters)*
-
-**5 Key Words:** `book` · `castle` · `dragon` · `quiet` · `gentle`
-
-## 5. Live Human ESL Teacher Slide Script (18-Slide Companion Outline)
-- **Slides 1–2 (Warm-Up):** Show the giant 130 cm Pop-Up Castle & mint plush dragon.
-- **Slides 3–5 (Grammar 1 — `Please be quiet.`):** Loud clap vs quiet whisper TPR drill.
-- **Slides 6–8 (Grammar 2 — `The dragon is friendly.`):** Describe characters with simple A1 adjectives (`friendly`, `gentle`, `tall`).
-- **Slides 9–13 (5 Vocabulary Cards with IPA):** `book /bʊk/`, `castle /ˈkɑː.səl/`, `dragon /ˈdræɡ.ən/`, `quiet /ˈkwaɪ.ət/`, `gentle /ˈdʒen.təl/`.
-- **Slides 14–16 (Quiz):** 3 recall questions from Scenes `003`, `017`, `035`.
-- **Slides 17–18 (Shadowing & Outro):** Repeat *"Please be quiet."* and *"The dragon is friendly."*
+## 5. Live-Teacher Slide Pack (A1–A2)
+- **Target Structure 1:** `Fix the base before the top!`
+- **Target Structure 2:** `Be gentle with paper books!`
+- **5 Core Vocabulary Words:** `castle` · `paper` · `torn` · `tape` · `gentle`

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "pass_anchors": [
+    {
+      "file": "anchors/PASS/PASS_01_ep32_001_kitchen_establishing.jpg",
+      "source": "DONE/EP_32/image/001.jpg",
+      "size": "960x540",
+      "description": "Clean ~5500K kitchen daylight, accurate Fin 85cm height & clean staging"
+    },
+    {
+      "file": "anchors/PASS/PASS_02_ep33_001_yard_character_scale.jpg",
+      "source": "DONE/EP_33/image/001.jpg",
+      "size": "960x540",
+      "description": "Clean outdoor daylight, crisp character identity & natural grounded feet"
+    },
+    {
+      "file": "anchors/PASS/PASS_03_ep38_001_clean_daylight_staging.jpg",
+      "source": "DONE/EP_38/image/001.jpg",
+      "size": "960x540",
+      "description": "Clean 3D stylized family framing, zero text/artifacts, readable expressions"
+    },
+    {
+      "file": "anchors/PASS/PASS_04_ep40_001_living_room_hook.jpg",
+      "source": "DONE/EP_40/image/001.jpg",
+      "size": "960x536",
+      "description": "Dynamic 0.0s comedy hook, clean interior ~5500K lighting, zero flames"
+    },
+    {
+      "file": "anchors/PASS/PASS_05_ep40_005_two_char_continuity.jpg",
+      "source": "DONE/EP_40/image/005.jpg",
+      "size": "960x536",
+      "description": "Two-character continuity lock, persistent background Ben on sofa, zero clone"
+    }
+  ],
+  "fail_anchors": [
+    {
+      "file": "anchors/FAIL/FAIL_D0001_ep32_023_ruby_bow_asymmetry.jpg",
+      "source": "DONE/EP_32/archive/rejected_images_round1/023_REJECTED_Girl_blowing_pinwheel_to_ducklings_3cb0f05a.jpg",
+      "size": "960x540",
+      "defect_id": "D-0001",
+      "category": "identity_asymmetry",
+      "description": "Ruby pink bow flipped to wrong side + distorted prop"
+    },
+    {
+      "file": "anchors/FAIL/FAIL_D0002_ep33_007_missing_hero_prop.jpg",
+      "source": "DONE/EP_33/archive/qc_rejected_image_v1/007_20261212-0914_v1.jpg",
+      "size": "960x540",
+      "defect_id": "D-0002",
+      "category": "missing_hero_prop",
+      "description": "Hero plush frog prop #1 disappeared from balloon"
+    },
+    {
+      "file": "anchors/FAIL/FAIL_D0003_ep33_015_kids_safety_fence.jpg",
+      "source": "DONE/EP_33/archive/qc_rejected_image_v1/015_20261212-0920_v1.jpg",
+      "size": "960x540",
+      "defect_id": "D-0003",
+      "category": "kids_safety_physics",
+      "description": "Fin perched unsafely on top of wooden fence (violates grounded feet rule)"
+    },
+    {
+      "file": "anchors/FAIL/FAIL_D0004_ep33_023_prop_leak_2d_fx.jpg",
+      "source": "DONE/EP_33/archive/qc_rejected_image_v1/023_20261212-0918_v1.jpg",
+      "size": "960x540",
+      "defect_id": "D-0004",
+      "category": "prop_leak",
+      "description": "Unplanned prop leaked from prop grid into scene"
+    },
+    {
+      "file": "anchors/FAIL/FAIL_D0005_ep33_038_floating_physics.jpg",
+      "source": "DONE/EP_33/archive/qc_rejected_image_v1/038_20261212-0922_v1.jpg",
+      "size": "960x540",
+      "defect_id": "D-0005",
+      "category": "kids_safety_physics",
+      "description": "Characters standing/floating unsafely off solid ground"
+    },
+    {
+      "file": "anchors/FAIL/FAIL_D0006_ep36_027_scale_hallucination.jpg",
+      "source": "DONE/EP_36/archive/rejected_kbv4_r2/027_91eba00b.jpg",
+      "size": "960x536",
+      "defect_id": "D-0006",
+      "category": "scale_hallucination",
+      "description": "Oversized prop hallucination / unwanted blindfold artifact"
+    }
+  ]
+}

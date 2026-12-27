@@ -3015,6 +3015,219 @@ def cmd_pack_context(args: argparse.Namespace) -> int:
 
 
 
+# ---------------------------------------------------------------------------
+# Studio QA Architecture (adopted from E:\motion\studio-core v1.0.0)
+#   - Hook 1 (Pre-Flight): verify-lock + ledger-stats + premortem
+#   - Hook 3 (Harvest):    harvest-defect + lock-qa (user-approved)
+# ---------------------------------------------------------------------------
+SKILL_ROOT_DIR = SCRIPT_DIR.parent
+QA_DIR = SKILL_ROOT_DIR / "qa"
+QA_MANIFEST_PATH = QA_DIR / "qa_manifest.json"
+DEFECT_LEDGER_PATH = QA_DIR / "DEFECT_LEDGER.json"
+
+
+def _sha256_upper(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest().upper()
+
+
+def _qa_protected_files(skill_root: Path) -> list[Path]:
+    files: list[Path] = []
+    for rel in (
+        "scripts/audit_gate.py",
+        "scripts/calibrate_critic.py",
+        "qa/BLIND_CRITIC_RUBRIC_FWW.md",
+        "qa/anchors/anchors_manifest.json",
+    ):
+        p = skill_root / rel
+        if p.is_file():
+            files.append(p)
+    for sub in ("qa/anchors/PASS", "qa/anchors/FAIL"):
+        d = skill_root / sub
+        if d.is_dir():
+            for p in sorted(d.iterdir()):
+                if p.is_file() and p.suffix.lower() in IMAGE_EXTS:
+                    files.append(p)
+    return files
+
+
+def cmd_lock_qa(args: argparse.Namespace) -> int:
+    note = str(args.approved_by_user or "").strip()
+    if not note:
+        print("❌ Refusing lock-qa: --approved-by-user is required (QA lock cannot be updated silently).", file=sys.stderr)
+        return 1
+    skill_root = Path(args.skill_root).resolve() if getattr(args, "skill_root", None) else SKILL_ROOT_DIR
+    manifest_p = skill_root / "qa" / "qa_manifest.json"
+    manifest_p.parent.mkdir(parents=True, exist_ok=True)
+    if manifest_p.exists():
+        manifest = json.loads(manifest_p.read_text(encoding="utf-8"))
+    else:
+        manifest = {
+            "standard": "E:/Finn FWW Studio QA (adopted from E:/motion studio-core v1.0.0)",
+            "core_version": "1.0.0",
+            "success_metrics": {
+                "definition": "Primary metric = user-found defects missed by gates (escapes) per episode & feedback rounds. Green reports are not a metric.",
+                "targets": {"escapes_measurable": 0, "critic_false_pass_rate_on_known_P0": 0.0},
+            },
+            "promotion_policy": {
+                "regression_test_for_fixed_defect": "auto_immediate",
+                "fail_anchor": "auto_immediate",
+                "pass_anchor": "auto_on_user_approval",
+                "threshold_or_rubric_change": "requires_critic_recalibration_and_user_lock",
+            },
+            "critic_calibration": {"status": "READY_FOR_CALIBRATION", "false_pass_rate": 0.0},
+        }
+    locked_files = {}
+    for p in _qa_protected_files(skill_root):
+        rel = p.relative_to(skill_root).as_posix()
+        locked_files[rel] = _sha256_upper(p)
+    manifest["qa_lock"] = {
+        "protected_paths": ["scripts/audit_gate.py", "scripts/calibrate_critic.py", "qa/BLIND_CRITIC_RUBRIC_FWW.md", "qa/anchors"],
+        "files": locked_files,
+        "locked_at": now_iso(),
+        "approval_note": note,
+    }
+    manifest_p.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"🔒 Locked {len(locked_files)} QA files in {manifest_p}")
+    return 0
+
+
+def cmd_verify_lock(args: argparse.Namespace) -> int:
+    skill_root = Path(args.skill_root).resolve() if getattr(args, "skill_root", None) else SKILL_ROOT_DIR
+    manifest_p = skill_root / "qa" / "qa_manifest.json"
+    if not manifest_p.exists():
+        print(f"❌ QA LOCK MISSING: {manifest_p} not found. Run lock-qa --approved-by-user ...", file=sys.stderr)
+        return 1
+    manifest = json.loads(manifest_p.read_text(encoding="utf-8"))
+    locked = (manifest.get("qa_lock") or {}).get("files") or {}
+    if not locked:
+        print("❌ QA LOCK EMPTY: no protected files registered in qa_manifest.json.", file=sys.stderr)
+        return 1
+    mismatches: list[str] = []
+    for rel, expected_sha in sorted(locked.items()):
+        p = skill_root / rel
+        if not p.is_file():
+            mismatches.append(f"MISSING: {rel}")
+        else:
+            actual = _sha256_upper(p)
+            if actual != expected_sha.upper():
+                mismatches.append(f"TAMPERED/DRIFT: {rel} (expected {expected_sha[:12]}, got {actual[:12]})")
+    if mismatches:
+        print(f"❌ QA LOCK VERIFICATION FAILED ({len(mismatches)} issue(s)):", file=sys.stderr)
+        for m in mismatches:
+            print(f"  - {m}", file=sys.stderr)
+        print("Re-calibrate critic and run `fww_autopilot.py lock-qa --approved-by-user '...'` after user approval.", file=sys.stderr)
+        return 1
+    print(f"✅ QA LOCK VERIFIED: {len(locked)} protected files match SHA-256 (locked_at={(manifest.get('qa_lock') or {}).get('locked_at')}).")
+    return 0
+
+
+def cmd_ledger_stats(args: argparse.Namespace) -> int:
+    ledger_p = Path(args.ledger).resolve() if getattr(args, "ledger", None) else DEFECT_LEDGER_PATH
+    if not ledger_p.exists():
+        print(f"❌ Defect ledger not found: {ledger_p}", file=sys.stderr)
+        return 1
+    data = json.loads(ledger_p.read_text(encoding="utf-8"))
+    defs = data.get("defects") or []
+    by_cat: dict[str, int] = {}
+    by_layer: dict[str, int] = {}
+    by_miss: dict[str, int] = {}
+    for d in defs:
+        cat = str(d.get("category") or "unknown")
+        by_cat[cat] = by_cat.get(cat, 0) + 1
+        lay = str(d.get("should_catch_layer") or "unknown")
+        by_layer[lay] = by_layer.get(lay, 0) + 1
+        mr = str(d.get("miss_reason") or "unknown")
+        by_miss[mr] = by_miss.get(mr, 0) + 1
+    print(f"=== FWW DEFECT LEDGER STATS ({len(defs)} defects) ===")
+    print("  Top categories :", sorted(by_cat.items(), key=lambda kv: (-kv[1], kv[0]))[:8])
+    print("  By catch layer :", sorted(by_layer.items()))
+    print("  By miss_reason :", sorted(by_miss.items()))
+    return 0
+
+
+def cmd_harvest_defect(args: argparse.Namespace) -> int:
+    ledger_p = Path(args.ledger).resolve() if getattr(args, "ledger", None) else DEFECT_LEDGER_PATH
+    if not ledger_p.exists():
+        print(f"❌ Defect ledger not found: {ledger_p}", file=sys.stderr)
+        return 1
+    data = json.loads(ledger_p.read_text(encoding="utf-8"))
+    entry = json.loads(args.json)
+    valid_layers = set(data.get("valid_layers") or ["T1_TEXT_GATE", "T2_AUTO_QC", "T3_BLIND_CRITIC", "T4_QA_LOCK"])
+    valid_miss = set(data.get("valid_miss_reasons") or ["no_test", "threshold_too_loose", "critic_missing_anchor", "critic_ignored", "unmeasurable"])
+    required = ("episode", "clip_or_scene", "category", "severity", "description", "should_catch_layer", "miss_reason", "fix")
+    missing = [k for k in required if not str(entry.get(k) or "").strip()]
+    if missing:
+        print(f"❌ HARVEST REJECTED: missing required fields: {missing}", file=sys.stderr)
+        return 1
+    if entry["should_catch_layer"] not in valid_layers:
+        print(f"❌ HARVEST REJECTED: invalid should_catch_layer '{entry['should_catch_layer']}' (allowed: {sorted(valid_layers)})", file=sys.stderr)
+        return 1
+    if entry["miss_reason"] not in valid_miss:
+        print(f"❌ HARVEST REJECTED: invalid miss_reason '{entry['miss_reason']}' (allowed: {sorted(valid_miss)})", file=sys.stderr)
+        return 1
+    defs = data.setdefault("defects", [])
+    if not entry.get("id"):
+        nums = [int(m.group(1)) for d in defs if (m := re.match(r"D-(\d+)", str(d.get("id", ""))))]
+        entry["id"] = f"D-{(max(nums) + 1) if nums else 1:04d}"
+    entry.setdefault("regression_test", None)
+    entry.setdefault("anchor", None)
+    entry["logged_at"] = now_iso()
+    defs.append(entry)
+    ledger_p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"✅ Harvested defect {entry['id']} ({entry['category']}, {entry['severity']}, {entry['miss_reason']}) -> {ledger_p}")
+    return 0
+
+
+def cmd_premortem(args: argparse.Namespace) -> int:
+    ep_dir = Path(args.ep_dir).resolve()
+    ep_dir.mkdir(parents=True, exist_ok=True)
+    ep_id = get_ep_id_from_dir(ep_dir)
+    ledger_p = Path(args.ledger).resolve() if getattr(args, "ledger", None) else DEFECT_LEDGER_PATH
+    if not ledger_p.exists():
+        print(f"❌ Defect ledger not found: {ledger_p}", file=sys.stderr)
+        return 1
+    data = json.loads(ledger_p.read_text(encoding="utf-8"))
+    defs = data.get("defects") or []
+    grouped: dict[str, list[dict]] = {}
+    for d in defs:
+        cat = str(d.get("category") or "unknown")
+        grouped.setdefault(cat, []).append(d)
+    ranked = sorted(grouped.items(), key=lambda kv: (-len(kv[1]), -sum(1 for x in kv[1] if x.get("severity") == "P0"), kv[0]))[:5]
+
+    lines = [
+        f"# {ep_label(ep_id)} — PRE-MORTEM RISK PLAN (Auto-Generated from DEFECT_LEDGER.json)",
+        "",
+        f"> **Hook 1 (Pre-Flight Sync):** Sinh tự động lúc `{now_iso()}` từ `{len(defs)}` lỗi lịch sử trong `qa/DEFECT_LEDGER.json`. Rà toàn bộ 5 rủi ro tái phạm cao nhất trước khi viết KB/Prompt hoặc render.",
+        "",
+        "## Top 5 Rủi Ro Tái Phạm Cao Nhất & Cách Chặn",
+        "",
+        "| # | Category | Số lần | Tầng chặn | Biện pháp chặn bắt buộc | Anchor / Test liên quan |",
+        "| :---: | :--- | :---: | :---: | :--- | :--- |",
+    ]
+    for idx, (cat, items) in enumerate(ranked, 1):
+        sample = items[0]
+        layers = ", ".join(sorted({str(x.get("should_catch_layer") or "-") for x in items}))
+        fixes = "; ".join(dict.fromkeys(str(x.get("fix") or "-") for x in items))[:140]
+        refs = [str(x["anchor"]) for x in items if x.get("anchor")] + [str(x["regression_test"]) for x in items if x.get("regression_test")]
+        ref_str = ", ".join(dict.fromkeys(refs))[:100] or "-"
+        lines.append(f"| {idx} | `{cat}` | {len(items)} | `{layers}` | {fixes} | `{ref_str}` |")
+    lines += [
+        "",
+        "## Checklist Trước Khi Khóa Bước 3 / 4",
+        "- [ ] Đã chạy `fww_autopilot.py verify-lock` (SHA-256 QA lock PASS).",
+        "- [ ] Đã đối chiếu `CHECKPOINT1_REVIEW` & khóa `00_visual_truth` sau khi người dùng duyệt.",
+        "- [ ] Sau render: chạy `Auto-QC` (Tầng 2) + `Blind Critic` đọc mù (`BLIND_CRITIC_RUBRIC_FWW.md`, Tầng 3); nếu trượt sau 2 vòng sửa → báo trung thực toàn bộ lỗi còn lại.",
+    ]
+    out_p = Path(args.out).resolve() if getattr(args, "out", None) else (ep_dir / "PREMORTEM.md")
+    out_p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Wrote {out_p} (Top {len(ranked)} risks from {len(defs)} historical defects)")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=f"FWW v7.8 Episode Autopilot & Self-Healing Orchestrator CLI ({SKILL_VERSION})")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -3104,6 +3317,25 @@ def main() -> int:
     p_vt.add_argument("--ep-dir", required=True)
     p_vt.add_argument("--draft", action="store_true", help="Write a non-binding DRAFT (blocked from Phase 2)")
 
+    p_vl = sub.add_parser("verify-lock", help="Hook 1 (Tier 4): Verify SHA-256 QA lock in qa/qa_manifest.json")
+    p_vl.add_argument("--skill-root", help="Optional override path to skill root")
+
+    p_lq = sub.add_parser("lock-qa", help="Re-lock QA scripts/rubric/anchors SHA-256 hashes (requires --approved-by-user)")
+    p_lq.add_argument("--approved-by-user", required=True, help="Explicit user approval note")
+    p_lq.add_argument("--skill-root", help="Optional override path to skill root")
+
+    p_ls = sub.add_parser("ledger-stats", help="Print defect counts by category, layer, and miss_reason from DEFECT_LEDGER.json")
+    p_ls.add_argument("--ledger", help="Optional path to DEFECT_LEDGER.json")
+
+    p_hd = sub.add_parser("harvest-defect", help="Hook 3: Append a structured defect entry into DEFECT_LEDGER.json")
+    p_hd.add_argument("--json", required=True, help="JSON object describing the defect")
+    p_hd.add_argument("--ledger", help="Optional path to DEFECT_LEDGER.json")
+
+    p_pm = sub.add_parser("premortem", help="Hook 1: Generate EP_XX/PREMORTEM.md from Top-5 recurring risks in DEFECT_LEDGER.json")
+    p_pm.add_argument("--ep-dir", required=True)
+    p_pm.add_argument("--ledger", help="Optional path to DEFECT_LEDGER.json")
+    p_pm.add_argument("--out", help="Optional output path (default: <ep-dir>/PREMORTEM.md)")
+
     p_pc = sub.add_parser("pack-context", help="Pre-pack compact read-only L0 episode & phase context (suppresses empty templates & superseded rows)")
     p_pc.add_argument("--ep-dir", required=True)
     p_pc.add_argument("--phase", default="auto", choices=["auto", "1", "2", "3", "4", "5"])
@@ -3119,6 +3351,8 @@ def main() -> int:
         "verify-render": cmd_verify_render, "ingest-render": cmd_ingest_render,
         "suggest-video-modes": cmd_suggest_video_modes, "compile-seedance": cmd_compile_seedance,
         "sync-state": cmd_sync_state, "status-all": cmd_status_all, "init-visual-truth": cmd_init_visual_truth,
+        "verify-lock": cmd_verify_lock, "lock-qa": cmd_lock_qa, "ledger-stats": cmd_ledger_stats,
+        "harvest-defect": cmd_harvest_defect, "premortem": cmd_premortem,
         "pack-context": cmd_pack_context,
     }[args.cmd](args)
 

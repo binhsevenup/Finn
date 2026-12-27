@@ -1,117 +1,117 @@
 # EP_49 — THOẠI TIẾNG ANH (001–058)
 
-001 | Fin: Whoa! A giant snowman!
+001 | Fin: I put the red hat on top!
 
-002 | Ruby: Oops! His nose slid down!
+002 | Ruby: Oh no! The head smashed to crumbs!
 
-003 | Fin: Brrr! It is cold today!
+003 | Fin: Wait! Penguin knocked the middle down!
 
-004 | Fin: Look! A baby penguin!
+004 | Ben: Whoa! Our giant snowman is gone!
 
-005 | Ben: We brought a hat and scarf!
+005 | Emma: Five minutes till snowman judging!
 
-006 | Alex: Snowballs on the sled!
+006 | Fin: Make a giant head! Super fast!
 
-007 | Fin: Silly belly nose, penguin!
+007 | Ben: Whoa... this head is way too heavy!
 
-008 | Ruby: Stay on the face, carrot!
+008 | Ben: Brrr! Snow shower on Dad!
 
-009 | Alex: Haha! It slid right back!
+009 | Ruby: Pile more snow! Hurry up!
 
-010 | Fin: Wheee! Slide, little penguin!
+010 | Fin: Nose goes in... oh no, it fell apart!
 
-011 | Emma: It is cold today. Stay warm!
+011 | Alex: Hey! Penguin took our snowman arm!
 
-012 | Fin: Look! Penguin brought the scarf!
+012 | Emma: Almost ready for judging photos?
 
-013 | Ruby: Let's wrap the teal scarf!
+013 | Ben: Wait three minutes! Adding sparkles!
 
-014 | Alex: Around the neck! Nice and snug!
+014 | Emma: Okay! Three minutes! Grabbing mittens!
 
-015 | Ben: Whoa! Good sled catch!
+015 | Alex: Roll it down the hill! Instant giant!
 
-016 | Fin: Put the hat on top!
+016 | Ben: Whoa! Way too big! Stop it!
 
-017 | Fin: It is so tall! Up high!
+017 | Fin: I broke our snowman... now it is a mess.
 
-018 | Ruby: Come help us, little penguin!
+018 | Ben: Wait! This giant ball is our STRONG BASE!
 
-019 | Emma: Pack the snow nice and firm!
+019 | Fin: Big on bottom, small on top!
 
-020 | Fin: Pat, pat! Nice and cold!
+020 | Fin: Mini snow for you! Twig for us!
 
-021 | Alex: Both twig arms are strong!
+021 | Ben: Pack the bottom wide and flat!
 
-022 | Ruby: Good job, helper penguin!
+022 | Alex: Not too big! Just medium size!
 
-023 | Ben: Ready to put the hat on top?
+023 | Ben: Right in the center—press firm!
 
-024 | Fin: Wait! I have an idea!
+024 | Fin: Snow glue! Strong and tight!
 
-025 | Fin: Put the hat on top!
+025 | Ruby: Small, round, and super firm!
 
-026 | Ruby: Careful! That hat is bouncy!
+026 | Ben: Big, medium, small—perfect balance!
 
-027 | Fin: One, two, three, up!
+027 | Alex: Smooth and shiny like a trophy!
 
-028 | Alex: Whoa, watch where it lands!
+028 | Ruby: Left arm in! Right arm in!
 
-029 | Fin: Go up! Land on top!
+029 | Fin: One, two, three belly buttons!
 
-030 | Ruby: Haha! Now his arm has a hat!
+030 | Fin: Push straight in! Perfect nose!
 
-031 | Fin: Now toss the scarf up!
+031 | Ben: Ask for help when it is high!
 
-032 | Fin: Haha! Hat on the penguin!
+032 | Fin: Look, penguin! Your own mini snowman!
 
-033 | Ruby: Peek-a-boo, little penguin!
+033 | Alex: Clearing clean! Judging ready!
 
-034 | Fin: Daddy, help me reach top!
+034 | Fin: Ask for help when it is too high!
 
-035 | Emma: Firm snow holds the nose!
+035 | Emma: Whoa! A giant snowman AND a mini one!
 
-036 | Ruby: Thank you, helper penguin!
+036 | Fin: I jumped and smashed it... we rebuilt it!
 
-037 | Fin: Put the hat on top!
+037 | Emma: First prize for strongest teamwork!
 
-038 | Ben: Right on top! Amazing job!
+038 | Fin: Yay! Good job, little penguin!
 
-039 | Alex: Best giant snowman ever!
+039 | Ben: Best snow shower I ever had!
 
-040 | Fin: Yay! Happy dance, penguin!
+040 | Alex: Big, medium, small—unbreakable!
 
-041 | Emma: Neat snowballs on the sled!
+041 | Ben: Warm cocoa time at the pavilion!
 
-042 | Ben: Let's walk by the ice rink!
+042 | Ruby: Mmm! Warm cocoa after hard work!
 
-043 | Ruby: Look how bright the ice is!
+043 | Fin: Look how shiny the ice is!
 
-044 | Alex: Go, little penguin! Smooth!
+044 | Fin: Zoom, penguin! Slide on the ice!
 
-045 | Fin: It is cold, but I am warm!
+045 | Alex: Shovel put away! Ready for next snow!
 
-046 | Emma: Time for our snowman photo!
+046 | Ruby: Look how tall and strong it stands!
 
-047 | Ruby: Big smile with our snowman!
+047 | Emma: Smile! Best winter memory!
 
-048 | Ben: Teamwork built this giant!
+048 | Ben: Big on bottom, small on top—always!
 
-049 | Fin: High-five, little penguin!
+049 | Fin: Stay strong, little snowman!
 
-050 | Emma: Cold day, warm teamwork!
+050 | Ruby: That was our hardest fix yet!
 
-051 | Alex: Sled is ready to go home!
+051 | Alex: You asked for help like a pro!
 
-052 | Ruby: Bye-bye, Mr. Snowman!
+052 | Fin: Bye-bye, little penguin friend!
 
-053 | Ben: Straight nose! Perfect hat!
+053 | Ben: Not a single crack! Rock solid!
 
-054 | Fin: See you soon, penguin!
+054 | Fin: We fixed the giant snowman!
 
-055 | Fin: Ooh! A mini snowman?
+055 | Ben: Hey! Another snow shower?!
 
-056 | Ruby: Put a tiny hat on top!
+056 | Fin: Haha! Ask for help, Daddy!
 
-057 | Fin: It is cold today! Hehe!
+057 | Emma: So proud of you, little builder!
 
-058 | Fin: Bye-bye! Stay warm, friends!
+058 | Fin: Bye-bye, friends! Ask for help!

@@ -53,6 +53,7 @@ Với loại B/C, trước khi ghi file sản xuất đầu tiên, Agent phải:
 ### 0.5 Cổng bàn giao (lớp bảo đảm thực sự)
 
 - **Không vượt cổng = Không bàn giao:** Mọi file sản xuất tạo mới/chỉnh sửa phải qua `audit_gate.py` / `fww_autopilot.py gate-check` đạt **`0 errors`** và đúng `output_formats.md` trước khi báo hoàn thành.
+- **Kiểm duyệt 4 Tầng & 3 Hook (`qa/BLIND_CRITIC_RUBRIC_FWW.md`, `qa/DEFECT_LEDGER.json`):** (1) *Pre-Flight:* `verify-lock` + `premortem`; (2) *Auto-Audit:* `Auto-QC` + Blind Critic đọc mù (`FAIL` mặc định, `>=3` lỗi, cấm giả xanh); (3) *Harvest:* `harvest-defect`, sửa QA phải `lock-qa`.
 - **Luật `3-Strike → L0` & `Zero-Trust Secret` (`references/design_decisions.md` §6):** Lỗi/thao tác cơ học lặp `>= 3` lần phải ghi `lessons_XX.md` và biên dịch xuống `L0` (`audit_gate.py`/`fww_autopilot.py`, ưu tiên máy kiểm hơn kéo dài tài liệu). Cấm dán raw API key/token/`hatch_sess` vào chat hay hồ sơ `EP_XX` (`audit_gate.py` chặn cứng `SECRET LEAK`).
 - **Ngân sách kích thước:** `AGENTS.md` phải giữ **`< 20,000 bytes`** (trần nạp 24 KB). Chi tiết mới đưa vào `references/`, ở đây chỉ để tóm tắt + đường dẫn.
 
