@@ -1,0 +1,40 @@
+{
+  "jobid": "task_ea1102ac88f54b5ba7a4",
+  "displayJobId": "j1798513901000-task_ea1102ac88f54b5ba7a4-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-29T03:11:41Z",
+  "createdAtMs": 1798513901000,
+  "updatedAtMs": 1798514039000,
+  "prompt": "Create ONE 6 seconds video, 16:9, 24fps, EP47 M15 scene 058 (final episode farewell shot). Generate in one clean take.\nREFS in order: image_1 Ben, image_2 Fin conductor, image_3 Alex, image_4 Emma, image_5 Ruby, image_6 sunny pastel toy train station env, image_7 giant locomotive hero, image_8 props grid (identification only, zero grids or text), image_9 end-057 anchor (sunny station room, Emma hugging Fin beside restored 110 cm locomotive, whole family together). Scene 058 stays cleanly in the same sunny station room.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny daylight, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly ONE shot, zero cuts. Only Fin speaks; Emma, Ben, Alex, Ruby keep lips closed while smiling and waving. Zero character teleportation or duplicates. Strictly dry diegetic foley and dialogue, ZERO music.\nCHARACTERS: Fin (image_2, 85 cm, navy conductor cap gold star LOCKED on head, teal vest, red neckerchief, frog romper). Ruby (image_5, 115 cm, freckles, LARGE pink bow anatomical left / viewer-right, pink daisy pinafore). Emma (image_4, 167 cm). Ben (image_1, 180 cm). Alex (image_3, 130 cm).\nLOCOMOTIVE LOCK: Restored 110 cm red-bodied teal-roofed locomotive behind them on straight station tracks (1 gold star, upright teal chimney, 4 teal-rimmed wheels).\nSHOT (0.0-6.0s · Scene 058) Wide Closing Station Two-Shot, 28mm: Standing happily in front of the restored locomotive at the sunny station platform, Conductor Fin and Ruby wave cheerful big farewell goodbyes straight to the audience while Mom Emma, Dad Ben, and Alex stand beside them waving warmly with lips firmly closed. Hold steady happy farewell wave cleanly 3.5s-6.0s for finale. Sound: joyful farewell cheer, sunny station ambience, zero music. Fin speaks (0.4s-3.0s) in a bright high US young toddler boy voice: \"Bye-bye, friends! Slow and steady!\" STOP.",
+  "accountId": "4d85de13b456",
+  "account": "aikr9jfuji6@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 6,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/a0742c34cb9a44b8bea022c23d53b589.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/a0742c34cb9a44b8bea022c23d53b589.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/a0742c34cb9a44b8bea022c23d53b589.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/a0742c34cb9a44b8bea022c23d53b589.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:a0742c34cb9a44b8bea022c23d53b589.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 6946851,
+        "url": "http://127.0.0.1:8090/v1/media/a0742c34cb9a44b8bea022c23d53b589.mp4"
+      }
+    ]
+  }
+}

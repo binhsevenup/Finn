@@ -1,0 +1,40 @@
+{
+  "jobid": "task_7e732030025a4ad58258",
+  "displayJobId": "j1798464821000-task_7e732030025a4ad58258-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T13:33:41Z",
+  "createdAtMs": 1798464821000,
+  "updatedAtMs": 1798465021000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_4, image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (011 to 012): Thinking the fallen wooden branch is a toy, the 45 cm baby penguin picks up the snowman's twig arm in its orange beak and waddles proudly toward the snowy bench! Immediately after, Mom Emma walks along the sunny snowy park walkway heading toward the clearing with her camera! Hold the final reaction pose steadily. STOP. Native audio: happy penguin chirp, amused surprised brother yell; crunching winter boot steps, cheerful mom voice, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Hey! Penguin took our snowman arm!\" Emma responds in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (4.5s-8.2s): \"Almost ready for judging photos?\"",
+  "accountId": "3d45c852982b",
+  "account": "hlo0cfz2lj4@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/39141605960d427386528106bcc4bcfc.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/39141605960d427386528106bcc4bcfc.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/39141605960d427386528106bcc4bcfc.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/39141605960d427386528106bcc4bcfc.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:39141605960d427386528106bcc4bcfc.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10260747,
+        "url": "http://127.0.0.1:8090/v1/media/39141605960d427386528106bcc4bcfc.mp4"
+      }
+    ]
+  }
+}

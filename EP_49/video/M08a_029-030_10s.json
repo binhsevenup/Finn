@@ -1,0 +1,40 @@
+{
+  "jobid": "task_302f76a394d848b5a2e7",
+  "displayJobId": "j1798458068000-task_302f76a394d848b5a2e7-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:41:08Z",
+  "createdAtMs": 1798458068000,
+  "updatedAtMs": 1798458218000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_4 (props ep49 giant snowman hero); image_5 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_3. Keep exact 3D characters: image_1 (Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped)); image_2 (Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf)). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (029 to 030): Fin presses the three round black buttons cleanly down the middle tier while Dad Ben sets the cheerful eyes and curved smile on the head! Immediately after, Instead of jumping on the scarf, Fin asks Dad Ben for a safe lift—and pushes the orange carrot straight and snug right into the snowman's face! Hold the final reaction pose steadily. STOP. Native audio: neat snow press taps, happy counting; crisp carrot push into firm snow, joyful toddler laugh, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"One, two, three belly buttons!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Push straight in! Perfect nose!\"",
+  "accountId": "db2458f327a9",
+  "account": "x8ey4pxlcnb@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/232adc9035804c839d5281bf3fddc5f7.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/232adc9035804c839d5281bf3fddc5f7.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/232adc9035804c839d5281bf3fddc5f7.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/232adc9035804c839d5281bf3fddc5f7.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:232adc9035804c839d5281bf3fddc5f7.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9796777,
+        "url": "http://127.0.0.1:8090/v1/media/232adc9035804c839d5281bf3fddc5f7.mp4"
+      }
+    ]
+  }
+}

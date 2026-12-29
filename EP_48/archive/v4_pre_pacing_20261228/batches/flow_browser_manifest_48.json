@@ -1,0 +1,1571 @@
+{
+  "episode_id": "EP_48",
+  "generated_at": "2026-12-27T09:04:20+07:00",
+  "flow_hard_rules": {
+    "image_model": "Nano Banana 2.1",
+    "image_credit_cost": 0,
+    "aspect_ratio": "16:9",
+    "outputs_per_prompt": 1,
+    "ignore_low_credit_banner_for_images": true,
+    "never_use_playwright_filechooser_on_flow": true,
+    "never_attach_scale_charts": [
+      "group_scale_*",
+      "props_scale_*"
+    ],
+    "clear_prompt_box_after_wave_submit": true,
+    "flow_grid_order_warning": "Newest tiles appear TOP-LEFT first (e.g. 014 -> 010); verify prompt text before saving NNN.jpg.",
+    "non_blocking_4k_policy": "Download 4K Upscaled (5504x3072) strictly 1-at-a-time with 3-4s pause. On 'Upscaling failed!' toast: NEVER spam retry and NEVER pause remaining image waves — save 1K Original size immediately, log scene in pending_4k, and continue generating through the final scene."
+  },
+  "ingredients": {
+    "reused_master_assets_check_flow_library_first": [
+      {
+        "code": "char_fin",
+        "tool_tag": "@char_fin",
+        "plain_name": "Fin",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\char_fin.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ruby",
+        "tool_tag": "@char_ruby",
+        "plain_name": "Ruby",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\char_ruby.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_42_nook_giant_castle_open_ep48",
+        "tool_tag": "@env_42_nook_giant_castle_open_ep48",
+        "plain_name": "the nook with the open pop-up castle",
+        "source": "[VARIANT: rendered PASS 2026-12-25]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\env_42_nook_giant_castle_open_ep48.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_alex",
+        "tool_tag": "@char_alex",
+        "plain_name": "Alex",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\char_alex.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben",
+        "tool_tag": "@char_ben",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\char_ben.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_emma",
+        "tool_tag": "@char_emma",
+        "plain_name": "Emma",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\char_emma.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ],
+    "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "props_ep48_popup_castle_hero",
+        "tool_tag": "@props_ep48_popup_castle_hero",
+        "plain_name": "the giant pop-up castle book",
+        "source": "[NEW: EP_48]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\props_ep48_popup_castle_hero.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_42_reading_nook_story_corner",
+        "tool_tag": "@env_42_reading_nook_story_corner",
+        "plain_name": "the reading nook story corner",
+        "source": "[NEW: EP_48]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\env_42_reading_nook_story_corner.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "props_ep48_grid",
+        "tool_tag": "@props_ep48_grid",
+        "plain_name": "prop #N",
+        "source": "[NEW: EP_48]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\props_ep48_grid.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "creature_plush_dragon_ep48",
+        "tool_tag": "@creature_plush_dragon_ep48",
+        "plain_name": "the mint plush dragon",
+        "source": "[NEW: EP_48]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\creature_plush_dragon_ep48.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "env_41_cozy_library_hall",
+        "tool_tag": "@env_41_cozy_library_hall",
+        "plain_name": "the cozy library hall",
+        "source": "[NEW: EP_48]",
+        "local_ref_path": "E:\\Finn\\EP_48\\refs\\env_41_cozy_library_hall.png",
+        "studio_director_group": "fixed (auto)"
+      }
+    ]
+  },
+  "pilot_wave_4": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "sequential_waves_of_5": [
+    {
+      "wave_index": 1,
+      "scene_ids": [
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 2,
+      "scene_ids": [
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 3,
+      "scene_ids": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 4,
+      "scene_ids": [
+        "020",
+        "021",
+        "022",
+        "023",
+        "024"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 5,
+      "scene_ids": [
+        "025",
+        "026",
+        "027",
+        "028",
+        "029"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 6,
+      "scene_ids": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 7,
+      "scene_ids": [
+        "035",
+        "036",
+        "037",
+        "038",
+        "039"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 8,
+      "scene_ids": [
+        "040",
+        "041",
+        "042",
+        "043",
+        "044"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 9,
+      "scene_ids": [
+        "045",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 10,
+      "scene_ids": [
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "mode": "sequential_5_concurrent"
+    },
+    {
+      "wave_index": 11,
+      "scene_ids": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "mode": "sequential_5_concurrent"
+    }
+  ],
+  "ingredient_grouped_waves_of_5": [
+    {
+      "wave_index": 1,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "020",
+        "023",
+        "028",
+        "035"
+      ]
+    },
+    {
+      "wave_index": 2,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "010",
+        "029",
+        "033",
+        "042"
+      ]
+    },
+    {
+      "wave_index": 3,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "007",
+        "016",
+        "031"
+      ]
+    },
+    {
+      "wave_index": 4,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "048",
+        "055",
+        "056"
+      ]
+    },
+    {
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "011",
+        "027",
+        "044"
+      ]
+    },
+    {
+      "wave_index": 6,
+      "shared_ingredients": [
+        "char_ben",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "017",
+        "030",
+        "046"
+      ]
+    },
+    {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "006",
+        "025",
+        "036"
+      ]
+    },
+    {
+      "wave_index": 8,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ben",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "024",
+        "037"
+      ]
+    },
+    {
+      "wave_index": 9,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "009",
+        "047"
+      ]
+    },
+    {
+      "wave_index": 10,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "014",
+        "022"
+      ]
+    },
+    {
+      "wave_index": 11,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "026",
+        "043"
+      ]
+    },
+    {
+      "wave_index": 12,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "008",
+        "021"
+      ]
+    },
+    {
+      "wave_index": 13,
+      "shared_ingredients": [
+        "char_alex",
+        "char_fin",
+        "env_41_cozy_library_hall"
+      ],
+      "scene_ids": [
+        "052"
+      ]
+    },
+    {
+      "wave_index": 14,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "049"
+      ]
+    },
+    {
+      "wave_index": 15,
+      "shared_ingredients": [
+        "char_alex",
+        "char_ruby",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "034"
+      ]
+    },
+    {
+      "wave_index": 16,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "env_41_cozy_library_hall"
+      ],
+      "scene_ids": [
+        "051"
+      ]
+    },
+    {
+      "wave_index": 17,
+      "shared_ingredients": [
+        "char_ben",
+        "char_emma",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "040"
+      ]
+    },
+    {
+      "wave_index": 18,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "054"
+      ]
+    },
+    {
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_ben",
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "018"
+      ]
+    },
+    {
+      "wave_index": 20,
+      "shared_ingredients": [
+        "char_ben",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "012"
+      ]
+    },
+    {
+      "wave_index": 21,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "057"
+      ]
+    },
+    {
+      "wave_index": 22,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "038"
+      ]
+    },
+    {
+      "wave_index": 23,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "045"
+      ]
+    },
+    {
+      "wave_index": 24,
+      "shared_ingredients": [
+        "char_emma",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "039"
+      ]
+    },
+    {
+      "wave_index": 25,
+      "shared_ingredients": [
+        "char_emma",
+        "char_ruby",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "041"
+      ]
+    },
+    {
+      "wave_index": 26,
+      "shared_ingredients": [
+        "char_emma",
+        "env_41_cozy_library_hall"
+      ],
+      "scene_ids": [
+        "015"
+      ]
+    },
+    {
+      "wave_index": 27,
+      "shared_ingredients": [
+        "char_emma",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "005"
+      ]
+    },
+    {
+      "wave_index": 28,
+      "shared_ingredients": [
+        "char_emma",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "013"
+      ]
+    },
+    {
+      "wave_index": 29,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "creature_plush_dragon_ep48",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "058"
+      ]
+    },
+    {
+      "wave_index": 30,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_41_cozy_library_hall"
+      ],
+      "scene_ids": [
+        "053"
+      ]
+    },
+    {
+      "wave_index": 31,
+      "shared_ingredients": [
+        "char_fin",
+        "char_ruby",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid",
+        "props_ep48_popup_castle_hero"
+      ],
+      "scene_ids": [
+        "032"
+      ]
+    },
+    {
+      "wave_index": 32,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "050"
+      ]
+    },
+    {
+      "wave_index": 33,
+      "shared_ingredients": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "scene_ids": [
+        "019"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "job_name": "ep48_img_001",
+      "output_filename": "001.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 2047,
+      "prompt_sha256": "11c862616abab0cf",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep48_popup_castle_hero, @env_42_nook_giant_castle_open_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). HOOK BEAT 1 (0.0s MISTAKE): Excited to sit inside the GIANT 130 cm pastel pop-up paper castle on the round teal rug, Fin steps straight onto the giant cardstock book page and leans onto the cardboard castle tower—CREAAAK! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — giant 130 cm open pop-up paper castle starting to buckle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Reading Nook Dynamic Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: disaster 0.0s · Fin leans onto paper tower of 130cm pop-up castle. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "002",
+      "job_name": "ep48_img_002",
+      "output_filename": "002.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1979,
+      "prompt_sha256": "06f1d2f9035226c7",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). HOOK BEAT 2 (REAL BREAKAGE): CRUMPLE-RIIIP! The entire 130 cm pastel cardstock pop-up castle collapses completely flat onto the teal rug—two cardboard tower walls tear open at the fold seams and the paper drawbridge bends clean in half! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — flattened crumpled 130 cm pop-up paper castle with 2 torn tower walls and bent drawbridge. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Dynamic Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: disaster stage 1 · 130cm pop-up castle crushed flat + 2 torn tower walls. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "003",
+      "job_name": "ep48_img_003",
+      "output_filename": "003.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1849,
+      "prompt_sha256": "cb8ea40ae71e4484",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). HOOK BEAT 3 (FULL MESS): Detached pastel-pink cardstock turret roofs, tiny paper flags, and the 45 cm soft mint plush dragon tumble out across the round teal rug surrounded by bent cardboard walls! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — detached pink paper turret roofs, flags, bent castle walls, and mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Close Rug Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: disaster stage 2 · detached paper turret roofs and scattered flags. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "004",
+      "job_name": "ep48_img_004",
+      "output_filename": "004.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1868,
+      "prompt_sha256": "e8356ff61a17765b",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). HOOK BEAT 4 (STAKES LOCK): High diagonal view of the reading nook disaster: the once-tall 130 cm pop-up castle lies flattened, torn, and bent across the teal rug with loose spires scattered everywhere—right before Mom Emma's Storytime! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 7 (row 3 col 1, high diagonal overview of cozy reading nook, round teal rug, and wooden archway). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — flattened torn 130 cm paper castle surrounded by loose paper spires and cushions. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** High Overview Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: disaster locked · flattened torn 130cm pop-up castle on rug. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "005",
+      "job_name": "ep48_img_005",
+      "output_filename": "005.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1619,
+      "prompt_sha256": "5eb6d2c3001586d0",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Out in the bright quiet library hall, Mom Emma gathers wordless picture books and calls softly toward the reading nook—unaware the giant pop-up castle is smashed flat inside! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 2 (row 1 col 2, straight-on view of bright sunlit library hall with low wooden bookshelves (wordless colored spines only) and round reading table). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — wordless colored books. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Library Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: ticking clock · Emma starting Storytime in 5 minutes. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "006",
+      "job_name": "ep48_img_006",
+      "output_filename": "006.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1826,
+      "prompt_sha256": "335098354124efe7",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Panicking, Fin grabs the bent cardboard tower wall with both hands and yanks straight up—making the torn paper seam rip even wider with a loud ZIIIP! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — crumpled 130 cm paper castle with widening ripped seam. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: failed fix 1 · yanking bent wall tears seam wider. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "007",
+      "job_name": "ep48_img_007",
+      "output_filename": "007.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1791,
+      "prompt_sha256": "f41962c2d47cc384",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Fin shoves the detached pink cardstock spire onto the bent tower—it tips upside-down like a goofy crumpled ice-cream cone and slides right off onto the rug! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — crumpled paper castle with upside-down slipping turret cone. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: failed fix 1 · turret roof flops upside-down off crumpled tower. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "008",
+      "job_name": "ep48_img_008",
+      "output_filename": "008.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1761,
+      "prompt_sha256": "3c3a2a19f0068790",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Ruby tries bending the creased cardboard drawbridge straight by hand, but the weakened fold line flops limply sideways onto the teal rug! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — bent limp cardboard drawbridge on flattened castle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Close Low Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: failed fix 1 · creased drawbridge flops limply. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "009",
+      "job_name": "ep48_img_009",
+      "output_filename": "009.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1699,
+      "prompt_sha256": "31023e72fa15280d",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Grabbing a big roll of pastel craft masking tape from the nook shelf, Alex unrolls huge long strips while Fin eagerly grabs a sticky ribbon! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 4 (row 2 col 1, left angle beside curved cream sofa pillows looking across round teal story rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — long messy strips of pastel masking tape. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: failed fix 2 · chaotic over-taping begins. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "010",
+      "job_name": "ep48_img_010",
+      "output_filename": "010.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1849,
+      "prompt_sha256": "224a3a98995a894c",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). Trying to tape the torn tower fast, Fin accidentally loops a long strip of pastel masking tape around his wrist, the torn castle wall, AND the 45 cm mint plush dragon's tail! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — tangled masking tape linking castle wall and mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Close Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: disaster escalates · Fin, plush dragon, and castle wall taped together. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "011",
+      "job_name": "ep48_img_011",
+      "output_filename": "011.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1896,
+      "prompt_sha256": "6fb945b83f46797f",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). When Fin pulls his taped wrist back to free the mint dragon, the sticky tape tugs the entire left cardboard castle wall sideways—pulling down the second tower in a loud paper crumple! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — collapsed torn 130 cm paper castle with tangled masking tape everywhere. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Reading Nook Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: disaster escalates · tape tug collapses second tower. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "012",
+      "job_name": "ep48_img_012",
+      "output_filename": "012.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1791,
+      "prompt_sha256": "2bf111f32023d503",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Untangling the sticky mess, a stray loop of pastel masking tape sticks comically right across Dad Ben's glasses rim while the crumpled castle lies flatter than ever! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 3 (row 1 col 3, corner view showing wooden archway to library hall and low wordless shelves). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — messy ball of tangled masking tape; flat torn paper castle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: mess escalates · stray tape on Ben glasses; castle still flat. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "013",
+      "job_name": "ep48_img_013",
+      "output_filename": "013.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1508,
+      "prompt_sha256": "b3c140e750793253",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). NEAR-MISS: Mom Emma steps to the warm wooden library archway smiling—about to look straight down at the round teal rug! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 9 (row 3 col 3, sunny archway view framing warm wood library shelves beyond the reading nook). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — wordless picture book. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Archway Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: near-miss · Emma peeking into reading nook. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "014",
+      "job_name": "ep48_img_014",
+      "output_filename": "014.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1874,
+      "prompt_sha256": "413de54f30924b80",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Quickly holding big coral and yellow floor cushions in front of the flattened torn cardboard castle, Ruby and Alex flash huge innocent grins! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — coral and yellow cushions hiding flattened paper castle behind. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Nook Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: near-miss · cushions shielding flattened castle from Emma. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "015",
+      "job_name": "ep48_img_015",
+      "output_filename": "015.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "env_41_cozy_library_hall"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1550,
+      "prompt_sha256": "b2e7ba044a2635d2",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Smiling warmly, Mom Emma turns back to the pastel library book cart to grab reading mats—giving them just THREE MINUTES to rebuild the torn castle! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 3 (row 1 col 3, corner view of library hall toward arched wooden doorway leading into the reading nook). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Library Corner Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: ticking clock · 3 minutes left before storytime. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "016",
+      "job_name": "ep48_img_016",
+      "output_filename": "016.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1807,
+      "prompt_sha256": "024628673c5507b8",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Skipping real structural repair, Alex and Fin jam soft cushions and stacked wordless foam books behind the torn cardboard walls to prop the castle upright! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — crooked leaning 130 cm paper castle propped by cushions and stacked books. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: failed fix 3 · torn castle propped crookedly on cushions and books. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "017",
+      "job_name": "ep48_img_017",
+      "output_filename": "017.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1782,
+      "prompt_sha256": "c71505d464a2f77b",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). The soft cushions squish unevenly under the cardboard walls—the entire 130 cm pop-up castle leans sharply sideways, creaking louder and louder! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 5 (row 2 col 2, reverse view from archway toward sunny window bench and teal round rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — sharply leaning torn 130 cm paper castle on squished cushions. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: failed fix 3 · propped castle tilting sharply. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "018",
+      "job_name": "ep48_img_018",
+      "output_filename": "018.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "creature_plush_dragon_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1965,
+      "prompt_sha256": "a0b5e2d4d7cc3696",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep48_popup_castle_hero, @creature_plush_dragon_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). PEAK DISASTER CLIMAX: The stacked books slide out from under the bent drawbridge—WHOOSH-FLOP! Both propped towers collapse domino-style back onto the teal rug, burying the mint plush dragon under crumpled cardboard! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — collapsed domino pile of torn 130 cm paper castle, cushions, and foam books. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Hero Disaster Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: peak disaster · domino collapse of propped paper castle. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "019",
+      "job_name": "ep48_img_019",
+      "output_filename": "019.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1758,
+      "prompt_sha256": "70ba933d4f0e2c10",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). Fin gently lifts the bent pink turret roof off the 45 cm mint plush dragon, looking genuinely sorry that climbing on the paper castle caused such a huge wreck. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — bent pink paper roof and mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Close Rug Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: emotional low point · Fin apologizes to plush dragon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "020",
+      "job_name": "ep48_img_020",
+      "output_filename": "020.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1736,
+      "prompt_sha256": "1d4305397052c7ff",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Dad Ben grabs clean flat cardboard craft strips and wooden rulers from the nook craft tray—showing Fin how to brace bent paper walls flat from the inside before taping! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 4 (row 2 col 1, left angle beside curved cream sofa pillows looking across round teal story rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — clean flat cardboard brace strips and pastel masking tape. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: turning point · real internal splint repair plan. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "021",
+      "job_name": "ep48_img_021",
+      "output_filename": "021.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1787,
+      "prompt_sha256": "9565db79932af977",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Laying the giant open book base completely flat on the round teal rug, Fin smooths the base creases with both palms repeating the golden engineering rule! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — flattened giant castle book base cleared of cushions. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: lesson 1 · fix the base before the top. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "022",
+      "job_name": "ep48_img_022",
+      "output_filename": "022.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1814,
+      "prompt_sha256": "946a581f0e1b5342",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Alex carefully peels off all the crooked tangled masking tape while Ruby lines up the two detached pink turret roofs, flags, and cardboard brace strips neatly! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — sorted paper turret roofs, flags, and clean cardboard brace strips. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 18% · old messy tape removed, pieces sorted. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "023",
+      "job_name": "ep48_img_023",
+      "output_filename": "023.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1683,
+      "prompt_sha256": "185df523f014ff6c",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Dad Ben holds the giant cardstock book base steady while Fin presses out the crumpled creases smoothly—creating a solid flat foundation! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — smooth flat giant castle book base. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Close Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 26% · book base pressed flat and sturdy. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "024",
+      "job_name": "ep48_img_024",
+      "output_filename": "024.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_alex",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1782,
+      "prompt_sha256": "63000817748b2c86",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_alex, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Alex holds the two torn edges of left tower wall #1 tightly flush together while Dad Ben slips a clean stiff cardboard brace strip directly behind the seam! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — left paper castle tower wall aligned cleanly with internal splint. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 36% · tower wall #1 aligned with internal splint. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "025",
+      "job_name": "ep48_img_025",
+      "output_filename": "025.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1809,
+      "prompt_sha256": "e21f8a95a7b8c8f9",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). No more giant tangled ribbons! Ruby hands Fin neat short pre-cut strips of pastel tape; Fin presses each strip smoothly along seam #1—zero wrinkles! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — cleanly taped sturdy left paper castle wall. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Close Low Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 46% · tower wall #1 neatly taped and strong. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "026",
+      "job_name": "ep48_img_026",
+      "output_filename": "026.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1819,
+      "prompt_sha256": "34d4ca12b7836f08",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Working smoothly together, Alex braces right tower wall #2 with a cardboard splint while Ruby seals the seam neatly from inside—invisible from the front! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 4 (row 2 col 1, left angle beside curved cream sofa pillows looking across round teal story rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — both paper castle tower walls standing straight and firm. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 56% · tower wall #2 braced and sealed. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "027",
+      "job_name": "ep48_img_027",
+      "output_filename": "027.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1711,
+      "prompt_sha256": "f1136c704da79b4a",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Fin gives the braced left tower a gentle test tap—it stands straight and firm without any pillows propping it up! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — upright sturdy paper castle walls on teal rug. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 64% · both castle walls self-supporting. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "028",
+      "job_name": "ep48_img_028",
+      "output_filename": "028.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1677,
+      "prompt_sha256": "b972be17a2fedc57",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Dad Ben reinforces the bent cardboard drawbridge from underneath with a slim cardboard hinge strip while Fin holds the bridge level! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — repaired crisp paper castle drawbridge. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Close Low Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 72% · drawbridge hinge reinforced. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "029",
+      "job_name": "ep48_img_029",
+      "output_filename": "029.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1787,
+      "prompt_sha256": "7383714f097e71e1",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). Fin gently lowers and raises the repaired cardboard drawbridge—it swings cleanly like new as the cute 45 cm mint plush dragon watches happily! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — working repaired drawbridge with mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 78% · drawbridge swings smoothly. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "030",
+      "job_name": "ep48_img_030",
+      "output_filename": "030.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1786,
+      "prompt_sha256": "3447715b90d53517",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Ruby slides the first pastel-pink conical turret roof cleanly back onto the tower's cardstock slots while Dad Ben tucks the inner lock tab snug! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 4 (row 2 col 1, left angle beside curved cream sofa pillows looking across round teal story rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — 130 cm paper castle with turret roof #1 restored. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 84% · turret roof #1 locked in place. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "031",
+      "job_name": "ep48_img_031",
+      "output_filename": "031.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1770,
+      "prompt_sha256": "d3c9d8cc84940ead",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex fits the second pastel-pink turret roof cleanly onto the right tower and pops the little yellow paper flag straight into the peak! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — 130 cm pop-up paper castle with both pink spires and flags restored. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 90% · turret roof #2 and flags restored. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "032",
+      "job_name": "ep48_img_032",
+      "output_filename": "032.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1919,
+      "prompt_sha256": "1b33051877092e57",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep48_popup_castle_hero, @env_42_nook_giant_castle_open_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Fin places the oversized 25 cm bright-gold foam star bookmark (prop #8) neatly beside the restored giant castle book—the entire 130 cm castle stands tall, crisp, and proud! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored tall 130 cm pop-up paper castle on teal rug; prop #8 gold star bookmark. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repair progress 96% · 130cm castle 100% restored upright. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "033",
+      "job_name": "ep48_img_033",
+      "output_filename": "033.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1769,
+      "prompt_sha256": "5e9a2c6c354d40c0",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). Fin gently seats the 45 cm mint plush dragon right beside the repaired drawbridge—never sitting on the delicate paper walls again! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — mint plush dragon beside restored 130 cm paper castle drawbridge. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Close Low Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: dragon seated safely beside restored castle. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "034",
+      "job_name": "ep48_img_034",
+      "output_filename": "034.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1930,
+      "prompt_sha256": "131fcd341e56008a",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @env_42_nook_giant_castle_open_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Alex stacks all four wordless pastel foam books cleanly on the wooden easel while Ruby arranges the coral, yellow, and mint floor cushions in a cozy storytime circle! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — tidy reading nook with restored 130 cm castle and arranged cushions. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Reading Nook Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: reading nook 100% tidied for storytime. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "035",
+      "job_name": "ep48_img_035",
+      "output_filename": "035.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1660,
+      "prompt_sha256": "433ab2d8f9f8ed3b",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Fin hands the masking tape roll neatly to Dad Ben, who tucks the craft tray cleanly back onto the wooden shelf—leaving the teal rug spotless! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 3 (row 1 col 3, corner view showing wooden archway to library hall and low wordless shelves). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — clean tidy reading nook shelf. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: craft supplies put away cleanly. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "036",
+      "job_name": "ep48_img_036",
+      "output_filename": "036.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1777,
+      "prompt_sha256": "b8b9ec81b6ee0614",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Touching the restored cardboard tower gently with one tiny finger, Fin beams proudly repeating his golden library lesson with Ruby! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored 130 cm pop-up paper castle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: lesson 2 · be gentle with paper books. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "037",
+      "job_name": "ep48_img_037",
+      "output_filename": "037.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1736,
+      "prompt_sha256": "954658170600a62c",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). A gentle sunlit breeze drifts from the arched garden window—the tiny paper flags flutter playfully while the braced 130 cm castle stands rock-solid! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — sturdy restored 130 cm pop-up paper castle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: stability test passed · braced castle stands rock-solid. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "038",
+      "job_name": "ep48_img_038",
+      "output_filename": "038.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1755,
+      "prompt_sha256": "c84a541c744e211f",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin, @env_42_nook_giant_castle_open_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). RIGHT ON TIME! Mom Emma walks through the warm wooden archway into the spotless reading nook, admiring the tall crisp 130 cm pop-up castle! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 9 (row 3 col 3, sunny archway view framing warm wood library shelves beyond the reading nook). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored tall 130 cm pop-up castle in sunlit nook. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Archway Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: beat the 5-min clock · castle 100% restored in time. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "039",
+      "job_name": "ep48_img_039",
+      "output_filename": "039.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_emma",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1763,
+      "prompt_sha256": "44ab85041e0c290b",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_emma, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers). Showing Mom Emma the neat internal cardboard brace inside the tower, Fin confesses honestly how he crushed the castle flat and helped rebuild it from the base up! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 4 (row 2 col 1, left angle beside curved cream sofa pillows looking across round teal story rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored 130 cm paper castle with neat inner brace. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: honesty payoff · Fin owns mistake and repair. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "040",
+      "job_name": "ep48_img_040",
+      "output_filename": "040.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1683,
+      "prompt_sha256": "4ce177264eca6e35",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ben, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Mom Emma inspects the smooth braced tower walls and working drawbridge, laughing softly with Dad Ben at their clever engineering! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored 130 cm pop-up paper castle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: Emma praises structural repair. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "041",
+      "job_name": "ep48_img_041",
+      "output_filename": "041.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ruby",
+        "env_42_nook_giant_castle_open_ep48",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1866,
+      "prompt_sha256": "9c930f3aa3f19bd5",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ruby, @env_42_nook_giant_castle_open_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Sitting cozily on the coral and yellow cushions, Mom Emma begins reading the story beside the tall restored 130 cm pop-up castle! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored 130 cm pop-up castle beside storytime circle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Reading Nook Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: storytime begins peacefully. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "042",
+      "job_name": "ep48_img_042",
+      "output_filename": "042.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1739,
+      "prompt_sha256": "17f758d2756e22ec",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). Fin makes the 45 cm mint plush dragon hop gently across the repaired drawbridge without pushing the paper walls! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 6 (row 2 col 3, low toddler-eye angle across round teal rug beside coral and yellow floor cushions). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — mint plush dragon hopping on repaired drawbridge. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: gentle play with restored castle. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "043",
+      "job_name": "ep48_img_043",
+      "output_filename": "043.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1717,
+      "prompt_sha256": "2a76d6bb1ee8dbc8",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Sitting on the curved cream bench, Alex and Ruby exchange proud smiles watching Fin play carefully! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 5 (row 2 col 2, reverse view from archway toward sunny window bench and teal round rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored 130 cm paper castle in foreground. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: siblings proud of gentle Fin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "044",
+      "job_name": "ep48_img_044",
+      "output_filename": "044.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1641,
+      "prompt_sha256": "d32eb9a7b031ac64",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Dad Ben shares a quiet celebratory fist bump with Fin beside the tall restored paper spires! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 4 (row 2 col 1, left angle beside curved cream sofa pillows looking across round teal story rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — restored 130 cm paper castle. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: Ben celebrating builder Fin. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "045",
+      "job_name": "ep48_img_045",
+      "output_filename": "045.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1626,
+      "prompt_sha256": "bc0fbb4e8c69d4f7",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Mom Emma lets Fin turn the final page of the storybook with slow gentle fingers—zero tears, zero crumples! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 2 (row 1 col 2, straight-on view of curved cream bench under sunny arched window and round teal rug). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — wordless picture book. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: gentle page turning. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "046",
+      "job_name": "ep48_img_046",
+      "output_filename": "046.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_ruby",
+        "props_ep48_popup_castle_hero",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1853,
+      "prompt_sha256": "d6e3f674d366b4ba",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_ruby, @props_ep48_popup_castle_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). Storytime finished, Dad Ben and Ruby fold the repaired 130 cm pop-up castle smoothly along its reinforced creases—folding down flat without a single snag! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 1 (row 1 col 1, wide bright reading nook with curved cream sofa, arched garden window, round teal rug, coral/yellow/mint floor cushions, wooden archway, zero text, zero glass lamps). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — neatly folding 130 cm pop-up castle book. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Nook Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: repaired castle folds cleanly. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "047",
+      "job_name": "ep48_img_047",
+      "output_filename": "047.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_alex",
+        "env_42_reading_nook_story_corner",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1702,
+      "prompt_sha256": "9bd9515462893b1b",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Fin slides the oversized 25 cm bright-gold foam star bookmark (prop #8) smoothly into the closed giant book so it stays neatly locked! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_42_reading_nook_story_corner cell 8 (row 3 col 2, close-up low angle along round teal rug edge and curved cream sofa base). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — prop #8 gold star bookmark tucked in closed castle book. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Close Low Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: castle book locked neatly with gold star. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "048",
+      "job_name": "ep48_img_048",
+      "output_filename": "048.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1699,
+      "prompt_sha256": "f7172d8d22faf3ff",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Walking quietly into the sunlit library hall, Dad Ben places the repaired giant castle book neatly back on the wooden shelf as Fin pats it gently. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 3 (row 1 col 3, corner view of library hall toward arched wooden doorway leading into the reading nook). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — giant castle book on wooden library shelf. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Library Corner Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: giant book returned safely to shelf. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "049",
+      "job_name": "ep48_img_049",
+      "output_filename": "049.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_alex",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1657,
+      "prompt_sha256": "83995371d1a7420a",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_alex ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers). Ruby and Alex place the wordless picture books cleanly back onto the pastel library cart. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 4 (row 2 col 1, side angle beside pastel book cart and warm sunlit wooden library shelves (zero text)). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — pastel library book cart. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: library books tidied. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "050",
+      "job_name": "ep48_img_050",
+      "output_filename": "050.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "creature_plush_dragon_ep48",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1667,
+      "prompt_sha256": "0324412527416eba",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @creature_plush_dragon_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); the mint plush dragon (45 cm cute stylized soft mint-green plush dragon with tiny coral-orange wings, round tummy, and friendly smiling face). Holding the soft 45 cm mint plush dragon in the warm sunlit library hall, Fin beams proudly at his finished rescue. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 6 (row 2 col 3, low toddler-eye view beside round wooden reading table and colorful wordless shelves). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Toddler-Eye Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: Fin celebrating with dragon. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "051",
+      "job_name": "ep48_img_051",
+      "output_filename": "051.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_ben",
+        "env_41_cozy_library_hall"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1664,
+      "prompt_sha256": "a6b282854c263817",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_ben ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Standing by the bright arched library window, Emma and Ben laugh softly remembering their clever cardboard-splint rescue. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 2 (row 1 col 2, straight-on view of bright sunlit library hall with low wooden bookshelves (wordless colored spines only) and round reading table). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: parents celebrating lesson. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "052",
+      "job_name": "ep48_img_052",
+      "output_filename": "052.jpg",
+      "ingredient_codes": [
+        "char_alex",
+        "char_fin",
+        "env_41_cozy_library_hall"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1591,
+      "prompt_sha256": "62e19a77d02b7aee",
+      "prompt": "**Identity Anchor:** use attached references for @char_alex, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex (130 cm 9yo boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts, blue-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Alex and Fin share a funny super-quiet library high-five, giggling softly. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 5 (row 2 col 2, reverse center view across library tables toward arched doorway and bright windows). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: quiet library high-five. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "053",
+      "job_name": "ep48_img_053",
+      "output_filename": "053.jpg",
+      "ingredient_codes": [
+        "char_ruby",
+        "char_fin",
+        "env_41_cozy_library_hall"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1714,
+      "prompt_sha256": "f8b27edf94a22b35",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). Beside the colorful wordless bookshelves, Ruby smiles proudly as Fin gives his cutest quiet library grin. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 8 (row 3 col 2, medium close-up beside wooden shelves filled with smooth blank color-blocked book spines (zero text)). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Close-Up Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: siblings celebrating quiet rescue. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "054",
+      "job_name": "ep48_img_054",
+      "output_filename": "054.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "creature_plush_dragon_ep48",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1720,
+      "prompt_sha256": "6f565c15c900dce8",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben, @creature_plush_dragon_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Tiptoeing happily across the warm sunlit library hall holding Dad Ben's hand, Fin carries his mint plush dragon. Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 1 (row 1 col 1, wide bright cozy library hall with warm wood shelves of wordless solid-colored books, round kids reading tables, sunny arched window, zero printed text). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Library Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: walking gently out of library. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "055",
+      "job_name": "ep48_img_055",
+      "output_filename": "055.jpg",
+      "ingredient_codes": [
+        "char_ben",
+        "char_fin",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1714,
+      "prompt_sha256": "8a5a1ebd67b0aefc",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). BUTTON GAG: As Dad Ben turns toward the exit, Fin spots ONE leftover strip of pastel masking tape stuck comically to the back of Ben's sage-green polo—and points giggling! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 5 (row 2 col 2, reverse center view across library tables toward arched doorway and bright windows). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — one pastel masking tape strip on Ben back. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: button gag · leftover tape strip on Ben back. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "056",
+      "job_name": "ep48_img_056",
+      "output_filename": "056.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ben",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1639,
+      "prompt_sha256": "d3cfdff81470b6d2",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ben ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers). Fin peels the stray tape strip off Dad Ben's polo in comical slow motion with a huge grin—making Ben laugh softly! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 6 (row 2 col 3, low toddler-eye view beside round wooden reading table and colorful wordless shelves). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — pastel tape strip. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Low Eye-Level Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: button gag payoff · gentle hands callback. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "057",
+      "job_name": "ep48_img_057",
+      "output_filename": "057.jpg",
+      "ingredient_codes": [
+        "char_emma",
+        "char_fin",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1730,
+      "prompt_sha256": "e553420f255b4caf",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma, @char_fin ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt, white sneakers); Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper). FINAL WARM MOMENT: Mom Emma kneels in the sunlit library hall giving Fin a big warm hug for fixing the crushed castle with care! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 1 (row 1 col 1, wide bright cozy library hall with warm wood shelves of wordless solid-colored books, round kids reading tables, sunny arched window, zero printed text). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Library Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: final clip · warm family hug in library. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    },
+    {
+      "scene_id": "058",
+      "job_name": "ep48_img_058",
+      "output_filename": "058.jpg",
+      "ingredient_codes": [
+        "char_fin",
+        "char_ruby",
+        "creature_plush_dragon_ep48",
+        "env_41_cozy_library_hall",
+        "props_ep48_grid"
+      ],
+      "prior_scene_refs": [],
+      "char_length": 1867,
+      "prompt_sha256": "b2bcfca971a3c2f5",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin, @char_ruby, @creature_plush_dragon_ep48 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls, kelly-green frog-print strap-shoulder romper); Ruby (115 cm 7yo girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, white puff-sleeve blouse, pink daisy pinafore, pink-white sneakers). FINAL GOODBYE: Standing together in the bright cozy library hall holding the mint plush dragon, Fin and Ruby beam straight to the viewer and wave a sweet cheerful goodbye! Castle lock: 130 cm pastel cream-and-pink cardstock pop-up castle book (twin towers, pink spires, drawbridge, zero printed text) matching exact current crushed/torn/repaired state. **Environment:** @env_41_cozy_library_hall cell 1 (row 1 col 1, wide bright cozy library hall with warm wood shelves of wordless solid-colored books, round kids reading tables, sunny arched window, zero printed text). Single full frame, no 3x3 grid. **Props:** @props_ep48_grid — mint plush dragon. **Lighting:** bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast. **Camera:** Wide Closing Library Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, castle 130 cm); state: final clip · waving goodbye to audience. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+    }
+  ]
+}

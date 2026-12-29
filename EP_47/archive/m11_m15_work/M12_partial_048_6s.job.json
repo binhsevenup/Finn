@@ -1,0 +1,40 @@
+{
+  "jobid": "task_b12ea0949dec4f6d9e52",
+  "displayJobId": "j1798511202000-task_b12ea0949dec4f6d9e52-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-29T02:26:42Z",
+  "createdAtMs": 1798511202000,
+  "updatedAtMs": 1798511321000,
+  "prompt": "Create ONE 6 seconds video, 16:9, 24fps, EP47 scene 048 (single continuous shot inside the station, final beat of M12). Generate in one clean take.\nREFS in order: image_1 Fin conductor, image_2 Alex, image_3 Ruby, image_4 Emma, image_5 Ben, image_6 sunny pastel toy train station env, image_7 giant locomotive hero, image_8 train loaded with hats inside red-trimmed cream wagon, image_9 end-044 anchor (same sunny pastel station interior room & foreground rails continuity reference). Scene 048 opens cleanly by hard cut back inside the station platform.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny station daylight, crisp pastel colors, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly ONE shot, zero cuts inside this 6s clip. Only Fin speaks; background cast stays grounded behind the yellow line with lips firmly closed. Zero character teleportation or duplicates. Strictly dry diegetic foley and dialogue only, ZERO background music, ZERO musical chimes.\nCHARACTERS: Fin (image_1, 85 cm, navy conductor cap gold star LOCKED on head, teal vest, red neckerchief, kelly-green frog romper). Alex (image_2, 130 cm, denim jacket, green dino tee). Ruby (image_3, 115 cm, freckles, LARGE pink bow on her anatomical left / viewer-right, pink daisy pinafore). Emma (image_4, 167 cm, round glasses, lavender top, cream cardigan, pastel floral skirt). Ben (image_5, 180 cm, beard, black round glasses, sage polo, beige chinos).\nLOCOMOTIVE LOCK: ONE 110 cm red-bodied teal-roofed foam locomotive (image_7) gliding gently along straight foreground station rails to a complete smooth stop at the platform, ONE gold star cream front, upright teal chimney, 4 teal-rimmed cream wheels locked on track, red-trimmed cream wagon behind neatly carrying boxes low and hats on top inside wagon only (zero hats on cabin roof).\nSHOT (0.0-6.0s · Scene 048) Medium Two-Shot, 35mm single continuous take: Inside the sunny pastel teal station house, Conductor Fin in the locomotive cab gently pulls the red cab speed lever to STOP as the restored train comes smoothly to a calm halt; Dad Ben stands proudly behind the bright yellow safety line applauding with a warm smile, while Emma, Alex, and Ruby stay grounded on the station platform watching happily with lips firmly closed. Hold steady final smiling station pose 4.2s-6.0s for end anchor. Sound: crisp lever stop click, warm gentle clapping applause, zero music. Fin speaks (0.4s-3.0s) in a bright high US young toddler boy voice: \"Stop! Station reached safely!\" STOP.",
+  "accountId": "4d85de13b456",
+  "account": "aikr9jfuji6@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 6,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/93871a49a69445e6a868fcb4d827fb31.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/93871a49a69445e6a868fcb4d827fb31.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/93871a49a69445e6a868fcb4d827fb31.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/93871a49a69445e6a868fcb4d827fb31.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:93871a49a69445e6a868fcb4d827fb31.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 6227293,
+        "url": "http://127.0.0.1:8090/v1/media/93871a49a69445e6a868fcb4d827fb31.mp4"
+      }
+    ]
+  }
+}

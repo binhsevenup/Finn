@@ -1,0 +1,40 @@
+{
+  "jobid": "task_b7d78e56153e4a72b61a",
+  "displayJobId": "j1798457247000-task_b7d78e56153e4a72b61a-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:27:27Z",
+  "createdAtMs": 1798457247000,
+  "updatedAtMs": 1798457364000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Library Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Clean library oak floor lock: strictly zero pop-up castle, zero open book, zero gold star, zero tape, and zero craft tools. Background cast (Ben, Ruby, Emma) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (057 to 058): Mom Emma kneels in the bright sunlit library hall giving Fin a big warm hug for fixing the crushed castle with care! Immediately after, Standing together in the bright library hall holding the mint plush dragon, Fin and Ruby beam straight to the viewer and wave a sweet cheerful goodbye! Hold the final reaction pose steadily. STOP. Native audio: warm affectionate hug, happy toddler giggle; cheerful gentle wave, crisp library ambience, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"So proud of our gentle builder!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Bye-bye, friends! Be gentle!\"",
+  "accountId": "ef467633fafe",
+  "account": "ea1iqdlf2yn@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/b8b3cfa498ad4952a1c73dc8b7279db8.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/b8b3cfa498ad4952a1c73dc8b7279db8.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/b8b3cfa498ad4952a1c73dc8b7279db8.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/b8b3cfa498ad4952a1c73dc8b7279db8.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:b8b3cfa498ad4952a1c73dc8b7279db8.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9293580,
+        "url": "http://127.0.0.1:8090/v1/media/b8b3cfa498ad4952a1c73dc8b7279db8.mp4"
+      }
+    ]
+  }
+}

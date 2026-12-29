@@ -1,0 +1,40 @@
+{
+  "jobid": "task_2ad659fafc004d23855a",
+  "displayJobId": "j1798459409000-task_2ad659fafc004d23855a-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:03:29Z",
+  "createdAtMs": 1798459409000,
+  "updatedAtMs": 1798459588000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 cardboard rocket hero); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Side Dynamic Moon Set Two-Shot, 28mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Rocket lock: 190 cm horizontal ivory/red/teal cardboard rocket on grass/pad (longer than Ruby/Alex), matching detached fin/door. Background cast (Fin, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (003 to 004): Missing its tail fin support, the hollow 190 cm cardboard rocket topples sideways—THUMP-CRUMPLE! It knocks over the deep-teal star-and-moon backdrop board, scattering cardboard stars, foam planets, and tipping washable yellow-blue kids paint cups onto the craft mat! Immediately after, Elevated overview of the backyard disaster: broken 190 cm cardboard rocket lying sideways without its door or right tail wing, fallen deep-teal moon backdrop, rolled planets, and spilled washable paint smudges on the craft mat! Hold the final reaction pose steadily. STOP. Native audio: big hollow cardboard tumble, backdrop collapse thump, rattling foam planets and paint cups; rustling fallen cardboard stars, stunned dad sigh, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Watch out! It knocked down the moon!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Whoa! Our whole moon set collapsed!\"",
+  "accountId": "06030debd674",
+  "account": "s1uvla3nezv@any.pink",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/ea56c4406c01441c9061ae2491b580e4.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/ea56c4406c01441c9061ae2491b580e4.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/ea56c4406c01441c9061ae2491b580e4.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/ea56c4406c01441c9061ae2491b580e4.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:ea56c4406c01441c9061ae2491b580e4.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10570329,
+        "url": "http://127.0.0.1:8090/v1/media/ea56c4406c01441c9061ae2491b580e4.mp4"
+      }
+    ]
+  }
+}

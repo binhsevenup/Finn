@@ -1,0 +1,40 @@
+{
+  "jobid": "task_3005c07581384b26ba96",
+  "displayJobId": "j1798461035000-task_3005c07581384b26ba96-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:30:35Z",
+  "createdAtMs": 1798461035000,
+  "updatedAtMs": 1798461197000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_4 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Close-Up Backdrop Two-Shot, 50mm on a locked static tripod inside image_3. Keep exact 3D characters: image_1 (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)); image_2 (Alex (130 cm older-brother boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (051): Dad Ben and Alex pat the sturdy anchored deep-teal moon backdrop—solid as a rock! Hold the final pose steadily. STOP. Native audio: solid wood tap, satisfied dad nod, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.5s-5.2s): \"Built strong to last!\"",
+  "accountId": "379f9530d052",
+  "account": "cbnonr2t4sk@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 8,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/f288049f485f428ba758da409a524237.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/f288049f485f428ba758da409a524237.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/f288049f485f428ba758da409a524237.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/f288049f485f428ba758da409a524237.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:f288049f485f428ba758da409a524237.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7091360,
+        "url": "http://127.0.0.1:8090/v1/media/f288049f485f428ba758da409a524237.mp4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "jobid": "task_762d075d6b2b4e0eb9f3",
+  "displayJobId": "j1798458377000-task_762d075d6b2b4e0eb9f3-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:46:17Z",
+  "createdAtMs": 1798458377000,
+  "updatedAtMs": 1798458607000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep49 giant snowman hero); image_7 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Clearing Two-Shot, 28mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. Background cast (Ruby, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (027 to 028): Alex and Fin smooth every bump off all three tiers until the 170 cm giant snowman gleams bright and round against the blue winter sky! Immediately after, Alex and Ruby press both recovered wooden twig arms firmly into the sides of the dense middle torso—holding strong! Hold the final reaction pose steadily. STOP. Native audio: gentle snow brushing, proud brother laugh; crisp wood-into-snow push, happy teamwork, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Smooth and shiny like a trophy!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Left arm in! Right arm in!\"",
+  "accountId": "2fc3bfecb7da",
+  "account": "tl7mv157j40@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/cc4a271f02154518abd9f2203ca1daa7.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/cc4a271f02154518abd9f2203ca1daa7.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/cc4a271f02154518abd9f2203ca1daa7.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/cc4a271f02154518abd9f2203ca1daa7.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:cc4a271f02154518abd9f2203ca1daa7.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9558788,
+        "url": "http://127.0.0.1:8090/v1/media/cc4a271f02154518abd9f2203ca1daa7.mp4"
+      }
+    ]
+  }
+}

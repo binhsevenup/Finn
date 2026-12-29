@@ -1,0 +1,40 @@
+{
+  "jobid": "task_40fd4c45d6444fe3a27b",
+  "displayJobId": "j1798459071000-task_40fd4c45d6444fe3a27b-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:57:51Z",
+  "createdAtMs": 1798459071000,
+  "updatedAtMs": 1798459210000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_4 (props ep49 giant snowman hero); image_5 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Straight-On Two-Shot, 35mm on a locked static tripod inside image_3. Keep exact 3D characters: image_1 (Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped)); image_2 (Alex in winter outfit (130 cm older-brother boy, tousled brown hair, green-and-yellow striped scarf)). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (054): Standing proudly in front of the restored 170 cm snowman, Fin raises both mittens in triumph! Hold the final pose steadily. STOP. Native audio: joyful toddler cheer, happy brother laugh, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.5s-5.2s): \"We fixed the giant snowman!\"",
+  "accountId": "0a969d6cfb74",
+  "account": "j18pzm3or0u@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 8,
+  "liveLog": "Muse: online",
+  "url": "http://127.0.0.1:8090/v1/media/a06d06cffbd14027ae437f53116cfc73.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/a06d06cffbd14027ae437f53116cfc73.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/a06d06cffbd14027ae437f53116cfc73.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/a06d06cffbd14027ae437f53116cfc73.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:a06d06cffbd14027ae437f53116cfc73.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 1367125,
+        "url": "http://127.0.0.1:8090/v1/media/a06d06cffbd14027ae437f53116cfc73.mp4"
+      }
+    ]
+  }
+}

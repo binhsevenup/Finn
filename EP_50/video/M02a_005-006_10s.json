@@ -1,0 +1,40 @@
+{
+  "jobid": "task_977f73af18d0452ea84e",
+  "displayJobId": "j1798459525000-task_977f73af18d0452ea84e-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:05:25Z",
+  "createdAtMs": 1798459525000,
+  "updatedAtMs": 1798459664000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep50 cardboard rocket hero). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Patio Shot, 35mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Rocket lock: damaged 190 cm ivory/red-cone cardboard rocket (Fin (85 cm) head clears 75 cm teal fin top yet stands below 105 cm doorway & 125 cm round teal porthole;). Background cast (Ruby, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (005 to 006): Over by the sunny house patio, Mom Emma waves holding a tray of star-shaped cookies—completely unaware the backyard moon set is lying in pieces! Immediately after, Alex and Fin carry the broken 190cm rocket over to the backyard launch pad lawn side. Fin jogs beside Alex onto the launch pad grass carrying the ripped door. Ruby steps across the lawn holding the cardboard telescope. Ben follows across the lawn examining the broken tail fin. Hold the final reaction pose steadily. STOP. Native audio: cheerful backyard call, sunlit breeze; hollow cardboard hoist, creaky leaning wobble, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Five minutes till Space Show 50!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Lift it up fast! Fix the fin later!\"",
+  "accountId": "b288ded01cf9",
+  "account": "jptxyva4dq3@merepost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/29c4fe73501146e49d16b9117c26b827.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/29c4fe73501146e49d16b9117c26b827.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/29c4fe73501146e49d16b9117c26b827.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/29c4fe73501146e49d16b9117c26b827.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:29c4fe73501146e49d16b9117c26b827.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 13025398,
+        "url": "http://127.0.0.1:8090/v1/media/29c4fe73501146e49d16b9117c26b827.mp4"
+      }
+    ]
+  }
+}

@@ -1147,5 +1147,34 @@
     "style_suffix": "Natural matte expressive cartoon eyes, max 2 human characters, zero glowing eyes.",
     "voice_default": "warm, clear US family voices with A1-A2 English diction.",
     "negative_default": "photorealistic live-action human, 2D anime, panel borders, storyboard grid, split screen, camera rig, film crew, morphing, duplicated characters, Vietnamese text, watermark"
+  },
+  "cinema_pacing_v79": {
+    "applies_from_episode": 46,
+    "max_warm_reaction_scenes_per_episode": 8,
+    "recommended_warm_reaction_range": [
+      4,
+      8
+    ],
+    "pacing_types": [
+      "SINGLE_CONTINUOUS_TAKE",
+      "CONSEQUENCE_INSERT",
+      "MOMENTUM_CONTINUATION",
+      "COMIC_FREEZE_OR_SLUMP",
+      "CRAFT_CLOSEUP",
+      "OVER_THE_SHOULDER_REVEAL",
+      "EYELINE_TRANSITION",
+      "WARM_PAYOFF"
+    ],
+    "warm_reaction_patterns": [
+      "\\bbeams?\\s+warmly\\b",
+      "\\bgrins?\\s+warmly\\b",
+      "\\bsmil(?:e|es|ing)\\s+warmly\\b",
+      "\\bcloses?\\s+lips?\\s+warmly\\b",
+      "\\bwarm\\s+family\\s+reaction\\b",
+      "\\bwarm\\s+expressive\\s+closing\\s+pose\\b",
+      "\\b50mm\\s+reaction\\s+punch-in\\b",
+      "\\bwarm\\s+(?:proud\\s+)?hug\\b"
+    ],
+    "require_background_lip_lock": true
   }
 }

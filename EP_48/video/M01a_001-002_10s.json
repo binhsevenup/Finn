@@ -1,0 +1,40 @@
+{
+  "jobid": "task_cfd716abe72d46d8a1e9",
+  "displayJobId": "j1798454449000-task_cfd716abe72d46d8a1e9-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T10:40:49Z",
+  "createdAtMs": 1798454449000,
+  "updatedAtMs": 1798454566000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep48 popup castle hero). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Reading Nook Dynamic Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Hero state shifts from Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower to Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover). Background cast (Alex, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (001 to 002): Excited to climb the GIANT 130 cm pastel pop-up paper castle on the round teal rug, 85 cm Fin steps straight onto the flat open 120x75 cm book edge and pulls onto the 65 cm paper parapet wall beside the 130 cm spire (nearly two heads taller than Fin!)—CREAAAK! Immediately after, CRUMPLE-RIIIP! The entire 130 cm pastel cardstock pop-up castle collapses completely flat onto the teal rug—two cardboard tower walls tear open at the fold seams and the paper drawbridge bends clean in half! Hold the final reaction pose steadily. STOP. Native audio: loud bending cardboard creak, panicked sister gasp, playful toddler giggle; big cardboard crumple-rip, paper turret flop, horrified sister whisper-yell, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"I am the king inside the castle!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Oh no! You crushed the castle flat!\"",
+  "accountId": "d6544834350e",
+  "account": "evevgfz7yze@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/4808125c1cdc470fba157444a7b8641d.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/4808125c1cdc470fba157444a7b8641d.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/4808125c1cdc470fba157444a7b8641d.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/4808125c1cdc470fba157444a7b8641d.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:4808125c1cdc470fba157444a7b8641d.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7928309,
+        "url": "http://127.0.0.1:8090/v1/media/4808125c1cdc470fba157444a7b8641d.mp4"
+      }
+    ]
+  }
+}

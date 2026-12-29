@@ -1,5 +1,3 @@
-# EP_50 — THOẠI TIẾNG ANH (001–058)
-
 001 | Fin: Three, two, one—JUMP UP!
 
 002 | Ruby: Oh no! The door and tail fin broke!

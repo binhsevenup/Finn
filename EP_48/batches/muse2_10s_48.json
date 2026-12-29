@@ -1,0 +1,608 @@
+{
+  "episode": "EP_48",
+  "total_clips": 30,
+  "total_duration_s": 296,
+  "clips": [
+    {
+      "macro_id": "M01a",
+      "clip_id": "M01a",
+      "parent_macro": "M01",
+      "title": "Hook 0.0s: Fin Climbs Castle -> Crushed Flat, 2 Torn Walls & Spires! (001–002)",
+      "scenes": [
+        "001",
+        "002"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Reading Nook Dynamic Two-Shot, 28mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_ruby; @char_alex; @char_ben; @creature_plush_dragon_ep48. Hero state shifts from Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower to Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover). Background cast (Alex, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (001 to 002): Excited to climb the GIANT 130 cm pastel pop-up paper castle on the round teal rug, 85 cm Fin steps straight onto the flat open 120x75 cm book edge and pulls onto the 65 cm paper parapet wall beside the 130 cm spire (nearly two heads taller than Fin!)—CREAAAK! Immediately after, CRUMPLE-RIIIP! The entire 130 cm pastel cardstock pop-up castle collapses completely flat onto the teal rug—two cardboard tower walls tear open at the fold seams and the paper drawbridge bends clean in half! Hold the final reaction pose steadily. STOP. Native audio: loud bending cardboard creak, panicked sister gasp, playful toddler giggle; big cardboard crumple-rip, paper turret flop, horrified sister whisper-yell, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"I am the king inside the castle!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Oh no! You crushed the castle flat!\""
+    },
+    {
+      "macro_id": "M01b",
+      "clip_id": "M01b",
+      "parent_macro": "M01",
+      "title": "Hook 0.0s: Fin Climbs Castle -> Crushed Flat, 2 Torn Walls & Spires! (003–004)",
+      "scenes": [
+        "003",
+        "004"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Close Rug Two-Shot, 50mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @creature_plush_dragon_ep48; @char_alex; @char_ben; @char_ruby. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). Background cast (Fin, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (003 to 004): Looking guilty and worried (mouth open in an oh-no gasp, zero happy smile), Fin holds a detached teal cardstock conical spire while tiny coral flags and the 45 cm mint plush dragon lie tumbled amid torn paper walls (ONLY torn castle pieces and dragon — zero tape dispenser or tools yet)! Immediately after, High diagonal view of the reading nook disaster: the once-tall 130 cm pop-up castle lies flattened, torn, and bent across the teal rug with loose spires scattered everywhere—right before Mom Emma's Storytime! Hold the final reaction pose steadily. STOP. Native audio: rustling cardstock pieces, soft plush dragon tumble, guilty toddler gasp; quiet paper creak, stunned dad whisper, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Uh-oh... the tower roof came off!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Whoa! The whole castle is crumpled!\""
+    },
+    {
+      "macro_id": "M02a",
+      "clip_id": "M02a",
+      "parent_macro": "M02",
+      "title": "5-Min Storytime, Yanking Tears Wider, Upside-Down Spire & Limp Bridge (005–006)",
+      "scenes": [
+        "005",
+        "006"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_41_cozy_library_hall.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Library Shot, 35mm on a locked static tripod inside @env_41_cozy_library_hall, @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_emma; @char_fin; @char_ruby. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (005 to 006): Out in the bright quiet library hall, Mom Emma gathers wordless picture books and calls softly toward the reading nook—unaware the giant pop-up castle is smashed flat inside! Immediately after, Panicking, Fin grabs the bent cardboard tower wall with both hands and yanks straight up—making the torn paper seam rip even wider with a loud ZIIIP! Hold the final reaction pose steadily. STOP. Native audio: soft cozy library footsteps, gentle mom call; loud cardstock rip tear, alarmed sister gasp, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Storytime in five minutes, everyone!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Stand up, castle! Stand up!\""
+    },
+    {
+      "macro_id": "M02b",
+      "clip_id": "M02b",
+      "parent_macro": "M02",
+      "title": "5-Min Storytime, Yanking Tears Wider, Upside-Down Spire & Limp Bridge (007–008)",
+      "scenes": [
+        "007",
+        "008"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_alex; @char_ruby. Hero state shifts from Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover to Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (007 to 008): Fin shoves the detached teal cardstock conical spire onto the bent tower—it tips upside-down like a goofy crumpled ice-cream cone and slides right off onto the rug! Immediately after, Ruby tries bending the creased cardboard drawbridge straight by hand, but the weakened fold line flops limply sideways onto the teal rug! Hold the final reaction pose steadily. STOP. Native audio: hollow paper cone flop, comical brother groan; limp cardstock flop, frustrated sister whisper, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Wait! That spire is upside down!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Oh no! The bridge will not stay!\""
+    },
+    {
+      "macro_id": "M03a",
+      "clip_id": "M03a",
+      "parent_macro": "M03",
+      "title": "Chaotic Tape Roll, Dragon Taped to Fin, 2nd Tower Falls & Tape Glasses (009–010)",
+      "scenes": [
+        "009",
+        "010"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_alex; @char_fin; @creature_plush_dragon_ep48. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (009 to 010): Grabbing a big roll of pastel craft masking tape from the nook shelf, Alex unrolls huge long strips while Fin eagerly grabs a sticky ribbon! Immediately after, Trying to tape the torn tower fast, Fin accidentally loops a long strip of pastel masking tape around his wrist, the torn castle wall, AND the 45 cm mint plush dragon's tail! Hold the final reaction pose steadily. STOP. Native audio: loud zip-zip masking tape unroll, hurried whispers; sticky tape crinkle, comical surprised toddler giggle-gasp, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Tape everything fast! Hurry!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Hey! The dragon is stuck to me!\""
+    },
+    {
+      "macro_id": "M03b",
+      "clip_id": "M03b",
+      "parent_macro": "M03",
+      "title": "Chaotic Tape Roll, Dragon Taped to Fin, 2nd Tower Falls & Tape Glasses (011–012)",
+      "scenes": [
+        "011",
+        "012"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Reading Nook Two-Shot, 28mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_ben; @char_ruby; @char_alex; @creature_plush_dragon_ep48. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). Background cast (Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (011 to 012): When Fin pulls his taped wrist back to free the mint dragon, the sticky tape tugs the entire left cardboard castle wall sideways—pulling down the second tower in a loud paper crumple! Immediately after, Untangling the sticky mess, a stray loop of pastel masking tape sticks comically right across Dad Ben's glasses rim while the crumpled castle lies flatter than ever! Hold the final reaction pose steadily. STOP. Native audio: sticky tape pull, cardboard tower collapse flop, startled dad whisper; soft tape stick, nervous muffled giggles, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Whoa! Gently—do not pull the tape!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Tape is on everything except the castle!\""
+    },
+    {
+      "macro_id": "M04a",
+      "clip_id": "M04a",
+      "parent_macro": "M04",
+      "title": "Near-Miss Cushion Shield, 3-Min Warning & Propping on Pillows (013–014)",
+      "scenes": [
+        "013",
+        "014"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Archway Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_emma; @char_ruby; @char_alex; @char_fin; @char_ben. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). Background cast (Fin, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (013 to 014): Mom Emma steps to the crisp white-trimmed pale-birch library archway smiling—about to look straight down at the round teal rug! Immediately after, Quickly holding big coral and yellow floor cushions in front of the flattened torn cardboard castle, Ruby and Alex flash huge innocent grins! Hold the final reaction pose steadily. STOP. Native audio: quiet wooden floor creak, gentle mom voice; soft cushion poof, nervous cheerful sister whisper, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Almost ready for the castle story?\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Yes! Just fluffing cushions, Mommy!\""
+    },
+    {
+      "macro_id": "M04b",
+      "clip_id": "M04b",
+      "parent_macro": "M04",
+      "title": "Near-Miss Cushion Shield, 3-Min Warning & Propping on Pillows (015–016)",
+      "scenes": [
+        "015",
+        "016"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/env_41_cozy_library_hall.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Library Corner Shot, 35mm on a locked static tripod inside @env_41_cozy_library_hall, @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_emma; @char_alex; @char_fin. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (015 to 016): Turning back cheerfully toward the pastel library book cart to grab reading mats, Mom Emma leaves them just THREE MINUTES to rebuild the torn castle! Immediately after, Skipping real structural repair, Alex and Fin jam soft cushions and stacked wordless foam books behind the torn cardboard walls to prop the castle upright! Hold the final reaction pose steadily. STOP. Native audio: soft receding footsteps, ticking clock cue; soft cushion wedge, leaning cardboard creak, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Okay! Three minutes till storytime!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Prop it up with cushions and books!\""
+    },
+    {
+      "macro_id": "M05a",
+      "clip_id": "M05a",
+      "parent_macro": "M05",
+      "title": "Wobbly Tilt, Peak Domino Collapse, Sorry Dragon & Internal Splint Plan (017–018)",
+      "scenes": [
+        "017",
+        "018"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_ruby; @char_ben; @char_fin; @char_alex. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). Background cast (Alex, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (017 to 018): The soft cushions squish unevenly under the cardboard walls—the entire 130 cm pop-up castle leans sharply sideways, creaking louder and louder! Immediately after, The stacked books slide out from under the bent drawbridge—WHOOSH-FLOP! Both propped towers collapse domino-style back onto the teal rug, burying the mint plush dragon under crumpled cardboard! Hold the final reaction pose steadily. STOP. Native audio: creaky bending cardstock tilt, nervous sister whisper; soft book tumble, big cardboard collapse flop, startled family gasp, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Uh-oh! It is tilting sideways!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Timber! Down it goes again!\""
+    },
+    {
+      "macro_id": "M05b",
+      "clip_id": "M05b",
+      "parent_macro": "M05",
+      "title": "Wobbly Tilt, Peak Domino Collapse, Sorry Dragon & Internal Splint Plan (019–020)",
+      "scenes": [
+        "019",
+        "020"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Close Rug Two-Shot, 50mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @creature_plush_dragon_ep48; @char_ben. Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact standing castle yet). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (019 to 020): Fin gently lifts the bent teal conical turret roof off the 45 cm mint plush dragon, looking genuinely sorry that climbing on the paper castle caused such a huge wreck. Immediately after, Dad Ben grabs clean flat cardboard craft strips and wooden rulers from the nook craft tray—showing Fin how to brace bent paper walls flat from the inside before taping! Hold the final reaction pose steadily. STOP. Native audio: soft paper lift, sad honest toddler whisper; crisp cardboard strip tap, calm reassuring dad voice, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Sorry, dragon... I crushed your house.\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Do not prop it—brace it strong inside!\""
+    },
+    {
+      "macro_id": "M06a",
+      "clip_id": "M06a",
+      "parent_macro": "M06",
+      "title": "Lesson 1 Fix Base, Clean Old Tape, Flat Base & Splint Wall #1 (021–022)",
+      "scenes": [
+        "021",
+        "022"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Eye-Level Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_ruby; @char_alex. Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact standing castle yet). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (021 to 022): Laying the giant open book base completely flat on the round teal rug, Fin smooths the base creases with both palms repeating the golden engineering rule! Immediately after, Alex carefully peels off all the crooked tangled masking tape while Ruby lines up the two detached teal turret roofs, coral flags, and cardboard brace strips neatly! Hold the final reaction pose steadily. STOP. Native audio: crisp paper smoothing, clear confident toddler voice; clean tape peel, neat paper sorting, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Fix the base before the top!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Old messy tape off! Clean pieces!\""
+    },
+    {
+      "macro_id": "M06b",
+      "clip_id": "M06b",
+      "parent_macro": "M06",
+      "title": "Lesson 1 Fix Base, Clean Old Tape, Flat Base & Splint Wall #1 (023–024)",
+      "scenes": [
+        "023",
+        "024"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Close Two-Shot, 50mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_ben; @char_alex. Hero state shifts from Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact to Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (023 to 024): Dad Ben holds the giant cardstock book base steady while Fin presses out the crumpled creases smoothly—creating a solid flat foundation! Immediately after, Alex holds the two torn edges of left tower wall #1 tightly flush together while Dad Ben slips a clean stiff cardboard brace strip directly behind the seam! Hold the final reaction pose steadily. STOP. Native audio: smooth cardboard flattening press, happy focus; crisp cardstock alignment, focused teamwork whispers, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Press nice and flat! Smooth base!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Edges together—splint behind!\""
+    },
+    {
+      "macro_id": "M07a",
+      "clip_id": "M07a",
+      "parent_macro": "M07",
+      "title": "Neat Short Tape, Splint Wall #2, Self-Supporting Test & Bridge Hinge (025–026)",
+      "scenes": [
+        "025",
+        "026"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Close Low Two-Shot, 50mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_ruby; @char_alex. Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER TOPS WITH ZERO CONICAL SPIRE ROOFS ATTACHED YET (loose teal cones sitting flat on rug). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (025 to 026): No more giant tangled ribbons! Ruby hands Fin neat short pre-cut strips of pastel tape; Fin presses each strip smoothly along seam #1—zero wrinkles! Immediately after, Working smoothly together, Alex braces right tower wall #2 with a cardboard splint while Ruby seals the seam neatly from inside—invisible from the front! Hold the final reaction pose steadily. STOP. Native audio: crisp short tape press, proud toddler giggle; neat tape smooth press, triumphant sister whisper, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Short strip! Press smooth!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Wall two is straight and strong!\""
+    },
+    {
+      "macro_id": "M07b",
+      "clip_id": "M07b",
+      "parent_macro": "M07",
+      "title": "Neat Short Tape, Splint Wall #2, Self-Supporting Test & Bridge Hinge (027–028)",
+      "scenes": [
+        "027",
+        "028"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_ben. Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER TOPS WITH ZERO CONICAL SPIRE ROOFS ATTACHED YET (loose teal cones sitting flat on rug). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (027 to 028): Fin gives the braced left pearl-white tower wall a gentle test tap—both braced open-top castle walls stand straight and firm without pillows (detached teal spire cones resting flat nearby on rug, NOT on towers yet)! Immediately after, Dad Ben reinforces the bent cardboard drawbridge from underneath with a slim cardboard hinge strip while Fin holds the bridge level! Hold the final reaction pose steadily. STOP. Native audio: solid crisp cardstock tap, delighted toddler gasp; crisp hinge tape press, gentle fold creak, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Whoa! It stands up by itself!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Strong hinge underneath—fold gently!\""
+    },
+    {
+      "macro_id": "M08a",
+      "clip_id": "M08a",
+      "parent_macro": "M08",
+      "title": "Smooth Drawbridge, Lock Spire #1, Lock Spire #2 & Gold Star Lock! (029–030)",
+      "scenes": [
+        "029",
+        "030"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Eye-Level Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @creature_plush_dragon_ep48; @char_ruby; @char_ben. Hero state shifts from Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER to Partial roof lock: 130 cm castle towers intact with ONLY left conical teal roof fitted while Ruby attaches roof onto right tower. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (029 to 030): Fin gently lowers and raises the repaired coral cardboard drawbridge beside the open-top 65 cm castle walls (NO conical teal turret roofs attached yet!) as the 45 cm mint plush dragon watches happily! Immediately after, Ruby slides the first teal conical turret roof cleanly back onto the tower's cardstock slots while Dad Ben tucks the inner lock tab snug! Hold the final reaction pose steadily. STOP. Native audio: smooth cardstock hinge swing, happy toddler cheer; crisp cardstock slot click, pleased sister expression, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Open... close! Smooth bridge!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Tab in slot! Roof one locked!\""
+    },
+    {
+      "macro_id": "M08b",
+      "clip_id": "M08b",
+      "parent_macro": "M08",
+      "title": "Smooth Drawbridge, Lock Spire #1, Lock Spire #2 & Gold Star Lock! (031–032)",
+      "scenes": [
+        "031",
+        "032"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_alex; @char_fin; @char_ruby. Hero state shifts from Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower to Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (031 to 032): Alex fits the second teal conical turret roof cleanly onto the right tower and pops the little coral paper flag straight into the peak! Immediately after, Fin places the oversized 25 cm bright-gold foam star bookmark (prop #8) neatly beside the restored giant castle book—the entire 130 cm castle stands tall, crisp, and proud! Hold the final reaction pose steadily. STOP. Native audio: crisp slot fit, cheerful brother grin; soft foam set down, joyful quiet cheers, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Roof two on! Hand me the flag!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Star lock ready! Castle is tall!\""
+    },
+    {
+      "macro_id": "M09a",
+      "clip_id": "M09a",
+      "parent_macro": "M09",
+      "title": "Safe Dragon, Tidy Nook, Put Tape Away & Lesson 2 Gentle Books (033–034)",
+      "scenes": [
+        "033",
+        "034"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Close Low Two-Shot, 50mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @creature_plush_dragon_ep48; @char_alex; @char_ruby; @char_ben. Hero state shifts from Castle lock: intact 130 cm pop-up cardstock castle on 120x75 cm open teal cover (twin pearl-white front towers, 4 circular portholes, 65 cm coral crenellated to Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (twin 130 cm spires rise 15 cm taller than 115 cm Ruby crown;). Background cast (Fin, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (033 to 034): Fin gently seats the 45 cm mint plush dragon right beside the repaired drawbridge—never sitting on the delicate paper walls again! Immediately after, Alex stacks all four wordless pastel foam books cleanly on the wooden easel while Ruby arranges the coral, yellow, and mint floor cushions in a cozy storytime circle! Hold the final reaction pose steadily. STOP. Native audio: soft plush pat, wise sweet toddler voice; soft book stack, fluffy cushion pats, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Look, dragon! No climbing on paper!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Books stacked! Cushions in a circle!\""
+    },
+    {
+      "macro_id": "M09b",
+      "clip_id": "M09b",
+      "parent_macro": "M09",
+      "title": "Safe Dragon, Tidy Nook, Put Tape Away & Lesson 2 Gentle Books (035–036)",
+      "scenes": [
+        "035",
+        "036"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_ben; @char_fin; @char_ruby. Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower 45 cm above Fin crown; twin 130 cm spires rise 15 cm taller than 115 cm Ruby crown), matching state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (035 to 036): Turning cleanly toward the 95 cm pale-birch nook shelf in the corner, Fin hands the masking tape roll neatly to Dad Ben who sets the tidy pale-blue craft tray back on top (clean floor around them, ZERO miniature castles beside Ben or Fin). Immediately after, Touching the restored cardboard tower gently with one tiny finger, Fin stands proudly repeating his golden library lesson with Ruby! Hold the final reaction pose steadily. STOP. Native audio: neat tray slide, relieved proud dad chuckle; delicate finger tap, clear proud toddler voice, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Zero mess left! Right on time!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Be gentle with paper books!\""
+    },
+    {
+      "macro_id": "M10a",
+      "clip_id": "M10a",
+      "parent_macro": "M10",
+      "title": "Breeze Stability Test, Emma Arrives, Honest Confession & Praise (037–038)",
+      "scenes": [
+        "037",
+        "038"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_alex; @char_ben; @char_emma; @char_fin; @char_ruby. Hero state shifts from Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (twin 130 cm spire tips align level with 130 cm Alex head; to Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower). Background cast (Ben, Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (037 to 038): Seated directly on the ROUND TEAL FLOOR RUG beside the arched garden window (ZERO coffee table under castle!), Alex watches the tiny coral flags flutter while the braced 130 cm castle stands rock-solid on the floor rug (spires match 130 cm Alex)! Immediately after, Mom Emma returns from the library cart carrying her storybook and steps through the wooden arch into the reading nook. RIGHT ON TIME! Mom Emma walks through the crisp 210 cm pale-birch archway into the spotless reading nook, admiring the restored 130 cm pop-up castle! Hold the final reaction pose steadily. STOP. Native audio: soft flag flutter, satisfied brother whisper; soft storytime chime, delighted mom praise, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Not a single wobble! Super strong!\" Emma responds in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (4.5s-8.2s): \"Oh, wow! The castle looks magical!\""
+    },
+    {
+      "macro_id": "M10b",
+      "clip_id": "M10b",
+      "parent_macro": "M10",
+      "title": "Breeze Stability Test, Emma Arrives, Honest Confession & Praise (039–040)",
+      "scenes": [
+        "039",
+        "040"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_fin; @char_emma; @char_ben; @char_ruby; @char_alex. Hero state shifts from Castle lock: intact 130 cm pop-up cardstock castle on 120x75 cm open teal cover (twin pearl-white front towers, 4 circular portholes, 65 cm coral crenellated to Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (130 cm spires stop 50 cm below 180 cm Ben chin/head), matching state). Background cast (Fin, Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (039 to 040): Resting directly FLAT ON THE ROUND TEAL RUG FLOOR (ZERO table under castle, ZERO loose tape tools beside it), 85 cm Fin points inside the restored 130 cm pop-up castle showing kneeling Mom Emma the neat inner splint! Immediately after, Both parents kneel comfortably down on the soft 200 cm round pastel-teal floor rug inspecting the restored 130 cm pop-up castle resting FLAT ON THE RUG FLOOR (STRICTLY ZERO white table, ZERO wooden bench under the book cover — twin 130 cm spires reach nearly level with kneeling Emma & Ben's chins)! Hold the final reaction pose steadily. STOP. Native audio: honest earnest toddler whisper, warm proud mom smile; soft admiring mom laugh, proud dad nod, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"I climbed and crushed it... we braced it!\" Emma responds in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (4.5s-8.2s): \"You braced it stronger than before!\""
+    },
+    {
+      "macro_id": "M11a",
+      "clip_id": "M11a",
+      "parent_macro": "M11",
+      "title": "Cozy Storytime, Gentle Dragon Play, Proud Siblings & Fist Bump (041–042)",
+      "scenes": [
+        "041",
+        "042"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Reading Nook Two-Shot, 28mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_emma; @char_ruby; @char_fin; @char_alex; @char_ben; @creature_plush_dragon_ep48. Hero state shifts from Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (twin 130 cm spires rise 15 cm taller than 115 cm Ruby crown), matching state to Castle lock: intact 130 cm pop-up cardstock castle on 120x75 cm open teal cover (twin pearl-white front towers, 4 circular portholes, 65 cm coral crenellated). Background cast (Fin, Alex, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (041 to 042): Sitting cozily on the coral and yellow cushions, Mom Emma begins reading the story beside the tall restored 130 cm pop-up castle! Immediately after, Fin makes the 45 cm mint plush dragon hop gently across the repaired drawbridge without pushing the paper walls! Hold the final reaction pose steadily. STOP. Native audio: gentle page turn, cozy calm storytime voice; playful quiet hop sounds, sweet toddler giggle, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Once upon a time in a strong castle...\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Hop, hop, gentle dragon!\""
+    },
+    {
+      "macro_id": "M11b",
+      "clip_id": "M11b",
+      "parent_macro": "M11",
+      "title": "Cozy Storytime, Gentle Dragon Play, Proud Siblings & Fist Bump (043–044)",
+      "scenes": [
+        "043",
+        "044"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_popup_castle_hero.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_alex; @char_ruby; @char_ben; @char_fin. Hero state shifts from Castle lock: intact 130 cm pop-up cardstock castle on 120x75 cm open teal cover (twin pearl-white front towers, 4 circular portholes, 65 cm coral crenellated to Castle lock: intact 130 cm pop-up cardstock castle on 120x75 cm open teal cover (twin pearl-white front towers, 4 circular portholes, 65 cm coral crenellated). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (043 to 044): Sitting on the curved cream bench, Alex and Ruby trade proud thumbs-up watching Fin play carefully! Immediately after, Dad Ben shares a quiet celebratory fist bump with Fin beside the tall restored paper spires! Hold the final reaction pose steadily. STOP. Native audio: quiet happy sibling whispers; soft fist bump, warm quiet dad chuckle, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Look how gentle he is now!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Master castle builder, Fin!\""
+    },
+    {
+      "macro_id": "M12a",
+      "clip_id": "M12a",
+      "parent_macro": "M12",
+      "title": "Gentle Final Page, Smooth Fold-Down, Gold Star Lock & Back on Shelf (045–046)",
+      "scenes": [
+        "045",
+        "046"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_42_reading_nook_story_corner. Keep exact 3D characters from attached sheets: @char_emma; @char_fin; @char_ben; @char_ruby; @char_alex. Castle lock: repaired 130 cm pearl-white & teal pop-up castle folding cleanly flat along hinges into its 60x75 cm sky-teal folio book (zero extra open castles). Background cast (Fin, Emma, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (045 to 046): Mom Emma lets Fin turn the final page of the storybook with slow gentle fingers—zero tears, zero crumples! Immediately after, Storytime finished, Dad Ben and Ruby fold the repaired 130 cm pop-up castle smoothly down flat into its large 60x75 cm matte teal hardcover folio book without a single snag! Hold the final reaction pose steadily. STOP. Native audio: soft crisp page turn, happy whisper; smooth crisp cardstock fold, relieved happy smiles, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Turn slowly... the end!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Fold along the lines—easy does it!\""
+    },
+    {
+      "macro_id": "M12b",
+      "clip_id": "M12b",
+      "parent_macro": "M12",
+      "title": "Gentle Final Page, Smooth Fold-Down, Gold Star Lock & Back on Shelf (047–048)",
+      "scenes": [
+        "047",
+        "048"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_42_reading_nook_story_corner.png",
+        "EP_48/refs/env_41_cozy_library_hall.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Close Low Two-Shot, 50mm on a locked static tripod inside @env_42_reading_nook_story_corner, @env_41_cozy_library_hall. Keep exact 3D characters from attached sheets: @char_fin; @char_alex; @char_ben. Hero state shifts from Closed book lock: completely closed oversized 60x75x10 cm sky-teal hardcover folio with small blank coral diamond (closed flat on the teal rug); to Closed book lock: completely closed oversized 60x75x10 cm sky-teal hardcover folio with small blank coral diamond (resting cleanly upright on the 85 cm angled). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (047 to 048): Fin slides the oversized 25 cm bright-gold foam star bookmark (prop #8) smoothly into the COMPLETELY CLOSED 60x75 cm matte sky-teal hardcover book (with small coral diamond crest) so it locks flat! Immediately after, Ben carries the folded giant castle book through the wooden arch into the library hall. Fin walks happily alongside Dad Ben into the library hall. Walking quietly into the sunlit library hall, Dad Ben sets the closed oversized 60x75x10 cm sky-teal castle folio proudly upright onto the dedicated 85 cm pale-birch slanted folio display. Hold the final reaction pose steadily. STOP. Native audio: crisp foam slide-in, satisfied toddler smile; soft wooden bench set-down, peaceful library ambience, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Gold star lock! Safe inside!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Safe on the library display!\""
+    },
+    {
+      "macro_id": "M13a",
+      "clip_id": "M13a",
+      "parent_macro": "M13",
+      "title": "Tidy Books, Dragon Hug & Parents Celebrate (049–050)",
+      "scenes": [
+        "049",
+        "050"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_41_cozy_library_hall.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_41_cozy_library_hall. Keep exact 3D characters from attached sheets: @char_ruby; @char_alex; @char_fin; @creature_plush_dragon_ep48. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (049 to 050): Ruby and Alex place the wordless pastel picture books cleanly back onto the pastel-mint library book cart. Immediately after, Holding his 45 cm mint plush dragon in the bright sunlit pearl-white library hall, Fin beams proudly at his finished rescue. Hold the final reaction pose steadily. STOP. Native audio: soft book taps, quiet library hum; soft plush squeeze, sweet toddler whisper, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Every book tidy and safe!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Your castle is strong now, dragon!\""
+    },
+    {
+      "macro_id": "M13b",
+      "clip_id": "M13b",
+      "parent_macro": "M13",
+      "title": "Tidy Books, Dragon Hug & Parents Celebrate (051–051)",
+      "scenes": [
+        "051"
+      ],
+      "duration_s": 8,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/env_41_cozy_library_hall.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_41_cozy_library_hall. Keep exact 3D characters: @char_emma (Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt)); @char_ben (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (051): Standing by the bright cool-daylight arched library window, Emma and Ben chuckle softly remembering their clever cardboard-splint rescue. Hold the final pose steadily. STOP. Native audio: hushed parent chuckle, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.5s-5.2s): \"Fix the base, fix it right!\""
+    },
+    {
+      "macro_id": "M14a",
+      "clip_id": "M14a",
+      "parent_macro": "M14",
+      "title": "Quiet High-Five, Proud Ruby & Gentle Tiptoe Walk (052–053)",
+      "scenes": [
+        "052",
+        "053"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_alex.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/env_41_cozy_library_hall.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_41_cozy_library_hall. Keep exact 3D characters: @char_alex (Alex (130 cm older-brother boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts)); @char_fin (Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls)); @char_ruby (Ruby (115 cm older-sister girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left /)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (052 to 053): Alex and Fin share a funny super-quiet library high-five, giggling softly. Immediately after, Beside the cool pale-birch shelves of colorful wordless books, Ruby smiles proudly as Fin gives his cutest quiet library grin. Hold the final reaction pose steadily. STOP. Native audio: tiny soft palm tap, hushed giggles; gentle happy sibling whispers, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Shh—quiet high-five, builder!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Best quiet rescue ever!\""
+    },
+    {
+      "macro_id": "M14b",
+      "clip_id": "M14b",
+      "parent_macro": "M14",
+      "title": "Quiet High-Five, Proud Ruby & Gentle Tiptoe Walk (054–054)",
+      "scenes": [
+        "054"
+      ],
+      "duration_s": 8,
+      "refs": [
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_41_cozy_library_hall.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Library Two-Shot, 28mm on a locked static tripod inside @env_41_cozy_library_hall. Keep exact 3D characters: @char_fin (Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls)); @char_ben (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)); @char_emma (Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt)); @char_ruby (Ruby (115 cm older-sister girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left /)); @creature_plush_dragon_ep48 (the mint plush dragon (45 cm cute stylized soft velvety mint-green plush dragon with pale coral striped belly)). Background cast (Emma, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (054): Tiptoeing happily across the bright pearl-white library floor holding Dad Ben's hand, Fin carries his mint plush dragon. Hold the final pose steadily. STOP. Native audio: soft happy tiptoe steps, bright cool library ambience, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.5s-5.2s): \"Gentle feet! Gentle hands!\""
+    },
+    {
+      "macro_id": "M15a",
+      "clip_id": "M15a",
+      "parent_macro": "M15",
+      "title": "Button Gag Stray Tape + Final Warm Hug & Audience Goodbye (055–056)",
+      "scenes": [
+        "055",
+        "056"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/env_41_cozy_library_hall.png",
+        "EP_48/refs/props_ep48_grid.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside @env_41_cozy_library_hall. Keep exact 3D characters: @char_ben (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)); @char_fin (Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (055 to 056): As Dad Ben turns toward the exit, Fin spots ONE leftover strip of pastel masking tape stuck comically to the back of Ben's sage-green polo—and points giggling! Immediately after, Fin peels the stray tape strip off Dad Ben's polo in comical slow motion with a huge grin—making Ben laugh softly! Hold the final reaction pose steadily. STOP. Native audio: cute hushed toddler giggle, surprised dad twist; slow tiny tape peel, hushed dad laugh, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Shh! Daddy has castle tape!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Haha! Gentle hands, Fin!\""
+    },
+    {
+      "macro_id": "M15b",
+      "clip_id": "M15b",
+      "parent_macro": "M15",
+      "title": "Button Gag Stray Tape + Final Warm Hug & Audience Goodbye (057–058)",
+      "scenes": [
+        "057",
+        "058"
+      ],
+      "duration_s": 10,
+      "refs": [
+        "EP_48/refs/char_emma.png",
+        "EP_48/refs/char_fin.png",
+        "EP_48/refs/char_ben.png",
+        "EP_48/refs/char_ruby.png",
+        "EP_48/refs/creature_plush_dragon_ep48.png",
+        "EP_48/refs/env_41_cozy_library_hall.png"
+      ],
+      "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Library Two-Shot, 28mm on a locked static tripod inside @env_41_cozy_library_hall. Keep exact 3D characters from attached sheets: @char_emma; @char_fin; @char_ben; @char_ruby; @creature_plush_dragon_ep48. Clean library oak floor lock: strictly zero pop-up castle, zero open book, zero gold star, zero tape, and zero craft tools. Background cast (Ben, Ruby, Emma) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (057 to 058): Mom Emma kneels in the bright sunlit library hall giving Fin a big warm hug for fixing the crushed castle with care! Immediately after, Standing together in the bright library hall holding the mint plush dragon, Fin and Ruby beam straight to the viewer and wave a sweet cheerful goodbye! Hold the final reaction pose steadily. STOP. Native audio: warm affectionate hug, happy toddler giggle; cheerful gentle wave, crisp library ambience, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"So proud of our gentle builder!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Bye-bye, friends! Be gentle!\""
+    }
+  ]
+}

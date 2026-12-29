@@ -1,0 +1,40 @@
+{
+  "jobid": "task_8fe4b079ea714dd0bd2f",
+  "displayJobId": "j1798511446000-task_8fe4b079ea714dd0bd2f-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-29T02:30:46Z",
+  "createdAtMs": 1798511446000,
+  "updatedAtMs": 1798511623000,
+  "prompt": "Create ONE 10 seconds video, 16:9, 24fps, EP47 M13 scenes 049-050 (part one of two). Generate in one clean take.\nREFS in order: image_1 Alex, image_2 Ruby, image_3 Fin conductor, image_4 Emma, image_5 Ben, image_6 sunny pastel toy train station env, image_7 giant locomotive hero, image_8 props grid (identification only, strictly ZERO grid lines, panels, numbers, or readable labels in frame), image_9 end-048 anchor (same sunny pastel station interior room, restored red-and-teal locomotive stopped smoothly on foreground track). Anchor = continuity; scene 049 opens inside the same sunny station room.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny station daylight, crisp pastel colors, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly 2 shots, ONE crisp hard cut at 5.0s. Only the named foreground speaker talks; background cast stays grounded with lips firmly closed. Zero character teleportation or duplicates. Strictly dry diegetic foley and dialogue only, ZERO background music, ZERO musical chimes.\nCHARACTERS: Alex (image_1, 130 cm, denim jacket, green dino tee). Ruby (image_2, 115 cm, freckles, LARGE pink bow on her anatomical left / viewer-right, pink daisy pinafore). Fin (image_3, 85 cm, navy conductor cap gold star LOCKED firmly on head, teal vest, red neckerchief, kelly-green frog romper). Emma (image_4, 167 cm, round glasses, lavender top, cream cardigan, floral skirt). Ben (image_5, 180 cm, beard, sage polo, beige chinos).\nLOCOMOTIVE LOCK: 110 cm red-bodied teal-roofed foam locomotive intact on straight station rails, ONE gold star cream front, upright teal chimney, 4 teal-rimmed cream wheels, red-trimmed cream wagon behind.\nSHOT 1 (0.0-5.0s · Scene 049) Medium Two-Shot, 35mm single continuous take: At the tidy mint station ticket booth, Alex neatly folds the wordless track diagram card while Ruby safely puts the spare yellow wooden pegs into a bin; Fin, Ben, and Emma remain calmly near the intact locomotive in the station with lips closed. Sound: neat paper fold, soft wood peg clink, zero music. Alex speaks (0.3s-2.6s) in an energetic cheerful US 9yo older-brother voice: \"Tools tidy for next time!\"\nHARD CUT 5.0s.\nSHOT 2 (5.0-10.0s · Scene 050) Low Toddler-Eye Craft Close-Up, 35mm: Beside the intact locomotive front, Conductor Fin pats the firmly locked upright teal chimney proudly with a bright triumphant grin — zero wobble, zero tape; Alex, Ruby, Emma, Ben stay calmly in background with lips closed. Hold steady final pride pose 9.0s-10.0s for end anchor. Sound: solid hollow chimney tap, happy toddler giggle, zero music. Fin speaks (5.3s-7.6s) in a bright high US young toddler boy voice: \"Good chimney! Stay right there!\" STOP.",
+  "accountId": "4d85de13b456",
+  "account": "aikr9jfuji6@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/40071c03824b45cbb0a8c9f2ca13ff9b.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/40071c03824b45cbb0a8c9f2ca13ff9b.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/40071c03824b45cbb0a8c9f2ca13ff9b.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/40071c03824b45cbb0a8c9f2ca13ff9b.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:40071c03824b45cbb0a8c9f2ca13ff9b.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 2111414,
+        "url": "http://127.0.0.1:8090/v1/media/40071c03824b45cbb0a8c9f2ca13ff9b.mp4"
+      }
+    ]
+  }
+}

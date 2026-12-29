@@ -1,0 +1,40 @@
+{
+  "jobid": "task_2e1e843845104340b401",
+  "displayJobId": "j1798457718000-task_2e1e843845104340b401-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:35:18Z",
+  "createdAtMs": 1798457718000,
+  "updatedAtMs": 1798457870000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Slope Two-Shot, 35mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. Background cast (Fin, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (015 to 016): Trying a shortcut, Alex pushes a medium snowball down the snowy park hill slope—it picks up thick wet snow fast and grows HUGE! Immediately after, The runaway snowball rolls right down into the clearing—THUMP! It knocks over the decorative mini snow-block border and lodges crookedly right beside the ruined snowman stump! Hold the final reaction pose steadily. STOP. Native audio: growing snow rumble roll, excited brother shout; big soft snow thump-crunch, tumbling snow blocks, dad stopping grunt, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Roll it down the hill! Instant giant!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Whoa! Way too big! Stop it!\"",
+  "accountId": "379f9530d052",
+  "account": "cbnonr2t4sk@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/4ce6a63e3c3341748df612601b3de1e7.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/4ce6a63e3c3341748df612601b3de1e7.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/4ce6a63e3c3341748df612601b3de1e7.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/4ce6a63e3c3341748df612601b3de1e7.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:4ce6a63e3c3341748df612601b3de1e7.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9448912,
+        "url": "http://127.0.0.1:8090/v1/media/4ce6a63e3c3341748df612601b3de1e7.mp4"
+      }
+    ]
+  }
+}

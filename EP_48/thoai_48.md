@@ -1,5 +1,3 @@
-# EP_48 — THOẠI TIẾNG ANH (001–058)
-
 001 | Fin: I am the king inside the castle!
 
 002 | Ruby: Oh no! You crushed the castle flat!
@@ -94,7 +92,7 @@
 
 047 | Fin: Gold star lock! Safe inside!
 
-048 | Ben: Safe on the library shelf!
+048 | Ben: Safe on the library display!
 
 049 | Ruby: Every book tidy and safe!
 

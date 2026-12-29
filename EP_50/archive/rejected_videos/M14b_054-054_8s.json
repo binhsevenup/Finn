@@ -1,0 +1,40 @@
+{
+  "jobid": "task_b18642edd6e04b9d9555",
+  "displayJobId": "j1798463801000-task_b18642edd6e04b9d9555-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T13:16:41Z",
+  "createdAtMs": 1798463801000,
+  "updatedAtMs": 1798463934000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_4 (props ep50 cardboard rocket hero); image_5 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Straight-On Two-Shot, 35mm on a locked static tripod inside image_3. Keep exact 3D characters: image_1 (Fin the little astronaut (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls)); image_2 (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)). Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (054): Fin gives Dad Ben his proudest little astronaut salute right in front of the restored 190 cm rocket! Hold the final pose steadily. STOP. Native audio: cheerful salute, warm proud dad laugh, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.5s-5.2s): \"Mission fifty complete, Daddy!\"",
+  "accountId": "80bf19a7c8f5",
+  "account": "stevenscott654747@outlook.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 8,
+  "liveLog": "",
+  "url": "http://127.0.0.1:8090/v1/media/503b24f218454c989efd68a9ac18adff.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/503b24f218454c989efd68a9ac18adff.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/503b24f218454c989efd68a9ac18adff.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/503b24f218454c989efd68a9ac18adff.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:503b24f218454c989efd68a9ac18adff.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 30675493,
+        "url": "http://127.0.0.1:8090/v1/media/503b24f218454c989efd68a9ac18adff.mp4"
+      }
+    ]
+  }
+}

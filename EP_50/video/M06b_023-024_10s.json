@@ -1,0 +1,40 @@
+{
+  "jobid": "task_30b3cb3d499c443ca508",
+  "displayJobId": "j1798460111000-task_30b3cb3d499c443ca508-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:15:11Z",
+  "createdAtMs": 1798460111000,
+  "updatedAtMs": 1798460242000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep50 cardboard rocket hero); image_6 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Close-Up Bench Two-Shot, 50mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Hero state shifts from Toppled rocket lock: full-size 190 cm long porcelain-ivory cylindrical cardboard rocket lying horizontally across lawn/pad (190 cm cylinder longer than to Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (023 to 024): Dad Ben lays two flat wooden craft splints across the inside seam of the teal tail wing while Alex seals both sides smoothly with wide heavy-duty tape—rock solid! Immediately after, Dad Ben sets the 190 cm cardboard rocket upright on the pale-grey launch pad—all three teal tail fins sit flat and level on the ground, holding the tall rocket rock-solid! Hold the final reaction pose steadily. STOP. Native audio: crisp wide tape smooth press, satisfied dad nod; solid steady cardboard settle, thrilled toddler cheer, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Splint across the joint—wrap tight!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"All three fins flat! Zero wobble!\"",
+  "accountId": "08b4f3b65f58",
+  "account": "kuj26raocpd@rover.info",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/b025865421ad4561a38d13666c56651e.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/b025865421ad4561a38d13666c56651e.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/b025865421ad4561a38d13666c56651e.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/b025865421ad4561a38d13666c56651e.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:b025865421ad4561a38d13666c56651e.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 12888828,
+        "url": "http://127.0.0.1:8090/v1/media/b025865421ad4561a38d13666c56651e.mp4"
+      }
+    ]
+  }
+}

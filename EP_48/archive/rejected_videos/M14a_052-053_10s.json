@@ -1,0 +1,40 @@
+{
+  "jobid": "task_0c2ddc84947142799996",
+  "displayJobId": "j1798456891000-task_0c2ddc84947142799996-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:21:31Z",
+  "createdAtMs": 1798456891000,
+  "updatedAtMs": 1798456908000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters: image_1 (Alex (130 cm older-brother boy, tousled warm brown hair, blue denim jacket over kelly-green dinosaur tee, khaki shorts)); image_2 (Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls)); image_3 (Ruby (115 cm older-sister girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left /)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (052 to 053): Alex and Fin share a funny super-quiet library high-five, giggling softly. Immediately after, Beside the cool pale-birch shelves of colorful wordless books, Ruby smiles proudly as Fin gives his cutest quiet library grin. Hold the final reaction pose steadily. STOP. Native audio: tiny soft palm tap, hushed giggles; gentle happy sibling whispers, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Shh—quiet high-five, builder!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Best quiet rescue ever!\"",
+  "accountId": "b1713083fc49",
+  "account": "tajkng2g7dy@fexpost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "",
+  "url": "http://127.0.0.1:8090/v1/media/1a93b0b536b74513af0286c5bea5074e.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/1a93b0b536b74513af0286c5bea5074e.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/1a93b0b536b74513af0286c5bea5074e.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/1a93b0b536b74513af0286c5bea5074e.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:1a93b0b536b74513af0286c5bea5074e.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8377673,
+        "url": "http://127.0.0.1:8090/v1/media/1a93b0b536b74513af0286c5bea5074e.mp4"
+      }
+    ]
+  }
+}

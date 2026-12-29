@@ -1,0 +1,40 @@
+{
+  "jobid": "task_40e3e61320bf43e697f1",
+  "displayJobId": "j1798459064000-task_40e3e61320bf43e697f1-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:57:44Z",
+  "createdAtMs": 1798459064000,
+  "updatedAtMs": 1798459085000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Rink Gate Two-Shot, 35mm on a locked static tripod inside image_7. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5; image_6. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. Background cast (Fin, Alex, Emma) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (052 to 053): The 45 cm red-scarf baby penguin waves one flipper cheerfully from the snowy rink edge as Fin waves back! Immediately after, Ben and family step back onto the snowy clearing edge for one final look. Ruby walks up to admire the solid giant snowman. Fin trots proudly back in front of the restored snowman. Alex walks alongside Fin to celebrate. Emma walks up smiling under the crisp winter sky. Hold the final reaction pose steadily. STOP. Native audio: cute farewell penguin chirp, happy toddler voice; peaceful crisp winter breeze, warm pride, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Bye-bye, little penguin friend!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Not a single crack! Rock solid!\"",
+  "accountId": "08ccd81d82ac",
+  "account": "hk9dme33ka5@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "",
+  "url": "http://127.0.0.1:8090/v1/media/e000f5082a4541e5a37aa4b81d226570.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/e000f5082a4541e5a37aa4b81d226570.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/e000f5082a4541e5a37aa4b81d226570.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/e000f5082a4541e5a37aa4b81d226570.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:e000f5082a4541e5a37aa4b81d226570.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7769540,
+        "url": "http://127.0.0.1:8090/v1/media/e000f5082a4541e5a37aa4b81d226570.mp4"
+      }
+    ]
+  }
+}

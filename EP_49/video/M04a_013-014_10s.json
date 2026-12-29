@@ -1,0 +1,40 @@
+{
+  "jobid": "task_5b7470a27111436ba9a4",
+  "displayJobId": "j1798462366000-task_5b7470a27111436ba9a4-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:52:46Z",
+  "createdAtMs": 1798462366000,
+  "updatedAtMs": 1798462489000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Clearing Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. Background cast (Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (013 to 014): Covered in white snow fluff, Dad Ben sticks the snowman's red beanie on his own head and poses stiffly in front of the snow rubble to block Emma's view! Immediately after, Smiling brightly from afar, Mom Emma turns back to the mint cabin for extra mittens—giving them THREE MINUTES to rebuild a real 170 cm snowman! Hold the final reaction pose steadily. STOP. Native audio: funny stiff robot dad voice, muffled toddler giggles; receding snow crunch, ticking clock cue, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Wait three minutes! Adding sparkles!\" Emma responds in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (4.5s-8.2s): \"Okay! Three minutes! Grabbing mittens!\"",
+  "accountId": "d41f886fa38f",
+  "account": "qlut9gl9u4v@any.pink",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/d2e59c8b8cdd4e088a7a13d209800fd8.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/d2e59c8b8cdd4e088a7a13d209800fd8.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/d2e59c8b8cdd4e088a7a13d209800fd8.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/d2e59c8b8cdd4e088a7a13d209800fd8.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:d2e59c8b8cdd4e088a7a13d209800fd8.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8765341,
+        "url": "http://127.0.0.1:8090/v1/media/d2e59c8b8cdd4e088a7a13d209800fd8.mp4"
+      }
+    ]
+  }
+}

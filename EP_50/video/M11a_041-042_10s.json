@@ -1,0 +1,40 @@
+{
+  "jobid": "task_c2acb31bf5be4f02a005",
+  "displayJobId": "j1798460613000-task_c2acb31bf5be4f02a005-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:23:33Z",
+  "createdAtMs": 1798460613000,
+  "updatedAtMs": 1798460793000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 cardboard rocket hero); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Garden Corner Two-Shot, 35mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Rocket lock: exact 190 cm x 95 cm porcelain-ivory matte cardboard rocket (0–75 cm 3 teal tail fins, 0–105 cm arched hinged door flush closed, 125 cm round teal porthole, 6 diagonal ascending cream stars, 155–190 cm coral-red nose cone;). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (041 to 042): Sitting together on the coral gingham picnic blanket beside the sturdy restored rocket, Fin and Ruby enjoy star-shaped cookies! Immediately after, Alex walks alongside the launch pad lawn side inspecting the wing. Ben follows admiring the sturdy wing brace. Alex taps the splinted teal tail wing proudly—not a single crease or tear after the whole performance! Hold the final reaction pose steadily. STOP. Native audio: happy cookie crunch, cheerful giggles; solid crisp cardboard tap, proud father-son laugh, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Space cookies for our space engineers!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"That wooden brace held all show!\"",
+  "accountId": "f3fc8cf9b305",
+  "account": "m1wbakyf2gp@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/92559a1a0d0b454188f3a9f3dd4ff056.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/92559a1a0d0b454188f3a9f3dd4ff056.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/92559a1a0d0b454188f3a9f3dd4ff056.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/92559a1a0d0b454188f3a9f3dd4ff056.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:92559a1a0d0b454188f3a9f3dd4ff056.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10184435,
+        "url": "http://127.0.0.1:8090/v1/media/92559a1a0d0b454188f3a9f3dd4ff056.mp4"
+      }
+    ]
+  }
+}

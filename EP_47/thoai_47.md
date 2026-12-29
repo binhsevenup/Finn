@@ -1,5 +1,3 @@
-# EP_47 — THOẠI TIẾNG ANH (001–058)
-
 001 | Fin: Super fast train! Zoom!
 
 002 | Alex: Oh no! The chimney snapped off!

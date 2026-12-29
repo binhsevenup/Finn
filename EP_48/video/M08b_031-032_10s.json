@@ -1,0 +1,40 @@
+{
+  "jobid": "task_3bd2e836f890480296ec",
+  "displayJobId": "j1798456577000-task_3bd2e836f890480296ec-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:16:17Z",
+  "createdAtMs": 1798456577000,
+  "updatedAtMs": 1798456748000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep48 popup castle hero); image_6 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Hero state shifts from Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower to Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (65 cm coral gate parapet reaches Fin 85 cm chest while twin 130 cm teal conical spires tower). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (031 to 032): Alex fits the second teal conical turret roof cleanly onto the right tower and pops the little coral paper flag straight into the peak! Immediately after, Fin places the oversized 25 cm bright-gold foam star bookmark (prop #8) neatly beside the restored giant castle book—the entire 130 cm castle stands tall, crisp, and proud! Hold the final reaction pose steadily. STOP. Native audio: crisp slot fit, cheerful brother grin; soft foam set down, joyful quiet cheers, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Roof two on! Hand me the flag!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Star lock ready! Castle is tall!\"",
+  "accountId": "7d199f3d18c4",
+  "account": "kca4rbakt39@rover.info",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/1cb9ad61e8484d08881a9c0250eb081c.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/1cb9ad61e8484d08881a9c0250eb081c.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/1cb9ad61e8484d08881a9c0250eb081c.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/1cb9ad61e8484d08881a9c0250eb081c.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:1cb9ad61e8484d08881a9c0250eb081c.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8419494,
+        "url": "http://127.0.0.1:8090/v1/media/1cb9ad61e8484d08881a9c0250eb081c.mp4"
+      }
+    ]
+  }
+}

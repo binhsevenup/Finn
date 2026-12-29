@@ -1,0 +1,40 @@
+{
+  "jobid": "task_10c921549d9041f2adbe",
+  "displayJobId": "j1798460386000-task_10c921549d9041f2adbe-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:19:46Z",
+  "createdAtMs": 1798460386000,
+  "updatedAtMs": 1798460519000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 rocket door open ep50); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Side Two-Shot, 35mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Rocket lock: full-scale 190 cm porcelain-ivory matte cardboard rocket (0–75 cm 3 teal fins < 85 cm Fin; 0–105 cm hinged door < 115 cm Ruby; 125 cm teal porthole ≈ 130 cm Alex;). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (035 to 036): Peeking through the upright cardboard telescope (prop #5) beside Mom Emma on the coral gingham blanket, Ruby announces clear skies! Immediately after, Dad Ben leads the big joyful Episode 50 countdown while Fin waves excitedly from the sturdy open rocket hatch—feet planted safely flat! Hold the final reaction pose steadily. STOP. Native audio: cheerful announcer voice, happy mom clap; joyful family countdown cheer, playful vocal rocket whoosh, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Moon is bright! Clear sky ahead!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Five, four, three, two, one—LIFTOFF!\"",
+  "accountId": "08ccd81d82ac",
+  "account": "hk9dme33ka5@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/f339f107e1c64c9e99bdf33b0b2b1061.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/f339f107e1c64c9e99bdf33b0b2b1061.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/f339f107e1c64c9e99bdf33b0b2b1061.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/f339f107e1c64c9e99bdf33b0b2b1061.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:f339f107e1c64c9e99bdf33b0b2b1061.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9227193,
+        "url": "http://127.0.0.1:8090/v1/media/f339f107e1c64c9e99bdf33b0b2b1061.mp4"
+      }
+    ]
+  }
+}

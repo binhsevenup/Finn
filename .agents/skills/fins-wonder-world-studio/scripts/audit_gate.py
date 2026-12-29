@@ -787,6 +787,42 @@ def _iter_json_keys(obj, path: str = ""):
             yield from _iter_json_keys(v, f"{path}[{i}]")
 
 
+def _cinema_pacing_cfg() -> dict:
+    return CANON.get("cinema_pacing_v79", {})
+
+
+def _v79_applies(ep_id: str | None) -> bool:
+    cfg = _cinema_pacing_cfg()
+    if not cfg:
+        return False
+    return ep_num(ep_id or "01") >= int(cfg.get("applies_from_episode", 999))
+
+
+def _warm_reaction_hit(text: str) -> bool:
+    """Return True when positive text declares a WARM_PAYOFF or matches warm-smile reaction phrasing."""
+    if not text:
+        return False
+    if re.search(r"\bWARM_PAYOFF\b", text):
+        return True
+    for pat in _cinema_pacing_cfg().get("warm_reaction_patterns", []):
+        if re.search(pat, text, re.I):
+            return True
+    return False
+
+
+def _enforce_warm_reaction_cap(warm_ids: list[str], ep_id: str | None, scope: str) -> list[str]:
+    if not _v79_applies(ep_id):
+        return []
+    max_w = int(_cinema_pacing_cfg().get("max_warm_reaction_scenes_per_episode", 8))
+    if len(warm_ids) > max_w:
+        return [
+            f"WARM REACTION CAP ({scope}): {len(warm_ids)} warm/smiling reaction unit(s) exceed canon max {max_w} "
+            f"(target 4–8 per episode; hits: {', '.join(warm_ids[:12])}) — vary with consequence inserts, craft close-ups, "
+            f"comic freezes, or momentum/eyeline transitions."
+        ]
+    return []
+
+
 def check_craft_json(content: str, registry: Registry, legacy: bool = False, v7_file: bool = False) -> tuple[list[str], list[str]]:
     vc = CANON.get("video_craft", {})
     exempt = vc.get("exempt_fields", ["negative_prompt"])
@@ -806,6 +842,7 @@ def check_craft_json(content: str, registry: Registry, legacy: bool = False, v7_
     boiler: dict[tuple[str, str], list[str]] = {}
     v7_durs: list[tuple[str, float]] = []
     v7_action_scores: list[tuple[str, float]] = []
+    warm_v7_ids: list[str] = []
 
     for line_no, raw, id_label in json_blocks(content):
         try:
@@ -928,6 +965,12 @@ def check_craft_json(content: str, registry: Registry, legacy: bool = False, v7_
                 sh_list = obj.get("shots") if isinstance(obj.get("shots"), list) else []
                 clean_len = sum(len(_strip_beat_prefix(str(s.get("action", "")))) for s in sh_list if isinstance(s, dict))
                 v7_action_scores.append((str(key), float(clean_len)))
+                vis_warm = " ".join(
+                    s for p, s in visible
+                    if p.startswith(("pacing_type", "shots", "timed_beats", "end_frame", "subjects_and_staging", "dialogue.lip_sync"))
+                )
+                if _warm_reaction_hit(vis_warm):
+                    warm_v7_ids.append(str(key))
             # DURATION SUM / CUT DENSITY (v6.x multi_shot_sequence; v7 shots are checked in check_v7_object)
             spans = _cut_spans(obj) if not is_v7 else [("single", None)]
             dur = parse_seconds(str(obj.get("duration", "")))
@@ -993,6 +1036,7 @@ def check_craft_json(content: str, registry: Registry, legacy: bool = False, v7_
         warnings += _boilerplate_report(boiler)
         warnings += _check_duration_monoculture(v7_durs, "Video JSON")
         warnings += _check_late_act_fatigue(v7_action_scores, "Video JSON")
+        errors += _enforce_warm_reaction_cap(warm_v7_ids, getattr(registry, "ep_id", "01"), "Video JSON")
     return errors, warnings
 
 
@@ -1467,6 +1511,26 @@ def check_v7_object(label: str, obj: dict, registry: Registry) -> tuple[list[str
             if isinstance(rc, list) and isinstance(bo, list) and set(map(str, rc)) & set(map(str, bo)):
                 warnings.append(f"{label} READABLE LIMIT: shot #{i} lists {sorted(set(map(str, rc)) & set(map(str, bo)))} "
                                 f"as both readable and background_only.")
+        if _v79_applies(getattr(registry, "ep_id", "01")) and _cinema_pacing_cfg().get("require_background_lip_lock", True):
+            bg_names = [
+                str(x).strip()
+                for sh in shots if isinstance(sh, dict)
+                for x in (sh.get("background_only") or [])
+                if str(x).strip()
+            ]
+            if bg_names:
+                dlg_obj = obj.get("dialogue") if isinstance(obj.get("dialogue"), dict) else {}
+                sp_txt = str(dlg_obj.get("speech", "")).strip()
+                lip_txt = str(dlg_obj.get("lip_sync", "")).strip()
+                has_speech = bool(sp_txt and not sp_txt.lower().startswith(("no spoken", "none", "—", "-", "n/a")))
+                if has_speech:
+                    closed_ok = bool(re.search(r"clos|shut|silent|unmoving|no lip|still|quiet", lip_txt, re.I))
+                    bg_named = "background" in lip_txt.lower() or all(n.lower() in lip_txt.lower() for n in set(bg_names))
+                    if not (closed_ok and bg_named):
+                        errors.append(
+                            f"{label} BACKGROUND LIP LOCK: background_only={sorted(set(bg_names))} visible during speech "
+                            f"but dialogue.lip_sync omits explicit closed-mouth lock referencing background character(s)."
+                        )
             if storyboard:
                 pv = sh.get("storyboard_panel")
                 pl = pv if isinstance(pv, list) else [pv]
@@ -2456,6 +2520,7 @@ def audit_non_storyboard_seedance(
     max_root_refs = int(CANON.get("v7_video", {}).get("non_storyboard_max_root_refs", 6))
     action_scores: list[tuple[str, float]] = []
     parsed_items: list[tuple[str, float | None]] = []
+    warm_sb_ids: list[str] = []
 
     for blk in blocks:
         m_id = re.match(r"^(\d{3}(?:-\d{3})?)\s*\|", blk.strip())
@@ -2535,6 +2600,8 @@ def audit_non_storyboard_seedance(
         warnings.extend(_v76_check_map_and_eye(lab, pos_body, blk))
         errors.extend(scan_banned_words(blk, f"Non-SB {cid}"))
         errors.extend(scan_flow_filter(blk, f"Non-SB {cid}"))
+        if _warm_reaction_hit(pos_body):
+            warm_sb_ids.append(cid)
         action_scores.append((cid, float(len(pos_body.split()))))
 
     if edit_plan_data is not None:
@@ -2542,8 +2609,57 @@ def audit_non_storyboard_seedance(
         errors.extend(ep_err)
         warnings.extend(ep_warn)
 
+    errors += _enforce_warm_reaction_cap(warm_sb_ids, ep_id, "Non-SB Seedance")
     warnings += _check_late_act_fatigue(action_scores, "Non-Storyboard Video Prompts")
     print(f"Audited {len(blocks)} v7.8 Non-Storyboard Direct-from-Refs Seedance 2.0 video prompts.")
+    return errors, warnings
+
+
+def audit_muse2_macro(content: str, registry: Registry, ep_id: str) -> tuple[list[str], list[str]]:
+    """Audit Meta Muse Video 2 (`muse-video-2.0`) 20-22s multi-shot macro pack (`batches/muse2_full_20_30s_XX.md`)."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    sec_rx = re.compile(r"^##\s+(M\d{2}[a-z]?)\b[^\n]*\n(.*?)(?=^##\s+M\d{2}|\Z)", re.M | re.S)
+    sections = list(sec_rx.finditer(content))
+    if not sections:
+        return ["MUSE2 PARSE: no `## M01` macro clip sections found."], []
+
+    warm_shots: list[str] = []
+    for m in sections:
+        mid, sec_body = m.group(1), m.group(2)
+        lab = f"[Muse2 {mid}]"
+        ref_lines = re.findall(r"-\s*`?@([a-zA-Z0-9_]+)`?\s*→", sec_body)
+        if len(ref_lines) > 9:
+            errors.append(f"{lab} MUSE2 REF LIMIT: {len(ref_lines)} refs > 9 max on local muse2api.")
+        bad_scale = [r for r in ref_lines if r.startswith(("props_scale_", "group_scale_"))]
+        if bad_scale:
+            errors.append(f"{lab} REVIEW SHEET IN VIDEO: {', '.join('@' + s for s in bad_scale)} forbidden in video prompt.")
+        m_fence = re.search(r"```text\s*\n(.*?)```", sec_body, re.S)
+        if not m_fence:
+            errors.append(f"{lab} MUSE2 PROMPT MISSING: no fenced ```text``` block found.")
+            continue
+        prompt = m_fence.group(1).strip()
+        if "STOP." not in prompt:
+            errors.append(f"{lab} MUSE2 STOP LOCK: missing hard end-stop token 'STOP.'.")
+        if re.search(r"50mm\s+reaction\s+punch-in", prompt, re.I):
+            errors.append(f"{lab} REPETITIVE REACTION PUNCH-IN: mechanical '50mm reaction punch-in' boilerplate detected.")
+        errors.extend(_fww_check_truncation_and_viet(lab, prompt, "Muse2 Prompt"))
+        errors.extend(scan_banned_words(prompt, f"Muse2 {mid}"))
+        errors.extend(scan_flow_filter(prompt, f"Muse2 {mid}"))
+        # Check closed-lip lock when >= 3 human characters appear in the clip
+        human_refs = [r for r in ref_lines if r.startswith("char_")]
+        if len(human_refs) >= 3 and _cinema_pacing_cfg().get("require_background_lip_lock", True):
+            if not re.search(r"background[^\n.]*(?:closed\s+lips?|lips?\s+(?:firmly\s+)?closed|silent)", prompt, re.I):
+                errors.append(
+                    f"{lab} BACKGROUND LIP LOCK: {len(human_refs)} characters referenced in room but prompt lacks explicit "
+                    f"closed-lip lock for background characters."
+                )
+        for sh_m in re.finditer(r"^(Shot\s+\d+\s*\([^)]+\).*)$", prompt, re.M):
+            sh_line = sh_m.group(1)
+            if _warm_reaction_hit(sh_line):
+                warm_shots.append(f"{mid}:{sh_line[:16]}")
+    errors += _enforce_warm_reaction_cap(warm_shots, ep_id, "Muse2 Macro")
+    print(f"Audited {len(sections)} Muse Video 2 macro clips (warm shots={len(warm_shots)}).")
     return errors, warnings
 
 
@@ -2787,6 +2903,12 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
         e_sub, w_sub = audit_edit_plan(content, kb_cards, song_sheet_text=ss_text, beat_map_data=bm_data)
         return secret_errs + e_sub, w_sub
     if (
+        args.mode == "muse2"
+        or "META MUSE VIDEO 2 (`muse-video-2.0`)" in content[:300]
+    ):
+        e_sub, w_sub = audit_muse2_macro(content, registry, ep_id)
+        return secret_errs + e_sub, w_sub
+    if (
         args.mode == "non_storyboard"
         or "no_storyboard" in path.name
         or "Reference2Video cinema sequence generated directly from locked design references" in content
@@ -2925,6 +3047,8 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
             errors += check_visual_truth_phase2_gate(path.parent, ep_id)
             kb_scores = [(u.uid, float(_kb_action_words_and_silent(u.text)[0])) for u in units if u.kind == "KBCard"]
             warnings += _check_late_act_fatigue(kb_scores, "KB Script Action Density")
+            warm_kb = [u.uid for u in units if u.kind == "KBCard" and _warm_reaction_hit(u.text)]
+            errors += _enforce_warm_reaction_cap(warm_kb, ep_id, "KB Script")
         print(f"Completed Policy-Safe & Brand IP scan on {path.name} ({len(units)} {kind} units).")
     return errors, warnings
 
@@ -2932,7 +3056,7 @@ def run_v61(args: argparse.Namespace, content: str, path: Path, ep_id: str) -> t
 def main() -> int:
     global CANON
     parser = argparse.ArgumentParser(description=f"FWW v7.8 Deterministic Quality Gate Auditor ({SKILL_VERSION})")
-    parser.add_argument("--mode", choices=["image", "video", "direct_video", "non_storyboard", "registry", "edit_plan", "ledger", "sync", "qc_notes", "all"], default="all",
+    parser.add_argument("--mode", choices=["image", "video", "direct_video", "non_storyboard", "muse2", "registry", "edit_plan", "ledger", "sync", "qc_notes", "all"], default="all",
                         help="Audit mode ('direct_video' = Mode 4B/4C video JSON; 'non_storyboard' = Direct-from-Refs Seedance 2.0 video prompts; "
                              "'image' = Mode 4A / Storyboard Pha I; 'registry' = tag_registry_XX.md; 'edit_plan' = edit_plan.json; "
                              "'ledger' = continuity_ledger_XX.md; 'sync' = compare --file with --against)")

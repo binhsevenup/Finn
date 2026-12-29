@@ -1,0 +1,40 @@
+{
+  "jobid": "task_b092dd7520e647f5b815",
+  "displayJobId": "j1798457459000-task_b092dd7520e647f5b815-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:30:59Z",
+  "createdAtMs": 1798457459000,
+  "updatedAtMs": 1798457590000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Pavilion Shot, 35mm on a locked static tripod inside image_4, image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (005 to 006): Over at the mint-green snowy ice rink pavilion, Mom Emma waves cheerfully holding hot cocoa cups—unaware the family snowman has completely collapsed into a snow pile! Immediately after, Panicking about the clock, Fin and Alex roll a ridiculously oversized, lopsided snowball that is BIGGER than the snowman's middle tier! Hold the final reaction pose steadily. STOP. Native audio: crisp winter park bell, cheerful mom call; heavy snow packing crunch, eager hurried voices, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Five minutes till snowman judging!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Make a giant head! Super fast!\"",
+  "accountId": "08b4f3b65f58",
+  "account": "kuj26raocpd@rover.info",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/14e60e5a7b9648ceabcb96082d8ca95f.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/14e60e5a7b9648ceabcb96082d8ca95f.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/14e60e5a7b9648ceabcb96082d8ca95f.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/14e60e5a7b9648ceabcb96082d8ca95f.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:14e60e5a7b9648ceabcb96082d8ca95f.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 11302920,
+        "url": "http://127.0.0.1:8090/v1/media/14e60e5a7b9648ceabcb96082d8ca95f.mp4"
+      }
+    ]
+  }
+}

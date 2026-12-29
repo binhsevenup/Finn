@@ -1,0 +1,40 @@
+{
+  "jobid": "task_7f68874dee1444b58ddf",
+  "displayJobId": "j1798458544000-task_7f68874dee1444b58ddf-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:49:04Z",
+  "createdAtMs": 1798458544000,
+  "updatedAtMs": 1798458690000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep49 giant snowman hero). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Park Trail Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. Background cast (Ben, Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (035 to 036): Mom Emma walks from the cabin trail carrying cocoa cups and extra mittens into the snowy clearing. RIGHT ON TIME! Mom Emma arrives along the snowy trail with hot cocoa and camera—beaming in amazement at the rock-solid 170 cm giant snowman AND the adorable 45 cm penguin snowman! Immediately after, Fin honestly tells Mom Emma how he jumped on the scarf and smashed the snowman into crumbs, then worked together with everyone to pack a stronger three-tier snowman! Hold the final reaction pose steadily. STOP. Native audio: park judging chime, delighted warm mom praise; honest earnest toddler voice, warm proud mom smile, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Whoa! A giant snowman AND a mini one!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"I jumped and smashed it... we rebuilt it!\"",
+  "accountId": "d6544834350e",
+  "account": "evevgfz7yze@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/f2339f826a6146a08a6ffc6bb45bf49d.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/f2339f826a6146a08a6ffc6bb45bf49d.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/f2339f826a6146a08a6ffc6bb45bf49d.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/f2339f826a6146a08a6ffc6bb45bf49d.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:f2339f826a6146a08a6ffc6bb45bf49d.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7660870,
+        "url": "http://127.0.0.1:8090/v1/media/f2339f826a6146a08a6ffc6bb45bf49d.mp4"
+      }
+    ]
+  }
+}

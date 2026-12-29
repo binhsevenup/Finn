@@ -1,0 +1,40 @@
+{
+  "jobid": "task_47a28931733e430b8240",
+  "displayJobId": "j1798508146000-task_47a28931733e430b8240-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-29T01:35:46Z",
+  "createdAtMs": 1798508146000,
+  "updatedAtMs": 1798508168000,
+  "prompt": "Create ONE 11 seconds video, 16:9, 24fps, EP47 M12 scenes 045-046 (part one of two). Generate in one clean take.\nREFS in order: image_1 Fin conductor, image_2 Alex, image_3 Ruby, image_4 Emma, image_5 Ben, image_6 countryside track env, image_7 track with giant train on straight foreground rails, image_8 train loaded with hats inside red-trimmed cream wagon (reference for neat boxes low / hats on top inside wagon only, NEVER on cabin roof), image_9 end-044 anchor (family heading out open station door toward sunny meadow track). Scene 045 cuts cleanly outdoors onto straight countryside rails leading away from station.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny meadow daylight, crisp pastel colors, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly 2 shots, ONE crisp hard cut at 5.5s. Only the named foreground speaker talks; background cast stays grounded with lips firmly closed. Zero character teleportation or duplicates. Diegetic foley and dialogue only, ZERO background music.\nCHARACTERS: Fin (image_1, 85 cm, navy conductor cap gold star LOCKED on head, teal vest, red neckerchief, kelly-green frog romper). Alex (image_2, 130 cm, denim jacket over green dino tee, khaki shorts). Ruby (image_3, 115 cm, freckles, LARGE pastel pink bow on her anatomical left / viewer-right, pink daisy pinafore). Emma (image_4, 167 cm, round glasses, straw sunhat, lavender top, cream cardigan, pastel floral skirt). Ben (image_5, 180 cm, beard, sage polo, beige chinos).\nLOCOMOTIVE LOCK: ONE 110 cm red-bodied teal-roofed foam locomotive rolling smoothly along straight foreground countryside rails (never entering tiny background diorama tunnel or bridge!), ONE gold star cream front, upright teal chimney, 4 teal-rimmed cream wheels aligned on straight track, RED-TRIMMED CREAM WAGON neatly loaded with boxes low and hats on top INSIDE wagon only (zero hats on cabin roof).\nSHOT 1 (0.0-5.5s · Scene 045) Wide Countryside Two-Shot, 28mm: Walking calmly along the straight sunny meadow track beside the smoothly rolling locomotive and neat loaded wagon, Conductor Fin and Alex guide the parade while Ruby walks beside Mom Emma (wearing straw sunhat) admiring the ride with lips firmly closed; Dad Ben walks near rear track silently. Sound: gentle rhythmic toy-train chug-chug, sunny birdsong, zero music. Fin speaks (0.3s-2.1s) in a bright high US young toddler boy voice: \"Choo-choo! Slow and steady!\"\nHARD CUT 5.5s.\nSHOT 2 (5.5-11.0s · Scene 046) Medium Two-Shot, 35mm single continuous take: Beside the sunlit straight rails, Mom Emma smiles warmly in her straw sunhat while Ruby cheers excitedly watching the balanced locomotive glide past with not a single box or hat wobbling inside the wagon; Fin/Alex/Ben stay calmly alongside the train outside tighter framing or in background with lips closed. Hold steady final reaction 10.5s-11.0s for anchor. Sound: cheerful sister laugh, gentle breeze and track roll, zero music. Ruby speaks (5.8s-8.5s) in a bright clear warm US 7yo older-sister voice: \"Look! Not one hat fell off!\"",
+  "accountId": "08ccd81d82ac",
+  "account": "hk9dme33ka5@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 11,
+  "liveLog": "",
+  "url": "http://127.0.0.1:8090/v1/media/c37b0d0288e843d69d99ff4c195b5a4d.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/c37b0d0288e843d69d99ff4c195b5a4d.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/c37b0d0288e843d69d99ff4c195b5a4d.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/c37b0d0288e843d69d99ff4c195b5a4d.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:c37b0d0288e843d69d99ff4c195b5a4d.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10282745,
+        "url": "http://127.0.0.1:8090/v1/media/c37b0d0288e843d69d99ff4c195b5a4d.mp4"
+      }
+    ]
+  }
+}

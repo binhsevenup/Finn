@@ -1,0 +1,40 @@
+{
+  "jobid": "task_5b0ca6eb9bfb4fb4abd1",
+  "displayJobId": "j1798465777000-task_5b0ca6eb9bfb4fb4abd1-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T13:49:37Z",
+  "createdAtMs": 1798465777000,
+  "updatedAtMs": 1798465899000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep49 giant snowman hero); image_6 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (025 to 026): Using dense packable snow, Ruby and Fin shape a neat, sturdy SMALL head snowball—light enough never to tip! Immediately after, Dad Ben centers the neat small head squarely on top of the medium torso and presses it firm—the towering 170 cm three-tier giant snowman stands straight and tall again! Hold the final reaction pose steadily. STOP. Native audio: crisp snow packing pats, happy sibling focus; solid snow settle, joyful sister cheer, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Small, round, and super firm!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Big, medium, small—perfect balance!\"",
+  "accountId": "081bec4c89e1",
+  "account": "ty0ua5ljxc8@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/d4e3541a0ecf4bf3a4226282de3bf708.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/d4e3541a0ecf4bf3a4226282de3bf708.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/d4e3541a0ecf4bf3a4226282de3bf708.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/d4e3541a0ecf4bf3a4226282de3bf708.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:d4e3541a0ecf4bf3a4226282de3bf708.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9997585,
+        "url": "http://127.0.0.1:8090/v1/media/d4e3541a0ecf4bf3a4226282de3bf708.mp4"
+      }
+    ]
+  }
+}

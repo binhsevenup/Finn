@@ -1,0 +1,40 @@
+{
+  "jobid": "task_672cb8c9ff3142ef98f7",
+  "displayJobId": "j1798455038000-task_672cb8c9ff3142ef98f7-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T10:50:38Z",
+  "createdAtMs": 1798455038000,
+  "updatedAtMs": 1798455173000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep48 popup castle hero); image_6 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Hero state shifts from Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover to Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (007 to 008): Fin shoves the detached teal cardstock conical spire onto the bent tower—it tips upside-down like a goofy crumpled ice-cream cone and slides right off onto the rug! Immediately after, Ruby tries bending the creased cardboard drawbridge straight by hand, but the weakened fold line flops limply sideways onto the teal rug! Hold the final reaction pose steadily. STOP. Native audio: hollow paper cone flop, comical brother groan; limp cardstock flop, frustrated sister whisper, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Wait! That spire is upside down!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Oh no! The bridge will not stay!\"",
+  "accountId": "6ca09afb95e9",
+  "account": "vhewv8mto4m@merepost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/4759ae41da4c471e8a810f8d91a90a83.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/4759ae41da4c471e8a810f8d91a90a83.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/4759ae41da4c471e8a810f8d91a90a83.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/4759ae41da4c471e8a810f8d91a90a83.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:4759ae41da4c471e8a810f8d91a90a83.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8591671,
+        "url": "http://127.0.0.1:8090/v1/media/4759ae41da4c471e8a810f8d91a90a83.mp4"
+      }
+    ]
+  }
+}

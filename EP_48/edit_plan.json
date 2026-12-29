@@ -7,7 +7,7 @@
       "source_scenes": [
         "001"
       ],
-      "act": "I",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -18,7 +18,7 @@
       "source_scenes": [
         "002"
       ],
-      "act": "I",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -29,7 +29,7 @@
       "source_scenes": [
         "003"
       ],
-      "act": "I",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -40,7 +40,7 @@
       "source_scenes": [
         "004"
       ],
-      "act": "I",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -51,7 +51,7 @@
       "source_scenes": [
         "005"
       ],
-      "act": "I",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -62,7 +62,7 @@
       "source_scenes": [
         "006"
       ],
-      "act": "I",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -73,7 +73,7 @@
       "source_scenes": [
         "007"
       ],
-      "act": "II",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -84,7 +84,7 @@
       "source_scenes": [
         "008"
       ],
-      "act": "II",
+      "act": 1,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -95,7 +95,7 @@
       "source_scenes": [
         "009"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -106,7 +106,7 @@
       "source_scenes": [
         "010"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -117,7 +117,7 @@
       "source_scenes": [
         "011"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -128,7 +128,7 @@
       "source_scenes": [
         "012"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -139,7 +139,7 @@
       "source_scenes": [
         "013"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -150,7 +150,7 @@
       "source_scenes": [
         "014"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -161,7 +161,7 @@
       "source_scenes": [
         "015"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -172,7 +172,7 @@
       "source_scenes": [
         "016"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -183,7 +183,7 @@
       "source_scenes": [
         "017"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -194,7 +194,7 @@
       "source_scenes": [
         "018"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -205,7 +205,7 @@
       "source_scenes": [
         "019"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -216,7 +216,7 @@
       "source_scenes": [
         "020"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -227,7 +227,7 @@
       "source_scenes": [
         "021"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -238,7 +238,7 @@
       "source_scenes": [
         "022"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -249,7 +249,7 @@
       "source_scenes": [
         "023"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -260,7 +260,7 @@
       "source_scenes": [
         "024"
       ],
-      "act": "II",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -271,7 +271,7 @@
       "source_scenes": [
         "025"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -282,7 +282,7 @@
       "source_scenes": [
         "026"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -293,7 +293,7 @@
       "source_scenes": [
         "027"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -304,7 +304,7 @@
       "source_scenes": [
         "028"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -315,7 +315,7 @@
       "source_scenes": [
         "029"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -326,7 +326,7 @@
       "source_scenes": [
         "030"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -337,7 +337,7 @@
       "source_scenes": [
         "031"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -348,7 +348,7 @@
       "source_scenes": [
         "032"
       ],
-      "act": "III",
+      "act": 2,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -359,7 +359,7 @@
       "source_scenes": [
         "033"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -370,7 +370,7 @@
       "source_scenes": [
         "034"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -381,7 +381,7 @@
       "source_scenes": [
         "035"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -392,7 +392,7 @@
       "source_scenes": [
         "036"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -403,7 +403,7 @@
       "source_scenes": [
         "037"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -414,7 +414,7 @@
       "source_scenes": [
         "038"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -425,7 +425,7 @@
       "source_scenes": [
         "039"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -436,7 +436,7 @@
       "source_scenes": [
         "040"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -447,7 +447,7 @@
       "source_scenes": [
         "041"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -458,7 +458,7 @@
       "source_scenes": [
         "042"
       ],
-      "act": "III",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -469,7 +469,7 @@
       "source_scenes": [
         "043"
       ],
-      "act": "IV",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -480,7 +480,7 @@
       "source_scenes": [
         "044"
       ],
-      "act": "IV",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -491,7 +491,7 @@
       "source_scenes": [
         "045"
       ],
-      "act": "IV",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -502,7 +502,7 @@
       "source_scenes": [
         "046"
       ],
-      "act": "IV",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -513,7 +513,7 @@
       "source_scenes": [
         "047"
       ],
-      "act": "IV",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -524,7 +524,7 @@
       "source_scenes": [
         "048"
       ],
-      "act": "IV",
+      "act": 3,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -535,7 +535,7 @@
       "source_scenes": [
         "049"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -546,7 +546,7 @@
       "source_scenes": [
         "050"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -557,7 +557,7 @@
       "source_scenes": [
         "051"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -568,7 +568,7 @@
       "source_scenes": [
         "052"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -579,7 +579,7 @@
       "source_scenes": [
         "053"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -590,7 +590,7 @@
       "source_scenes": [
         "054"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -601,7 +601,7 @@
       "source_scenes": [
         "055"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -612,7 +612,7 @@
       "source_scenes": [
         "056"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -623,7 +623,7 @@
       "source_scenes": [
         "057"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,
@@ -634,7 +634,7 @@
       "source_scenes": [
         "058"
       ],
-      "act": "IV",
+      "act": 4,
       "duration_seconds": 6,
       "source_duration_seconds": 6,
       "delta_seconds": 0,

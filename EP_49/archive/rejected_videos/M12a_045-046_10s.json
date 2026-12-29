@@ -1,0 +1,40 @@
+{
+  "jobid": "task_faf7f260775140fc9e3f",
+  "displayJobId": "j1798461970000-task_faf7f260775140fc9e3f-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:46:10Z",
+  "createdAtMs": 1798461970000,
+  "updatedAtMs": 1798462132000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep49 giant snowman hero). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Porch Two-Shot, 35mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. Background cast (Emma, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (045 to 046): Alex leans the plastic snow shovel cleanly against the mint cabin porch while Dad Ben nods proudly. Immediately after, Walking back up the snowy trail, Fin and family admire the tall restored snowman. Ruby walks back onto the snowy clearing edge. Emma carries her camera back onto the snowy clearing. Ben strolls back beside snowy clearing. Hold the final reaction pose steadily. STOP. Native audio: neat plastic tap, calm dad praise; proud sibling voices, peaceful winter air, no background music. Alex speaks in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (0.4s-3.6s): \"Shovel put away! Ready for next snow!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Look how tall and strong it stands!\"",
+  "accountId": "2f63fc2e4761",
+  "account": "jordannnguyen571@monteam.net",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "",
+  "url": "http://127.0.0.1:8090/v1/media/67096ec4028a450e93c890f471fd984a.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/67096ec4028a450e93c890f471fd984a.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/67096ec4028a450e93c890f471fd984a.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/67096ec4028a450e93c890f471fd984a.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:67096ec4028a450e93c890f471fd984a.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 46165249,
+        "url": "http://127.0.0.1:8090/v1/media/67096ec4028a450e93c890f471fd984a.mp4"
+      }
+    ]
+  }
+}

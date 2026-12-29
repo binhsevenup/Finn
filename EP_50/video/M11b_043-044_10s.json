@@ -1,0 +1,40 @@
+{
+  "jobid": "task_de888d60a2e140539471",
+  "displayJobId": "j1798460909000-task_de888d60a2e140539471-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:28:29Z",
+  "createdAtMs": 1798460909000,
+  "updatedAtMs": 1798461101000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep50 cardboard rocket hero). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Toddler-Eye Shot, 35mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Hero state shifts from Rocket lock: exact 190 cm x 95 cm porcelain-ivory matte cardboard rocket (0–75 cm 3 teal tail fins, 0–105 cm arched hinged door flush closed, 125 cm round teal to Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm)). Background cast (Fin, Emma, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (043 to 044): Fin closes the double-hinged cardboard rocket door with a gentle careful push—proud of taking care of what they built! Immediately after, Ruby and Alex cheerfully scoop the scattered paper confetti stars back into the craft basket for the next space adventure! Hold the final reaction pose steadily. STOP. Native audio: gentle crisp cardboard close, proud toddler hum; rustling paper stars, cheerful teamwork, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Gentle click! Safe rocket!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Keep our backyard clean too!\"",
+  "accountId": "7d199f3d18c4",
+  "account": "kca4rbakt39@rover.info",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/91cf015bccd2455993fc61c6844d8362.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/91cf015bccd2455993fc61c6844d8362.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/91cf015bccd2455993fc61c6844d8362.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/91cf015bccd2455993fc61c6844d8362.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:91cf015bccd2455993fc61c6844d8362.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 12546613,
+        "url": "http://127.0.0.1:8090/v1/media/91cf015bccd2455993fc61c6844d8362.mp4"
+      }
+    ]
+  }
+}

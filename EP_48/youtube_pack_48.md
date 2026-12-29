@@ -7,7 +7,7 @@
 
 ## 2. Thumbnail Prompt (`16:9` · Zero Text)
 ```text
-High-end 3D stylized family animated movie thumbnail, 16:9 widescreen, bright ~5500K cozy library reading nook daylight, zero text overlays. Center: GIANT 130 cm pastel pop-up paper castle crushed flat on the round teal rug with two ripped cardboard tower walls, detached pink turret spires, and tangled pastel masking tape! Foreground left: Fin (85 cm curly blonde toddler boy, green frog romper) gasping wide-eyed holding a detached pink paper spire with masking tape looped on his wrist and a cute mint plush dragon. Foreground right: Ruby (115 cm, pink daisy pinafore) hands on cheeks in shock. Zero text, zero watermark.
+High-end 3D stylized family animated movie thumbnail, 16:9 widescreen, bright ~5500K cozy library reading nook daylight, zero text overlays. Center: GIANT 130 cm pastel cream-and-coral pop-up paper castle crushed flat on the round teal rug with two ripped cardboard tower walls, detached teal conical turret roofs with coral paper flags, and tangled pastel masking tape! Foreground left: Fin (85 cm curly blonde toddler boy, green frog romper) gasping wide-eyed holding a detached teal paper spire with masking tape looped on his wrist and a cute mint plush dragon. Foreground right: Ruby (115 cm, pink daisy pinafore) hands on cheeks in shock. Zero text, zero watermark.
 ```
 
 ## 3. YouTube Community Poll

@@ -1,0 +1,40 @@
+{
+  "jobid": "task_6f015a444e014fdfb3cc",
+  "displayJobId": "j1798455750000-task_6f015a444e014fdfb3cc-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:02:30Z",
+  "createdAtMs": 1798455750000,
+  "updatedAtMs": 1798455877000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Eye-Level Two-Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact standing castle yet). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (021 to 022): Laying the giant open book base completely flat on the round teal rug, Fin smooths the base creases with both palms repeating the golden engineering rule! Immediately after, Alex carefully peels off all the crooked tangled masking tape while Ruby lines up the two detached teal turret roofs, coral flags, and cardboard brace strips neatly! Hold the final reaction pose steadily. STOP. Native audio: crisp paper smoothing, clear confident toddler voice; clean tape peel, neat paper sorting, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Fix the base before the top!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Old messy tape off! Clean pieces!\"",
+  "accountId": "4cb53f23ce59",
+  "account": "jyqnfnx19rx@fextemp.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/3e3ffb38ee5746059baacb6702aaf28b.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/3e3ffb38ee5746059baacb6702aaf28b.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/3e3ffb38ee5746059baacb6702aaf28b.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/3e3ffb38ee5746059baacb6702aaf28b.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:3e3ffb38ee5746059baacb6702aaf28b.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9173163,
+        "url": "http://127.0.0.1:8090/v1/media/3e3ffb38ee5746059baacb6702aaf28b.mp4"
+      }
+    ]
+  }
+}

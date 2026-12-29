@@ -1,0 +1,1162 @@
+[
+  {
+    "scene_id": "001",
+    "job_name": "ep48_vid_001",
+    "expected_filename": "001.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "001.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0005–0011 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @001:start @char_fin @char_ruby @char_alex @char_ben @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Dynamic Two-Shot, 28mm. Fluid single-take optical track following Fin across env 42 reading nook story corner during hook 0.0s: fin climbs onto the giant pop-up castle!. Shot 1 (0s-6s): Wide Reading Nook Dynamic Two-Shot, 28mm: Fin enters beat 001 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Alex sitting on curved bench turning pages; Ben straightening books on low shelf; the mint plush dragon resting beside teal rug. HOOK BEAT 1 (0.0s MISTAKE): Excited to sit inside the GIANT 130 cm pastel pop-up paper castle on the round teal rug, Fin steps straight onto the giant cardstock book page and leans onto the cardboard castle tower—CREAAAK! Fin finishes \"I am the king inside the castle!\" cleanly mid-action without cutting away as momentum settles around paper tower wall. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"I am the king inside the castle!\" (Fin speaks clearly t=0.5s to t=4.0s while staying in active motion (2.0s tail margin); background character(s) Alex, Ben, the mint plush dragon keep lips firmly closed throughout.) Audio & Voice: loud bending cardboard creak, panicked sister gasp, playful toddler giggle. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (disaster 0.0s - Fin leans onto paper tower of 130cm pop-up castle). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "a5a78f9c2363e5c6",
+    "dialogue": "I am the king inside the castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Dynamic Two-Shot, 28mm: Fin enters beat 001 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Alex sitting on curved bench turning pages; Ben straightening books on low shelf; the mint plush dragon resting beside teal rug. HOOK BEAT 1 (0.0s MISTAKE): Excited to sit inside the GIANT 130 cm pastel pop-up paper castle on the round teal rug, Fin steps straight onto the giant cardstock book page and leans onto the cardboard castle tower—CREAAAK! Fin finishes \"I am the king inside the castle!\" cleanly mid-action without cutting away as momentum settles around paper tower wall."
+      }
+    ]
+  },
+  {
+    "scene_id": "002",
+    "job_name": "ep48_vid_002",
+    "expected_filename": "002.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "002.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0012–0018 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @002:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Dynamic Two-Shot, 35mm. Medium optical tilt down onto the hook beat 2: crumple-rip! castle collapses completely flat! setup capturing the physical result of hook beat 2: crumple-rip! castle collapses completely flat!. Shot 1 (0s-6s): Low Eye-Level Dynamic Two-Shot, 35mm: Opening setup of Scene 002 frames Fin beside the hook beat 2: crumple-rip! castle collapses completely flat! setup before impact. HOOK BEAT 2 (REAL BREAKAGE): CRUMPLE-RIIIP! The entire 130 cm pastel cardstock pop-up castle collapses completely flat onto the teal rug—two cardboard tower walls tear open at the fold seams and the paper drawbridge bends clean in half! Right after Ruby says \"Oh no! You crushed the castle flat!\", visual attention drops straight onto the physical result: disaster stage 1 - 130cm pop-up castle crushed flat + 2 torn tower walls. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–4.0s): \"Oh no! You crushed the castle flat!\" (Ruby delivers line cleanly t=0.5s to t=4.0s then reacts sharply toward the hook beat 2: crumple-rip! castle collapses completely flat! setup (2.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: big cardboard crumple-rip, paper turret flop, horrified sister whisper-yell. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, framing emphasizes the resulting state (disaster stage 1 - 130cm pop-up castle crushed flat + 2 torn tower walls) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1bc2dd72a24361fe",
+    "dialogue": "Oh no! You crushed the castle flat!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Dynamic Two-Shot, 35mm: Opening setup of Scene 002 frames Fin beside the hook beat 2: crumple-rip! castle collapses completely flat! setup before impact. HOOK BEAT 2 (REAL BREAKAGE): CRUMPLE-RIIIP! The entire 130 cm pastel cardstock pop-up castle collapses completely flat onto the teal rug—two cardboard tower walls tear open at the fold seams and the paper drawbridge bends clean in half! Right after Ruby says \"Oh no! You crushed the castle flat!\", visual attention drops straight onto the physical result: disaster stage 1 - 130cm pop-up castle crushed flat + 2 torn tower walls."
+      }
+    ]
+  },
+  {
+    "scene_id": "003",
+    "job_name": "ep48_vid_003",
+    "expected_filename": "003.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "003.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0019–0025 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @003:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Rug Two-Shot, 50mm. Medium optical tilt down onto detached teal cardstock turret roof capturing the physical result of hook beat 3: paper flags, turrets & plush dragon scatter!. Shot 1 (0s-6s): Low Close Rug Two-Shot, 50mm: Opening setup of Scene 003 frames Fin beside detached teal cardstock turret roof before impact. HOOK BEAT 3 (FULL MESS): Detached teal cardstock conical turret roofs, tiny coral paper flags, and the 45 cm soft mint plush dragon tumble out across the round teal rug surrounded by bent cardboard walls! Right after Fin says \"Uh-oh... the tower roof came off!\", visual attention drops straight onto the physical result: disaster stage 2 - detached teal paper turret roofs and scattered coral flags. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Uh-oh... the tower roof came off!\" (Fin delivers line cleanly t=0.5s to t=3.5s then reacts sharply toward detached teal cardstock turret roof (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: rustling cardstock pieces, soft plush dragon tumble, guilty toddler gasp. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, framing emphasizes the resulting state (disaster stage 2 - detached teal paper turret roofs and scattered coral flags) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0a43de3c2f3d0a37",
+    "dialogue": "Uh-oh... the tower roof came off!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Rug Two-Shot, 50mm: Opening setup of Scene 003 frames Fin beside detached teal cardstock turret roof before impact. HOOK BEAT 3 (FULL MESS): Detached teal cardstock conical turret roofs, tiny coral paper flags, and the 45 cm soft mint plush dragon tumble out across the round teal rug surrounded by bent cardboard walls! Right after Fin says \"Uh-oh... the tower roof came off!\", visual attention drops straight onto the physical result: disaster stage 2 - detached teal paper turret roofs and scattered coral flags."
+      }
+    ]
+  },
+  {
+    "scene_id": "004",
+    "job_name": "ep48_vid_004",
+    "expected_filename": "004.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "004.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0026–0032 | kb location: env_42_reading_nook_story_corner cell 7",
+    "prompt": "3D stylized animated scene [REAL] anchored from @004:start @char_alex @char_ben @char_fin @char_ruby @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: High Overview Two-Shot, 28mm. Steady comedy framing holding both Alex reaction and env 42 reading nook story corner background during hook beat 4: total paper castle wreck before storytime!. Shot 1 (0s-6s): High Overview Two-Shot, 28mm: Before the mishap lands, Alex initiates the hurried move beside the hook beat 4: total paper castle wreck before storytime! setup. Meanwhile in background, Fin sitting dismayed by torn wall; Ruby holding bent spire near cushions; the mint plush dragon lying sideways on rug. HOOK BEAT 4 (STAKES LOCK): High diagonal view of the reading nook disaster: the once-tall 130 cm pop-up castle lies flattened, torn, and bent across the teal rug with loose spires scattered everywhere—right before Mom Emma's Storytime! After saying \"Whoa! The whole castle is crumpled!\", Ben drops shoulders and blinks wide-eyed in cartoonish dismay at disaster locked - flattened torn 130cm pop-up castle on rug. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"Whoa! The whole castle is crumpled!\" (Ben finishes \"Whoa! The whole castle is crumpled!\" by t=3.5s with a startled comedic mouth-shut expression (2.5s tail margin); background character(s) Fin, Ruby, the mint plush dragon keep lips firmly closed throughout.) Audio & Voice: quiet paper creak, stunned dad whisper. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, wide-eyed cartoon slump or comic crooked-glasses dismay anchors disaster locked - flattened torn 130cm pop-up castle on rug. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f214281604e8f42c",
+    "dialogue": "Whoa! The whole castle is crumpled!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "High Overview Two-Shot, 28mm: Before the mishap lands, Alex initiates the hurried move beside the hook beat 4: total paper castle wreck before storytime! setup. Meanwhile in background, Fin sitting dismayed by torn wall; Ruby holding bent spire near cushions; the mint plush dragon lying sideways on rug. HOOK BEAT 4 (STAKES LOCK): High diagonal view of the reading nook disaster: the once-tall 130 cm pop-up castle lies flattened, torn, and bent across the teal rug with loose spires scattered everywhere—right before Mom Emma's Storytime! After saying \"Whoa! The whole castle is crumpled!\", Ben drops shoulders and blinks wide-eyed in cartoonish dismay at disaster locked - flattened torn 130cm pop-up castle on rug."
+      }
+    ]
+  },
+  {
+    "scene_id": "005",
+    "job_name": "ep48_vid_005",
+    "expected_filename": "005.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "005.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0033–0039 | kb location: env_41_cozy_library_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @005:start @char_emma @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Library Shot, 35mm. Over-the-shoulder reveal balancing Emma stance and env 41 cozy library hall depth for emma calls from library hall: storytime in 5 minutes!. Shot 1 (0s-6s): Medium Library Shot, 35mm: Over-the-shoulder framing catches Emma relative to the room threshold in Scene 005. Out in the bright quiet library hall, Mom Emma gathers wordless picture books and calls softly toward the reading nook—unaware the giant pop-up castle is smashed flat inside! Having delivered \"Storytime in five minutes, everyone!\", Emma glances sharply past the foreground shoulder as tension unfolds (ticking clock - Emma starting Storytime in 5 minutes). Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Storytime in five minutes, everyone!\" (Emma calls out t=0.5s to t=3.0s then shuts mouth cleanly while turning toward the revealed zone (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft cozy library footsteps, gentle mom call. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, over-the-shoulder spatial depth clarifies both foreground cover and incoming stakes (ticking clock - Emma starting Storytime in 5 minutes). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "36c32b93ab6df431",
+    "dialogue": "Storytime in five minutes, everyone!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Library Shot, 35mm: Over-the-shoulder framing catches Emma relative to the room threshold in Scene 005. Out in the bright quiet library hall, Mom Emma gathers wordless picture books and calls softly toward the reading nook—unaware the giant pop-up castle is smashed flat inside! Having delivered \"Storytime in five minutes, everyone!\", Emma glances sharply past the foreground shoulder as tension unfolds (ticking clock - Emma starting Storytime in 5 minutes)."
+      }
+    ]
+  },
+  {
+    "scene_id": "006",
+    "job_name": "ep48_vid_006",
+    "expected_filename": "006.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "006.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0040–0046 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @006:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Forward tracking glide matching Fin stride into failed fix 1a: fin yanks torn tower straight up!. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Fin leans forward into motion right from 0s during Scene 006. Panicking, Fin grabs the bent cardboard tower wall with both hands and yanks straight up—making the torn paper seam rip even wider with a loud ZIIIP! Concluding \"Stand up, castle! Stand up!\", Fin already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Stand up, castle! Stand up!\" (Fin speaks briskly t=0.5s to t=3.0s then shuts mouth while stepping onward (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: loud cardstock rip tear, alarmed sister gasp. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 007 (failed fix 1 - yanking bent wall tears seam wider). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f62806a86423161b",
+    "dialogue": "Stand up, castle! Stand up!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Fin leans forward into motion right from 0s during Scene 006. Panicking, Fin grabs the bent cardboard tower wall with both hands and yanks straight up—making the torn paper seam rip even wider with a loud ZIIIP! Concluding \"Stand up, castle! Stand up!\", Fin already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "007",
+    "job_name": "ep48_vid_007",
+    "expected_filename": "007.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "007.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0047–0053 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @007:start @char_fin @char_alex @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Medium optical tilt down onto teal cardstock turret cone capturing the physical result of failed fix 1b: turret roof flops upside-down like a cone!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Opening setup of Scene 007 frames Fin beside teal cardstock turret cone before impact. Fin shoves the detached teal cardstock conical spire onto the bent tower—it tips upside-down like a goofy crumpled ice-cream cone and slides right off onto the rug! Right after Alex says \"Wait! That spire is upside down!\", visual attention drops straight onto the physical result: failed fix 1 - teal turret roof flops upside-down off crumpled tower. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Wait! That spire is upside down!\" (Alex delivers line cleanly t=0.5s to t=3.5s then reacts sharply toward teal cardstock turret cone (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: hollow paper cone flop, comical brother groan. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, framing emphasizes the resulting state (failed fix 1 - teal turret roof flops upside-down off crumpled tower) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fe280f5356286016",
+    "dialogue": "Wait! That spire is upside down!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Opening setup of Scene 007 frames Fin beside teal cardstock turret cone before impact. Fin shoves the detached teal cardstock conical spire onto the bent tower—it tips upside-down like a goofy crumpled ice-cream cone and slides right off onto the rug! Right after Alex says \"Wait! That spire is upside down!\", visual attention drops straight onto the physical result: failed fix 1 - teal turret roof flops upside-down off crumpled tower."
+      }
+    ]
+  },
+  {
+    "scene_id": "008",
+    "job_name": "ep48_vid_008",
+    "expected_filename": "008.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "008.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0054–0060 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @008:start @char_ruby @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Low Two-Shot, 50mm. Subtle tactile push-in centering on Ruby hands working creased cardboard drawbridge in failed fix 1c: bent drawbridge snaps back like a flap!. Shot 1 (0s-6s): Close Low Two-Shot, 50mm: Ruby positions hands steadily over creased cardboard drawbridge at the start of Scene 008. Ruby tries bending the creased cardboard drawbridge straight by hand, but the weakened fold line flops limply sideways onto the teal rug! Eyes locked downward on the craft seam after \"Oh no! The bridge will not stay!\", Ruby presses creased cardboard drawbridge neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–4.0s): \"Oh no! The bridge will not stay!\" (Ruby speaks focusedly t=0.5s to t=4.0s while keeping eyes and hands on creased cardboard drawbridge (2.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: limp cardstock flop, frustrated sister whisper. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (failed fix 1 - creased drawbridge flops limply). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ad449bed2b4398d5",
+    "dialogue": "Oh no! The bridge will not stay!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Low Two-Shot, 50mm: Ruby positions hands steadily over creased cardboard drawbridge at the start of Scene 008. Ruby tries bending the creased cardboard drawbridge straight by hand, but the weakened fold line flops limply sideways onto the teal rug! Eyes locked downward on the craft seam after \"Oh no! The bridge will not stay!\", Ruby presses creased cardboard drawbridge neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "009",
+    "job_name": "ep48_vid_009",
+    "expected_filename": "009.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "009.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0061–0067 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @009:start @char_alex @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Forward tracking glide matching Alex stride into failed fix 2a: alex brings a giant roll of craft tape!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex leans forward into motion right from 0s during Scene 009. Grabbing a big roll of pastel craft masking tape from the nook shelf, Alex unrolls huge long strips while Fin eagerly grabs a sticky ribbon! Concluding \"Tape everything fast! Hurry!\", Alex already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Tape everything fast! Hurry!\" (Alex speaks briskly t=0.5s to t=2.5s then shuts mouth while stepping onward (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: loud zip-zip masking tape unroll, hurried whispers. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 010 (failed fix 2 - chaotic over-taping begins). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "dfd0c195bee0a361",
+    "dialogue": "Tape everything fast! Hurry!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex leans forward into motion right from 0s during Scene 009. Grabbing a big roll of pastel craft masking tape from the nook shelf, Alex unrolls huge long strips while Fin eagerly grabs a sticky ribbon! Concluding \"Tape everything fast! Hurry!\", Alex already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "010",
+    "job_name": "ep48_vid_010",
+    "expected_filename": "010.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "010.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0068–0074 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @010:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Two-Shot, 35mm. Steady comedy framing holding both Fin reaction and env 42 reading nook story corner background during failed fix 2b: tape tangles fin's hand to dragon's tail!. Shot 1 (0s-6s): Low Close Two-Shot, 35mm: Before the mishap lands, Fin initiates the hurried move beside tangled masking tape strip. Trying to tape the torn tower fast, Fin accidentally loops a long strip of pastel masking tape around his wrist, the torn castle wall, AND the 45 cm mint plush dragon's tail! After saying \"Hey! The dragon is stuck to me!\", Fin drops shoulders and blinks wide-eyed in cartoonish dismay at disaster escalates - Fin, plush dragon, and castle wall taped together. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–4.0s): \"Hey! The dragon is stuck to me!\" (Fin finishes \"Hey! The dragon is stuck to me!\" by t=4.0s with a startled comedic mouth-shut expression (2.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: sticky tape crinkle, comical surprised toddler giggle-gasp. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, wide-eyed cartoon slump or comic crooked-glasses dismay anchors disaster escalates - Fin, plush dragon, and castle wall taped together. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3957ac0a3b3ebdb6",
+    "dialogue": "Hey! The dragon is stuck to me!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Two-Shot, 35mm: Before the mishap lands, Fin initiates the hurried move beside tangled masking tape strip. Trying to tape the torn tower fast, Fin accidentally loops a long strip of pastel masking tape around his wrist, the torn castle wall, AND the 45 cm mint plush dragon's tail! After saying \"Hey! The dragon is stuck to me!\", Fin drops shoulders and blinks wide-eyed in cartoonish dismay at disaster escalates - Fin, plush dragon, and castle wall taped together."
+      }
+    ]
+  },
+  {
+    "scene_id": "011",
+    "job_name": "ep48_vid_011",
+    "expected_filename": "011.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "011.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0075–0081 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @011:start @char_fin @char_ben @char_ruby @char_alex @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Medium optical tilt down onto tangled masking tape capturing the physical result of failed fix 2c: pulling loose tape collapses side tower!. Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Opening setup of Scene 011 frames Fin beside tangled masking tape before impact. Meanwhile in background, Ruby ducking near yellow floor cushion; Alex lifting tape dispenser; the mint plush dragon perched sideways beside teal castle wall. When Fin pulls his taped wrist back to free the mint dragon, the sticky tape tugs the entire left cardboard castle wall sideways—pulling down the second tower in a loud paper crumple! Right after Ben says \"Whoa! Gently—do not pull the tape!\", visual attention drops straight onto the physical result: disaster escalates - tape tug collapses second tower. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–4.0s): \"Whoa! Gently—do not pull the tape!\" (Ben delivers line cleanly t=0.5s to t=4.0s then reacts sharply toward tangled masking tape (2.0s tail margin); background character(s) Ruby, Alex, the mint plush dragon keep lips firmly closed throughout.) Audio & Voice: sticky tape pull, cardboard tower collapse flop, startled dad whisper. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, framing emphasizes the resulting state (disaster escalates - tape tug collapses second tower) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "548da5427313e984",
+    "dialogue": "Whoa! Gently—do not pull the tape!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Opening setup of Scene 011 frames Fin beside tangled masking tape before impact. Meanwhile in background, Ruby ducking near yellow floor cushion; Alex lifting tape dispenser; the mint plush dragon perched sideways beside teal castle wall. When Fin pulls his taped wrist back to free the mint dragon, the sticky tape tugs the entire left cardboard castle wall sideways—pulling down the second tower in a loud paper crumple! Right after Ben says \"Whoa! Gently—do not pull the tape!\", visual attention drops straight onto the physical result: disaster escalates - tape tug collapses second tower."
+      }
+    ]
+  },
+  {
+    "scene_id": "012",
+    "job_name": "ep48_vid_012",
+    "expected_filename": "012.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "012.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0082–0088 | kb location: env_42_reading_nook_story_corner cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @012:start @char_ben @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady comedy framing holding both Ben reaction and env 42 reading nook story corner background during failed fix 2d: ben's glasses get a funny tape strip!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Before the mishap lands, Ben initiates the hurried move beside tangled masking tape ball. Untangling the sticky mess, a stray loop of pastel masking tape sticks comically right across Dad Ben's glasses rim while the crumpled castle lies flatter than ever! After saying \"Tape is on everything except the castle!\", Ben drops shoulders and blinks wide-eyed in cartoonish dismay at mess escalates - stray tape on Ben glasses; castle still flat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–4.0s): \"Tape is on everything except the castle!\" (Ben finishes \"Tape is on everything except the castle!\" by t=4.0s with a startled comedic mouth-shut expression (2.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft tape stick, nervous muffled giggles. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, wide-eyed cartoon slump or comic crooked-glasses dismay anchors mess escalates - stray tape on Ben glasses; castle still flat. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7755f3c2882bca5a",
+    "dialogue": "Tape is on everything except the castle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Before the mishap lands, Ben initiates the hurried move beside tangled masking tape ball. Untangling the sticky mess, a stray loop of pastel masking tape sticks comically right across Dad Ben's glasses rim while the crumpled castle lies flatter than ever! After saying \"Tape is on everything except the castle!\", Ben drops shoulders and blinks wide-eyed in cartoonish dismay at mess escalates - stray tape on Ben glasses; castle still flat."
+      }
+    ]
+  },
+  {
+    "scene_id": "013",
+    "job_name": "ep48_vid_013",
+    "expected_filename": "013.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "013.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0089–0095 | kb location: env_42_reading_nook_story_corner cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @013:start @char_emma @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Archway Shot, 35mm. Over-the-shoulder reveal balancing Emma stance and env 42 reading nook story corner depth for near-miss 1: emma peeks through the library archway!. Shot 1 (0s-6s): Medium Archway Shot, 35mm: Over-the-shoulder framing catches Emma relative to the room threshold in Scene 013. NEAR-MISS: Mom Emma steps to the warm wooden library archway smiling—about to look straight down at the round teal rug! Having delivered \"Almost ready for the castle story?\", Emma glances sharply past the foreground shoulder as tension unfolds (near-miss - Emma peeking into reading nook). Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"Almost ready for the castle story?\" (Emma calls out t=0.5s to t=3.5s then shuts mouth cleanly while turning toward the revealed zone (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: quiet wooden floor creak, gentle warm mom voice. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, over-the-shoulder spatial depth clarifies both foreground cover and incoming stakes (near-miss - Emma peeking into reading nook). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "1dbf0e4f05876628",
+    "dialogue": "Almost ready for the castle story?",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Archway Shot, 35mm: Over-the-shoulder framing catches Emma relative to the room threshold in Scene 013. NEAR-MISS: Mom Emma steps to the warm wooden library archway smiling—about to look straight down at the round teal rug! Having delivered \"Almost ready for the castle story?\", Emma glances sharply past the foreground shoulder as tension unfolds (near-miss - Emma peeking into reading nook)."
+      }
+    ]
+  },
+  {
+    "scene_id": "014",
+    "job_name": "ep48_vid_014",
+    "expected_filename": "014.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "014.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0096–0102 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @014:start @char_ruby @char_alex @char_fin @char_ben @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Nook Two-Shot, 28mm. Fluid single-take optical track following Ruby across env 42 reading nook story corner during near-miss 2: kids sit in a circle hiding the flat castle!. Shot 1 (0s-6s): Wide Nook Two-Shot, 28mm: Ruby enters beat 014 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Fin kneeling low behind yellow cushion; Ben crouching behind tall sofa rim. Quickly holding big coral and yellow floor cushions in front of the flattened torn cardboard castle, Ruby and Alex flash huge innocent grins! Ruby finishes \"Yes! Just fluffing cushions, Mommy!\" cleanly mid-action without cutting away as momentum settles around coral floor cushion. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Yes! Just fluffing cushions, Mommy!\" (Ruby speaks clearly t=0.5s to t=3.0s while staying in active motion (3.0s tail margin); background character(s) Fin, Ben keep lips firmly closed throughout.) Audio & Voice: soft cushion poof, nervous cheerful sister whisper. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (near-miss - cushions shielding flattened castle from Emma). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "91facc27287f38a3",
+    "dialogue": "Yes! Just fluffing cushions, Mommy!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Nook Two-Shot, 28mm: Ruby enters beat 014 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Fin kneeling low behind yellow cushion; Ben crouching behind tall sofa rim. Quickly holding big coral and yellow floor cushions in front of the flattened torn cardboard castle, Ruby and Alex flash huge innocent grins! Ruby finishes \"Yes! Just fluffing cushions, Mommy!\" cleanly mid-action without cutting away as momentum settles around coral floor cushion."
+      }
+    ]
+  },
+  {
+    "scene_id": "015",
+    "job_name": "ep48_vid_015",
+    "expected_filename": "015.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "015.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0103–0109 | kb location: env_41_cozy_library_hall cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @015:start @char_emma @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Library Corner Shot, 35mm. Forward tracking glide matching Emma stride into near-miss 3: emma goes back to fetch cozy cushions!. Shot 1 (0s-6s): Medium Library Corner Shot, 35mm: Emma leans forward into motion right from 0s during Scene 015. Turning back cheerfully toward the pastel library book cart to grab reading mats, Mom Emma leaves them just THREE MINUTES to rebuild the torn castle! Concluding \"Okay! Three minutes till storytime!\", Emma already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.0s): \"Okay! Three minutes till storytime!\" (Emma speaks briskly t=0.5s to t=3.0s then shuts mouth while stepping onward (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft receding footsteps, ticking clock cue. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 016 (ticking clock - 3 minutes left before storytime). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "88c5687906f638a1",
+    "dialogue": "Okay! Three minutes till storytime!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Library Corner Shot, 35mm: Emma leans forward into motion right from 0s during Scene 015. Turning back cheerfully toward the pastel library book cart to grab reading mats, Mom Emma leaves them just THREE MINUTES to rebuild the torn castle! Concluding \"Okay! Three minutes till storytime!\", Emma already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "016",
+    "job_name": "ep48_vid_016",
+    "expected_filename": "016.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "016.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0110–0116 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @016:start @char_alex @char_fin @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Forward tracking glide matching Alex stride into failed fix 3a: propping bent walls up with pillows!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex leans forward into motion right from 0s during Scene 016. Skipping real structural repair, Alex and Fin jam soft cushions and stacked wordless foam books behind the torn cardboard walls to prop the castle upright! Concluding \"Prop it up with cushions and books!\", Alex already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–4.0s): \"Prop it up with cushions and books!\" (Alex speaks briskly t=0.5s to t=4.0s then shuts mouth while stepping onward (2.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft cushion wedge, leaning cardboard creak. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 017 (failed fix 3 - torn castle propped crookedly on cushions and books). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "fa4d129d9f428639",
+    "dialogue": "Prop it up with cushions and books!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex leans forward into motion right from 0s during Scene 016. Skipping real structural repair, Alex and Fin jam soft cushions and stacked wordless foam books behind the torn cardboard walls to prop the castle upright! Concluding \"Prop it up with cushions and books!\", Alex already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "017",
+    "job_name": "ep48_vid_017",
+    "expected_filename": "017.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "017.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0117–0123 | kb location: env_42_reading_nook_story_corner cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @017:start @char_ruby @char_ben @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Lateral optical pan following Ruby eyeline across env 42 reading nook story corner at failed fix 3b: castle leans like a wobbly tower!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Ruby initiates the beat inside env 42 reading nook story corner aware of others sharing the room. The soft cushions squish unevenly under the cardboard walls—the entire 130 cm pop-up castle leans sharply sideways, creaking louder and louder! Right after \"Uh-oh! It is tilting sideways!\", Ruby snaps a clear purposeful eyeline look across to teammates cues next cut. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Uh-oh! It is tilting sideways!\" (Ruby speaks clearly t=0.5s to t=3.0s then seals lips, passing attention by eyeline (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: creaky bending cardstock tilt, nervous sister whisper. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, pointed head-turn and clean eyeline cue lead seamlessly into the following angle (failed fix 3 - propped castle tilting sharply). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "30f02eb200166134",
+    "dialogue": "Uh-oh! It is tilting sideways!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Ruby initiates the beat inside env 42 reading nook story corner aware of others sharing the room. The soft cushions squish unevenly under the cardboard walls—the entire 130 cm pop-up castle leans sharply sideways, creaking louder and louder! Right after \"Uh-oh! It is tilting sideways!\", Ruby snaps a clear purposeful eyeline look across to teammates cues next cut."
+      }
+    ]
+  },
+  {
+    "scene_id": "018",
+    "job_name": "ep48_vid_018",
+    "expected_filename": "018.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "018.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0124–0130 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @018:start @char_fin @char_ben @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Hero Disaster Two-Shot, 28mm. Medium optical tilt down onto soft foam book capturing the physical result of failed fix 3c: domino collapse! cushions & castle tumble!. Shot 1 (0s-6s): Wide Hero Disaster Two-Shot, 28mm: Opening setup of Scene 018 frames Fin beside soft foam book before impact. Meanwhile in background, Alex backing away from tumbling books; Ruby covering eyes beside bench. PEAK DISASTER CLIMAX: The stacked books slide out from under the bent drawbridge—WHOOSH-FLOP! Both propped towers collapse domino-style back onto the teal rug, burying the mint plush dragon under crumpled cardboard! Right after Ben says \"Timber! Down it goes again!\", visual attention drops straight onto the physical result: peak disaster - domino collapse of propped paper castle. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Timber! Down it goes again!\" (Ben delivers line cleanly t=0.5s to t=3.0s then reacts sharply toward soft foam book (3.0s tail margin); background character(s) Alex, Ruby keep lips firmly closed throughout.) Audio & Voice: soft book tumble, big cardboard collapse flop, startled family gasp. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, framing emphasizes the resulting state (peak disaster - domino collapse of propped paper castle) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cc40e12dfa856224",
+    "dialogue": "Timber! Down it goes again!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Hero Disaster Two-Shot, 28mm: Opening setup of Scene 018 frames Fin beside soft foam book before impact. Meanwhile in background, Alex backing away from tumbling books; Ruby covering eyes beside bench. PEAK DISASTER CLIMAX: The stacked books slide out from under the bent drawbridge—WHOOSH-FLOP! Both propped towers collapse domino-style back onto the teal rug, burying the mint plush dragon under crumpled cardboard! Right after Ben says \"Timber! Down it goes again!\", visual attention drops straight onto the physical result: peak disaster - domino collapse of propped paper castle."
+      }
+    ]
+  },
+  {
+    "scene_id": "019",
+    "job_name": "ep48_vid_019",
+    "expected_filename": "019.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "019.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0131–0137 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @019:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Rug Two-Shot, 50mm. Steady comedy framing holding both Fin reaction and env 42 reading nook story corner background during mint dragon peeks out from under crumpled roof!. Shot 1 (0s-6s): Low Close Rug Two-Shot, 50mm: Before the mishap lands, Fin initiates the hurried move beside bent teal cardstock roof. Fin gently lifts the bent teal conical turret roof off the 45 cm mint plush dragon, looking genuinely sorry that climbing on the paper castle caused such a huge wreck. After saying \"Sorry, dragon... I crushed your house.\", Fin drops shoulders and blinks wide-eyed in cartoonish dismay at emotional low point - Fin apologizes to plush dragon. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Sorry, dragon... I crushed your house.\" (Fin finishes \"Sorry, dragon... I crushed your house.\" by t=3.5s with a startled comedic mouth-shut expression (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft paper lift, sad honest toddler whisper. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, wide-eyed cartoon slump or comic crooked-glasses dismay anchors emotional low point - Fin apologizes to plush dragon. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "85a6fe5f7da79cea",
+    "dialogue": "Sorry, dragon... I crushed your house.",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Rug Two-Shot, 50mm: Before the mishap lands, Fin initiates the hurried move beside bent teal cardstock roof. Fin gently lifts the bent teal conical turret roof off the 45 cm mint plush dragon, looking genuinely sorry that climbing on the paper castle caused such a huge wreck. After saying \"Sorry, dragon... I crushed your house.\", Fin drops shoulders and blinks wide-eyed in cartoonish dismay at emotional low point - Fin apologizes to plush dragon."
+      }
+    ]
+  },
+  {
+    "scene_id": "020",
+    "job_name": "ep48_vid_020",
+    "expected_filename": "020.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "020.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0138–0144 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @020:start @char_ben @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle heartfelt push-in celebrating ben kneels calmly: splint the folds from inside! inside env 42 reading nook story corner. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Earned emotional arrival in Scene 020 brings Ben together around turning point - real internal splint repair plan. Dad Ben grabs clean flat cardboard craft strips and wooden rulers from the nook craft tray—showing Fin how to brace bent paper walls flat from the inside before taping! Ben finishes \"Do not prop it—brace it strong inside!\" cleanly and beams warmly in genuine earned relief matching turning point - real internal splint repair plan. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–4.3s): \"Do not prop it—brace it strong inside!\" (Ben speaks clearly t=0.5s to t=4.3s then closes lips warmly (1.7s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp cardboard strip tap, calm reassuring dad voice. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, characters share a warm earned payoff pose matching turning point - real internal splint repair plan. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ea2fd2a5b6c79169",
+    "dialogue": "Do not prop it—brace it strong inside!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Earned emotional arrival in Scene 020 brings Ben together around turning point - real internal splint repair plan. Dad Ben grabs clean flat cardboard craft strips and wooden rulers from the nook craft tray—showing Fin how to brace bent paper walls flat from the inside before taping! Ben finishes \"Do not prop it—brace it strong inside!\" cleanly and beams warmly in genuine earned relief matching turning point - real internal splint repair plan."
+      }
+    ]
+  },
+  {
+    "scene_id": "021",
+    "job_name": "ep48_vid_021",
+    "expected_filename": "021.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "021.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0145–0151 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @021:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Lateral optical pan following Fin eyeline across env 42 reading nook story corner at teach beat 1: 'fix the base before the top!'. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Fin initiates the beat inside env 42 reading nook story corner aware of others sharing the room. Laying the giant open book base completely flat on the round teal rug, Fin smooths the base creases with both palms repeating the golden engineering rule! Right after \"Fix the base before the top!\", Fin snaps a clear purposeful eyeline look across to teammates cues next cut. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Fix the base before the top!\" (Fin speaks clearly t=0.5s to t=3.5s then seals lips, passing attention by eyeline (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp paper smoothing, clear confident toddler voice. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, pointed head-turn and clean eyeline cue lead seamlessly into the following angle (lesson 1 - fix the base before the top). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b20402b56c742125",
+    "dialogue": "Fix the base before the top!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Fin initiates the beat inside env 42 reading nook story corner aware of others sharing the room. Laying the giant open book base completely flat on the round teal rug, Fin smooths the base creases with both palms repeating the golden engineering rule! Right after \"Fix the base before the top!\", Fin snaps a clear purposeful eyeline look across to teammates cues next cut."
+      }
+    ]
+  },
+  {
+    "scene_id": "022",
+    "job_name": "ep48_vid_022",
+    "expected_filename": "022.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "022.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0152–0158 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @022:start @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Fluid single-take optical track following Alex across env 42 reading nook story corner during clearing all tangled tape & sorting castle pieces!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex enters beat 022 already in fluid motion inside env 42 reading nook story corner. Alex carefully peels off all the crooked tangled masking tape while Ruby lines up the two detached teal turret roofs, coral flags, and cardboard brace strips neatly! Alex finishes \"Old messy tape off! Clean pieces!\" cleanly mid-action without cutting away as momentum settles around clean teal paper turret roofs. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Old messy tape off! Clean pieces!\" (Alex speaks clearly t=0.5s to t=3.5s while staying in active motion (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: clean tape peel, neat paper sorting. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (repair progress 18% - old messy tape removed, pieces sorted). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ddd313d54038a90f",
+    "dialogue": "Old messy tape off! Clean pieces!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex enters beat 022 already in fluid motion inside env 42 reading nook story corner. Alex carefully peels off all the crooked tangled masking tape while Ruby lines up the two detached teal turret roofs, coral flags, and cardboard brace strips neatly! Alex finishes \"Old messy tape off! Clean pieces!\" cleanly mid-action without cutting away as momentum settles around clean teal paper turret roofs."
+      }
+    ]
+  },
+  {
+    "scene_id": "023",
+    "job_name": "ep48_vid_023",
+    "expected_filename": "023.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "023.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0159–0165 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @023:start @char_fin @char_ben @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Close Two-Shot, 50mm. Subtle tactile push-in centering on Fin hands working wooden craft roller in repair step 1a: pressing the bent base crease flat!. Shot 1 (0s-6s): Low Close Two-Shot, 50mm: Fin positions hands steadily over wooden craft roller at the start of Scene 023. Dad Ben holds the giant cardstock book base steady while Fin presses out the crumpled creases smoothly—creating a solid flat foundation! Eyes locked downward on the craft seam after \"Press nice and flat! Smooth base!\", Ben presses wooden craft roller neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"Press nice and flat! Smooth base!\" (Ben speaks focusedly t=0.5s to t=3.5s while keeping eyes and hands on wooden craft roller (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: smooth cardboard flattening press, happy focus. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 26% - book base pressed flat and sturdy). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5a0cb0f7d7c23214",
+    "dialogue": "Press nice and flat! Smooth base!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Close Two-Shot, 50mm: Fin positions hands steadily over wooden craft roller at the start of Scene 023. Dad Ben holds the giant cardstock book base steady while Fin presses out the crumpled creases smoothly—creating a solid flat foundation! Eyes locked downward on the craft seam after \"Press nice and flat! Smooth base!\", Ben presses wooden craft roller neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "024",
+    "job_name": "ep48_vid_024",
+    "expected_filename": "024.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "024.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0166–0172 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @024:start @char_ben @char_alex @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Subtle tactile push-in centering on Ben hands working cardboard splint strip in repair step 1b: bracing torn tower wall #1 inside!. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Ben positions hands steadily over cardboard splint strip at the start of Scene 024. Alex holds the two torn edges of left tower wall #1 tightly flush together while Dad Ben slips a clean stiff cardboard brace strip directly behind the seam! Eyes locked downward on the craft seam after \"Edges together—splint behind!\", Alex presses cardboard splint strip neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Edges together—splint behind!\" (Alex speaks focusedly t=0.5s to t=2.5s while keeping eyes and hands on cardboard splint strip (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp cardstock alignment, focused teamwork whispers. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 36% - tower wall #1 aligned with internal splint). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cea6d2f3a2c5b1bd",
+    "dialogue": "Edges together—splint behind!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Ben positions hands steadily over cardboard splint strip at the start of Scene 024. Alex holds the two torn edges of left tower wall #1 tightly flush together while Dad Ben slips a clean stiff cardboard brace strip directly behind the seam! Eyes locked downward on the craft seam after \"Edges together—splint behind!\", Alex presses cardboard splint strip neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "025",
+    "job_name": "ep48_vid_025",
+    "expected_filename": "025.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "025.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0173–0179 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @025:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Low Two-Shot, 50mm. Subtle tactile push-in centering on Fin hands working short pastel tape strip in repair step 1c: fin presses neat short tape strips!. Shot 1 (0s-6s): Close Low Two-Shot, 50mm: Fin positions hands steadily over short pastel tape strip at the start of Scene 025. No more giant tangled ribbons! Ruby hands Fin neat short pre-cut strips of pastel tape; Fin presses each strip smoothly along seam #1—zero wrinkles! Eyes locked downward on the craft seam after \"Short strip! Press smooth!\", Fin presses short pastel tape strip neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Short strip! Press smooth!\" (Fin speaks focusedly t=0.5s to t=2.5s while keeping eyes and hands on short pastel tape strip (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp short tape press, proud toddler giggle. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 46% - tower wall #1 neatly taped and strong). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "30cf36d086445aff",
+    "dialogue": "Short strip! Press smooth!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Low Two-Shot, 50mm: Fin positions hands steadily over short pastel tape strip at the start of Scene 025. No more giant tangled ribbons! Ruby hands Fin neat short pre-cut strips of pastel tape; Fin presses each strip smoothly along seam #1—zero wrinkles! Eyes locked downward on the craft seam after \"Short strip! Press smooth!\", Fin presses short pastel tape strip neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "026",
+    "job_name": "ep48_vid_026",
+    "expected_filename": "026.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "026.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0180–0186 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @026:start @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle tactile push-in centering on Alex hands working pastel tape strip in repair step 2a: splinting torn tower wall #2!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex positions hands steadily over pastel tape strip at the start of Scene 026. Working smoothly together, Alex braces right tower wall #2 with a cardboard splint while Ruby seals the seam neatly from inside—invisible from the front! Eyes locked downward on the craft seam after \"Wall two is straight and strong!\", Ruby presses pastel tape strip neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.5s): \"Wall two is straight and strong!\" (Ruby speaks focusedly t=0.5s to t=3.5s while keeping eyes and hands on pastel tape strip (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: neat tape smooth press, triumphant sister whisper. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 56% - tower wall #2 braced and sealed). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c176df6da2bfc399",
+    "dialogue": "Wall two is straight and strong!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex positions hands steadily over pastel tape strip at the start of Scene 026. Working smoothly together, Alex braces right tower wall #2 with a cardboard splint while Ruby seals the seam neatly from inside—invisible from the front! Eyes locked downward on the craft seam after \"Wall two is straight and strong!\", Ruby presses pastel tape strip neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "027",
+    "job_name": "ep48_vid_027",
+    "expected_filename": "027.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "027.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0187–0193 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @027:start @char_fin @char_ben @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Medium optical tilt down onto paper castle wall capturing the physical result of repair step 2b: testing both standing tower walls!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Opening setup of Scene 027 frames Fin beside paper castle wall before impact. Fin gives the braced left tower a gentle test tap—it stands straight and firm without any pillows propping it up! Right after Fin says \"Whoa! It stands up by itself!\", visual attention drops straight onto the physical result: repair progress 64% - both castle walls self-supporting. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Whoa! It stands up by itself!\" (Fin delivers line cleanly t=0.5s to t=3.5s then reacts sharply toward paper castle wall (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: solid crisp cardstock tap, delighted toddler gasp. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, framing emphasizes the resulting state (repair progress 64% - both castle walls self-supporting) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c545f7359e659016",
+    "dialogue": "Whoa! It stands up by itself!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Opening setup of Scene 027 frames Fin beside paper castle wall before impact. Fin gives the braced left tower a gentle test tap—it stands straight and firm without any pillows propping it up! Right after Fin says \"Whoa! It stands up by itself!\", visual attention drops straight onto the physical result: repair progress 64% - both castle walls self-supporting."
+      }
+    ]
+  },
+  {
+    "scene_id": "028",
+    "job_name": "ep48_vid_028",
+    "expected_filename": "028.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "028.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0194–0200 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @028:start @char_ben @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Low Two-Shot, 50mm. Subtle tactile push-in centering on Ben hands working paper drawbridge in repair step 3a: fixing the bent paper drawbridge!. Shot 1 (0s-6s): Close Low Two-Shot, 50mm: Ben positions hands steadily over paper drawbridge at the start of Scene 028. Dad Ben reinforces the bent cardboard drawbridge from underneath with a slim cardboard hinge strip while Fin holds the bridge level! Eyes locked downward on the craft seam after \"Strong hinge underneath—fold gently!\", Ben presses paper drawbridge neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Strong hinge underneath—fold gently!\" (Ben speaks focusedly t=0.5s to t=3.0s while keeping eyes and hands on paper drawbridge (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp hinge tape press, gentle fold creak. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 72% - drawbridge hinge reinforced). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "673fe4439dc12809",
+    "dialogue": "Strong hinge underneath—fold gently!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Low Two-Shot, 50mm: Ben positions hands steadily over paper drawbridge at the start of Scene 028. Dad Ben reinforces the bent cardboard drawbridge from underneath with a slim cardboard hinge strip while Fin holds the bridge level! Eyes locked downward on the craft seam after \"Strong hinge underneath—fold gently!\", Ben presses paper drawbridge neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "029",
+    "job_name": "ep48_vid_029",
+    "expected_filename": "029.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "029.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0201–0207 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @029:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Fluid single-take optical track following Fin across env 42 reading nook story corner during repair step 3b: drawbridge lowers & closes smoothly!. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Fin enters beat 029 already in fluid motion inside env 42 reading nook story corner. Fin gently lowers and raises the repaired cardboard drawbridge—it swings cleanly like new as the cute 45 cm mint plush dragon watches happily! Fin finishes \"Open... close! Smooth bridge!\" cleanly mid-action without cutting away as momentum settles around paper drawbridge edge. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Open... close! Smooth bridge!\" (Fin speaks clearly t=0.5s to t=2.5s while staying in active motion (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: smooth cardstock hinge swing, happy toddler cheer. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (repair progress 78% - drawbridge swings smoothly). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f4b94ab59e503a71",
+    "dialogue": "Open... close! Smooth bridge!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Fin enters beat 029 already in fluid motion inside env 42 reading nook story corner. Fin gently lowers and raises the repaired cardboard drawbridge—it swings cleanly like new as the cute 45 cm mint plush dragon watches happily! Fin finishes \"Open... close! Smooth bridge!\" cleanly mid-action without cutting away as momentum settles around paper drawbridge edge."
+      }
+    ]
+  },
+  {
+    "scene_id": "030",
+    "job_name": "ep48_vid_030",
+    "expected_filename": "030.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "030.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0208–0214 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @030:start @char_ruby @char_ben @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle tactile push-in centering on Ruby hands working teal cardstock turret roof in repair step 4a: reattaching teal turret roof #1!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Ruby positions hands steadily over teal cardstock turret roof at the start of Scene 030. Ruby slides the first teal conical turret roof cleanly back onto the tower's cardstock slots while Dad Ben tucks the inner lock tab snug! Eyes locked downward on the craft seam after \"Tab in slot! Roof one locked!\", Ruby presses teal cardstock turret roof neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.5s): \"Tab in slot! Roof one locked!\" (Ruby speaks focusedly t=0.5s to t=3.5s while keeping eyes and hands on teal cardstock turret roof (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp cardstock slot click, pleased sister expression. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 84% - teal turret roof #1 locked in place). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "7c8c2cd2f4626eea",
+    "dialogue": "Tab in slot! Roof one locked!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Ruby positions hands steadily over teal cardstock turret roof at the start of Scene 030. Ruby slides the first teal conical turret roof cleanly back onto the tower's cardstock slots while Dad Ben tucks the inner lock tab snug! Eyes locked downward on the craft seam after \"Tab in slot! Roof one locked!\", Ruby presses teal cardstock turret roof neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "031",
+    "job_name": "ep48_vid_031",
+    "expected_filename": "031.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "031.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0215–0221 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @031:start @char_alex @char_fin @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle tactile push-in centering on Alex hands working tiny coral paper flag in repair step 4b: reattaching teal turret roof #2 & coral flags!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex positions hands steadily over tiny coral paper flag at the start of Scene 031. Alex fits the second teal conical turret roof cleanly onto the right tower and pops the little coral paper flag straight into the peak! Eyes locked downward on the craft seam after \"Roof two on! Hand me the flag!\", Alex presses tiny coral paper flag neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–4.0s): \"Roof two on! Hand me the flag!\" (Alex speaks focusedly t=0.5s to t=4.0s while keeping eyes and hands on tiny coral paper flag (2.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp slot fit, cheerful brother grin. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repair progress 90% - teal turret roof #2 and coral flags restored). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "038a0b3bb5de470a",
+    "dialogue": "Roof two on! Hand me the flag!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex positions hands steadily over tiny coral paper flag at the start of Scene 031. Alex fits the second teal conical turret roof cleanly onto the right tower and pops the little coral paper flag straight into the peak! Eyes locked downward on the craft seam after \"Roof two on! Hand me the flag!\", Alex presses tiny coral paper flag neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "032",
+    "job_name": "ep48_vid_032",
+    "expected_filename": "032.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "032.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0222–0228 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @032:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Gentle heartfelt push-in celebrating repair step 4c: placing the gold star bookmark lock! inside env 42 reading nook story corner. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Earned emotional arrival in Scene 032 brings Fin together around repair progress 96% - 130cm castle 100% restored upright. Fin places the oversized 25 cm bright-gold foam star bookmark (prop #8) neatly beside the restored giant castle book—the entire 130 cm castle stands tall, crisp, and proud! Fin finishes \"Star lock ready! Castle is tall!\" cleanly and beams warmly in genuine earned relief matching repair progress 96% - 130cm castle 100% restored upright. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Star lock ready! Castle is tall!\" (Fin speaks clearly t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft foam set down, joyful quiet cheers. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, characters share a warm earned payoff pose matching repair progress 96% - 130cm castle 100% restored upright. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "948a5635a74f7e5e",
+    "dialogue": "Star lock ready! Castle is tall!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Earned emotional arrival in Scene 032 brings Fin together around repair progress 96% - 130cm castle 100% restored upright. Fin places the oversized 25 cm bright-gold foam star bookmark (prop #8) neatly beside the restored giant castle book—the entire 130 cm castle stands tall, crisp, and proud! Fin finishes \"Star lock ready! Castle is tall!\" cleanly and beams warmly in genuine earned relief matching repair progress 96% - 130cm castle 100% restored upright."
+      }
+    ]
+  },
+  {
+    "scene_id": "033",
+    "job_name": "ep48_vid_033",
+    "expected_filename": "033.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "033.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0229–0235 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @033:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Low Two-Shot, 50mm. Subtle tactile push-in centering on Fin hands working mint plush dragon in repair step 5a: tucking mint plush dragon safely beside gate!. Shot 1 (0s-6s): Close Low Two-Shot, 50mm: Fin positions hands steadily over mint plush dragon at the start of Scene 033. Fin gently seats the 45 cm mint plush dragon right beside the repaired drawbridge—never sitting on the delicate paper walls again! Eyes locked downward on the craft seam after \"Look, dragon! No climbing on paper!\", Fin presses mint plush dragon neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Look, dragon! No climbing on paper!\" (Fin speaks focusedly t=0.5s to t=3.5s while keeping eyes and hands on mint plush dragon (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft plush pat, wise sweet toddler voice. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (dragon seated safely beside restored castle). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "acad1f55f05ef302",
+    "dialogue": "Look, dragon! No climbing on paper!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Low Two-Shot, 50mm: Fin positions hands steadily over mint plush dragon at the start of Scene 033. Fin gently seats the 45 cm mint plush dragon right beside the repaired drawbridge—never sitting on the delicate paper walls again! Eyes locked downward on the craft seam after \"Look, dragon! No climbing on paper!\", Fin presses mint plush dragon neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "034",
+    "job_name": "ep48_vid_034",
+    "expected_filename": "034.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "034.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0236–0242 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @034:start @char_alex @char_ruby @char_fin @char_ben @env_42_reading_nook_story_corner @env_42_nook_giant_castle_open_ep48; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Fluid single-take optical track following Alex across env 42 reading nook story corner during final tidy 1: restacking foam books & floor cushions!. Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Alex enters beat 034 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Fin patting mint dragon gently; Ben gathering leftover splints. Alex stacks all four wordless pastel foam books cleanly on the wooden easel while Ruby arranges the coral, yellow, and mint floor cushions in a cozy storytime circle! Alex finishes \"Books stacked! Cushions in a circle!\" cleanly mid-action without cutting away as momentum settles around wordless foam books. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Books stacked! Cushions in a circle!\" (Alex speaks clearly t=0.5s to t=3.5s while staying in active motion (2.5s tail margin); background character(s) Fin, Ben keep lips firmly closed throughout.) Audio & Voice: soft book stack, fluffy cushion pats. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (reading nook 100% tidied for storytime). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "34973f3011822c73",
+    "dialogue": "Books stacked! Cushions in a circle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Alex enters beat 034 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Fin patting mint dragon gently; Ben gathering leftover splints. Alex stacks all four wordless pastel foam books cleanly on the wooden easel while Ruby arranges the coral, yellow, and mint floor cushions in a cozy storytime circle! Alex finishes \"Books stacked! Cushions in a circle!\" cleanly mid-action without cutting away as momentum settles around wordless foam books."
+      }
+    ]
+  },
+  {
+    "scene_id": "035",
+    "job_name": "ep48_vid_035",
+    "expected_filename": "035.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "035.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0243–0249 | kb location: env_42_reading_nook_story_corner cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @035:start @char_ben @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Forward tracking glide matching Ben stride into final tidy 2: putting tape & extra splints away!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Ben leans forward into motion right from 0s during Scene 035. Fin hands the masking tape roll neatly to Dad Ben, who tucks the craft tray cleanly back onto the wooden shelf—leaving the teal rug spotless! Concluding \"Zero mess left! Right on time!\", Ben already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.5s): \"Zero mess left! Right on time!\" (Ben speaks briskly t=0.5s to t=3.5s then shuts mouth while stepping onward (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: neat tray slide, relieved proud dad chuckle. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 036 (craft supplies put away cleanly). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "b196a3a9205ccd64",
+    "dialogue": "Zero mess left! Right on time!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Ben leans forward into motion right from 0s during Scene 035. Fin hands the masking tape roll neatly to Dad Ben, who tucks the craft tray cleanly back onto the wooden shelf—leaving the teal rug spotless! Concluding \"Zero mess left! Right on time!\", Ben already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "036",
+    "job_name": "ep48_vid_036",
+    "expected_filename": "036.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "036.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0250–0256 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @036:start @char_fin @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Lateral optical pan following Fin eyeline across env 42 reading nook story corner at teach beat 2: 'be gentle with paper books!'. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Fin initiates the beat inside env 42 reading nook story corner aware of others sharing the room. Touching the restored cardboard tower gently with one tiny finger, Fin stands proudly repeating his golden library lesson with Ruby! Right after \"Be gentle with paper books!\", Fin snaps a clear purposeful eyeline look across to teammates cues next cut. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Be gentle with paper books!\" (Fin speaks clearly t=0.5s to t=3.0s then seals lips, passing attention by eyeline (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: delicate finger tap, clear proud toddler voice. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, pointed head-turn and clean eyeline cue lead seamlessly into the following angle (lesson 2 - be gentle with paper books). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ca4518e350647571",
+    "dialogue": "Be gentle with paper books!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Fin initiates the beat inside env 42 reading nook story corner aware of others sharing the room. Touching the restored cardboard tower gently with one tiny finger, Fin stands proudly repeating his golden library lesson with Ruby! Right after \"Be gentle with paper books!\", Fin snaps a clear purposeful eyeline look across to teammates cues next cut."
+      }
+    ]
+  },
+  {
+    "scene_id": "037",
+    "job_name": "ep48_vid_037",
+    "expected_filename": "037.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "037.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0257–0263 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @037:start @char_alex @char_ben @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Medium optical tilt down onto the test check: gentle breeze from window—castle holds firm! setup capturing the physical result of test check: gentle breeze from window—castle holds firm!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Opening setup of Scene 037 frames Alex beside the test check: gentle breeze from window—castle holds firm! setup before impact. A gentle sunlit breeze drifts from the arched garden window—the tiny coral paper flags flutter playfully while the braced 130 cm castle stands rock-solid! Right after Alex says \"Not a single wobble! Super strong!\", visual attention drops straight onto the physical result: stability test passed - braced castle stands rock-solid. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Not a single wobble! Super strong!\" (Alex delivers line cleanly t=0.5s to t=3.5s then reacts sharply toward the test check: gentle breeze from window—castle holds firm! setup (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft flag flutter, satisfied brother whisper. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, framing emphasizes the resulting state (stability test passed - braced castle stands rock-solid) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "90bb0dc0c476184e",
+    "dialogue": "Not a single wobble! Super strong!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Opening setup of Scene 037 frames Alex beside the test check: gentle breeze from window—castle holds firm! setup before impact. A gentle sunlit breeze drifts from the arched garden window—the tiny coral paper flags flutter playfully while the braced 130 cm castle stands rock-solid! Right after Alex says \"Not a single wobble! Super strong!\", visual attention drops straight onto the physical result: stability test passed - braced castle stands rock-solid."
+      }
+    ]
+  },
+  {
+    "scene_id": "038",
+    "job_name": "ep48_vid_038",
+    "expected_filename": "038.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "038.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0264–0270 | kb location: env_42_reading_nook_story_corner cell 9",
+    "prompt": "3D stylized animated scene [REAL] anchored from @038:start @char_emma @char_fin @char_ben @char_ruby @char_alex @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Archway Two-Shot, 28mm. Over-the-shoulder reveal balancing Emma stance and env 42 reading nook story corner depth for storytime bell! emma steps into the reading nook!. Shot 1 (0s-6s): Wide Archway Two-Shot, 28mm: Mom Emma returns from the library cart carrying her storybook and steps through the wooden arch into reading_nook. Over-the-shoulder framing catches Emma relative to the room threshold in Scene 038. Meanwhile in background, Ben standing beside castle beaming; Ruby clapping softly on cushion; Alex standing beside shelf. RIGHT ON TIME! Mom Emma walks through the warm wooden archway into the spotless reading nook, admiring the tall crisp 130 cm pop-up castle! Having delivered \"Oh, wow! The castle looks magical!\", Emma glances sharply past the foreground shoulder as tension unfolds (beat the 5-min clock - castle 100% restored in time). Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"Oh, wow! The castle looks magical!\" (Emma calls out t=0.5s to t=3.5s then shuts mouth cleanly while turning toward the revealed zone (2.5s tail margin); background character(s) Ben, Ruby, Alex keep lips firmly closed throughout.) Audio & Voice: soft storytime chime, delighted mom praise. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, over-the-shoulder spatial depth clarifies both foreground cover and incoming stakes (beat the 5-min clock - castle 100% restored in time). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "024d75f0eb6fdcba",
+    "dialogue": "Oh, wow! The castle looks magical!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Archway Two-Shot, 28mm: Mom Emma returns from the library cart carrying her storybook and steps through the wooden arch into reading_nook. Over-the-shoulder framing catches Emma relative to the room threshold in Scene 038. Meanwhile in background, Ben standing beside castle beaming; Ruby clapping softly on cushion; Alex standing beside shelf. RIGHT ON TIME! Mom Emma walks through the warm wooden archway into the spotless reading nook, admiring the tall crisp 130 cm pop-up castle! Having delivered \"Oh, wow! The castle looks magical!\", Emma glances sharply past the foreground shoulder as tension unfolds (beat the 5-min clock - castle 100% restored in time)."
+      }
+    ]
+  },
+  {
+    "scene_id": "039",
+    "job_name": "ep48_vid_039",
+    "expected_filename": "039.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "039.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0271–0277 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @039:start @char_fin @char_emma @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle heartfelt push-in celebrating fin confesses honestly about climbing the castle! inside env 42 reading nook story corner. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Earned emotional arrival in Scene 039 brings Fin together around honesty payoff - Fin owns mistake and repair. Showing Mom Emma the neat internal cardboard brace inside the tower, Fin confesses honestly how he crushed the castle flat and helped rebuild it from the base up! Fin finishes \"I climbed and crushed it... we braced it!\" cleanly and beams warmly in genuine earned relief matching honesty payoff - Fin owns mistake and repair. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–4.3s): \"I climbed and crushed it... we braced it!\" (Fin speaks clearly t=0.5s to t=4.3s then closes lips warmly (1.7s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: honest earnest toddler whisper, warm proud mom smile. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, characters share a warm earned payoff pose matching honesty payoff - Fin owns mistake and repair. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "ddebd99975cc9b65",
+    "dialogue": "I climbed and crushed it... we braced it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Earned emotional arrival in Scene 039 brings Fin together around honesty payoff - Fin owns mistake and repair. Showing Mom Emma the neat internal cardboard brace inside the tower, Fin confesses honestly how he crushed the castle flat and helped rebuild it from the base up! Fin finishes \"I climbed and crushed it... we braced it!\" cleanly and beams warmly in genuine earned relief matching honesty payoff - Fin owns mistake and repair."
+      }
+    ]
+  },
+  {
+    "scene_id": "040",
+    "job_name": "ep48_vid_040",
+    "expected_filename": "040.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "040.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0278–0284 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @040:start @char_emma @char_ben @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Gentle heartfelt push-in celebrating emma admires the neat invisible repair! inside env 42 reading nook story corner. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Earned emotional arrival in Scene 040 brings Emma together around Emma praises structural repair. Mom Emma inspects the smooth braced tower walls and working drawbridge, laughing fondly with Dad Ben at their clever engineering! Emma finishes \"You braced it stronger than before!\" cleanly and beams warmly in genuine earned relief matching Emma praises structural repair. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"You braced it stronger than before!\" (Emma speaks clearly t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft admiring mom laugh, proud dad nod. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, characters share a warm earned payoff pose matching Emma praises structural repair. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9414641cb36a3c85",
+    "dialogue": "You braced it stronger than before!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Earned emotional arrival in Scene 040 brings Emma together around Emma praises structural repair. Mom Emma inspects the smooth braced tower walls and working drawbridge, laughing fondly with Dad Ben at their clever engineering! Emma finishes \"You braced it stronger than before!\" cleanly and beams warmly in genuine earned relief matching Emma praises structural repair."
+      }
+    ]
+  },
+  {
+    "scene_id": "041",
+    "job_name": "ep48_vid_041",
+    "expected_filename": "041.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "041.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0285–0291 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @041:start @char_emma @char_ruby @char_fin @char_alex @char_ben @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Reading Nook Two-Shot, 28mm. Fluid single-take optical track following Emma across env 42 reading nook story corner during everyone sits gently around the story rug!. Shot 1 (0s-6s): Wide Reading Nook Two-Shot, 28mm: Emma enters beat 041 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Fin sitting attentively beside dragon; Alex sitting cross-legged by sofa; Ben leaning comfortably against shelf. Sitting cozily on the coral and yellow cushions, Mom Emma begins reading the story beside the tall restored 130 cm pop-up castle! Emma finishes \"Once upon a time in a strong castle...\" cleanly mid-action without cutting away as momentum settles around wordless picture book. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–4.3s): \"Once upon a time in a strong castle...\" (Emma speaks clearly t=0.5s to t=4.3s while staying in active motion (1.7s tail margin); background character(s) Fin, Alex, Ben keep lips firmly closed throughout.) Audio & Voice: gentle page turn, cozy calm storytime voice. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (storytime begins peacefully). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "4e3a977b7efce2b5",
+    "dialogue": "Once upon a time in a strong castle...",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Reading Nook Two-Shot, 28mm: Emma enters beat 041 already in fluid motion inside env 42 reading nook story corner. Meanwhile in background, Fin sitting attentively beside dragon; Alex sitting cross-legged by sofa; Ben leaning comfortably against shelf. Sitting cozily on the coral and yellow cushions, Mom Emma begins reading the story beside the tall restored 130 cm pop-up castle! Emma finishes \"Once upon a time in a strong castle...\" cleanly mid-action without cutting away as momentum settles around wordless picture book."
+      }
+    ]
+  },
+  {
+    "scene_id": "042",
+    "job_name": "ep48_vid_042",
+    "expected_filename": "042.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "042.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0292–0298 | kb location: env_42_reading_nook_story_corner cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @042:start @char_fin @creature_plush_dragon_ep48 @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Fluid single-take optical track following Fin across env 42 reading nook story corner during fin acts out the dragon gently outside the gate!. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Fin enters beat 042 already in fluid motion inside env 42 reading nook story corner. Fin makes the 45 cm mint plush dragon hop gently across the repaired drawbridge without pushing the paper walls! Fin finishes \"Hop, hop, gentle dragon!\" cleanly mid-action without cutting away as momentum settles around mint plush dragon. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Hop, hop, gentle dragon!\" (Fin speaks clearly t=0.5s to t=2.5s while staying in active motion (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: playful quiet hop sounds, sweet toddler giggle. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (gentle play with restored castle). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "0910dd8500eabc62",
+    "dialogue": "Hop, hop, gentle dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Fin enters beat 042 already in fluid motion inside env 42 reading nook story corner. Fin makes the 45 cm mint plush dragon hop gently across the repaired drawbridge without pushing the paper walls! Fin finishes \"Hop, hop, gentle dragon!\" cleanly mid-action without cutting away as momentum settles around mint plush dragon."
+      }
+    ]
+  },
+  {
+    "scene_id": "043",
+    "job_name": "ep48_vid_043",
+    "expected_filename": "043.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "043.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0299–0305 | kb location: env_42_reading_nook_story_corner cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @043:start @char_alex @char_ruby @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Lateral optical pan following Alex eyeline across env 42 reading nook story corner at alex & ruby cheer watching careful fin!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex initiates the beat inside env 42 reading nook story corner aware of others sharing the room. Sitting on the curved cream bench, Alex and Ruby trade proud thumbs-up watching Fin play carefully! Right after \"Look how gentle he is now!\", Alex snaps a clear purposeful eyeline look across to teammates cues next cut. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–3.5s): \"Look how gentle he is now!\" (Alex speaks clearly t=0.5s to t=3.5s then seals lips, passing attention by eyeline (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: quiet happy sibling whispers. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, pointed head-turn and clean eyeline cue lead seamlessly into the following angle (siblings proud of gentle Fin). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cac39062fb07d47a",
+    "dialogue": "Look how gentle he is now!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex initiates the beat inside env 42 reading nook story corner aware of others sharing the room. Sitting on the curved cream bench, Alex and Ruby trade proud thumbs-up watching Fin play carefully! Right after \"Look how gentle he is now!\", Alex snaps a clear purposeful eyeline look across to teammates cues next cut."
+      }
+    ]
+  },
+  {
+    "scene_id": "044",
+    "job_name": "ep48_vid_044",
+    "expected_filename": "044.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "044.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0306–0312 | kb location: env_42_reading_nook_story_corner cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @044:start @char_ben @char_fin @env_42_reading_nook_story_corner @props_ep48_popup_castle_hero @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Fluid single-take optical track following Ben across env 42 reading nook story corner during ben shares a proud fist bump with fin!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Ben enters beat 044 already in fluid motion inside env 42 reading nook story corner. Dad Ben shares a quiet celebratory fist bump with Fin beside the tall restored paper spires! Ben finishes \"Master castle builder, Fin!\" cleanly mid-action without cutting away as momentum settles around the ben shares a proud fist bump with fin! setup. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Master castle builder, Fin!\" (Ben speaks clearly t=0.5s to t=2.5s while staying in active motion (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft fist bump, warm quiet dad chuckle. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (Ben celebrating builder Fin). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "49b1db330706c22e",
+    "dialogue": "Master castle builder, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Ben enters beat 044 already in fluid motion inside env 42 reading nook story corner. Dad Ben shares a quiet celebratory fist bump with Fin beside the tall restored paper spires! Ben finishes \"Master castle builder, Fin!\" cleanly mid-action without cutting away as momentum settles around the ben shares a proud fist bump with fin! setup."
+      }
+    ]
+  },
+  {
+    "scene_id": "045",
+    "job_name": "ep48_vid_045",
+    "expected_filename": "045.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "045.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0313–0319 | kb location: env_42_reading_nook_story_corner cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @045:start @char_emma @char_fin @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Subtle tactile push-in centering on Emma hands working wordless picture book in turning the final page gently!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Emma positions hands steadily over wordless picture book at the start of Scene 045. Mom Emma lets Fin turn the final page of the storybook with slow gentle fingers—zero tears, zero crumples! Eyes locked downward on the craft seam after \"Turn slowly... the end!\", Fin presses wordless picture book neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Turn slowly... the end!\" (Fin speaks focusedly t=0.5s to t=2.5s while keeping eyes and hands on wordless picture book (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft crisp page turn, happy whisper. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (gentle page turning). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "9df71f18590faaad",
+    "dialogue": "Turn slowly... the end!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Emma positions hands steadily over wordless picture book at the start of Scene 045. Mom Emma lets Fin turn the final page of the storybook with slow gentle fingers—zero tears, zero crumples! Eyes locked downward on the craft seam after \"Turn slowly... the end!\", Fin presses wordless picture book neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "046",
+    "job_name": "ep48_vid_046",
+    "expected_filename": "046.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "046.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0320–0326 | kb location: env_42_reading_nook_story_corner cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @046:start @char_ben @char_ruby @char_fin @char_emma @char_alex @env_42_reading_nook_story_corner; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Nook Two-Shot, 28mm. Subtle tactile push-in centering on Ben hands working giant pop-up castle book in closing the giant pop-up castle gently along its folds!. Shot 1 (0s-6s): Wide Nook Two-Shot, 28mm: Ben positions hands steadily over giant pop-up castle book at the start of Scene 046. Meanwhile in background, Fin lifting 25cm gold star bookmark; Emma setting picture book aside; Alex gathering reading cushions. Storytime finished, Dad Ben and Ruby fold the repaired 130 cm pop-up castle smoothly along its reinforced creases—folding down flat without a single snag! Eyes locked downward on the craft seam after \"Fold along the lines—easy does it!\", Ben presses giant pop-up castle book neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–4.0s): \"Fold along the lines—easy does it!\" (Ben speaks focusedly t=0.5s to t=4.0s while keeping eyes and hands on giant pop-up castle book (2.0s tail margin); background character(s) Fin, Emma, Alex keep lips firmly closed throughout.) Audio & Voice: smooth crisp cardstock fold, relieved happy smiles. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (repaired castle folds cleanly). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e087431311480983",
+    "dialogue": "Fold along the lines—easy does it!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Nook Two-Shot, 28mm: Ben positions hands steadily over giant pop-up castle book at the start of Scene 046. Meanwhile in background, Fin lifting 25cm gold star bookmark; Emma setting picture book aside; Alex gathering reading cushions. Storytime finished, Dad Ben and Ruby fold the repaired 130 cm pop-up castle smoothly along its reinforced creases—folding down flat without a single snag! Eyes locked downward on the craft seam after \"Fold along the lines—easy does it!\", Ben presses giant pop-up castle book neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "047",
+    "job_name": "ep48_vid_047",
+    "expected_filename": "047.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "047.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0327–0333 | kb location: env_42_reading_nook_story_corner cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @047:start @char_fin @char_alex @env_42_reading_nook_story_corner @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Close Low Two-Shot, 50mm. Subtle tactile push-in centering on Fin hands working prop #8 25cm gold foam star bookmark in tucking the gold star bookmark lock back in!. Shot 1 (0s-6s): Close Low Two-Shot, 50mm: Fin positions hands steadily over prop #8 25cm gold foam star bookmark at the start of Scene 047. Fin slides the oversized 25 cm bright-gold foam star bookmark (prop #8) smoothly into the closed giant book so it stays neatly locked! Eyes locked downward on the craft seam after \"Gold star lock! Safe inside!\", Fin presses prop #8 25cm gold foam star bookmark neatly into alignment. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Gold star lock! Safe inside!\" (Fin speaks focusedly t=0.5s to t=3.0s while keeping eyes and hands on prop #8 25cm gold foam star bookmark (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: crisp foam slide-in, satisfied toddler smile. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, tactile craft fingers complete the firm repair adjustment (castle book locked neatly with gold star). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "88184c33bbba1bdd",
+    "dialogue": "Gold star lock! Safe inside!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Close Low Two-Shot, 50mm: Fin positions hands steadily over prop #8 25cm gold foam star bookmark at the start of Scene 047. Fin slides the oversized 25 cm bright-gold foam star bookmark (prop #8) smoothly into the closed giant book so it stays neatly locked! Eyes locked downward on the craft seam after \"Gold star lock! Safe inside!\", Fin presses prop #8 25cm gold foam star bookmark neatly into alignment."
+      }
+    ]
+  },
+  {
+    "scene_id": "048",
+    "job_name": "ep48_vid_048",
+    "expected_filename": "048.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "048.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0334–0340 | kb location: env_41_cozy_library_hall cell 3",
+    "prompt": "3D stylized animated scene [REAL] anchored from @048:start @char_ben @char_fin @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Library Corner Two-Shot, 35mm. Forward tracking glide matching Ben stride into setting the giant castle book proudly on the shelf!. Shot 1 (0s-6s): Medium Library Corner Two-Shot, 35mm: Ben carries the folded giant castle book through the wooden arch into library_hall. Fin walks happily alongside Dad Ben into library_hall. Ben leans forward into motion right from 0s during Scene 048. Walking quietly into the sunlit library hall, Dad Ben places the repaired giant castle book neatly back on the wooden shelf as Fin pats it gently. Concluding \"Safe on the library shelf!\", Ben already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–3.0s): \"Safe on the library shelf!\" (Ben speaks briskly t=0.5s to t=3.0s then shuts mouth while stepping onward (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft wooden shelf slide, peaceful library ambience. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 049 (giant book returned safely to shelf). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "f9acb5b02a027e14",
+    "dialogue": "Safe on the library shelf!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Library Corner Two-Shot, 35mm: Ben carries the folded giant castle book through the wooden arch into library_hall. Fin walks happily alongside Dad Ben into library_hall. Ben leans forward into motion right from 0s during Scene 048. Walking quietly into the sunlit library hall, Dad Ben places the repaired giant castle book neatly back on the wooden shelf as Fin pats it gently. Concluding \"Safe on the library shelf!\", Ben already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "049",
+    "job_name": "ep48_vid_049",
+    "expected_filename": "049.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "049.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0341–0347 | kb location: env_41_cozy_library_hall cell 4",
+    "prompt": "3D stylized animated scene [REAL] anchored from @049:start @char_ruby @char_alex @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Fluid single-take optical track following Ruby across env 41 cozy library hall during ruby & alex return the picture books quietly!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Ruby enters beat 049 already in fluid motion inside env 41 cozy library hall. Ruby and Alex place the wordless picture books cleanly back onto the pastel library cart. Ruby finishes \"Every book tidy and safe!\" cleanly mid-action without cutting away as momentum settles around wordless colored books. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–3.0s): \"Every book tidy and safe!\" (Ruby speaks clearly t=0.5s to t=3.0s while staying in active motion (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft book taps, quiet library hum. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (library books tidied). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "39c600cb3b1ee165",
+    "dialogue": "Every book tidy and safe!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Ruby enters beat 049 already in fluid motion inside env 41 cozy library hall. Ruby and Alex place the wordless picture books cleanly back onto the pastel library cart. Ruby finishes \"Every book tidy and safe!\" cleanly mid-action without cutting away as momentum settles around wordless colored books."
+      }
+    ]
+  },
+  {
+    "scene_id": "050",
+    "job_name": "ep48_vid_050",
+    "expected_filename": "050.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "050.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0348–0354 | kb location: env_41_cozy_library_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @050:start @char_fin @creature_plush_dragon_ep48 @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Toddler-Eye Shot, 35mm. Lateral optical pan following Fin eyeline across env 41 cozy library hall at fin hugs the mint plush dragon!. Shot 1 (0s-6s): Low Toddler-Eye Shot, 35mm: Fin initiates the beat inside env 41 cozy library hall aware of others sharing the room. Holding the soft 45 cm mint plush dragon in the warm sunlit library hall, Fin beams proudly at his finished rescue. Right after \"Your castle is strong now, dragon!\", Fin snaps a clear purposeful eyeline look across to teammates cues next cut. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.5s): \"Your castle is strong now, dragon!\" (Fin speaks clearly t=0.5s to t=3.5s then seals lips, passing attention by eyeline (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: soft plush squeeze, sweet toddler whisper. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, pointed head-turn and clean eyeline cue lead seamlessly into the following angle (Fin celebrating with dragon). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "5b5056185d57ef5e",
+    "dialogue": "Your castle is strong now, dragon!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Toddler-Eye Shot, 35mm: Fin initiates the beat inside env 41 cozy library hall aware of others sharing the room. Holding the soft 45 cm mint plush dragon in the warm sunlit library hall, Fin beams proudly at his finished rescue. Right after \"Your castle is strong now, dragon!\", Fin snaps a clear purposeful eyeline look across to teammates cues next cut."
+      }
+    ]
+  },
+  {
+    "scene_id": "051",
+    "job_name": "ep48_vid_051",
+    "expected_filename": "051.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "051.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0355–0361 | kb location: env_41_cozy_library_hall cell 2",
+    "prompt": "3D stylized animated scene [REAL] anchored from @051:start @char_emma @char_ben @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Fluid single-take optical track following Emma across env 41 cozy library hall during emma & ben whisper proudly by the window. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Emma enters beat 051 already in fluid motion inside env 41 cozy library hall. Standing by the bright arched library window, Emma and Ben chuckle softly remembering their clever cardboard-splint rescue. Emma finishes \"Fix the base, fix it right!\" cleanly mid-action without cutting away as momentum settles around the emma & ben whisper proudly by the window setup. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"Fix the base, fix it right!\" (Emma speaks clearly t=0.5s to t=3.5s while staying in active motion (2.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: hushed parent chuckle. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (parents celebrating lesson). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "96c3e49ae8254c6f",
+    "dialogue": "Fix the base, fix it right!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Emma enters beat 051 already in fluid motion inside env 41 cozy library hall. Standing by the bright arched library window, Emma and Ben chuckle softly remembering their clever cardboard-splint rescue. Emma finishes \"Fix the base, fix it right!\" cleanly mid-action without cutting away as momentum settles around the emma & ben whisper proudly by the window setup."
+      }
+    ]
+  },
+  {
+    "scene_id": "052",
+    "job_name": "ep48_vid_052",
+    "expected_filename": "052.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "052.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0362–0368 | kb location: env_41_cozy_library_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @052:start @char_alex @char_fin @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Fluid single-take optical track following Alex across env 41 cozy library hall during one quiet high-five between fin & alex!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Alex enters beat 052 already in fluid motion inside env 41 cozy library hall. Alex and Fin share a funny super-quiet library high-five, giggling softly. Alex finishes \"Shh—quiet high-five, builder!\" cleanly mid-action without cutting away as momentum settles around the one quiet high-five between fin & alex! setup. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Alex (0.5s–2.5s): \"Shh—quiet high-five, builder!\" (Alex speaks clearly t=0.5s to t=2.5s while staying in active motion (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: tiny soft palm tap, hushed giggles. Alex voice: Energetic cheerful US 9yo older-brother voice (clear slightly deeper kid cadence, expressive curiosity). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (quiet library high-five). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "84855b75517da404",
+    "dialogue": "Shh—quiet high-five, builder!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Alex enters beat 052 already in fluid motion inside env 41 cozy library hall. Alex and Fin share a funny super-quiet library high-five, giggling softly. Alex finishes \"Shh—quiet high-five, builder!\" cleanly mid-action without cutting away as momentum settles around the one quiet high-five between fin & alex! setup."
+      }
+    ]
+  },
+  {
+    "scene_id": "053",
+    "job_name": "ep48_vid_053",
+    "expected_filename": "053.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "053.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0369–0375 | kb location: env_41_cozy_library_hall cell 8",
+    "prompt": "3D stylized animated scene [REAL] anchored from @053:start @char_ruby @char_fin @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Close-Up Two-Shot, 50mm. Fluid single-take optical track following Ruby across env 41 cozy library hall during ruby straightens her pink bow beaming. Shot 1 (0s-6s): Medium Close-Up Two-Shot, 50mm: Ruby enters beat 053 already in fluid motion inside env 41 cozy library hall. Beside the colorful wordless bookshelves, Ruby smiles proudly as Fin gives his cutest quiet library grin. Ruby finishes \"Best quiet rescue ever!\" cleanly mid-action without cutting away as momentum settles around the ruby straightens her pink bow beaming setup. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ruby (0.5s–2.5s): \"Best quiet rescue ever!\" (Ruby speaks clearly t=0.5s to t=2.5s while staying in active motion (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: gentle happy sibling whispers. Ruby voice: Bright clear warm US 7yo older-sister voice (crisp A1-A2 diction, cheerful expressive pitch). No background music. End Frame: At 6s, continuous single-take framing holds mid-action follow-through (siblings celebrating quiet rescue). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "3c1b78a80a5a5fea",
+    "dialogue": "Best quiet rescue ever!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Close-Up Two-Shot, 50mm: Ruby enters beat 053 already in fluid motion inside env 41 cozy library hall. Beside the colorful wordless bookshelves, Ruby smiles proudly as Fin gives his cutest quiet library grin. Ruby finishes \"Best quiet rescue ever!\" cleanly mid-action without cutting away as momentum settles around the ruby straightens her pink bow beaming setup."
+      }
+    ]
+  },
+  {
+    "scene_id": "054",
+    "job_name": "ep48_vid_054",
+    "expected_filename": "054.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "054.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0376–0382 | kb location: env_41_cozy_library_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @054:start @char_fin @char_ben @char_emma @char_ruby @creature_plush_dragon_ep48 @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Library Two-Shot, 28mm. Forward tracking glide matching Fin stride into walking gently toward the library exit. Shot 1 (0s-6s): Wide Library Two-Shot, 28mm: Fin leans forward into motion right from 0s during Scene 054. Meanwhile in background, Emma walking gracefully behind; Ruby tiptoeing beside shelf; the mint plush dragon carried gently in Fin arm. Tiptoeing happily across the warm sunlit library hall holding Dad Ben's hand, Fin carries his mint plush dragon. Concluding \"Gentle feet! Gentle hands!\", Fin already pivots and reaches forward carrying unbroken physical momentum to the next beat. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Gentle feet! Gentle hands!\" (Fin speaks briskly t=0.5s to t=2.5s then shuts mouth while stepping onward (3.5s tail margin); background character(s) Emma, Ruby, the mint plush dragon keep lips firmly closed throughout.) Audio & Voice: soft happy tiptoe steps, warm sunlit ambience. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, forward stride and extended reach propel energy cleanly into Scene 055 (walking gently out of library). Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "e674d2937ce74955",
+    "dialogue": "Gentle feet! Gentle hands!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Library Two-Shot, 28mm: Fin leans forward into motion right from 0s during Scene 054. Meanwhile in background, Emma walking gracefully behind; Ruby tiptoeing beside shelf; the mint plush dragon carried gently in Fin arm. Tiptoeing happily across the warm sunlit library hall holding Dad Ben's hand, Fin carries his mint plush dragon. Concluding \"Gentle feet! Gentle hands!\", Fin already pivots and reaches forward carrying unbroken physical momentum to the next beat."
+      }
+    ]
+  },
+  {
+    "scene_id": "055",
+    "job_name": "ep48_vid_055",
+    "expected_filename": "055.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "055.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0383–0389 | kb location: env_41_cozy_library_hall cell 5",
+    "prompt": "3D stylized animated scene [REAL] anchored from @055:start @char_ben @char_fin @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Medium Two-Shot, 35mm. Steady comedy framing holding both Ben reaction and env 41 cozy library hall background during button gag 1: one tiny pastel tape strip still on ben's back!. Shot 1 (0s-6s): Medium Two-Shot, 35mm: Before the mishap lands, Ben initiates the hurried move beside the button gag 1: one tiny pastel tape strip still on ben's back! setup. BUTTON GAG: As Dad Ben turns toward the exit, Fin spots ONE leftover strip of pastel masking tape stuck comically to the back of Ben's sage-green polo—and points giggling! After saying \"Shh! Daddy has castle tape!\", Fin drops shoulders and blinks wide-eyed in cartoonish dismay at button gag - leftover tape strip on Ben back. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–3.0s): \"Shh! Daddy has castle tape!\" (Fin finishes \"Shh! Daddy has castle tape!\" by t=3.0s with a startled comedic mouth-shut expression (3.0s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: cute hushed toddler giggle, surprised dad twist. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, wide-eyed cartoon slump or comic crooked-glasses dismay anchors button gag - leftover tape strip on Ben back. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "cfb10689db955c53",
+    "dialogue": "Shh! Daddy has castle tape!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Medium Two-Shot, 35mm: Before the mishap lands, Ben initiates the hurried move beside the button gag 1: one tiny pastel tape strip still on ben's back! setup. BUTTON GAG: As Dad Ben turns toward the exit, Fin spots ONE leftover strip of pastel masking tape stuck comically to the back of Ben's sage-green polo—and points giggling! After saying \"Shh! Daddy has castle tape!\", Fin drops shoulders and blinks wide-eyed in cartoonish dismay at button gag - leftover tape strip on Ben back."
+      }
+    ]
+  },
+  {
+    "scene_id": "056",
+    "job_name": "ep48_vid_056",
+    "expected_filename": "056.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "056.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0390–0396 | kb location: env_41_cozy_library_hall cell 6",
+    "prompt": "3D stylized animated scene [REAL] anchored from @056:start @char_fin @char_ben @env_41_cozy_library_hall @props_ep48_grid; keep exact character faces, proportions, outfits, and room geometry. Camera: Low Eye-Level Two-Shot, 35mm. Medium optical tilt down onto pastel tape strip capturing the physical result of button gag 2: fin peels it off super gently!. Shot 1 (0s-6s): Low Eye-Level Two-Shot, 35mm: Opening setup of Scene 056 frames Fin beside pastel tape strip before impact. Fin peels the stray tape strip off Dad Ben's polo in comical slow motion with a huge grin—making Ben laugh softly! Right after Ben says \"Haha! Gentle hands, Fin!\", visual attention drops straight onto the physical result: button gag payoff - gentle hands callback. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Ben (0.5s–2.5s): \"Haha! Gentle hands, Fin!\" (Ben delivers line cleanly t=0.5s to t=2.5s then reacts sharply toward pastel tape strip (3.5s tail margin); non-speaking characters keep lips firmly closed.) Audio & Voice: slow tiny tape peel, warm hushed dad laugh. Ben voice: Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery). No background music. End Frame: At 6s, framing emphasizes the resulting state (button gag payoff - gentle hands callback) rather than a smiling close-up. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "c3b54019a851daa3",
+    "dialogue": "Haha! Gentle hands, Fin!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Low Eye-Level Two-Shot, 35mm: Opening setup of Scene 056 frames Fin beside pastel tape strip before impact. Fin peels the stray tape strip off Dad Ben's polo in comical slow motion with a huge grin—making Ben laugh softly! Right after Ben says \"Haha! Gentle hands, Fin!\", visual attention drops straight onto the physical result: button gag payoff - gentle hands callback."
+      }
+    ]
+  },
+  {
+    "scene_id": "057",
+    "job_name": "ep48_vid_057",
+    "expected_filename": "057.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "057.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0397–0403 | kb location: env_41_cozy_library_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @057:start @char_emma @char_fin @char_ben @char_ruby @creature_plush_dragon_ep48 @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Library Two-Shot, 28mm. Gentle heartfelt push-in celebrating final clip part 1: warm cozy hug in the library! inside env 41 cozy library hall. Shot 1 (0s-6s): Wide Library Two-Shot, 28mm: Earned emotional arrival in Scene 057 brings Emma together around final clip - warm family hug in library. Meanwhile in background, Ben standing affectionately beside Emma; Ruby clasping hands happily; the mint plush dragon held gently in Fin arm. FINAL WARM MOMENT: Mom Emma kneels in the sunlit library hall giving Fin a big warm hug for fixing the crushed castle with care! Emma finishes \"So proud of our gentle builder!\" cleanly and beams warmly in genuine earned relief matching final clip - warm family hug in library. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Emma (0.5s–3.5s): \"So proud of our gentle builder!\" (Emma speaks clearly t=0.5s to t=3.5s then closes lips warmly (2.5s tail margin); background character(s) Ben, Ruby, the mint plush dragon keep lips firmly closed throughout.) Audio & Voice: warm affectionate hug, happy toddler giggle. Emma voice: Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation). No background music. End Frame: At 6s, characters share a warm earned payoff pose matching final clip - warm family hug in library. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "26f7fc5f3eb759bd",
+    "dialogue": "So proud of our gentle builder!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Library Two-Shot, 28mm: Earned emotional arrival in Scene 057 brings Emma together around final clip - warm family hug in library. Meanwhile in background, Ben standing affectionately beside Emma; Ruby clasping hands happily; the mint plush dragon held gently in Fin arm. FINAL WARM MOMENT: Mom Emma kneels in the sunlit library hall giving Fin a big warm hug for fixing the crushed castle with care! Emma finishes \"So proud of our gentle builder!\" cleanly and beams warmly in genuine earned relief matching final clip - warm family hug in library."
+      }
+    ]
+  },
+  {
+    "scene_id": "058",
+    "job_name": "ep48_vid_058",
+    "expected_filename": "058.mp4",
+    "video_mode": "start_frame",
+    "flow_mode": "video",
+    "flow_model": "Omni 1.2 Flash",
+    "start_frame_file": "058.jpg",
+    "kb_trace": "KB re-read: kb_48.md lines 0404–0410 | kb location: env_41_cozy_library_hall cell 1",
+    "prompt": "3D stylized animated scene [REAL] anchored from @058:start @char_fin @char_ruby @char_emma @char_ben @creature_plush_dragon_ep48 @env_41_cozy_library_hall; keep exact character faces, proportions, outfits, and room geometry. Camera: Wide Closing Library Two-Shot, 28mm. Gentle heartfelt push-in celebrating final clip part 2: quiet wave goodbye to viewers! inside env 41 cozy library hall. Shot 1 (0s-6s): Wide Closing Library Two-Shot, 28mm: Earned emotional arrival in Scene 058 brings Fin together around final clip - waving goodbye to audience. Meanwhile in background, Emma standing beside Ben; Ben waving softly in background; the mint plush dragon held proudly on Fin left arm. FINAL GOODBYE: Standing together in the bright cozy library hall holding the mint plush dragon, Fin and Ruby beam straight to the viewer and wave a sweet cheerful goodbye! Fin finishes \"Bye-bye, friends! Be gentle!\" cleanly and beams warmly in genuine earned relief matching final clip - waving goodbye to audience. Lighting: bright neutral ~5500K cozy library daylight through arched garden window, warm natural wood tones, zero yellow cast Dialogue & Lip-Sync: Fin (0.5s–2.5s): \"Bye-bye, friends! Be gentle!\" (Fin speaks clearly t=0.5s to t=2.5s then closes lips warmly (3.5s tail margin); background character(s) Emma, Ben, the mint plush dragon keep lips firmly closed throughout.) Audio & Voice: cheerful gentle wave, sunlit library ambience. Fin voice: Bright high US 3-to-4yo toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence). No background music. End Frame: At 6s, characters share a warm earned payoff pose matching final clip - waving goodbye to audience. Strictly zero on-screen text, subtitles, captions, or watermarks.",
+    "duration": "6s",
+    "prompt_sha256": "854fda79a99b7ebb",
+    "dialogue": "Bye-bye, friends! Be gentle!",
+    "multi_shot_sequence": [
+      {
+        "duration": "6s",
+        "description": "Wide Closing Library Two-Shot, 28mm: Earned emotional arrival in Scene 058 brings Fin together around final clip - waving goodbye to audience. Meanwhile in background, Emma standing beside Ben; Ben waving softly in background; the mint plush dragon held proudly on Fin left arm. FINAL GOODBYE: Standing together in the bright cozy library hall holding the mint plush dragon, Fin and Ruby beam straight to the viewer and wave a sweet cheerful goodbye! Fin finishes \"Bye-bye, friends! Be gentle!\" cleanly and beams warmly in genuine earned relief matching final clip - waving goodbye to audience."
+      }
+    ]
+  }
+]

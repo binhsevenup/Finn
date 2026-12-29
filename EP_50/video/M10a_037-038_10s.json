@@ -1,0 +1,40 @@
+{
+  "jobid": "task_f575aa5e40a249a993d3",
+  "displayJobId": "j1798460604000-task_f575aa5e40a249a993d3-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:23:24Z",
+  "createdAtMs": 1798460604000,
+  "updatedAtMs": 1798460768000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep50 rocket door open ep50). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Moon Pad Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Hero state shifts from Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm) to Rocket Door-Open lock: intact 190 cm porcelain-ivory cardboard rocket (0–75 cm 3 teal fins, 0–105 cm arched door swung 90 deg outward carrying 2 cream stars). Background cast (Fin, Ben, Emma) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (037 to 038): Alex and Ruby toss handfuls of soft gold and cream paper confetti stars into the sunny backyard air celebrating the triumphant liftoff! Immediately after, Stepping gently out of the sturdy rocket hatch, Astronaut Fin does an adorable slow-motion moon walk across the grey crater pad! Hold the final reaction pose steadily. STOP. Native audio: fluttering paper confetti stars, joyful sibling cheers; playful slow-motion vocal boings, sweet toddler giggle, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Yay! Happy Episode Fifty!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Slow moon step! Boing, boing!\"",
+  "accountId": "5ec52e49e16f",
+  "account": "eyhoxsltd1x@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/e462e1f2c2c84448a371803feb5adde1.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/e462e1f2c2c84448a371803feb5adde1.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/e462e1f2c2c84448a371803feb5adde1.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/e462e1f2c2c84448a371803feb5adde1.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:e462e1f2c2c84448a371803feb5adde1.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10663361,
+        "url": "http://127.0.0.1:8090/v1/media/e462e1f2c2c84448a371803feb5adde1.mp4"
+      }
+    ]
+  }
+}

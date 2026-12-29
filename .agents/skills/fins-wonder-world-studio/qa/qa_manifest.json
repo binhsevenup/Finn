@@ -26,7 +26,7 @@
       "qa/anchors"
     ],
     "files": {
-      "scripts/audit_gate.py": "F9774B3193D2AE73DE4BE555CE2A3A930D1A75C6695329BD47E7B37902FE9C8B",
+      "scripts/audit_gate.py": "3C83B719C70FB064DF2C3F0FA7613F506DA80815171DA954CBBFD76700AF5CA7",
       "scripts/calibrate_critic.py": "81ED5E389A68A36D62B9A6A3262AD34550FC57894E800E17E65316E17FC7EC8C",
       "qa/BLIND_CRITIC_RUBRIC_FWW.md": "792EE778F9F08FE79654735AD41A90B76F4EA0FD91DB315F92F34E623F9E1EAD",
       "qa/anchors/anchors_manifest.json": "D150A43110199F17C80701018A4536E08951A0B870158F51DCEA6CD9A17E3152",
@@ -42,7 +42,7 @@
       "qa/anchors/FAIL/FAIL_D0005_ep33_038_floating_physics.jpg": "9331CBBF3751728C4DBC338ED1C5ED844CAE4A7F853E46819ED7A3DD4D9D66B7",
       "qa/anchors/FAIL/FAIL_D0006_ep36_027_scale_hallucination.jpg": "77A27BBC5C241AEF37946C776F483FCFFC3CFB69DE22878659A0E55504621764"
     },
-    "locked_at": "2026-12-25T10:45:19+07:00",
-    "approval_note": "User approved adopting E:\\motion studio-core QA architecture (Packages A+B+C) on 2026-12-25"
+    "locked_at": "2026-12-28T10:07:07+07:00",
+    "approval_note": "User approved v7.9 cinema_pacing rules (warm reaction cap <=8, background lip lock, --mode muse2) for EP_46-50 on 2026-12-28"
   }
 }

@@ -1,0 +1,40 @@
+{
+  "jobid": "task_a80b269dc1284f94a41c",
+  "displayJobId": "j1798459312000-task_a80b269dc1284f94a41c-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:01:52Z",
+  "createdAtMs": 1798459312000,
+  "updatedAtMs": 1798459449000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep50 cardboard rocket hero); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Side Moon Pad Two-Shot, 35mm on a locked static tripod inside image_4, image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Hero state shifts from Rocket lock: 190 cm horizontal ivory/red/teal cardboard rocket on grass/pad (longer than Ruby/Alex), matching detached fin/door to Rocket lock: damaged 190 cm ivory/red-cone cardboard rocket (Fin (85 cm) head clears 75 cm teal fin top yet stands below 105 cm doorway & 125 cm round teal). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (007 to 008): Rocket leans back across onto the moon set edge with Fin and Ruby. Ruby steps across onto the moon set catching the tipping telescope. Without its third tail fin to balance it, the tall 190 cm rocket tips right back down—nudging the cardboard telescope (prop #5) and craft tool box straight off the wooden bench! Immediately after, Fin hurries back to the launch pad workbench with the detached tail fin. Alex pulls the rocket over to the launch pad grass. Rushing wildly, Fin tapes the snapped teal tail fin UPSIDE-DOWN so its tip sticks above the base, while Alex tapes the ripped door hinge on backwards! Hold the final reaction pose steadily. STOP. Native audio: hollow cardboard tip-thump, rattling craft supplies, startled sister catch; loud brown packing tape rip, frantic hurried voices, no background music. Ruby speaks in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (0.4s-3.6s): \"Whoa! It knocked the telescope too!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Tape it fast! Fin on, door on!\"",
+  "accountId": "b1713083fc49",
+  "account": "tajkng2g7dy@fexpost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/3b435aa6e8c0430eaeeba8362e654f3b.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/3b435aa6e8c0430eaeeba8362e654f3b.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/3b435aa6e8c0430eaeeba8362e654f3b.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/3b435aa6e8c0430eaeeba8362e654f3b.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:3b435aa6e8c0430eaeeba8362e654f3b.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9396415,
+        "url": "http://127.0.0.1:8090/v1/media/3b435aa6e8c0430eaeeba8362e654f3b.mp4"
+      }
+    ]
+  }
+}

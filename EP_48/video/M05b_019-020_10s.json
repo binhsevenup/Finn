@@ -1,0 +1,40 @@
+{
+  "jobid": "task_f86fb7f692be438d96c0",
+  "displayJobId": "j1798455746000-task_f86fb7f692be438d96c0-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:02:26Z",
+  "createdAtMs": 1798455746000,
+  "updatedAtMs": 1798456049000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Close Rug Two-Shot, 50mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact standing castle yet). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (019 to 020): Fin gently lifts the bent teal conical turret roof off the 45 cm mint plush dragon, looking genuinely sorry that climbing on the paper castle caused such a huge wreck. Immediately after, Dad Ben grabs clean flat cardboard craft strips and wooden rulers from the nook craft tray—showing Fin how to brace bent paper walls flat from the inside before taping! Hold the final reaction pose steadily. STOP. Native audio: soft paper lift, sad honest toddler whisper; crisp cardboard strip tap, calm reassuring dad voice, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Sorry, dragon... I crushed your house.\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Do not prop it—brace it strong inside!\"",
+  "accountId": "db2458f327a9",
+  "account": "x8ey4pxlcnb@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/ec4d5f1aaf7247a5af981aec98b719b9.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/ec4d5f1aaf7247a5af981aec98b719b9.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/ec4d5f1aaf7247a5af981aec98b719b9.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/ec4d5f1aaf7247a5af981aec98b719b9.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:ec4d5f1aaf7247a5af981aec98b719b9.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7978689,
+        "url": "http://127.0.0.1:8090/v1/media/ec4d5f1aaf7247a5af981aec98b719b9.mp4"
+      }
+    ]
+  }
+}

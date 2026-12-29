@@ -1,0 +1,40 @@
+{
+  "jobid": "task_062f1579af914bd2a09b",
+  "displayJobId": "j1798456480000-task_062f1579af914bd2a09b-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:14:40Z",
+  "createdAtMs": 1798456480000,
+  "updatedAtMs": 1798456617000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep48 popup castle hero); image_7 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Eye-Level Two-Shot, 35mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Hero state shifts from Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER to Partial roof lock: 130 cm castle towers intact with ONLY left conical teal roof fitted while Ruby attaches roof onto right tower. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (029 to 030): Fin gently lowers and raises the repaired coral cardboard drawbridge beside the open-top 65 cm castle walls (NO conical teal turret roofs attached yet!) as the 45 cm mint plush dragon watches happily! Immediately after, Ruby slides the first teal conical turret roof cleanly back onto the tower's cardstock slots while Dad Ben tucks the inner lock tab snug! Hold the final reaction pose steadily. STOP. Native audio: smooth cardstock hinge swing, happy toddler cheer; crisp cardstock slot click, pleased sister expression, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Open... close! Smooth bridge!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Tab in slot! Roof one locked!\"",
+  "accountId": "7a4407f99d08",
+  "account": "b7d9guza59s@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/b2c9515ea88141c09f42457a52f77e93.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/b2c9515ea88141c09f42457a52f77e93.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/b2c9515ea88141c09f42457a52f77e93.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/b2c9515ea88141c09f42457a52f77e93.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:b2c9515ea88141c09f42457a52f77e93.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8393999,
+        "url": "http://127.0.0.1:8090/v1/media/b2c9515ea88141c09f42457a52f77e93.mp4"
+      }
+    ]
+  }
+}

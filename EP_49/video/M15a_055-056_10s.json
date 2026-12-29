@@ -1,0 +1,40 @@
+{
+  "jobid": "task_20a0421f39fb49da9f78",
+  "displayJobId": "j1798459096000-task_20a0421f39fb49da9f78-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:58:16Z",
+  "createdAtMs": 1798459096000,
+  "updatedAtMs": 1798459218000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_4 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_3. Keep exact 3D characters: image_1 (Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf)); image_2 (Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped)). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (055 to 056): Just as Dad Ben celebrates being dry and clean, a playful pine branch above shakes loose ONE tiny fluffy snow puff right onto Ben's head—making Ben blink wide-eyed! Immediately after, Fin giggles holding up his mittens and teasing Dad Ben with his own lesson—making Ben burst into a booming warm winter laugh! Hold the final reaction pose steadily. STOP. Native audio: soft pine rustle, tiny poof snow plop, comical startled dad blink; joyful toddler giggle, warm booming dad belly laugh, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Hey! Another snow shower?!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Haha! Ask for help, Daddy!\"",
+  "accountId": "2a3553c7e847",
+  "account": "aoff3y1wvzp@rover.info",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/f42032c0e5b54b1ebf0fa4f829c02ddf.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/f42032c0e5b54b1ebf0fa4f829c02ddf.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/f42032c0e5b54b1ebf0fa4f829c02ddf.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/f42032c0e5b54b1ebf0fa4f829c02ddf.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:f42032c0e5b54b1ebf0fa4f829c02ddf.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10230856,
+        "url": "http://127.0.0.1:8090/v1/media/f42032c0e5b54b1ebf0fa4f829c02ddf.mp4"
+      }
+    ]
+  }
+}

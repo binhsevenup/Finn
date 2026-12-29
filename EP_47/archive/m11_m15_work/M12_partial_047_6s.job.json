@@ -1,0 +1,40 @@
+{
+  "jobid": "task_0a62297c19d64874b069",
+  "displayJobId": "j1798510994000-task_0a62297c19d64874b069-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-29T02:23:14Z",
+  "createdAtMs": 1798510994000,
+  "updatedAtMs": 1798511133000,
+  "prompt": "Create ONE 6 seconds video, 16:9, 24fps, EP47 scene 047 (single continuous shot, part of M12). Generate in one clean take.\nREFS in order: image_1 Fin conductor, image_2 Alex, image_3 Ruby, image_4 Emma, image_5 Ben, image_6 countryside track env, image_7 track with giant train on straight foreground rails, image_8 train loaded with hats inside red-trimmed cream wagon, image_9 end-046 anchor (sunny countryside track, loaded locomotive gliding calmly on straight meadow rails). Anchor = continuity; scene 047 opens by clean hard cut outdoors along the same straight meadow track.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny meadow daylight, crisp pastel colors, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly ONE shot, zero cuts inside this 6s clip. Only Dad Ben speaks; background cast stays grounded with lips firmly closed. Zero character teleportation or duplicates. Strictly dry diegetic foley and dialogue only, ZERO background music, ZERO musical chimes.\nCHARACTERS: Fin (image_1, 85 cm, navy conductor cap gold star LOCKED on head, teal vest, red neckerchief, kelly-green frog romper). Alex (image_2, 130 cm, denim jacket, green dino tee). Ruby (image_3, 115 cm, freckles, LARGE pink bow viewer-right, pink daisy pinafore). Emma (image_4, 167 cm, straw sunhat, glasses, lavender top, cream cardigan). Ben (image_5, 180 cm, beard, black round glasses, sage polo, beige chinos).\nLOCOMOTIVE LOCK: ONE 110 cm red-bodied teal-roofed foam locomotive gliding steadily along straight foreground wooden rails (never entering tiny background tunnel/bridge), gold front star, upright teal chimney, 4 teal-rimmed cream wheels aligned flush on rails, red-trimmed cream wagon neatly loaded with boxes low and hats on top inside wagon only (zero hats on cabin roof).\nSHOT (0.0-6.0s · Scene 047) Low Side Medium Shot, 35mm: Crouching beside the sunlit grass track, Dad Ben smiles proudly inspecting the four straight wooden rail joints staying 100% locked flat as the loaded locomotive passes smoothly along the straight meadow rails; Fin, Alex, Ruby, and Emma stay calmly along the meadow track in background with lips closed. Hold steady reaction 4.5s-6.0s. Sound: sunny meadow breeze, gentle steady toy-train wheel roll, proud dad chuckle, zero music. Ben speaks (0.4s-3.2s) in a warm friendly playful US dad voice: \"Not a single gap! Great job!\" STOP.",
+  "accountId": "4d85de13b456",
+  "account": "aikr9jfuji6@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 6,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/398acd58cdae4386a06ff921e10eb6c0.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/398acd58cdae4386a06ff921e10eb6c0.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/398acd58cdae4386a06ff921e10eb6c0.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/398acd58cdae4386a06ff921e10eb6c0.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:398acd58cdae4386a06ff921e10eb6c0.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7938076,
+        "url": "http://127.0.0.1:8090/v1/media/398acd58cdae4386a06ff921e10eb6c0.mp4"
+      }
+    ]
+  }
+}

@@ -1,5 +1,3 @@
-# EP_49 — THOẠI TIẾNG ANH (001–058)
-
 001 | Fin: I put the red hat on top!
 
 002 | Ruby: Oh no! The head smashed to crumbs!
@@ -80,7 +78,7 @@
 
 040 | Alex: Big, medium, small—unbreakable!
 
-041 | Ben: Warm cocoa time at the pavilion!
+041 | Ben: Cocoa time at the pavilion!
 
 042 | Ruby: Mmm! Warm cocoa after hard work!
 

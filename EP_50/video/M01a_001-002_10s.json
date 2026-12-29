@@ -1,0 +1,40 @@
+{
+  "jobid": "task_8127fbf45f3247798878",
+  "displayJobId": "j1798453232000-task_8127fbf45f3247798878-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T10:20:32Z",
+  "createdAtMs": 1798453232000,
+  "updatedAtMs": 1798453433000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 rocket door open ep50); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Moon Pad Dynamic Two-Shot, 28mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Rocket lock: damaged 190 cm ivory/red-cone cardboard rocket (Fin (85 cm) head clears 75 cm teal fin top yet stands below 105 cm doorway & 125 cm round teal porthole;). Background cast (Ruby, Ben) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (001 to 002): Five minutes before the Episode 50 Backyard Space Show! Wearing his white-and-teal astronaut suit, Fin bounces wildly up and down inside the tall 190 cm cardboard rocket pretending liftoff—making the entire cardboard tube rock wildly! Immediately after, RIIIP-CRACK! The cardboard rocket's door hinge tears clean off in Fin's hands while one big teal cardboard tail fin snaps completely loose from the rocket's side! Hold the final reaction pose steadily. STOP. Native audio: loud cardboard rattle-creak, alarmed brother shout, excited toddler bounce; loud cardboard tear-rip, snapping tail fin crack, shocked sister gasp, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Three, two, one—JUMP UP!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Oh no! The door and tail fin broke!\"",
+  "accountId": "081bec4c89e1",
+  "account": "ty0ua5ljxc8@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/32990e9ab3c2432982754f3bfebd3804.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/32990e9ab3c2432982754f3bfebd3804.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/32990e9ab3c2432982754f3bfebd3804.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/32990e9ab3c2432982754f3bfebd3804.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:32990e9ab3c2432982754f3bfebd3804.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7996455,
+        "url": "http://127.0.0.1:8090/v1/media/32990e9ab3c2432982754f3bfebd3804.mp4"
+      }
+    ]
+  }
+}

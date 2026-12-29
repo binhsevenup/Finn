@@ -1,0 +1,40 @@
+{
+  "jobid": "task_293fb79672ce425e8dc1",
+  "displayJobId": "j1798460253000-task_293fb79672ce425e8dc1-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:17:33Z",
+  "createdAtMs": 1798460253000,
+  "updatedAtMs": 1798460376000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 cardboard rocket hero); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Moon Pad Two-Shot, 28mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm). Background cast (Alex, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (029 to 030): Ben returns to the moon set beside the sturdy rocket. Fin walks proudly back onto the moon pad. Standing proudly beside the restored 190 cm cardboard rocket (zero jumping inside!), Fin beams brightly repeating the milestone Episode 50 lesson! Immediately after, A cheerful backyard breeze sweeps past—the weighted moon backdrop and three-wing braced 190 cm rocket do not budge a single millimeter! Hold the final reaction pose steadily. STOP. Native audio: clear confident toddler voice, proud dad nod; pleasant sunlit breeze, triumphant sibling cheers, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Take care of what we build!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Breeze test passed! Rock solid!\"",
+  "accountId": "7d199f3d18c4",
+  "account": "kca4rbakt39@rover.info",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/994635b5391042598187c629a0155e86.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/994635b5391042598187c629a0155e86.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/994635b5391042598187c629a0155e86.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/994635b5391042598187c629a0155e86.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:994635b5391042598187c629a0155e86.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 9484034,
+        "url": "http://127.0.0.1:8090/v1/media/994635b5391042598187c629a0155e86.mp4"
+      }
+    ]
+  }
+}

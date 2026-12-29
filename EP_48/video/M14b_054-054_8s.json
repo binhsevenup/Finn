@@ -1,0 +1,40 @@
+{
+  "jobid": "task_e29186f65df4452195b3",
+  "displayJobId": "j1798457381000-task_e29186f65df4452195b3-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:29:41Z",
+  "createdAtMs": 1798457381000,
+  "updatedAtMs": 1798457539000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Library Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters: image_1 (Fin (85 cm young cartoon boy, rosy cheeks, huge dark-brown eyes, fluffy golden-blonde curls)); image_2 (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)); image_3 (Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt)); image_4 (Ruby (115 cm older-sister girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left /)); image_5 (the mint plush dragon (45 cm cute stylized soft velvety mint-green plush dragon with pale coral striped belly)). Background cast (Emma, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (054): Tiptoeing happily across the bright pearl-white library floor holding Dad Ben's hand, Fin carries his mint plush dragon. Hold the final pose steadily. STOP. Native audio: soft happy tiptoe steps, bright cool library ambience, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.5s-5.2s): \"Gentle feet! Gentle hands!\"",
+  "accountId": "081bec4c89e1",
+  "account": "ty0ua5ljxc8@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 8,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/ac8fcd93fdc549209183a4168d6fe9f2.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/ac8fcd93fdc549209183a4168d6fe9f2.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/ac8fcd93fdc549209183a4168d6fe9f2.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/ac8fcd93fdc549209183a4168d6fe9f2.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:ac8fcd93fdc549209183a4168d6fe9f2.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7379366,
+        "url": "http://127.0.0.1:8090/v1/media/ac8fcd93fdc549209183a4168d6fe9f2.mp4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "jobid": "task_4fc722ba04364f44927e",
+  "displayJobId": "j1798456750000-task_4fc722ba04364f44927e-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:19:10Z",
+  "createdAtMs": 1798456750000,
+  "updatedAtMs": 1798456905000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Castle lock: repaired 130 cm pearl-white & teal pop-up castle folding cleanly flat along hinges into its 60x75 cm sky-teal folio book (zero extra open castles). Background cast (Fin, Emma, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (045 to 046): Mom Emma lets Fin turn the final page of the storybook with slow gentle fingers—zero tears, zero crumples! Immediately after, Storytime finished, Dad Ben and Ruby fold the repaired 130 cm pop-up castle smoothly down flat into its large 60x75 cm matte teal hardcover folio book without a single snag! Hold the final reaction pose steadily. STOP. Native audio: soft crisp page turn, happy whisper; smooth crisp cardstock fold, relieved happy smiles, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Turn slowly... the end!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Fold along the lines—easy does it!\"",
+  "accountId": "0a969d6cfb74",
+  "account": "j18pzm3or0u@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/7dac5accd18a466eb60ee8f18ff924a7.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/7dac5accd18a466eb60ee8f18ff924a7.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/7dac5accd18a466eb60ee8f18ff924a7.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/7dac5accd18a466eb60ee8f18ff924a7.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:7dac5accd18a466eb60ee8f18ff924a7.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10243667,
+        "url": "http://127.0.0.1:8090/v1/media/7dac5accd18a466eb60ee8f18ff924a7.mp4"
+      }
+    ]
+  }
+}

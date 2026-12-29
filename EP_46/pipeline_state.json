@@ -3,7 +3,7 @@
   "skill_version": "7.8",
   "episode_id": "EP_46",
   "episode_dir": "E:\\Finn\\EP_46",
-  "scene_count": 54,
+  "scene_count": 58,
   "cast_mode": "FULL_FAMILY",
   "raw_concept": "Fin and the Giant Jellyfish",
   "current_phase": "PHASE_4_IMAGES_RENDERED",
@@ -53,36 +53,36 @@
   "last_audit": {
     "kb": {
       "passed": true,
-      "checked_at": "2026-12-27T09:02:56+07:00",
+      "checked_at": "2026-12-28T10:32:03+07:00",
       "skill_version": "7.8"
     },
     "edit_plan": {
       "passed": true,
-      "checked_at": "2026-12-27T09:02:56+07:00",
+      "checked_at": "2026-12-28T10:32:03+07:00",
       "skill_version": "7.8"
     },
     "continuity_ledger": {
       "passed": true,
-      "checked_at": "2026-12-27T09:02:56+07:00",
+      "checked_at": "2026-12-28T10:32:03+07:00",
       "skill_version": "7.8"
     },
     "image": {
       "passed": true,
-      "checked_at": "2026-12-27T09:02:56+07:00",
+      "checked_at": "2026-12-28T10:33:22+07:00",
       "skill_version": "7.8"
     },
     "video": {
       "passed": true,
-      "checked_at": "2026-12-27T09:02:57+07:00",
+      "checked_at": "2026-12-28T10:33:22+07:00",
       "skill_version": "7.8"
     },
     "video_seedance": {
       "passed": true,
-      "checked_at": "2026-12-27T09:02:57+07:00",
+      "checked_at": "2026-12-28T10:33:22+07:00",
       "skill_version": "7.8"
     }
   },
-  "updated_at": "2026-12-27T09:26:38+07:00",
+  "updated_at": "2026-12-28T10:33:22+07:00",
   "human_checkpoints": {
     "idea_and_refs_approved": true,
     "idea_and_refs_approved_by": "user",
@@ -265,9 +265,16 @@
     "provisional_macro_clips": null,
     "videos_on_disk": 0,
     "canonical_videos_on_disk": 0,
-    "total_mp4_files_on_disk": 0,
+    "total_mp4_files_on_disk": 6,
     "versioned_videos": [],
-    "unmatched_videos": [],
+    "unmatched_videos": [
+      "ep46-jellyfish-001-004-22s-1080p.mp4",
+      "ep46-jellyfish-001-008-44s-1080p-under50mb.mp4",
+      "ep46-jellyfish-001-012-66s-1080p-under50mb.mp4",
+      "ep46-jellyfish-005-008-22s-1080p.mp4",
+      "ep46-jellyfish-009-012-22s-1080p.mp4",
+      "ep46-jellyfish-013-016-22s-1080p.mp4"
+    ],
     "missing_videos": [
       "001",
       "002",
@@ -291,15 +298,15 @@
       "020"
     ],
     "qc_rows": 0,
-    "integrity_warnings": [],
-    "stale_warnings": [
-      "STALE_STATE: newest media 'image/002.jpg' is newer than last disk_sync"
+    "integrity_warnings": [
+      "6 extra/unmatched video file(s) in video/ (e.g. ['ep46-jellyfish-001-004-22s-1080p.mp4', 'ep46-jellyfish-001-008-44s-1080p-under50mb.mp4', 'ep46-jellyfish-001-012-66s-1080p-under50mb.mp4', 'ep46-jellyfish-005-008-22s-1080p.mp4'])"
     ],
-    "newest_media": "image/002.jpg",
+    "stale_warnings": [],
+    "newest_media": "video/end-016-anchor.jpg",
     "owner": "agent",
     "blocker": null,
     "next_action": "Render remaining videos (0/58)",
-    "synced_at": "2026-12-27T09:26:38+07:00"
+    "synced_at": "2026-12-28T10:32:05+07:00"
   },
   "disk_sync": {
     "phase_from_disk": "PHASE_4_IMAGES_RENDERED",
@@ -401,9 +408,16 @@
     "provisional_macro_clips": null,
     "videos_on_disk": 0,
     "canonical_videos_on_disk": 0,
-    "total_mp4_files_on_disk": 0,
+    "total_mp4_files_on_disk": 6,
     "versioned_videos": [],
-    "unmatched_videos": [],
+    "unmatched_videos": [
+      "ep46-jellyfish-001-004-22s-1080p.mp4",
+      "ep46-jellyfish-001-008-44s-1080p-under50mb.mp4",
+      "ep46-jellyfish-001-012-66s-1080p-under50mb.mp4",
+      "ep46-jellyfish-005-008-22s-1080p.mp4",
+      "ep46-jellyfish-009-012-22s-1080p.mp4",
+      "ep46-jellyfish-013-016-22s-1080p.mp4"
+    ],
     "missing_videos": [
       "001",
       "002",
@@ -427,15 +441,15 @@
       "020"
     ],
     "qc_rows": 0,
-    "integrity_warnings": [],
-    "stale_warnings": [
-      "STALE_STATE: newest media 'image/002.jpg' is newer than last disk_sync"
+    "integrity_warnings": [
+      "6 extra/unmatched video file(s) in video/ (e.g. ['ep46-jellyfish-001-004-22s-1080p.mp4', 'ep46-jellyfish-001-008-44s-1080p-under50mb.mp4', 'ep46-jellyfish-001-012-66s-1080p-under50mb.mp4', 'ep46-jellyfish-005-008-22s-1080p.mp4'])"
     ],
-    "newest_media": "image/002.jpg",
+    "stale_warnings": [],
+    "newest_media": "video/end-016-anchor.jpg",
     "owner": "agent",
     "blocker": null,
     "next_action": "Render remaining videos (0/58)",
-    "synced_at": "2026-12-27T09:26:38+07:00"
+    "synced_at": "2026-12-28T10:32:05+07:00"
   },
   "master": {
     "ready": false,

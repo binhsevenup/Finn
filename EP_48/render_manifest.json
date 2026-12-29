@@ -1,0 +1,189 @@
+{
+  "episode_id": "EP_48",
+  "delivery_mode": "muse2_macro",
+  "source_pack": "batches/muse2_10s_48.json",
+  "total_clips": 30,
+  "total_duration_s": 296,
+  "clips": [
+    {
+      "clip_id": "M01a",
+      "scene_range": "001-002",
+      "duration_s": 10,
+      "filename": "M01a_001-002_10s.mp4"
+    },
+    {
+      "clip_id": "M01b",
+      "scene_range": "003-004",
+      "duration_s": 10,
+      "filename": "M01b_003-004_10s.mp4"
+    },
+    {
+      "clip_id": "M02a",
+      "scene_range": "005-006",
+      "duration_s": 10,
+      "filename": "M02a_005-006_10s.mp4"
+    },
+    {
+      "clip_id": "M02b",
+      "scene_range": "007-008",
+      "duration_s": 10,
+      "filename": "M02b_007-008_10s.mp4"
+    },
+    {
+      "clip_id": "M03a",
+      "scene_range": "009-010",
+      "duration_s": 10,
+      "filename": "M03a_009-010_10s.mp4"
+    },
+    {
+      "clip_id": "M03b",
+      "scene_range": "011-012",
+      "duration_s": 10,
+      "filename": "M03b_011-012_10s.mp4"
+    },
+    {
+      "clip_id": "M04a",
+      "scene_range": "013-014",
+      "duration_s": 10,
+      "filename": "M04a_013-014_10s.mp4"
+    },
+    {
+      "clip_id": "M04b",
+      "scene_range": "015-016",
+      "duration_s": 10,
+      "filename": "M04b_015-016_10s.mp4"
+    },
+    {
+      "clip_id": "M05a",
+      "scene_range": "017-018",
+      "duration_s": 10,
+      "filename": "M05a_017-018_10s.mp4"
+    },
+    {
+      "clip_id": "M05b",
+      "scene_range": "019-020",
+      "duration_s": 10,
+      "filename": "M05b_019-020_10s.mp4"
+    },
+    {
+      "clip_id": "M06a",
+      "scene_range": "021-022",
+      "duration_s": 10,
+      "filename": "M06a_021-022_10s.mp4"
+    },
+    {
+      "clip_id": "M06b",
+      "scene_range": "023-024",
+      "duration_s": 10,
+      "filename": "M06b_023-024_10s.mp4"
+    },
+    {
+      "clip_id": "M07a",
+      "scene_range": "025-026",
+      "duration_s": 10,
+      "filename": "M07a_025-026_10s.mp4"
+    },
+    {
+      "clip_id": "M07b",
+      "scene_range": "027-028",
+      "duration_s": 10,
+      "filename": "M07b_027-028_10s.mp4"
+    },
+    {
+      "clip_id": "M08a",
+      "scene_range": "029-030",
+      "duration_s": 10,
+      "filename": "M08a_029-030_10s.mp4"
+    },
+    {
+      "clip_id": "M08b",
+      "scene_range": "031-032",
+      "duration_s": 10,
+      "filename": "M08b_031-032_10s.mp4"
+    },
+    {
+      "clip_id": "M09a",
+      "scene_range": "033-034",
+      "duration_s": 10,
+      "filename": "M09a_033-034_10s.mp4"
+    },
+    {
+      "clip_id": "M09b",
+      "scene_range": "035-036",
+      "duration_s": 10,
+      "filename": "M09b_035-036_10s.mp4"
+    },
+    {
+      "clip_id": "M10a",
+      "scene_range": "037-038",
+      "duration_s": 10,
+      "filename": "M10a_037-038_10s.mp4"
+    },
+    {
+      "clip_id": "M10b",
+      "scene_range": "039-040",
+      "duration_s": 10,
+      "filename": "M10b_039-040_10s.mp4"
+    },
+    {
+      "clip_id": "M11a",
+      "scene_range": "041-042",
+      "duration_s": 10,
+      "filename": "M11a_041-042_10s.mp4"
+    },
+    {
+      "clip_id": "M11b",
+      "scene_range": "043-044",
+      "duration_s": 10,
+      "filename": "M11b_043-044_10s.mp4"
+    },
+    {
+      "clip_id": "M12a",
+      "scene_range": "045-046",
+      "duration_s": 10,
+      "filename": "M12a_045-046_10s.mp4"
+    },
+    {
+      "clip_id": "M12b",
+      "scene_range": "047-048",
+      "duration_s": 10,
+      "filename": "M12b_047-048_10s.mp4"
+    },
+    {
+      "clip_id": "M13a",
+      "scene_range": "049-050",
+      "duration_s": 10,
+      "filename": "M13a_049-050_10s.mp4"
+    },
+    {
+      "clip_id": "M13b",
+      "scene_range": "051-051",
+      "duration_s": 8,
+      "filename": "M13b_051-051_8s.mp4"
+    },
+    {
+      "clip_id": "M14a",
+      "scene_range": "052-053",
+      "duration_s": 10,
+      "filename": "M14a_052-053_10s.mp4"
+    },
+    {
+      "clip_id": "M14b",
+      "scene_range": "054-054",
+      "duration_s": 8,
+      "filename": "M14b_054-054_8s.mp4"
+    },
+    {
+      "clip_id": "M15a",
+      "scene_range": "055-056",
+      "duration_s": 10,
+      "filename": "M15a_055-056_10s.mp4"
+    },
+    {
+      "clip_id": "M15b",
+      "scene_range": "057-058",
+      "duration_s": 10,
+      "filename": "M15b_057-058_10s.mp4"
+    }
+  ]
+}

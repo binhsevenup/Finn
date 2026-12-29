@@ -1,0 +1,40 @@
+{
+  "jobid": "task_4d3162fd794942cd8ba2",
+  "displayJobId": "j1798456606000-task_4d3162fd794942cd8ba2-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:16:46Z",
+  "createdAtMs": 1798456606000,
+  "updatedAtMs": 1798456760000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep48 popup castle hero). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Hero state shifts from Castle lock: intact 130 cm pop-up cardstock castle on 120x75 cm open teal cover (twin pearl-white front towers, 4 circular portholes, 65 cm coral crenellated to Castle lock: 130 cm twin-tower pearl-white & teal pop-up castle (130 cm spires stop 50 cm below 180 cm Ben chin/head), matching state). Background cast (Fin, Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (039 to 040): Resting directly FLAT ON THE ROUND TEAL RUG FLOOR (ZERO table under castle, ZERO loose tape tools beside it), 85 cm Fin points inside the restored 130 cm pop-up castle showing kneeling Mom Emma the neat inner splint! Immediately after, Both parents kneel comfortably down on the soft 200 cm round pastel-teal floor rug inspecting the restored 130 cm pop-up castle resting FLAT ON THE RUG FLOOR (STRICTLY ZERO white table, ZERO wooden bench under the book cover — twin 130 cm spires reach nearly level with kneeling Emma & Ben's chins)! Hold the final reaction pose steadily. STOP. Native audio: honest earnest toddler whisper, warm proud mom smile; soft admiring mom laugh, proud dad nod, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"I climbed and crushed it... we braced it!\" Emma responds in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (4.5s-8.2s): \"You braced it stronger than before!\"",
+  "accountId": "3d45c852982b",
+  "account": "hlo0cfz2lj4@fexbox.org",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/39834a286c224a44b03d6cc12c9d5df5.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/39834a286c224a44b03d6cc12c9d5df5.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/39834a286c224a44b03d6cc12c9d5df5.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/39834a286c224a44b03d6cc12c9d5df5.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:39834a286c224a44b03d6cc12c9d5df5.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7759436,
+        "url": "http://127.0.0.1:8090/v1/media/39834a286c224a44b03d6cc12c9d5df5.mp4"
+      }
+    ]
+  }
+}

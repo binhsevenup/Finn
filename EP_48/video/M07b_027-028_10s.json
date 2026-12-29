@@ -1,0 +1,40 @@
+{
+  "jobid": "task_39d2859bfdf54af78d5a",
+  "displayJobId": "j1798456197000-task_39d2859bfdf54af78d5a-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:09:57Z",
+  "createdAtMs": 1798456197000,
+  "updatedAtMs": 1798456407000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_4 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_3. Keep exact 3D characters from attached sheets: image_1; image_2. Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER TOPS WITH ZERO CONICAL SPIRE ROOFS ATTACHED YET (loose teal cones sitting flat on rug). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (027 to 028): Fin gives the braced left pearl-white tower wall a gentle test tap—both braced open-top castle walls stand straight and firm without pillows (detached teal spire cones resting flat nearby on rug, NOT on towers yet)! Immediately after, Dad Ben reinforces the bent cardboard drawbridge from underneath with a slim cardboard hinge strip while Fin holds the bridge level! Hold the final reaction pose steadily. STOP. Native audio: solid crisp cardstock tap, delighted toddler gasp; crisp hinge tape press, gentle fold creak, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Whoa! It stands up by itself!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Strong hinge underneath—fold gently!\"",
+  "accountId": "c2b6befc10fb",
+  "account": "ius9fwewxqz@fextemp.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/e6742ddf203b4724b288a9ffd0828371.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/e6742ddf203b4724b288a9ffd0828371.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/e6742ddf203b4724b288a9ffd0828371.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/e6742ddf203b4724b288a9ffd0828371.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:e6742ddf203b4724b288a9ffd0828371.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7792707,
+        "url": "http://127.0.0.1:8090/v1/media/e6742ddf203b4724b288a9ffd0828371.mp4"
+      }
+    ]
+  }
+}

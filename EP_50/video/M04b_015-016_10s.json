@@ -1,0 +1,40 @@
+{
+  "jobid": "task_c9d55edeea8342e08f25",
+  "displayJobId": "j1798460255000-task_c9d55edeea8342e08f25-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:17:35Z",
+  "createdAtMs": 1798460255000,
+  "updatedAtMs": 1798460397000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 cardboard rocket hero); image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Hero Disaster Two-Shot, 28mm on a locked static tripod inside image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4. Hero state shifts from Rocket lock: 190 cm horizontal ivory/red/teal cardboard rocket on grass/pad (longer than Ruby/Alex), matching detached fin/door to Toppled rocket lock: full-size 190 cm long porcelain-ivory cylindrical cardboard rocket lying horizontally across lawn/pad (190 cm cylinder longer than). Background cast (Alex, Ruby) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (015 to 016): A playful sunny backyard breeze hits the unanchored backdrop—WHOOSH-FLOP! The lightweight cardboard moon board tips forward right over Dad Ben and paint-smudged Fin while the upside-down rocket fin snaps off again! Immediately after, Fin trudges onto the launch pad sitting down sadly beside the broken rocket. Sitting on the grey launch pad beside the detached door, snapped teal tail fin, and paint smears on his suit, Fin looks honestly sorry for wrecking Episode 50's big rocket. Hold the final reaction pose steadily. STOP. Native audio: playful wind whoosh, big hollow cardboard flop, funny muffled dad groan; quiet backyard breeze, sad honest toddler whisper, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Whoa! The starry sky fell on us!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"I jumped too hard... I broke Show 50.\"",
+  "accountId": "7a4407f99d08",
+  "account": "b7d9guza59s@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/9121d188fdcf455983a26a4092b991be.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/9121d188fdcf455983a26a4092b991be.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/9121d188fdcf455983a26a4092b991be.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/9121d188fdcf455983a26a4092b991be.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:9121d188fdcf455983a26a4092b991be.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 11767845,
+        "url": "http://127.0.0.1:8090/v1/media/9121d188fdcf455983a26a4092b991be.mp4"
+      }
+    ]
+  }
+}

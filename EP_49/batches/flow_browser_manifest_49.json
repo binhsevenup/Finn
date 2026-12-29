@@ -1,6 +1,6 @@
 {
   "episode_id": "EP_49",
-  "generated_at": "2026-12-27T09:03:04+07:00",
+  "generated_at": "2026-12-28T10:32:12+07:00",
   "flow_hard_rules": {
     "image_model": "Nano Banana 2.1",
     "image_credit_cost": 0,
@@ -35,19 +35,19 @@
         "studio_director_group": "fixed (auto)"
       },
       {
-        "code": "char_ben_winter",
-        "tool_tag": "@char_ben_winter",
-        "plain_name": "Ben",
-        "source": "[REUSED: EP_00]",
-        "local_ref_path": "E:\\Finn\\EP_49\\refs\\char_ben_winter.png",
-        "studio_director_group": "fixed (auto)"
-      },
-      {
         "code": "char_alex_winter",
         "tool_tag": "@char_alex_winter",
         "plain_name": "Alex",
         "source": "[REUSED: EP_00]",
         "local_ref_path": "E:\\Finn\\EP_49\\refs\\char_alex_winter.png",
+        "studio_director_group": "fixed (auto)"
+      },
+      {
+        "code": "char_ben_winter",
+        "tool_tag": "@char_ben_winter",
+        "plain_name": "Ben",
+        "source": "[REUSED: EP_00]",
+        "local_ref_path": "E:\\Finn\\EP_49\\refs\\char_ben_winter.png",
         "studio_director_group": "fixed (auto)"
       },
       {
@@ -68,6 +68,14 @@
       }
     ],
     "new_episode_assets_ask_user_drag_drop_once": [
+      {
+        "code": "creature_penguin_ep49",
+        "tool_tag": "@creature_penguin_ep49",
+        "plain_name": "the baby penguin",
+        "source": "[NEW: EP_49]",
+        "local_ref_path": "E:\\Finn\\EP_49\\refs\\creature_penguin_ep49.png",
+        "studio_director_group": "fixed (auto)"
+      },
       {
         "code": "props_ep49_giant_snowman_hero",
         "tool_tag": "@props_ep49_giant_snowman_hero",
@@ -90,14 +98,6 @@
         "plain_name": "prop #N",
         "source": "[NEW: EP_49]",
         "local_ref_path": "E:\\Finn\\EP_49\\refs\\props_ep49_grid.png",
-        "studio_director_group": "fixed (auto)"
-      },
-      {
-        "code": "creature_penguin_ep49",
-        "tool_tag": "@creature_penguin_ep49",
-        "plain_name": "the baby penguin",
-        "source": "[NEW: EP_49]",
-        "local_ref_path": "E:\\Finn\\EP_49\\refs\\creature_penguin_ep49.png",
         "studio_director_group": "fixed (auto)"
       }
     ]
@@ -234,17 +234,21 @@
     {
       "wave_index": 1,
       "shared_ingredients": [
+        "char_alex_winter",
         "char_ben_winter",
+        "char_emma_winter",
         "char_fin_winter",
+        "char_ruby_winter",
         "env_43_snowy_park_hill",
+        "props_ep49_giant_snowman_hero",
         "props_ep49_grid"
       ],
       "scene_ids": [
-        "008",
-        "013",
-        "018",
-        "021",
-        "055"
+        "035",
+        "037",
+        "053",
+        "057",
+        "058"
       ]
     },
     {
@@ -269,48 +273,17 @@
         "char_ben_winter",
         "char_fin_winter",
         "env_43_snowy_park_hill",
-        "props_ep49_giant_snowman_hero",
         "props_ep49_grid"
       ],
       "scene_ids": [
-        "029",
-        "030",
-        "031",
-        "034"
+        "008",
+        "018",
+        "021",
+        "055"
       ]
     },
     {
       "wave_index": 4,
-      "shared_ingredients": [
-        "char_emma_winter",
-        "char_fin_winter",
-        "env_43_snowy_park_hill",
-        "props_ep49_giant_snowman_hero",
-        "props_ep49_grid"
-      ],
-      "scene_ids": [
-        "035",
-        "036",
-        "047",
-        "057"
-      ]
-    },
-    {
-      "wave_index": 5,
-      "shared_ingredients": [
-        "char_alex_winter",
-        "char_ben_winter",
-        "env_43_snowy_park_hill",
-        "props_ep49_grid"
-      ],
-      "scene_ids": [
-        "007",
-        "016",
-        "023"
-      ]
-    },
-    {
-      "wave_index": 6,
       "shared_ingredients": [
         "char_alex_winter",
         "char_ruby_winter",
@@ -325,7 +298,22 @@
       ]
     },
     {
-      "wave_index": 7,
+      "wave_index": 5,
+      "shared_ingredients": [
+        "char_ben_winter",
+        "char_fin_winter",
+        "env_43_snowy_park_hill",
+        "props_ep49_giant_snowman_hero",
+        "props_ep49_grid"
+      ],
+      "scene_ids": [
+        "029",
+        "030",
+        "034"
+      ]
+    },
+    {
+      "wave_index": 6,
       "shared_ingredients": [
         "char_emma_winter",
         "env_44_ice_rink_pavilion_clean_ep49"
@@ -337,21 +325,54 @@
       ]
     },
     {
+      "wave_index": 7,
+      "shared_ingredients": [
+        "char_alex_winter",
+        "char_ben_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "creature_penguin_ep49",
+        "env_43_snowy_park_hill",
+        "props_ep49_grid"
+      ],
+      "scene_ids": [
+        "007",
+        "016"
+      ]
+    },
+    {
       "wave_index": 8,
       "shared_ingredients": [
         "char_alex_winter",
+        "char_ben_winter",
         "char_fin_winter",
+        "char_ruby_winter",
         "env_43_snowy_park_hill",
         "props_ep49_giant_snowman_hero",
         "props_ep49_grid"
       ],
       "scene_ids": [
         "027",
-        "054"
+        "031"
       ]
     },
     {
       "wave_index": 9,
+      "shared_ingredients": [
+        "char_alex_winter",
+        "char_ben_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "env_43_snowy_park_hill",
+        "props_ep49_grid"
+      ],
+      "scene_ids": [
+        "013",
+        "023"
+      ]
+    },
+    {
+      "wave_index": 10,
       "shared_ingredients": [
         "char_alex_winter",
         "char_fin_winter",
@@ -364,7 +385,7 @@
       ]
     },
     {
-      "wave_index": 10,
+      "wave_index": 11,
       "shared_ingredients": [
         "char_alex_winter",
         "char_fin_winter",
@@ -376,31 +397,17 @@
       ]
     },
     {
-      "wave_index": 11,
-      "shared_ingredients": [
-        "char_ben_winter",
-        "char_ruby_winter",
-        "env_43_snowy_park_hill",
-        "props_ep49_giant_snowman_hero",
-        "props_ep49_grid"
-      ],
-      "scene_ids": [
-        "026",
-        "053"
-      ]
-    },
-    {
       "wave_index": 12,
       "shared_ingredients": [
+        "char_emma_winter",
         "char_fin_winter",
-        "char_ruby_winter",
         "env_43_snowy_park_hill",
         "props_ep49_giant_snowman_hero",
         "props_ep49_grid"
       ],
       "scene_ids": [
-        "046",
-        "058"
+        "036",
+        "047"
       ]
     },
     {
@@ -433,17 +440,33 @@
     {
       "wave_index": 15,
       "shared_ingredients": [
+        "char_alex_winter",
+        "char_ben_winter",
+        "char_emma_winter",
         "char_fin_winter",
-        "creature_penguin_ep49",
+        "char_ruby_winter",
         "env_44_ice_rink_pavilion_clean_ep49"
       ],
       "scene_ids": [
-        "044",
-        "052"
+        "041"
       ]
     },
     {
       "wave_index": 16,
+      "shared_ingredients": [
+        "char_alex_winter",
+        "char_ben_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "creature_penguin_ep49",
+        "env_44_ice_rink_pavilion_clean_ep49"
+      ],
+      "scene_ids": [
+        "044"
+      ]
+    },
+    {
+      "wave_index": 17,
       "shared_ingredients": [
         "char_alex_winter",
         "char_ben_winter",
@@ -454,7 +477,7 @@
       ]
     },
     {
-      "wave_index": 17,
+      "wave_index": 18,
       "shared_ingredients": [
         "char_alex_winter",
         "char_ben_winter",
@@ -466,7 +489,20 @@
       ]
     },
     {
-      "wave_index": 18,
+      "wave_index": 19,
+      "shared_ingredients": [
+        "char_alex_winter",
+        "char_fin_winter",
+        "env_43_snowy_park_hill",
+        "props_ep49_giant_snowman_hero",
+        "props_ep49_grid"
+      ],
+      "scene_ids": [
+        "054"
+      ]
+    },
+    {
+      "wave_index": 20,
       "shared_ingredients": [
         "char_alex_winter",
         "char_ruby_winter",
@@ -478,7 +514,7 @@
       ]
     },
     {
-      "wave_index": 19,
+      "wave_index": 21,
       "shared_ingredients": [
         "char_alex_winter",
         "creature_penguin_ep49",
@@ -490,7 +526,22 @@
       ]
     },
     {
-      "wave_index": 20,
+      "wave_index": 22,
+      "shared_ingredients": [
+        "char_ben_winter",
+        "char_emma_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "env_43_snowy_park_hill",
+        "props_ep49_giant_snowman_hero",
+        "props_ep49_grid"
+      ],
+      "scene_ids": [
+        "046"
+      ]
+    },
+    {
+      "wave_index": 23,
       "shared_ingredients": [
         "char_ben_winter",
         "char_emma_winter",
@@ -503,7 +554,7 @@
       ]
     },
     {
-      "wave_index": 21,
+      "wave_index": 24,
       "shared_ingredients": [
         "char_ben_winter",
         "char_fin_winter",
@@ -514,31 +565,20 @@
       ]
     },
     {
-      "wave_index": 22,
+      "wave_index": 25,
       "shared_ingredients": [
         "char_ben_winter",
-        "char_fin_winter",
-        "env_44_ice_rink_pavilion_clean_ep49"
-      ],
-      "scene_ids": [
-        "041"
-      ]
-    },
-    {
-      "wave_index": 23,
-      "shared_ingredients": [
-        "char_emma_winter",
         "char_ruby_winter",
         "env_43_snowy_park_hill",
         "props_ep49_giant_snowman_hero",
         "props_ep49_grid"
       ],
       "scene_ids": [
-        "037"
+        "026"
       ]
     },
     {
-      "wave_index": 24,
+      "wave_index": 26,
       "shared_ingredients": [
         "char_emma_winter",
         "char_ruby_winter",
@@ -549,7 +589,7 @@
       ]
     },
     {
-      "wave_index": 25,
+      "wave_index": 27,
       "shared_ingredients": [
         "char_emma_winter",
         "char_ruby_winter",
@@ -561,7 +601,18 @@
       ]
     },
     {
-      "wave_index": 26,
+      "wave_index": 28,
+      "shared_ingredients": [
+        "char_fin_winter",
+        "creature_penguin_ep49",
+        "env_44_ice_rink_pavilion_clean_ep49"
+      ],
+      "scene_ids": [
+        "052"
+      ]
+    },
+    {
+      "wave_index": 29,
       "shared_ingredients": [
         "char_fin_winter",
         "env_43_snowy_park_hill",
@@ -580,14 +631,17 @@
       "ingredient_codes": [
         "char_fin_winter",
         "char_ruby_winter",
+        "char_alex_winter",
+        "char_ben_winter",
+        "creature_penguin_ep49",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 2117,
-      "prompt_sha256": "3140acbeaf753b94",
-      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). HOOK BEAT 1 (0.0s MISTAKE): Five minutes before Snowman Judging! Too short at 85 cm to reach the 170 cm giant snowman's head, Fin jumps up grabbing the snowman's teal fringed scarf to boost himself—YANK! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — 170 cm giant snowman tilting dangerously as Fin tugs its scarf. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Snowy Clearing Dynamic Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: disaster 0.0s · Fin yanks teal scarf on 170cm giant snowman. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 2108,
+      "prompt_sha256": "b5bde02d6d1c92b6",
+      "prompt": "**Identity Anchor:** use refs @char_fin_winter, @char_ruby_winter, @char_alex_winter, @char_ben_winter, @creature_penguin_ep49, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). HOOK BEAT 1 (0.0s MISTAKE): Five minutes before Snowman Judging! Too short at 85 cm to reach the 170 cm giant snowman's head, Fin jumps up grabbing the snowman's teal fringed scarf to boost himself—YANK! Bg: Alex in bg (rolling loose snowball beside bench, closed lips); Ben in bg (carrying black buttons toward snow clearing, closed lips); the baby penguin in bg (hopping excitedly by pine edge). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — 170 cm giant snowman tilting dangerously as Fin tugs its scarf. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Snowy Clearing Dynamic Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; disaster 0.0s · Fin yanks teal scarf on 170cm giant snowman. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "002",
@@ -601,9 +655,9 @@
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 2179,
-      "prompt_sha256": "d54d2eee80624c93",
-      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). HOOK BEAT 2 (REAL BREAKAGE): THUMP-POOF! The entire snowy head of the 170 cm snowman tumbles straight off its shoulders and bursts into a wide spray of white snow crumbs—snapping both wooden twig arms loose and tossing the orange carrot into the snowdrift! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 2 (row 1 col 2, straight-on snowy hill clearing framed by frosted evergreen pines and soft wooden park bench). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — headless 170 cm snowman base surrounded by shattered snow crumbs, broken twig arms, and dropped carrot. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Straight-On Clearing Dynamic Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: disaster stage 1 · snowman head shattered into snow crumbs + twig arms broken off. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1938,
+      "prompt_sha256": "15a04708d3aabd90",
+      "prompt": "**Identity Anchor:** use refs @char_fin_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). HOOK BEAT 2 (REAL BREAKAGE): THUMP-POOF! The entire snowy head of the 170 cm snowman tumbles straight off its shoulders and bursts into a wide spray of white snow crumbs—snapping both wooden twig arms loose and tossing the orange carrot into the snowdrift! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 2 (row 1 col 2, straight-on snowy hill clearing framed by frosted evergreen pines and soft wooden park bench). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — headless 170 cm snowman base surrounded by shattered snow crumbs, broken twig arms, and dropped carrot. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Straight-On Clearing Dynamic Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; disaster stage 1 · snowman head shattered into snow crumbs + twig arms broken off. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "003",
@@ -627,13 +681,16 @@
       "ingredient_codes": [
         "char_ben_winter",
         "char_alex_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "creature_penguin_ep49",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1957,
-      "prompt_sha256": "dee4a4557f575a21",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_alex_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots). HOOK BEAT 4 (STAKES LOCK): Elevated view of the winter disaster: only a bumpy snowy bottom stump remains where the 170 cm giant snowman stood, surrounded by scattered snow chunks, broken twigs, red beanie, and coal buttons! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 7 (row 3 col 1, elevated cheerful overview of circular snowy clearing and surrounding frosted pine trees). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — ruined collapsed snow heap, scattered coal buttons, red beanie, and snapped twigs. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** High Overview Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: disaster locked · 170cm snowman reduced to rubble heap. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1952,
+      "prompt_sha256": "a400076771ddb569",
+      "prompt": "**Identity Anchor:** use refs @char_ben_winter, @char_alex_winter, @char_fin_winter, @char_ruby_winter, @creature_penguin_ep49; match faces, sizes, outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots). HOOK BEAT 4 (STAKES LOCK): Elevated view of the winter disaster: only a bumpy snowy bottom stump remains where the 170 cm giant snowman stood, surrounded by scattered snow chunks, broken twigs, red beanie, and coal buttons! Bg: Fin in bg (standing dusted with snow by stump, closed lips); Ruby in bg (holding dropped red beanie, closed lips); the baby penguin in bg (chirping beside fallen carrot). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 7 (row 3 col 1, elevated cheerful overview of circular snowy clearing and surrounding frosted pine trees). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — ruined collapsed snow heap, scattered coal buttons, red beanie, and snapped twigs. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** High Overview Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; disaster locked · 170cm snowman reduced to rubble heap. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "005",
@@ -670,13 +727,16 @@
       "ingredient_codes": [
         "char_ben_winter",
         "char_alex_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "creature_penguin_ep49",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1927,
-      "prompt_sha256": "4b3a437e3d8baed4",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_alex_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots). Dad Ben hoists the oversized lopsided head snowball onto the tiny crumbly middle mound—making a hilarious top-heavy mushroom snowman that wobbles wildly! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — hilarious top-heavy lopsided snowman wobbling precariously. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: failed fix 1 · top-heavy lopsided mushroom snowman wobbling. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1891,
+      "prompt_sha256": "07030a780b91e419",
+      "prompt": "**Identity Anchor:** use refs @char_ben_winter, @char_alex_winter, @char_fin_winter, @char_ruby_winter, @creature_penguin_ep49; match faces, sizes, outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots). Dad Ben hoists the oversized lopsided head snowball onto the tiny crumbly middle mound—making a hilarious top-heavy mushroom snowman that wobbles wildly! Bg: Fin in bg (cheering anxiously beside base, closed lips); Ruby in bg (backing away biting lip, closed lips); the baby penguin in bg (tilting head at crooked ball). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — hilarious top-heavy lopsided snowman wobbling precariously. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; failed fix 1 · top-heavy lopsided mushroom snowman wobbling. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "008",
@@ -758,13 +818,15 @@
       "ingredient_codes": [
         "char_ben_winter",
         "char_fin_winter",
+        "char_ruby_winter",
+        "char_alex_winter",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1946,
-      "prompt_sha256": "a0d7ab11b0aa02e3",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_fin_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). Covered in white snow fluff, Dad Ben sticks the snowman's red beanie on his own head and poses stiffly in front of the snow rubble to block Emma's view! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — snow-dusted Ben blocking view of collapsed snow heap. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: near-miss · snow-dusted Ben poses as decoy snowman. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1846,
+      "prompt_sha256": "00fc824f6af49b76",
+      "prompt": "**Identity Anchor:** use refs @char_ben_winter, @char_fin_winter, @char_ruby_winter, @char_alex_winter; match faces, sizes, outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). Covered in white snow fluff, Dad Ben sticks the snowman's red beanie on his own head and poses stiffly in front of the snow rubble to block Emma's view! Bg: Ruby in bg (crouching silently behind snow stump, closed lips); Alex in bg (hiding plastic shovel in drift, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — snow-dusted Ben blocking view of collapsed snow heap. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; near-miss · snow-dusted Ben poses as decoy snowman. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "014",
@@ -775,9 +837,9 @@
         "env_44_ice_rink_pavilion_clean_ep49"
       ],
       "prior_scene_refs": [],
-      "char_length": 1643,
-      "prompt_sha256": "2dba562cc2cfe58c",
-      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots). Laughing warmly from afar, Mom Emma turns back to the mint cabin for extra mittens—giving them THREE MINUTES to rebuild a real 170 cm snowman! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 4 (row 2 col 1, side angle beside cream wooden rink gate looking across bright pale-blue ice surface toward mint cabin, zero numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Rink Gate Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: ticking clock · 3 minutes left before judging. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1644,
+      "prompt_sha256": "5c5f04b0941aee2c",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots). Smiling brightly from afar, Mom Emma turns back to the mint cabin for extra mittens—giving them THREE MINUTES to rebuild a real 170 cm snowman! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 4 (row 2 col 1, side angle beside cream wooden rink gate looking across bright pale-blue ice surface toward mint cabin, zero numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Rink Gate Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: ticking clock · 3 minutes left before judging. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "015",
@@ -801,13 +863,16 @@
       "ingredient_codes": [
         "char_alex_winter",
         "char_ben_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
+        "creature_penguin_ep49",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1971,
-      "prompt_sha256": "23bdf73105ddf2e0",
-      "prompt": "**Identity Anchor:** use attached references for @char_alex_winter, @char_ben_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots); Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots). PEAK DISASTER CLIMAX: The runaway snowball rolls right down into the clearing—THUMP! It knocks over the decorative mini snow-block border and lodges crookedly right beside the ruined snowman stump! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — massive crooked snowball wedged in collapsed snowman rubble. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Hero Disaster Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: peak disaster · mega snowball wedged crooked in ruins. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1943,
+      "prompt_sha256": "2ed64754278891f3",
+      "prompt": "**Identity Anchor:** use refs @char_alex_winter, @char_ben_winter, @char_fin_winter, @char_ruby_winter, @creature_penguin_ep49; match faces, sizes, outfits. **Subject:** [REAL] Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots); Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots). PEAK DISASTER CLIMAX: The runaway snowball rolls right down into the clearing—THUMP! It knocks over the decorative mini snow-block border and lodges crookedly right beside the ruined snowman stump! Bg: Fin in bg (backing up beside stump, closed lips); Ruby in bg (shielding snow border blocks, closed lips); the baby penguin in bg (hopping right onto giant snowball edge). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — massive crooked snowball wedged in collapsed snowman rubble. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Hero Disaster Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; peak disaster · mega snowball wedged crooked in ruins. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "017",
@@ -906,13 +971,15 @@
       "ingredient_codes": [
         "char_ben_winter",
         "char_alex_winter",
+        "char_fin_winter",
+        "char_ruby_winter",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1879,
-      "prompt_sha256": "d601b8e6bc5f35c7",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_alex_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots). Dad Ben and Alex lift the firm medium snowball squarely onto the flat shelf of the big base and press it snug—zero wobble! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — solid two-tier snowman base standing straight. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: rebuild progress 44% · two-tier snowman base rock-solid. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 2092,
+      "prompt_sha256": "28c1947f0adb64e9",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_alex_winter, @char_fin_winter, @char_ruby_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots). Dad Ben and Alex lift the firm medium snowball squarely onto the flat shelf of the big base and press it snug—zero wobble! Background continuity: Fin quietly in background (clapping mittened hands by base, lips firmly closed); Ruby quietly in background (checking level center, lips firmly closed). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — solid two-tier snowman base standing straight. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: rebuild progress 44% · two-tier snowman base rock-solid. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "024",
@@ -967,14 +1034,16 @@
       "ingredient_codes": [
         "char_alex_winter",
         "char_fin_winter",
+        "char_ruby_winter",
+        "char_ben_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1962,
-      "prompt_sha256": "ef0f837a3f101a93",
-      "prompt": "**Identity Anchor:** use attached references for @char_alex_winter, @char_fin_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). Alex and Fin smooth every bump off all three tiers until the 170 cm giant snowman gleams bright and round against the blue winter sky! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — smooth round 170 cm three-tier giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: rebuild progress 78% · 170cm snowman sculpted smooth. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1847,
+      "prompt_sha256": "26570ce33f387086",
+      "prompt": "**Identity Anchor:** use refs @char_alex_winter, @char_fin_winter, @char_ruby_winter, @char_ben_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Alex in winter outfit (130 cm 9yo boy, tousled brown hair, green-and-yellow striped scarf, bright blue winter parka over green dino sweater, navy pants, blue winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). Alex and Fin smooth every bump off all three tiers until the 170 cm giant snowman gleams bright and round against the blue winter sky! Bg: Ruby in bg (smoothing base rim neatly, closed lips); Ben in bg (checking symmetry from front, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — smooth round 170 cm three-tier giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; rebuild progress 78% · 170cm snowman sculpted smooth. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "028",
@@ -1031,14 +1100,16 @@
       "ingredient_codes": [
         "char_ben_winter",
         "char_fin_winter",
+        "char_ruby_winter",
+        "char_alex_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 2031,
-      "prompt_sha256": "7a4c8483530380ee",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_fin_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). Wrapped neatly in its cozy teal fringed scarf, the 170 cm giant snowman gets its bright red knit beanie perched snugly on top by Fin—zero tugging, zero wobble! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — fully restored 170 cm giant snowman with red beanie, teal scarf, carrot nose, and twig arms. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: rebuild progress 96% · 170cm giant snowman 100% restored!. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1918,
+      "prompt_sha256": "a0bd9450dcf53b6d",
+      "prompt": "**Identity Anchor:** use refs @char_ben_winter, @char_fin_winter, @char_ruby_winter, @char_alex_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). Wrapped neatly in its cozy teal fringed scarf, the 170 cm giant snowman gets its bright red knit beanie perched snugly on top by Fin—zero tugging, zero wobble! Bg: Ruby in bg (smiling proudly at tall snowman, closed lips); Alex in bg (giving crisp thumbs-up, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — fully restored 170 cm giant snowman with red beanie, teal scarf, carrot nose, and twig arms. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; rebuild progress 96% · 170cm giant snowman 100% restored!. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "032",
@@ -1095,14 +1166,17 @@
       "ingredient_codes": [
         "char_emma_winter",
         "char_fin_winter",
+        "char_ben_winter",
+        "char_ruby_winter",
+        "char_alex_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1932,
-      "prompt_sha256": "4f64afda4ffb72bc",
-      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter, @char_fin_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). RIGHT ON TIME! Mom Emma arrives along the snowy trail with hot cocoa and camera—beaming in amazement at the rock-solid 170 cm giant snowman AND the adorable 45 cm penguin snowman! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 9 (row 3 col 3, bright winter park trail leading cleanly toward the sunny ice rink pavilion). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman and 45 cm mini snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Park Trail Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: beat the 5-min clock · snowman rebuilt in time for judging. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1901,
+      "prompt_sha256": "14e6abb77663454f",
+      "prompt": "**Identity Anchor:** use refs @char_emma_winter, @char_fin_winter, @char_ben_winter, @char_ruby_winter, @char_alex_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). RIGHT ON TIME! Mom Emma arrives along the snowy trail with hot cocoa and camera—beaming in amazement at the rock-solid 170 cm giant snowman AND the adorable 45 cm penguin snowman! Bg: Ben in bg (standing proudly by snowman, closed lips); Ruby in bg (smiling by border, closed lips); Alex in bg (holding shovel straight, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 9 (row 3 col 3, bright winter park trail leading cleanly toward the sunny ice rink pavilion). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman and 45 cm mini snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Park Trail Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; beat the 5-min clock · snowman rebuilt in time for judging. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "036",
@@ -1127,14 +1201,17 @@
       "ingredient_codes": [
         "char_emma_winter",
         "char_ruby_winter",
+        "char_fin_winter",
+        "char_ben_winter",
+        "char_alex_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1909,
-      "prompt_sha256": "fccde306a89e183c",
-      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). Mom Emma holds up a cheerful gold-star judging ribbon cheering for the strongest, happiest rebuilt snowman in the park! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: judging victory · first prize awarded. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1843,
+      "prompt_sha256": "83c746345ad7591d",
+      "prompt": "**Identity Anchor:** use refs @char_emma_winter, @char_ruby_winter, @char_fin_winter, @char_ben_winter, @char_alex_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). Mom Emma holds up a cheerful gold-star judging ribbon cheering for the strongest, happiest rebuilt snowman in the park! Bg: Fin in bg (cheering jumping lightly, closed lips); Ben in bg (clapping warmly, closed lips); Alex in bg (pumping fist proud, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; judging victory · first prize awarded. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "038",
@@ -1164,9 +1241,9 @@
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1763,
-      "prompt_sha256": "67ade84d64426b56",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_emma_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots). Dad Ben laughs warmly brushing the last powdery snowflakes off his sage winter coat as Mom Emma giggles! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 2 (row 1 col 2, straight-on snowy hill clearing framed by frosted evergreen pines and soft wooden park bench). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: Ben clean and laughing. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1772,
+      "prompt_sha256": "89ad24ef0149909a",
+      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_emma_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots). Dad Ben laughs chuckling while brushing the last powdery snowflakes off his sage winter coat as Mom Emma giggles! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 2 (row 1 col 2, straight-on snowy hill clearing framed by frosted evergreen pines and soft wooden park bench). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: Ben clean and laughing. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "040",
@@ -1191,12 +1268,15 @@
       "ingredient_codes": [
         "char_fin_winter",
         "char_ben_winter",
+        "char_emma_winter",
+        "char_ruby_winter",
+        "char_alex_winter",
         "env_44_ice_rink_pavilion_clean_ep49"
       ],
       "prior_scene_refs": [],
-      "char_length": 1909,
-      "prompt_sha256": "798e2d1f8cf52070",
-      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @char_ben_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots). Leaving the proud rebuilt 170 cm snowman gleaming on the hill, Fin skips beside Dad Ben toward the sunny oval ice rink and mint wooden pavilion! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 1 (row 1 col 1, wide sunny outdoor oval pale-blue ice rink with cream wooden fence, mint-green snowy wooden cabin with round window, snow-dusted pines, zero corner numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Ice Rink Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: strolling to ice rink pavilion. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1853,
+      "prompt_sha256": "ea8af549ab79daed",
+      "prompt": "**Identity Anchor:** use refs @char_fin_winter, @char_ben_winter, @char_emma_winter, @char_ruby_winter, @char_alex_winter; match faces, sizes, outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots). Leaving the proud rebuilt 170 cm snowman gleaming on the hill, Fin skips beside Dad Ben toward the sunny oval ice rink and mint wooden pavilion! Bg: Emma in bg (unlocking cabin cocoa table, closed lips); Ruby in bg (stepping onto cabin porch, closed lips); Alex in bg (leaning shovel by porch post, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 1 (row 1 col 1, wide sunny outdoor oval pale-blue ice rink with cream wooden fence, mint-green snowy wooden cabin with round window). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Ice Rink Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; strolling to ice rink pavilion. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "042",
@@ -1209,9 +1289,9 @@
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1788,
-      "prompt_sha256": "6649d3f0f3a60ab3",
-      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter, @char_ruby_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). At the mint-green snowy cabin porch, Mom Emma hands Ruby a cozy mug of warm cocoa! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 2 (row 1 col 2, straight-on view of mint-green snowy pavilion cabin with round window and cream wooden rink fence, zero numbers). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — pastel cocoa mugs. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Pavilion Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: warm cocoa reward. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1783,
+      "prompt_sha256": "cd3e6114da30cf0f",
+      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter, @char_ruby_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). At the mint-green snowy cabin porch, Mom Emma hands Ruby a cozy mug of cocoa! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 2 (row 1 col 2, straight-on view of mint-green snowy pavilion cabin with round window and cream wooden rink fence, zero numbers). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — pastel cocoa mugs. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Pavilion Two-Shot, 35mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: cozy cocoa reward. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "043",
@@ -1234,12 +1314,15 @@
       "ingredient_codes": [
         "char_fin_winter",
         "creature_penguin_ep49",
+        "char_ruby_winter",
+        "char_alex_winter",
+        "char_ben_winter",
         "env_44_ice_rink_pavilion_clean_ep49"
       ],
       "prior_scene_refs": [],
-      "char_length": 1816,
-      "prompt_sha256": "e15dec6077b2d703",
-      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @creature_penguin_ep49 ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); the baby penguin (45 cm cute stylized black-and-white baby penguin with bright orange beak and feet, wearing a cozy red knit scarf). The 45 cm baby penguin glides playfully across the pale-blue ice rink—safe and far away from the newly rebuilt snowman! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 3 (row 1 col 3, corner view across sparkling pale-blue oval ice rink toward distant snowy footbridge and pines, zero numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Ice Rink Corner Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: penguin gliding safely on ice. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 2117,
+      "prompt_sha256": "4afae66a8d5d1007",
+      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @creature_penguin_ep49, @char_ruby_winter, @char_alex_winter, @char_ben_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); the baby penguin (45 cm cute stylized black-and-white baby penguin with bright orange beak and feet, wearing a cozy red knit scarf). The 45 cm baby penguin glides playfully across the pale-blue ice rink—safe and far away from the newly rebuilt snowman! Background continuity: Ruby quietly in background (cheering along fence, lips firmly closed); Alex quietly in background (laughing leaning on rail, lips firmly closed); Ben quietly in background (holding cocoa mug watching, lips firmly closed). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 3 (row 1 col 3, corner view across sparkling pale-blue oval ice rink toward distant snowy footbridge and pines, zero numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Ice Rink Corner Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: penguin gliding safely on ice. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "045",
@@ -1263,14 +1346,16 @@
       "ingredient_codes": [
         "char_fin_winter",
         "char_ruby_winter",
+        "char_emma_winter",
+        "char_ben_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1981,
-      "prompt_sha256": "795bd405128e6e11",
-      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). From the snowy hill edge, Fin and Ruby beam proudly at the rock-solid 170 cm giant snowman and its cute 45 cm penguin friend! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman and 45 cm mini snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: admiring restored snowmen. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1856,
+      "prompt_sha256": "7bf472f234e39e0d",
+      "prompt": "**Identity Anchor:** use refs @char_fin_winter, @char_ruby_winter, @char_emma_winter, @char_ben_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). From the snowy hill edge, Fin and Ruby beam proudly at the rock-solid 170 cm giant snowman and its cute 45 cm penguin friend! Bg: Emma in bg (focusing camera lens, closed lips); Ben in bg (admiring sturdy snowman, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman and 45 cm mini snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; admiring restored snowmen. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "047",
@@ -1326,9 +1411,9 @@
         "env_44_ice_rink_pavilion_clean_ep49"
       ],
       "prior_scene_refs": [],
-      "char_length": 1822,
-      "prompt_sha256": "b30035099cdaf678",
-      "prompt": "**Identity Anchor:** use attached references for @char_ruby_winter, @char_emma_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots); Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots). Beside the mint cabin round window, Ruby smiles proudly with Mom Emma reflecting on rebuilding the whole snowman from rubble! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 8 (row 3 col 2, close-up view beside mint cabin round window and cream wooden ice rink railing, zero numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Close-Up Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: celebrating hard repair. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1824,
+      "prompt_sha256": "b27cddb52aace05f",
+      "prompt": "**Identity Anchor:** use attached references for @char_ruby_winter, @char_emma_winter ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots); Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots). Beside the mint cabin round window, Ruby grins cheerfully with Mom Emma reflecting on rebuilding the whole snowman from rubble! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_44_ice_rink_pavilion_clean_ep49 cell 8 (row 3 col 2, close-up view beside mint cabin round window and cream wooden ice rink railing, zero numbers). Single full frame, no 3x3 grid. **Props:** Clean scene with no extra handheld props. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Medium Close-Up Two-Shot, 50mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: celebrating hard repair. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "051",
@@ -1365,14 +1450,17 @@
       "ingredient_codes": [
         "char_ben_winter",
         "char_ruby_winter",
+        "char_fin_winter",
+        "char_alex_winter",
+        "char_emma_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1890,
-      "prompt_sha256": "70805a6878c6e202",
-      "prompt": "**Identity Anchor:** use attached references for @char_ben_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). Looking back across the bright snowy clearing, Dad Ben and Ruby admire the sturdy 170 cm giant snowman gleaming in the winter sun. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 7 (row 3 col 1, elevated cheerful overview of circular snowy clearing and surrounding frosted pine trees). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman gleaming on hill. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** High Overview Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: final visual proof of sturdy snowman. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1870,
+      "prompt_sha256": "fc80524dbe54d01e",
+      "prompt": "**Identity Anchor:** use refs @char_ben_winter, @char_ruby_winter, @char_fin_winter, @char_alex_winter, @char_emma_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Ben in winter outfit (180 cm dad, wavy brown hair, trimmed beard, round black glasses, plaid scarf, sage-green quilted winter jacket, tan pants, brown winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). Looking back across the bright snowy clearing, Dad Ben and Ruby admire the sturdy 170 cm giant snowman gleaming in the winter sun. Bg: Fin in bg (toddling cheerfully toward snowman, closed lips); Alex in bg (pumping both fists, closed lips); Emma in bg (clasping hands delightedly, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 7 (row 3 col 1, elevated cheerful overview of circular snowy clearing and surrounding frosted pine trees). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman gleaming on hill. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** High Overview Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; final visual proof of sturdy snowman. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "054",
@@ -1426,14 +1514,17 @@
       "ingredient_codes": [
         "char_emma_winter",
         "char_fin_winter",
+        "char_ben_winter",
+        "char_ruby_winter",
+        "char_alex_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 1916,
-      "prompt_sha256": "cc5cd1464c18cf61",
-      "prompt": "**Identity Anchor:** use attached references for @char_emma_winter, @char_fin_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). FINAL WARM MOMENT: Mom Emma kneels in the bright sunlit snow beside the towering restored 170 cm snowman giving Fin a warm proud winter hug! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: final clip · warm winter family hug. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1882,
+      "prompt_sha256": "7f85144a4b77f22c",
+      "prompt": "**Identity Anchor:** use refs @char_emma_winter, @char_fin_winter, @char_ben_winter, @char_ruby_winter, @char_alex_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Emma in winter outfit (167 cm mom, wavy honey-blonde hair, round glasses, lavender knit scarf, warm cream winter coat, dark leggings, tan winter boots); Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots). FINAL WARM MOMENT: Mom Emma kneels in the bright sunlit snow beside the towering restored 170 cm snowman giving Fin a warm proud winter hug! Bg: Ben in bg (standing affectionately beside Emma, closed lips); Ruby in bg (clasping hands happily, closed lips); Alex in bg (grinning softly beside snowman, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; final clip · warm winter family hug. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     },
     {
       "scene_id": "058",
@@ -1442,14 +1533,17 @@
       "ingredient_codes": [
         "char_fin_winter",
         "char_ruby_winter",
+        "char_emma_winter",
+        "char_ben_winter",
+        "char_alex_winter",
         "props_ep49_giant_snowman_hero",
         "env_43_snowy_park_hill",
         "props_ep49_grid"
       ],
       "prior_scene_refs": [],
-      "char_length": 2039,
-      "prompt_sha256": "91761c5ad069467a",
-      "prompt": "**Identity Anchor:** use attached references for @char_fin_winter, @char_ruby_winter, @props_ep49_giant_snowman_hero ; keep exact faces, hair, proportions, and outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). FINAL GOODBYE: Standing together beside the gleaming restored 170 cm giant snowman in the sunny winter park, Fin and Ruby beam straight to the audience and wave a big cheerful goodbye! Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin, crisp blue winter sky). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Closing Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** high-end 3D stylized animated feature look, soft tactile cartoon shading, vibrant pastel palette, single uninterrupted 16:9 frame. **Consistency Lock:** Keep family heights (Fin 85 cm winter puffer, Ruby 115 cm left pink bow, Alex 130 cm, Emma 167 cm, Ben 180 cm, snowman 170 cm, penguin 45 cm); state: final clip · waving goodbye to audience. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
+      "char_length": 1986,
+      "prompt_sha256": "2af3ddb404cbbbe1",
+      "prompt": "**Identity Anchor:** use refs @char_fin_winter, @char_ruby_winter, @char_emma_winter, @char_ben_winter, @char_alex_winter, @props_ep49_giant_snowman_hero; match faces, sizes, outfits. **Subject:** [REAL] Fin in winter outfit (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls under green-and-cream striped pom-pom knit hat, kelly-green puffer jacket with frog patch, grey pants, tan winter boots); Ruby in winter outfit (115 cm 7yo girl, wavy chestnut hair with pastel-pink bow on her anatomical left / viewer-right, cream knit scarf, pastel-pink winter coat with white daisy pocket, cream tights, pink winter boots). FINAL GOODBYE: Standing together beside the gleaming restored 170 cm giant snowman in the sunny winter park, Fin and Ruby beam straight to the audience and wave a big cheerful goodbye! Bg: Emma in bg (standing beside Ben, closed lips); Ben in bg (waving softly in background, closed lips); Alex in bg (raising mittens waving, closed lips). Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. **Environment:** @env_43_snowy_park_hill cell 1 (row 1 col 1, wide bright snowy park hill with clean white snow clearing, snow-dusted pine trees, wooden park benches, cozy distant cabin). Single full frame, no 3x3 grid. **Props:** @props_ep49_grid — restored 170 cm giant snowman. **Lighting:** bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast. **Camera:** Wide Closing Clearing Two-Shot, 28mm — full 16:9 cinema frame in sharp focus. **Style Quality:** 3D stylized animated feature, pastel shading, single 16:9 frame. **Consistency Lock:** heights locked; final clip · waving goodbye to audience. **Negative Prompt:** photorealistic human, 2D anime, panel borders, split screen, storyboard grid, yellow tint, extra fingers, text overlays, subtitles, watermark."
     }
   ]
 }

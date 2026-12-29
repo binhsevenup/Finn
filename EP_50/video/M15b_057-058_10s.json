@@ -1,0 +1,40 @@
+{
+  "jobid": "task_2c724ec24f7c4a5cad49",
+  "displayJobId": "j1798462850000-task_2c724ec24f7c4a5cad49-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T13:00:50Z",
+  "createdAtMs": 1798462850000,
+  "updatedAtMs": 1798462989000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Moon Pad Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm). Background cast (Ben, Ruby, Alex, Emma) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (057 to 058): Mom Emma kneels on the sunlit moon pad beside the towering restored 190 cm rocket giving Astronaut Fin a huge warm hug! Immediately after, Standing together in front of the gleaming restored 190 cm cardboard rocket and starry moon backdrop, Astronaut Fin and Ruby beam straight to the audience and wave a big cheerful Episode 50 goodbye! Hold the final reaction pose steadily. STOP. Native audio: warm affectionate hug, happy toddler giggle; cheerful farewell wave, bright sunny backyard ambience, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Happy Episode Fifty, Astronaut Fin!\" Fin responds in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (4.5s-8.2s): \"Bye-bye, friends! See you next time!\"",
+  "accountId": "b64c12dd1ad7",
+  "account": "h1v0jw0046b@merepost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/51dfd12008254d3198605dcd01e6b0f5.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/51dfd12008254d3198605dcd01e6b0f5.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/51dfd12008254d3198605dcd01e6b0f5.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/51dfd12008254d3198605dcd01e6b0f5.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:51dfd12008254d3198605dcd01e6b0f5.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 10903365,
+        "url": "http://127.0.0.1:8090/v1/media/51dfd12008254d3198605dcd01e6b0f5.mp4"
+      }
+    ]
+  }
+}

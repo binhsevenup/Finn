@@ -1,0 +1,79 @@
+{
+  "episode": "EP_50",
+  "title": "Fin's Cardboard Rocket to the Moon",
+  "independent_generation": true,
+  "rule": "No completed EP_46-EP_50 image may be used as a reference for a later image. Scale/state refs use EP_00 originals only; env/props/hero/creature are text-only.",
+  "refs": [
+    {
+      "code": "char_fin",
+      "file": "refs/char_fin.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_ben",
+      "file": "refs/char_ben.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_emma",
+      "file": "refs/char_emma.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_ruby",
+      "file": "refs/char_ruby.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "char_alex",
+      "file": "refs/char_alex.png",
+      "source": "REUSED: EP_00"
+    },
+    {
+      "code": "env_45_backyard_rocket_launch_pad",
+      "file": "refs/env_45_backyard_rocket_launch_pad.png",
+      "source": "NEW: EP_50",
+      "grid": "3x3",
+      "input_refs": []
+    },
+    {
+      "code": "env_46_cardboard_moon_landing_set",
+      "file": "refs/env_46_cardboard_moon_landing_set.png",
+      "source": "NEW: EP_50",
+      "grid": "3x3",
+      "input_refs": []
+    },
+    {
+      "code": "props_ep50_grid",
+      "file": "refs/props_ep50_grid.png",
+      "source": "NEW: EP_50",
+      "grid": "5x2",
+      "input_refs": []
+    },
+    {
+      "code": "props_scale_ep50",
+      "file": "refs/props_scale_ep50.png",
+      "source": "NEW: EP_50",
+      "grid": "single",
+      "input_refs": [
+        "EP_00 char_fin/char_ruby/char_ben originals"
+      ]
+    },
+    {
+      "code": "props_ep50_cardboard_rocket_hero",
+      "file": "refs/props_ep50_cardboard_rocket_hero.png",
+      "source": "NEW: EP_50",
+      "grid": "single",
+      "input_refs": []
+    },
+    {
+      "code": "char_fin_astronaut_ep50",
+      "file": "refs/char_fin_astronaut_ep50.png",
+      "source": "NEW: EP_50",
+      "grid": "4-view",
+      "input_refs": [
+        "EP_00 char_fin original"
+      ]
+    }
+  ]
+}

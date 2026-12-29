@@ -1,0 +1,40 @@
+{
+  "jobid": "task_68f27f3f6204432aac08",
+  "displayJobId": "j1798457451000-task_68f27f3f6204432aac08-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:30:51Z",
+  "createdAtMs": 1798457451000,
+  "updatedAtMs": 1798457633000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Close Low Two-Shot, 50mm on a locked static tripod inside image_4, image_5. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Hero state shifts from Closed book lock: completely closed oversized 60x75x10 cm sky-teal hardcover folio with small blank coral diamond (closed flat on the teal rug); to Closed book lock: completely closed oversized 60x75x10 cm sky-teal hardcover folio with small blank coral diamond (resting cleanly upright on the 85 cm angled). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (047 to 048): Fin slides the oversized 25 cm bright-gold foam star bookmark (prop #8) smoothly into the COMPLETELY CLOSED 60x75 cm matte sky-teal hardcover book (with small coral diamond crest) so it locks flat! Immediately after, Ben carries the folded giant castle book through the wooden arch into the library hall. Fin walks happily alongside Dad Ben into the library hall. Walking quietly into the sunlit library hall, Dad Ben sets the closed oversized 60x75x10 cm sky-teal castle folio proudly upright onto the dedicated 85 cm pale-birch slanted folio display. Hold the final reaction pose steadily. STOP. Native audio: crisp foam slide-in, satisfied toddler smile; soft wooden bench set-down, peaceful library ambience, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"Gold star lock! Safe inside!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Safe on the library display!\"",
+  "accountId": "443705fcd211",
+  "account": "luhyw01b0zf@fexpost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/21b1b79e95324b60b41112de0fc80e2d.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/21b1b79e95324b60b41112de0fc80e2d.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/21b1b79e95324b60b41112de0fc80e2d.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/21b1b79e95324b60b41112de0fc80e2d.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:21b1b79e95324b60b41112de0fc80e2d.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8667450,
+        "url": "http://127.0.0.1:8090/v1/media/21b1b79e95324b60b41112de0fc80e2d.mp4"
+      }
+    ]
+  }
+}

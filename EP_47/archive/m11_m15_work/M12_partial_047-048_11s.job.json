@@ -1,0 +1,29 @@
+{
+  "jobid": "task_bd3533354fb64f5cb2ed",
+  "displayJobId": "j1798509566000-task_bd3533354fb64f5cb2ed-bot:muse",
+  "type": "video",
+  "status": "failed",
+  "progress": 82,
+  "created": "2026-12-29T01:59:26Z",
+  "createdAtMs": 1798509566000,
+  "updatedAtMs": 1798509773000,
+  "prompt": "Create ONE 11 seconds video, 16:9, 24fps, EP47 M12 scenes 047-048 (part two of two). Generate in one clean take.\nREFS in order: image_1 Fin conductor, image_2 Alex, image_3 Ruby, image_4 Emma, image_5 Ben, image_6 countryside track with giant locomotive hero on straight foreground rails, image_7 sunny pastel toy train station env, image_8 train loaded with hats inside red-trimmed cream wagon, image_9 end-046 anchor (sunny countryside track, loaded locomotive moving calmly forward with family walking beside it). Anchor = continuity; scene 047 opens by clean hard cut on the straight meadow rails.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny daylight, crisp pastel colors, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly 2 shots, ONE crisp hard cut at 5.5s. Only the named foreground speaker talks; background cast stays grounded with lips firmly closed. Zero character teleportation or duplicates. Strictly dry diegetic foley and dialogue only, ZERO background music, ZERO musical chimes or melody at the end.\nCHARACTERS: Fin (image_1, 85 cm, navy conductor cap gold star LOCKED on head, teal vest, red neckerchief, kelly-green frog romper). Alex (image_2, 130 cm, denim jacket over green dino tee, khaki shorts). Ruby (image_3, 115 cm, freckles, LARGE pastel pink bow on her anatomical left / viewer-right, pink daisy pinafore). Emma (image_4, 167 cm, round glasses, lavender top, cream cardigan, pastel floral skirt). Ben (image_5, 180 cm, beard, black round glasses, sage polo, beige chinos).\nLOCOMOTIVE LOCK: ONE 110 cm red-bodied teal-roofed foam locomotive (ONE gold star cream front, upright teal chimney, 4 teal-rimmed cream wheels aligned flush on straight rails, red-trimmed cream wagon neatly loaded boxes low / hats on top inside wagon only — zero hats on cabin roof).\nSHOT 1 (0.0-5.5s · Scene 047) Low Side Medium Shot, 35mm: Crouching beside the sunlit grass meadow track (image_6 continuity), Dad Ben smiles proudly inspecting the four straight wooden rail joints staying 100% locked flat as the loaded locomotive glides smoothly past toward the station; Fin/Alex/Ruby/Emma stay calmly along the meadow track in background with lips closed. Sound: peaceful sunny meadow breeze and gentle rail roll, zero music. Ben speaks (0.3s-3.0s) in a warm friendly playful US dad voice: \"Not a single gap! Great job!\"\nHARD CUT 5.5s.\nSHOT 2 (5.5-11.0s · Scene 048) Medium Two-Shot, 35mm single continuous take: Inside the sunny station house (image_7) back at the platform behind the bright yellow line, Conductor Fin in the locomotive cab gently clicks the red speed lever to STOP as the train arrives smoothly; Dad Ben applauds proudly beside the track while Emma/Alex/Ruby stand calmly inside the station platform with lips firmly closed. Hold steady final station composition 10.2s-11.0s for end anchor. Sound: crisp lever click stop, warm station applause, zero music. Fin speaks (5.8s-8.2s) in a bright high US young toddler boy voice: \"Stop! Station reached safely!\"",
+  "accountId": "4d85de13b456",
+  "account": "aikr9jfuji6@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 11,
+  "liveLog": "Muse: is responding",
+  "triedAccountIds": [
+    "4d85de13b456"
+  ],
+  "promptSubmitted": true,
+  "retryableOnOtherAccount": false,
+  "error": {
+    "code": 503,
+    "message": "Noise receive failed (ConnectionClosedError)"
+  }
+}

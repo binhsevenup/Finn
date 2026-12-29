@@ -1,0 +1,40 @@
+{
+  "jobid": "task_3f5d87a7661a45cc910c",
+  "displayJobId": "j1798459969000-task_3f5d87a7661a45cc910c-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:12:49Z",
+  "createdAtMs": 1798459969000,
+  "updatedAtMs": 1798460104000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Garden Corner Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Rocket lock: 190 cm porcelain-ivory & teal cardboard rocket with red cone (Fin 85 < door 105 < Ruby 115 < porthole 125 ≈ Alex 130 < Ben 180 < 190 cm). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (013 to 014): Smiling cheerfully, Mom Emma heads back to the patio to grab celebratory paper star hats—giving them THREE MINUTES to fix the rocket, backdrop, and paint! Immediately after, Trying a fast shortcut, Dad Ben props the tall deep-teal moon backdrop up using only lightweight foam planets instead of anchoring its wooden support legs! Hold the final reaction pose steadily. STOP. Native audio: receding footsteps, ticking clock beat; light foam squish, wobbling backdrop creak, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.4s-3.6s): \"Okay! Three minutes till liftoff!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Quick prop! Stay right there, moon!\"",
+  "accountId": "d6544834350e",
+  "account": "evevgfz7yze@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/a824785ebad646b4a85fa8f083fd811d.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/a824785ebad646b4a85fa8f083fd811d.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/a824785ebad646b4a85fa8f083fd811d.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/a824785ebad646b4a85fa8f083fd811d.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:a824785ebad646b4a85fa8f083fd811d.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 12156611,
+        "url": "http://127.0.0.1:8090/v1/media/a824785ebad646b4a85fa8f083fd811d.mp4"
+      }
+    ]
+  }
+}

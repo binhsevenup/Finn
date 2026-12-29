@@ -1,0 +1,184 @@
+{
+  "project": "FIN'S WONDER WORLD (FWW)",
+  "skill_version": "7.8",
+  "episode_id": "EP_53",
+  "episode_dir": "E:\\Finn\\EP_53",
+  "scene_count": 58,
+  "cast_mode": "FULL_FAMILY",
+  "raw_concept": "Fin the Baby Doctor! Giant Bandage Checkup for Dad",
+  "delivery_mode": "flow_clips",
+  "current_phase": "PHASE_1_IDEA_AND_REF_PROMPTS",
+  "phase_entered_at": "2026-12-28T09:17:57+07:00",
+  "owner": "agent",
+  "blocker": null,
+  "next_action": "Complete idea/refs and pass Phase 1 gate",
+  "expected_units": {
+    "source": "init",
+    "scenes": 54,
+    "clips": 0,
+    "clip_ids": []
+  },
+  "checkpoints": {
+    "checkpoint_1_idea_and_refs_approved": false,
+    "checkpoint_2_kb_approved": false,
+    "checkpoint_3_final_prompts_completed": false
+  },
+  "human_checkpoints": {
+    "idea_and_refs_approved": false,
+    "kb_approved": false,
+    "prompts_approved": false,
+    "qc_approved": false,
+    "master_approved": false,
+    "publish_approved": false,
+    "qc_approved_by": null,
+    "qc_approved_at": null,
+    "reviewed_ids": []
+  },
+  "master": {
+    "ready": false,
+    "path": null,
+    "resolution": null,
+    "duration_seconds": null,
+    "sha256": null,
+    "updated_at": null
+  },
+  "publish": {
+    "published": false,
+    "platform": "youtube",
+    "url": null,
+    "published_at": null
+  },
+  "files": {
+    "tag_registry": "tag_registry_53.md",
+    "refs_dir": "refs",
+    "visual_truth": "00_visual_truth_53.md",
+    "idea": "idea_53.md",
+    "ref_prompts": "ref_prompts_53.md",
+    "kb": "kb_53.md",
+    "image": "image_53.md",
+    "video": "video_53.md",
+    "thoai": "thoai_53.md",
+    "direct_video": "direct_video_53.md",
+    "edit_plan": "edit_plan.json",
+    "storyboard_sheet": "storyboard_sheet_53.md",
+    "storyboard_video": "storyboard_video_53.md",
+    "continuity_ledger": "continuity_ledger_53.md",
+    "decisions": "decisions_53.md",
+    "lessons": "lessons_53.md",
+    "qc_notes": "qc_notes_53.md",
+    "overview_report": "overview_53.html",
+    "video_seedance": "video_prompts_seedance_53.md",
+    "youtube_pack": "youtube_pack_53.md"
+  },
+  "batches": {
+    "kb_batches_done": [],
+    "mode_4a_image_batches_done": [],
+    "mode_4a_video_batches_done": [],
+    "mode_4b_direct_video_batches_done": [],
+    "mode_4c_storyboard_sheet_done": false,
+    "mode_4c_storyboard_video_done": false
+  },
+  "render_review": {
+    "status": "render review pending",
+    "note": "Gate 0 errors = text structure only. Only a human check of every rendered frame/video changes this.",
+    "reviewed_ids": []
+  },
+  "reference_inheritance": {
+    "ran_at": "2026-12-28T09:21:54+07:00",
+    "skill_version": "7.8",
+    "source_episodes": [
+      "EP_00",
+      "EP_41",
+      "EP_42",
+      "EP_43",
+      "EP_44",
+      "EP_45",
+      "EP_46",
+      "EP_47",
+      "EP_48",
+      "EP_49",
+      "EP_50",
+      "EP_51",
+      "EP_52"
+    ],
+    "prune_unused": true,
+    "reused": {
+      "char_alex": {
+        "source_ep": "EP_52",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_52\\refs\\char_alex.png",
+            "to": "E:\\Finn\\EP_53\\refs\\char_alex.png"
+          }
+        ]
+      },
+      "char_ben": {
+        "source_ep": "EP_52",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_52\\refs\\char_ben.png",
+            "to": "E:\\Finn\\EP_53\\refs\\char_ben.png"
+          }
+        ]
+      },
+      "char_emma": {
+        "source_ep": "EP_52",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_52\\refs\\char_emma.png",
+            "to": "E:\\Finn\\EP_53\\refs\\char_emma.png"
+          }
+        ]
+      },
+      "char_fin": {
+        "source_ep": "EP_52",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_52\\refs\\char_fin.png",
+            "to": "E:\\Finn\\EP_53\\refs\\char_fin.png"
+          }
+        ]
+      },
+      "char_ruby": {
+        "source_ep": "EP_52",
+        "files": [
+          {
+            "from": "E:\\Finn\\EP_52\\refs\\char_ruby.png",
+            "to": "E:\\Finn\\EP_53\\refs\\char_ruby.png"
+          }
+        ]
+      }
+    },
+    "new": [
+      "char_fin_doctor_ep53",
+      "env_51",
+      "env_51_cozy_playroom_clinic",
+      "env_52",
+      "env_52_sunny_hallway_waiting_room",
+      "props_ep53_giant_teddy_patient_hero",
+      "props_ep53_grid",
+      "props_scale_ep53"
+    ],
+    "excluded": [],
+    "skipped_banned_vehicle_env": [],
+    "skipped_out_of_episode_scope": []
+  },
+  "last_audit": {
+    "tag_registry": {
+      "passed": true,
+      "checked_at": "2026-12-28T10:05:35+07:00",
+      "skill_version": "7.8"
+    },
+    "idea": {
+      "passed": true,
+      "checked_at": "2026-12-28T10:05:36+07:00",
+      "skill_version": "7.8"
+    },
+    "ref_prompts": {
+      "passed": true,
+      "checked_at": "2026-12-28T10:05:36+07:00",
+      "skill_version": "7.8"
+    }
+  },
+  "updated_at": "2026-12-28T10:05:36+07:00"
+}

@@ -1,0 +1,40 @@
+{
+  "jobid": "task_abb45c929b1945349bbf",
+  "displayJobId": "j1798456149000-task_abb45c929b1945349bbf-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:09:09Z",
+  "createdAtMs": 1798456149000,
+  "updatedAtMs": 1798456273000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep48 popup castle hero); image_6 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Close Two-Shot, 50mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Hero state shifts from Damaged flat base lock: 120x75 cm sky-teal open hardcover lying flat on teal rug with separated cardstock castle wall/turret pieces beside it (zero intact to Partial repair lock: vertical 65 cm braced pearl-white cardstock castle walls & coral drawbridge rising on 120x75 cm teal open cover — STRICTLY OPEN FLAT TOWER). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (023 to 024): Dad Ben holds the giant cardstock book base steady while Fin presses out the crumpled creases smoothly—creating a solid flat foundation! Immediately after, Alex holds the two torn edges of left tower wall #1 tightly flush together while Dad Ben slips a clean stiff cardboard brace strip directly behind the seam! Hold the final reaction pose steadily. STOP. Native audio: smooth cardboard flattening press, happy focus; crisp cardstock alignment, focused teamwork whispers, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Press nice and flat! Smooth base!\" Alex responds in a Energetic cheerful US older-brother voice (clear slightly deeper kid cadence, expressive curiosity) (4.5s-8.2s): \"Edges together—splint behind!\"",
+  "accountId": "ef467633fafe",
+  "account": "ea1iqdlf2yn@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/dd374baa319341bbb8aacc9499d4aeae.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/dd374baa319341bbb8aacc9499d4aeae.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/dd374baa319341bbb8aacc9499d4aeae.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/dd374baa319341bbb8aacc9499d4aeae.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:dd374baa319341bbb8aacc9499d4aeae.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8873395,
+        "url": "http://127.0.0.1:8090/v1/media/dd374baa319341bbb8aacc9499d4aeae.mp4"
+      }
+    ]
+  }
+}

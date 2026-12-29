@@ -1,0 +1,40 @@
+{
+  "jobid": "task_35e8d56c55bb46019868",
+  "displayJobId": "j1798452801000-task_35e8d56c55bb46019868-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T10:13:21Z",
+  "createdAtMs": 1798452801000,
+  "updatedAtMs": 1798452932000,
+  "prompt": "In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, and zero text overlays. Wide reading nook shot on a locked static tripod at eye level, 28mm lens inside image_3 (cozy pearl-white and pastel-teal reading nook). Keep exact 3D characters from turnaround sheets image_1 (85 cm Fin, blonde curls, green frog-print strap-shoulder romper), image_2 (115 cm Ruby, chestnut hair with pastel-pink bow on her anatomical left, pink daisy pinafore), and image_5 (45 cm mint plush dragon resting beside the round teal rug). In the center on the round teal rug sits the giant 130 cm pastel pearl-white and teal pop-up paper castle from image_4 (65 cm coral front parapet lower than Fin, twin 130 cm teal conical spires rising high above Fin). Continuous single action: excited to climb the pop-up castle, 85 cm Fin steps onto the open book base and tugs the 65 cm paper wall—CREAAAK! Suddenly the entire cardstock castle crumples flat onto the teal rug as Ruby lunges forward gasping wide-eyed and reaches out both hands, holding still in dismay. STOP. Native audio: loud bending cardboard creak and paper crumple, soft plush dragon tumble, no background music. Fin speaks joyfully (0.5s-3.0s): \"I am the king inside the castle!\" Ruby gasps in bright clear 7yo sister voice (4.5s-8.0s): \"Oh no! You crushed the castle flat!\"",
+  "accountId": "03f33c44da5e",
+  "account": "pawloskibassel666@outlook.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/e2bafef74be241dd800e310c140dab5c.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/e2bafef74be241dd800e310c140dab5c.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/e2bafef74be241dd800e310c140dab5c.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/e2bafef74be241dd800e310c140dab5c.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:e2bafef74be241dd800e310c140dab5c.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7887710,
+        "url": "http://127.0.0.1:8090/v1/media/e2bafef74be241dd800e310c140dab5c.mp4"
+      }
+    ]
+  }
+}

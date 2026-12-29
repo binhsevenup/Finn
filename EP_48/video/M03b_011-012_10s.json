@@ -1,0 +1,40 @@
+{
+  "jobid": "task_9b48fb3c8da54d53963a",
+  "displayJobId": "j1798455377000-task_9b48fb3c8da54d53963a-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T10:56:17Z",
+  "createdAtMs": 1798455377000,
+  "updatedAtMs": 1798455508000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_7 (props ep48 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Wide Reading Nook Two-Shot, 28mm on a locked static tripod inside image_6. Keep exact 3D characters from attached sheets: image_1; image_2; image_3; image_4; image_5. Crushed castle lock: collapsed bent/torn pearl-white & coral cardstock walls with detached fluted teal conical spires scattered on 120x75 cm open teal cover (65 cm walls crumpled sideways, clearly smaller than 180 cm Ben and 130 cm Alex). Background cast (Ruby, Alex) stays active inside the scene with lips firmly closed (no teleporting). Continuous single action (011 to 012): When Fin pulls his taped wrist back to free the mint dragon, the sticky tape tugs the entire left cardboard castle wall sideways—pulling down the second tower in a loud paper crumple! Immediately after, Untangling the sticky mess, a stray loop of pastel masking tape sticks comically right across Dad Ben's glasses rim while the crumpled castle lies flatter than ever! Hold the final reaction pose steadily. STOP. Native audio: sticky tape pull, cardboard tower collapse flop, startled dad whisper; soft tape stick, nervous muffled giggles, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Whoa! Gently—do not pull the tape!\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Tape is on everything except the castle!\"",
+  "accountId": "443705fcd211",
+  "account": "luhyw01b0zf@fexpost.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/09aecddaff2540f0b836cfbf9a5cb5cb.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/09aecddaff2540f0b836cfbf9a5cb5cb.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/09aecddaff2540f0b836cfbf9a5cb5cb.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/09aecddaff2540f0b836cfbf9a5cb5cb.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:09aecddaff2540f0b836cfbf9a5cb5cb.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 7969720,
+        "url": "http://127.0.0.1:8090/v1/media/09aecddaff2540f0b836cfbf9a5cb5cb.mp4"
+      }
+    ]
+  }
+}

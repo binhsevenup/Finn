@@ -1,5 +1,3 @@
-# EP_46 — THOẠI TIẾNG ANH (001–058)
-
 001 | Fin: Big bubble bath for jellyfish!
 
 002 | Ruby: Oh no! Foam is everywhere!

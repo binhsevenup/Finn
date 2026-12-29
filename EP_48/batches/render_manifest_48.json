@@ -1,357 +1,357 @@
 {
   "episode_id": "EP_48",
-  "generated_at": "2026-12-27T09:04:20+07:00",
+  "generated_at": "2026-12-28T16:27:13+07:00",
   "source_mtimes": {
-    "image": 1798337058.728,
-    "video": 1798337058.739
+    "image": 1798450033.357,
+    "video": 1798450033.375
   },
   "images": {
     "001": {
       "job_name": "ep48_img_001",
       "expected_filename": "001.jpg",
-      "prompt_sha256": "11c862616abab0cf",
+      "prompt_sha256": "bec378f657684b0b",
       "expected_aspect": "16:9"
     },
     "002": {
       "job_name": "ep48_img_002",
       "expected_filename": "002.jpg",
-      "prompt_sha256": "06f1d2f9035226c7",
+      "prompt_sha256": "15ac750fe9ac0cde",
       "expected_aspect": "16:9"
     },
     "003": {
       "job_name": "ep48_img_003",
       "expected_filename": "003.jpg",
-      "prompt_sha256": "cb8ea40ae71e4484",
+      "prompt_sha256": "825fe01da3af972b",
       "expected_aspect": "16:9"
     },
     "004": {
       "job_name": "ep48_img_004",
       "expected_filename": "004.jpg",
-      "prompt_sha256": "e8356ff61a17765b",
+      "prompt_sha256": "c21d824510715f07",
       "expected_aspect": "16:9"
     },
     "005": {
       "job_name": "ep48_img_005",
       "expected_filename": "005.jpg",
-      "prompt_sha256": "5eb6d2c3001586d0",
+      "prompt_sha256": "93799293e532389e",
       "expected_aspect": "16:9"
     },
     "006": {
       "job_name": "ep48_img_006",
       "expected_filename": "006.jpg",
-      "prompt_sha256": "335098354124efe7",
+      "prompt_sha256": "ebf23c0423f8854f",
       "expected_aspect": "16:9"
     },
     "007": {
       "job_name": "ep48_img_007",
       "expected_filename": "007.jpg",
-      "prompt_sha256": "f41962c2d47cc384",
+      "prompt_sha256": "6d5dd733a0704f59",
       "expected_aspect": "16:9"
     },
     "008": {
       "job_name": "ep48_img_008",
       "expected_filename": "008.jpg",
-      "prompt_sha256": "3c3a2a19f0068790",
+      "prompt_sha256": "9d944567bd3fd16a",
       "expected_aspect": "16:9"
     },
     "009": {
       "job_name": "ep48_img_009",
       "expected_filename": "009.jpg",
-      "prompt_sha256": "31023e72fa15280d",
+      "prompt_sha256": "ccd205041a333f81",
       "expected_aspect": "16:9"
     },
     "010": {
       "job_name": "ep48_img_010",
       "expected_filename": "010.jpg",
-      "prompt_sha256": "224a3a98995a894c",
+      "prompt_sha256": "20c7f4339a529a0a",
       "expected_aspect": "16:9"
     },
     "011": {
       "job_name": "ep48_img_011",
       "expected_filename": "011.jpg",
-      "prompt_sha256": "6fb945b83f46797f",
+      "prompt_sha256": "d4a92f7bd265042a",
       "expected_aspect": "16:9"
     },
     "012": {
       "job_name": "ep48_img_012",
       "expected_filename": "012.jpg",
-      "prompt_sha256": "2bf111f32023d503",
+      "prompt_sha256": "3ac3b34663c033db",
       "expected_aspect": "16:9"
     },
     "013": {
       "job_name": "ep48_img_013",
       "expected_filename": "013.jpg",
-      "prompt_sha256": "b3c140e750793253",
+      "prompt_sha256": "9d73020785074859",
       "expected_aspect": "16:9"
     },
     "014": {
       "job_name": "ep48_img_014",
       "expected_filename": "014.jpg",
-      "prompt_sha256": "413de54f30924b80",
+      "prompt_sha256": "fa3cbfd7eca42417",
       "expected_aspect": "16:9"
     },
     "015": {
       "job_name": "ep48_img_015",
       "expected_filename": "015.jpg",
-      "prompt_sha256": "b2e7ba044a2635d2",
+      "prompt_sha256": "30aaa4fc99b22386",
       "expected_aspect": "16:9"
     },
     "016": {
       "job_name": "ep48_img_016",
       "expected_filename": "016.jpg",
-      "prompt_sha256": "024628673c5507b8",
+      "prompt_sha256": "beadb92c9a852d9d",
       "expected_aspect": "16:9"
     },
     "017": {
       "job_name": "ep48_img_017",
       "expected_filename": "017.jpg",
-      "prompt_sha256": "c71505d464a2f77b",
+      "prompt_sha256": "35307dbe56ada7f1",
       "expected_aspect": "16:9"
     },
     "018": {
       "job_name": "ep48_img_018",
       "expected_filename": "018.jpg",
-      "prompt_sha256": "a0b5e2d4d7cc3696",
+      "prompt_sha256": "2a9aed5a3cf61012",
       "expected_aspect": "16:9"
     },
     "019": {
       "job_name": "ep48_img_019",
       "expected_filename": "019.jpg",
-      "prompt_sha256": "70ba933d4f0e2c10",
+      "prompt_sha256": "d02c88834ea6f977",
       "expected_aspect": "16:9"
     },
     "020": {
       "job_name": "ep48_img_020",
       "expected_filename": "020.jpg",
-      "prompt_sha256": "1d4305397052c7ff",
+      "prompt_sha256": "14986f2e0061aabc",
       "expected_aspect": "16:9"
     },
     "021": {
       "job_name": "ep48_img_021",
       "expected_filename": "021.jpg",
-      "prompt_sha256": "9565db79932af977",
+      "prompt_sha256": "0d3a01f4fc593e0c",
       "expected_aspect": "16:9"
     },
     "022": {
       "job_name": "ep48_img_022",
       "expected_filename": "022.jpg",
-      "prompt_sha256": "946a581f0e1b5342",
+      "prompt_sha256": "27d7b1f2de6da391",
       "expected_aspect": "16:9"
     },
     "023": {
       "job_name": "ep48_img_023",
       "expected_filename": "023.jpg",
-      "prompt_sha256": "185df523f014ff6c",
+      "prompt_sha256": "7300a93345b1648c",
       "expected_aspect": "16:9"
     },
     "024": {
       "job_name": "ep48_img_024",
       "expected_filename": "024.jpg",
-      "prompt_sha256": "63000817748b2c86",
+      "prompt_sha256": "027a33efd86bbef2",
       "expected_aspect": "16:9"
     },
     "025": {
       "job_name": "ep48_img_025",
       "expected_filename": "025.jpg",
-      "prompt_sha256": "e21f8a95a7b8c8f9",
+      "prompt_sha256": "270232b0110ccc29",
       "expected_aspect": "16:9"
     },
     "026": {
       "job_name": "ep48_img_026",
       "expected_filename": "026.jpg",
-      "prompt_sha256": "34d4ca12b7836f08",
+      "prompt_sha256": "382c46c48c8bb891",
       "expected_aspect": "16:9"
     },
     "027": {
       "job_name": "ep48_img_027",
       "expected_filename": "027.jpg",
-      "prompt_sha256": "f1136c704da79b4a",
+      "prompt_sha256": "f821da6932c0ed81",
       "expected_aspect": "16:9"
     },
     "028": {
       "job_name": "ep48_img_028",
       "expected_filename": "028.jpg",
-      "prompt_sha256": "b972be17a2fedc57",
+      "prompt_sha256": "9ff4e00d303d3ee9",
       "expected_aspect": "16:9"
     },
     "029": {
       "job_name": "ep48_img_029",
       "expected_filename": "029.jpg",
-      "prompt_sha256": "7383714f097e71e1",
+      "prompt_sha256": "5e4adee0a817d88c",
       "expected_aspect": "16:9"
     },
     "030": {
       "job_name": "ep48_img_030",
       "expected_filename": "030.jpg",
-      "prompt_sha256": "3447715b90d53517",
+      "prompt_sha256": "a922e4036802c2d6",
       "expected_aspect": "16:9"
     },
     "031": {
       "job_name": "ep48_img_031",
       "expected_filename": "031.jpg",
-      "prompt_sha256": "d3c9d8cc84940ead",
+      "prompt_sha256": "08022169ea5a45ae",
       "expected_aspect": "16:9"
     },
     "032": {
       "job_name": "ep48_img_032",
       "expected_filename": "032.jpg",
-      "prompt_sha256": "1b33051877092e57",
+      "prompt_sha256": "36c232e800b79854",
       "expected_aspect": "16:9"
     },
     "033": {
       "job_name": "ep48_img_033",
       "expected_filename": "033.jpg",
-      "prompt_sha256": "5e9a2c6c354d40c0",
+      "prompt_sha256": "763a1706ea5b769e",
       "expected_aspect": "16:9"
     },
     "034": {
       "job_name": "ep48_img_034",
       "expected_filename": "034.jpg",
-      "prompt_sha256": "131fcd341e56008a",
+      "prompt_sha256": "402d492111e36073",
       "expected_aspect": "16:9"
     },
     "035": {
       "job_name": "ep48_img_035",
       "expected_filename": "035.jpg",
-      "prompt_sha256": "433ab2d8f9f8ed3b",
+      "prompt_sha256": "166b51eee2d4f1e5",
       "expected_aspect": "16:9"
     },
     "036": {
       "job_name": "ep48_img_036",
       "expected_filename": "036.jpg",
-      "prompt_sha256": "b8b9ec81b6ee0614",
+      "prompt_sha256": "18b5fca2cdf5f043",
       "expected_aspect": "16:9"
     },
     "037": {
       "job_name": "ep48_img_037",
       "expected_filename": "037.jpg",
-      "prompt_sha256": "954658170600a62c",
+      "prompt_sha256": "c687b072f7e93a1d",
       "expected_aspect": "16:9"
     },
     "038": {
       "job_name": "ep48_img_038",
       "expected_filename": "038.jpg",
-      "prompt_sha256": "c84a541c744e211f",
+      "prompt_sha256": "a16145ad7812288c",
       "expected_aspect": "16:9"
     },
     "039": {
       "job_name": "ep48_img_039",
       "expected_filename": "039.jpg",
-      "prompt_sha256": "44ab85041e0c290b",
+      "prompt_sha256": "cc4a2312b883bbc4",
       "expected_aspect": "16:9"
     },
     "040": {
       "job_name": "ep48_img_040",
       "expected_filename": "040.jpg",
-      "prompt_sha256": "4ce177264eca6e35",
+      "prompt_sha256": "17f1fa35a05127d1",
       "expected_aspect": "16:9"
     },
     "041": {
       "job_name": "ep48_img_041",
       "expected_filename": "041.jpg",
-      "prompt_sha256": "9c930f3aa3f19bd5",
+      "prompt_sha256": "e29ea63e5dfa9f60",
       "expected_aspect": "16:9"
     },
     "042": {
       "job_name": "ep48_img_042",
       "expected_filename": "042.jpg",
-      "prompt_sha256": "17f758d2756e22ec",
+      "prompt_sha256": "795094a8659b176f",
       "expected_aspect": "16:9"
     },
     "043": {
       "job_name": "ep48_img_043",
       "expected_filename": "043.jpg",
-      "prompt_sha256": "2a76d6bb1ee8dbc8",
+      "prompt_sha256": "37cab99be97ad21e",
       "expected_aspect": "16:9"
     },
     "044": {
       "job_name": "ep48_img_044",
       "expected_filename": "044.jpg",
-      "prompt_sha256": "d32eb9a7b031ac64",
+      "prompt_sha256": "cbc1050b84fc3fa6",
       "expected_aspect": "16:9"
     },
     "045": {
       "job_name": "ep48_img_045",
       "expected_filename": "045.jpg",
-      "prompt_sha256": "bc0fbb4e8c69d4f7",
+      "prompt_sha256": "2ba4e999c077cda8",
       "expected_aspect": "16:9"
     },
     "046": {
       "job_name": "ep48_img_046",
       "expected_filename": "046.jpg",
-      "prompt_sha256": "d6e3f674d366b4ba",
+      "prompt_sha256": "83843137daac9781",
       "expected_aspect": "16:9"
     },
     "047": {
       "job_name": "ep48_img_047",
       "expected_filename": "047.jpg",
-      "prompt_sha256": "9bd9515462893b1b",
+      "prompt_sha256": "ddec24b530064531",
       "expected_aspect": "16:9"
     },
     "048": {
       "job_name": "ep48_img_048",
       "expected_filename": "048.jpg",
-      "prompt_sha256": "f7172d8d22faf3ff",
+      "prompt_sha256": "ad1f5e321c91e37a",
       "expected_aspect": "16:9"
     },
     "049": {
       "job_name": "ep48_img_049",
       "expected_filename": "049.jpg",
-      "prompt_sha256": "83995371d1a7420a",
+      "prompt_sha256": "02e10b6a66a05e71",
       "expected_aspect": "16:9"
     },
     "050": {
       "job_name": "ep48_img_050",
       "expected_filename": "050.jpg",
-      "prompt_sha256": "0324412527416eba",
+      "prompt_sha256": "12ce339595a35471",
       "expected_aspect": "16:9"
     },
     "051": {
       "job_name": "ep48_img_051",
       "expected_filename": "051.jpg",
-      "prompt_sha256": "a6b282854c263817",
+      "prompt_sha256": "8ba60308241e4276",
       "expected_aspect": "16:9"
     },
     "052": {
       "job_name": "ep48_img_052",
       "expected_filename": "052.jpg",
-      "prompt_sha256": "62e19a77d02b7aee",
+      "prompt_sha256": "082e1f59613bf457",
       "expected_aspect": "16:9"
     },
     "053": {
       "job_name": "ep48_img_053",
       "expected_filename": "053.jpg",
-      "prompt_sha256": "f8b27edf94a22b35",
+      "prompt_sha256": "a77a1f360801c242",
       "expected_aspect": "16:9"
     },
     "054": {
       "job_name": "ep48_img_054",
       "expected_filename": "054.jpg",
-      "prompt_sha256": "6f565c15c900dce8",
+      "prompt_sha256": "8e58b08b6877449a",
       "expected_aspect": "16:9"
     },
     "055": {
       "job_name": "ep48_img_055",
       "expected_filename": "055.jpg",
-      "prompt_sha256": "8a5a1ebd67b0aefc",
+      "prompt_sha256": "a6cec8c5c3a694a3",
       "expected_aspect": "16:9"
     },
     "056": {
       "job_name": "ep48_img_056",
       "expected_filename": "056.jpg",
-      "prompt_sha256": "d3cfdff81470b6d2",
+      "prompt_sha256": "400d206b5d29da9a",
       "expected_aspect": "16:9"
     },
     "057": {
       "job_name": "ep48_img_057",
       "expected_filename": "057.jpg",
-      "prompt_sha256": "e553420f255b4caf",
+      "prompt_sha256": "3731f80cb6a975b3",
       "expected_aspect": "16:9"
     },
     "058": {
       "job_name": "ep48_img_058",
       "expected_filename": "058.jpg",
-      "prompt_sha256": "b2bcfca971a3c2f5",
+      "prompt_sha256": "3c954a1e6f1eeebc",
       "expected_aspect": "16:9"
     }
   },
@@ -365,7 +365,7 @@
       "start_frame_file": "001.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "9adc03dcb45f5024",
+      "prompt_sha256": "b5019ed35e9c71ad",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -378,7 +378,7 @@
       "start_frame_file": "002.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "671f347833eefc62",
+      "prompt_sha256": "eb0ee53060ad5e68",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -391,7 +391,7 @@
       "start_frame_file": "003.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "1127fd88335d9deb",
+      "prompt_sha256": "e4ec5d7d1d4d5dfd",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -404,7 +404,7 @@
       "start_frame_file": "004.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "af31ad50f66b2c61",
+      "prompt_sha256": "313dec412ff5feed",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -417,7 +417,7 @@
       "start_frame_file": "005.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "9ccd589ee7b3f97f",
+      "prompt_sha256": "170f94f6926f0f69",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -430,7 +430,7 @@
       "start_frame_file": "006.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "bcab3cea2556a1f8",
+      "prompt_sha256": "4ec1e06139a205b2",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -443,7 +443,7 @@
       "start_frame_file": "007.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "2eb60f2b63ad6591",
+      "prompt_sha256": "71d5bf6e6085e84e",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -456,7 +456,7 @@
       "start_frame_file": "008.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "b38a352042e10088",
+      "prompt_sha256": "971d295019199caa",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -469,7 +469,7 @@
       "start_frame_file": "009.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "d968823da536d3e7",
+      "prompt_sha256": "a701473acc558747",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -482,7 +482,7 @@
       "start_frame_file": "010.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "99c8a2d0e00cb213",
+      "prompt_sha256": "0a59a5f7950f9134",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -495,7 +495,7 @@
       "start_frame_file": "011.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "6677c3b452401461",
+      "prompt_sha256": "0d3d0b264be40993",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -508,7 +508,7 @@
       "start_frame_file": "012.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "faaa18851e647d07",
+      "prompt_sha256": "cfdd07fcb7cdcf47",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -521,7 +521,7 @@
       "start_frame_file": "013.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "2bdf5d1ffadb36a8",
+      "prompt_sha256": "609e8a4fdfd87fd4",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -534,7 +534,7 @@
       "start_frame_file": "014.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "6b3c678cf4c6e095",
+      "prompt_sha256": "846a84326b55a538",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -547,7 +547,7 @@
       "start_frame_file": "015.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "0c2e7ac4e23a81ea",
+      "prompt_sha256": "feea6e32f2e74ee0",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -560,7 +560,7 @@
       "start_frame_file": "016.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "9d6c00765a42b3c8",
+      "prompt_sha256": "f7dfa7e30fe6a883",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -573,7 +573,7 @@
       "start_frame_file": "017.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "d6a13205c4075c7a",
+      "prompt_sha256": "62554000859bd9b9",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -586,7 +586,7 @@
       "start_frame_file": "018.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "fab1babc2db27e32",
+      "prompt_sha256": "a14e04680d4832b6",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -599,7 +599,7 @@
       "start_frame_file": "019.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "edc3e226c482b3c8",
+      "prompt_sha256": "5c7c2f06a54ca8ba",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -612,7 +612,7 @@
       "start_frame_file": "020.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "90af3562611a9116",
+      "prompt_sha256": "5eb537545613e815",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -625,7 +625,7 @@
       "start_frame_file": "021.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "d60d5e34911a1de5",
+      "prompt_sha256": "42dd1883b2fc8a56",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -638,7 +638,7 @@
       "start_frame_file": "022.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "72a0cb5f584f1d31",
+      "prompt_sha256": "02b07756e6527977",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -651,7 +651,7 @@
       "start_frame_file": "023.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "b2d46028a529f862",
+      "prompt_sha256": "1d584ae3b2f5c897",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -664,7 +664,7 @@
       "start_frame_file": "024.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "8369492fc12305e0",
+      "prompt_sha256": "16a3b609b2b455e9",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -677,7 +677,7 @@
       "start_frame_file": "025.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "91e64a8b3600f441",
+      "prompt_sha256": "c34509586b77119d",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -690,7 +690,7 @@
       "start_frame_file": "026.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "3a331c6481b6f1f6",
+      "prompt_sha256": "a5f12d18563133b0",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -703,7 +703,7 @@
       "start_frame_file": "027.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "d6bc9072784789f3",
+      "prompt_sha256": "4d0b6c669199f351",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -716,7 +716,7 @@
       "start_frame_file": "028.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "046cfa4926e492ae",
+      "prompt_sha256": "4d3dd4d593a3fb33",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -729,7 +729,7 @@
       "start_frame_file": "029.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "008052658fff11d2",
+      "prompt_sha256": "a362b58e6e1f8276",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -742,7 +742,7 @@
       "start_frame_file": "030.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "52e26ae12320e660",
+      "prompt_sha256": "3579cc5e5121998e",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -755,7 +755,7 @@
       "start_frame_file": "031.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "4b39d621a55d3aaf",
+      "prompt_sha256": "4490b72fe5ddb290",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -768,7 +768,7 @@
       "start_frame_file": "032.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "7d39142498b02191",
+      "prompt_sha256": "d6b5d86c123c8bf5",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -781,7 +781,7 @@
       "start_frame_file": "033.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "bfee2f4efe1f4b5c",
+      "prompt_sha256": "b495288c559cba4e",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -794,7 +794,7 @@
       "start_frame_file": "034.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "b845eb56cac35039",
+      "prompt_sha256": "5d7c36a1db42ebab",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -807,7 +807,7 @@
       "start_frame_file": "035.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "ce47a9b1b15ad7ac",
+      "prompt_sha256": "9117a2982af79d60",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -820,7 +820,7 @@
       "start_frame_file": "036.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "c25367945a6bfcfb",
+      "prompt_sha256": "4b62a18ec8beb54c",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -833,7 +833,7 @@
       "start_frame_file": "037.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "8b03da417e810b0b",
+      "prompt_sha256": "bb85fd52de286099",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -846,7 +846,7 @@
       "start_frame_file": "038.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "3ed568cd149b7093",
+      "prompt_sha256": "353d2e70c39bed30",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -859,7 +859,7 @@
       "start_frame_file": "039.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "315dc14b8cb82f2a",
+      "prompt_sha256": "d83215365cb5cc75",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -872,7 +872,7 @@
       "start_frame_file": "040.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "6ce14c5082d1d01f",
+      "prompt_sha256": "94dc028aea8f3d92",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -885,7 +885,7 @@
       "start_frame_file": "041.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "a7d39498976d38f5",
+      "prompt_sha256": "a19c25398a529e34",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -898,7 +898,7 @@
       "start_frame_file": "042.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "123dcce5529536bf",
+      "prompt_sha256": "07647e505e650002",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -911,7 +911,7 @@
       "start_frame_file": "043.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "e939f800b83a72f9",
+      "prompt_sha256": "187ac193943081f3",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -924,7 +924,7 @@
       "start_frame_file": "044.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "92fb4cc06d222a5e",
+      "prompt_sha256": "5f3e41343ea0fabc",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -937,7 +937,7 @@
       "start_frame_file": "045.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "53072135775a1cd6",
+      "prompt_sha256": "aff5342b17482c4e",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -950,7 +950,7 @@
       "start_frame_file": "046.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "859532c6fb3c121e",
+      "prompt_sha256": "68ac9bf9c54703af",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -963,7 +963,7 @@
       "start_frame_file": "047.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "67bf6e02f0bca5ef",
+      "prompt_sha256": "ce0f727e8f200574",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -976,7 +976,7 @@
       "start_frame_file": "048.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "c86f57414afb8302",
+      "prompt_sha256": "df237ab404027617",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -989,7 +989,7 @@
       "start_frame_file": "049.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "f6b3a88d3cd3811a",
+      "prompt_sha256": "f7d7420742b52965",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1002,7 +1002,7 @@
       "start_frame_file": "050.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "8519a350d53d0e87",
+      "prompt_sha256": "227455be88844793",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1015,7 +1015,7 @@
       "start_frame_file": "051.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "0b75d7d14df78d58",
+      "prompt_sha256": "8376187daf0c9b85",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1028,7 +1028,7 @@
       "start_frame_file": "052.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "af1bdb8bf220f3ae",
+      "prompt_sha256": "09f5ae95f10cf886",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1041,7 +1041,7 @@
       "start_frame_file": "053.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "6255f88e09a7bf21",
+      "prompt_sha256": "77d699974cde5898",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1054,7 +1054,7 @@
       "start_frame_file": "054.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "2bb516c4093acbf2",
+      "prompt_sha256": "84ad836682c5dc89",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1067,7 +1067,7 @@
       "start_frame_file": "055.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "b99fbc47c8f7e943",
+      "prompt_sha256": "e474b069f15d105a",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1080,7 +1080,7 @@
       "start_frame_file": "056.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "e34bae10093e216a",
+      "prompt_sha256": "a663c512b900519f",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1093,7 +1093,7 @@
       "start_frame_file": "057.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "246dda6665221aca",
+      "prompt_sha256": "3249378ec7acfd5f",
       "requires_audio": true,
       "expected_aspect": "16:9"
     },
@@ -1106,7 +1106,7 @@
       "start_frame_file": "058.jpg",
       "end_frame_file": "",
       "planned_duration_seconds": 6.0,
-      "prompt_sha256": "ac08ff5b89892788",
+      "prompt_sha256": "160e81f58f1ac904",
       "requires_audio": true,
       "expected_aspect": "16:9"
     }

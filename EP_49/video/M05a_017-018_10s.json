@@ -1,0 +1,40 @@
+{
+  "jobid": "task_845c0f39b707439592f1",
+  "displayJobId": "j1798464837000-task_845c0f39b707439592f1-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T13:33:57Z",
+  "createdAtMs": 1798464837000,
+  "updatedAtMs": 1798464978000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_5 (props ep49 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp ~5500K sunny winter park daylight, clean sparkling white snow, clear blue sky, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Low Toddler-Eye Two-Shot, 35mm on a locked static tripod inside image_4. Keep exact 3D characters from attached sheets: image_1; image_2; image_3. Snowman lock: 170 cm three-tier white snowman (red knit beanie, teal fringed scarf, orange carrot nose, twig arms, 3 black buttons) matching exact current collapsed/rebuilding/restored state. All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (017 to 018): Sitting on the cold snow beside the ruined base while the 45 cm baby penguin perches happily on the crooked mega snowball, Fin admits honestly that jumping on the scarf wrecked everything. Immediately after, Dad Ben taps the dense, firmly packed mega snowball—it is rock-solid! Instead of starting from zero, they can carve it into the giant bottom base and build three firm, proper sizes on top! Hold the final reaction pose steadily. STOP. Native audio: cute penguin chirp, sad honest toddler whisper; solid dense snow pat, hopeful toddler gasp, no background music. Fin speaks in a Bright high US young toddler boy voice (clear bouncy A1 articulation, playful warm breathy cadence) (0.4s-3.6s): \"I broke our snowman... now it is a mess.\" Ben responds in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (4.5s-8.2s): \"Wait! This giant ball is our STRONG BASE!\"",
+  "accountId": "03f33c44da5e",
+  "account": "pawloskibassel666@outlook.com",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/e4820c973193468da926c32f0e09e937.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/e4820c973193468da926c32f0e09e937.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/e4820c973193468da926c32f0e09e937.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/e4820c973193468da926c32f0e09e937.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:e4820c973193468da926c32f0e09e937.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8629689,
+        "url": "http://127.0.0.1:8090/v1/media/e4820c973193468da926c32f0e09e937.mp4"
+      }
+    ]
+  }
+}

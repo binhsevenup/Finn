@@ -1,0 +1,40 @@
+{
+  "jobid": "task_81afdba1f5dd4c01806f",
+  "displayJobId": "j1798461402000-task_81afdba1f5dd4c01806f-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T12:36:42Z",
+  "createdAtMs": 1798461402000,
+  "updatedAtMs": 1798461578000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. Use additional visual reference assets image_6 (props ep50 grid). In exact 16:9 widescreen aspect ratio, 10 seconds, 24fps, high-end 3D stylized family animated movie look, bright crisp high-noon ~5600K cerulean sunlight, clear blue sky with white clouds, emerald green grass, pure neutral porcelain whites, zero golden-hour yellow tint, zero amber cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Side Two-Shot, 35mm on a locked static tripod inside image_5. Keep exact 3D characters: image_1 (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)); image_2 (Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt)); image_3 (Ruby (115 cm older-sister girl, light freckles, wavy chestnut hair with pastel-pink bow on her anatomical left /)); image_4 (Fin the little astronaut (85 cm young cartoon boy, rosy cheeks, fluffy golden-blonde curls)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (049 to 050): Dad Ben and Mom Emma laugh cheerfully clinking star cookies on the sunny backyard lawn! Immediately after, Ruby lets Fin peek playfully through the cardboard telescope (prop #5) as both burst into bright giggles! Hold the final reaction pose steadily. STOP. Native audio: happy parent laughter, sunlit garden ambience; playful sibling giggles, sunny breeze, no background music. Ben speaks in a Warm friendly playful US dad voice (rich approachable baritone, clear expressive animated delivery) (0.4s-3.6s): \"Fifty adventures and counting!\" Ruby responds in a Bright clear warm US older-sister voice (crisp A1-A2 diction, cheerful expressive pitch) (4.5s-8.2s): \"Look! I see our happy backyard!\"",
+  "accountId": "ef467633fafe",
+  "account": "ea1iqdlf2yn@mailbox.in.ua",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 10,
+  "liveLog": "Muse: is responding",
+  "url": "http://127.0.0.1:8090/v1/media/944a36bb22d8461ba18801e86994df6c.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/944a36bb22d8461ba18801e86994df6c.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/944a36bb22d8461ba18801e86994df6c.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/944a36bb22d8461ba18801e86994df6c.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:944a36bb22d8461ba18801e86994df6c.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 8501900,
+        "url": "http://127.0.0.1:8090/v1/media/944a36bb22d8461ba18801e86994df6c.mp4"
+      }
+    ]
+  }
+}

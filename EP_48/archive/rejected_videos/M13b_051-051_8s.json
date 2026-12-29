@@ -1,0 +1,40 @@
+{
+  "jobid": "task_b47becbcb69c41cca9f9",
+  "displayJobId": "j1798456859000-task_b47becbcb69c41cca9f9-bot:muse",
+  "type": "video",
+  "status": "completed",
+  "progress": 100,
+  "created": "2026-12-28T11:20:59Z",
+  "createdAtMs": 1798456859000,
+  "updatedAtMs": 1798456884000,
+  "prompt": "Strictly single uninterrupted 16:9 widescreen 3D stylized animation frame with zero grid panels, zero split-screen borders, and zero corner digits/labels. In exact 16:9 widescreen aspect ratio, 8 seconds, 24fps, high-end 3D stylized family animated movie look, bright cool-neutral ~5600K daylight streaming through arched garden windows and frosted ceiling skylights, pure pearl-white walls and pale silver-birch surfaces, zero amber glow, zero yellow cast, strictly single uninterrupted full-frame 16:9 cinema shot with zero grid panels, zero split-screen borders, zero corner digits or panel numbers, and zero text overlays. Medium Two-Shot, 35mm on a locked static tripod inside image_3. Keep exact 3D characters: image_1 (Emma (167 cm mom, wavy honey-blonde hair, round glasses, lavender top under cream cardigan, pastel floral skirt)); image_2 (Ben (180 cm dad, wavy brown hair, trimmed beard, round black glasses, sage-green polo, beige chinos, white sneakers)). All characters stay grounded continuously inside the scene (no teleporting). Continuous single action (051): Standing by the bright cool-daylight arched library window, Emma and Ben chuckle softly remembering their clever cardboard-splint rescue. Hold the final pose steadily. STOP. Native audio: hushed parent chuckle, no background music. Emma speaks in a Warm reassuring US mom voice (smooth melodic midrange, clear slow A1-A2 pronunciation) (0.5s-5.2s): \"Fix the base, fix it right!\"",
+  "accountId": "d175845d1b02",
+  "account": "dap5ps8nom0@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 8,
+  "liveLog": "",
+  "url": "http://127.0.0.1:8090/v1/media/0a38b2fb3a544080b0527d432795652f.mp4",
+  "media_urls": [
+    "http://127.0.0.1:8090/v1/media/0a38b2fb3a544080b0527d432795652f.mp4"
+  ],
+  "video": {
+    "url": "http://127.0.0.1:8090/v1/media/0a38b2fb3a544080b0527d432795652f.mp4"
+  },
+  "result": {
+    "url": "http://127.0.0.1:8090/v1/media/0a38b2fb3a544080b0527d432795652f.mp4",
+    "text": "Done (video via local muse2api gateway).",
+    "assets": [
+      {
+        "assetId": "user:media:0a38b2fb3a544080b0527d432795652f.mp4",
+        "type": "video",
+        "mime": "video/mp4",
+        "bytes": 15465999,
+        "url": "http://127.0.0.1:8090/v1/media/0a38b2fb3a544080b0527d432795652f.mp4"
+      }
+    ]
+  }
+}

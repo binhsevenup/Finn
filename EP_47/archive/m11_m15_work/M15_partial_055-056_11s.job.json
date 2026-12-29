@@ -1,0 +1,20 @@
+{
+  "jobid": "task_ab4aaa743e274f2bae22",
+  "displayJobId": "j1798512368000-task_ab4aaa743e274f2bae22-bot:muse",
+  "type": "video",
+  "status": "processing",
+  "progress": 82,
+  "created": "2026-12-29T02:46:08Z",
+  "createdAtMs": 1798512368000,
+  "updatedAtMs": 1798512497000,
+  "prompt": "Create ONE 11 seconds video, 16:9, 24fps, EP47 M15 scenes 055-056 (part one of two). Generate in one clean take.\nREFS in order: image_1 Ben, image_2 Fin conductor, image_3 Alex, image_4 Emma, image_5 Ruby, image_6 sunny pastel toy train station env, image_7 giant locomotive hero, image_8 props grid (identification only, zero grids or text), image_9 end-054 anchor (sunny station room, intact 110 cm locomotive behind Fin and Ben). Scene 055 continues smoothly inside the same station platform.\nSTYLE: high-end 3D stylized family animated movie look, strictly single uninterrupted full-frame 16:9 cinema view, bright cool-neutral ~5500K sunny daylight, crisp pastel colors, zero yellow cast, zero text overlays, zero subtitles, zero watermarks, zero borders. Exactly 2 shots, ONE crisp hard cut at 5.5s. Only the named speaker talks; background cast stays grounded with lips closed. Zero character teleportation or duplicates. Strictly dry diegetic foley and dialogue only, ZERO background music, ZERO musical chimes.\nCHARACTERS: Ben (image_1, 180 cm, beard, black round glasses, sage polo, beige chinos). Fin (image_2, 85 cm, navy conductor cap gold star LOCKED on head, teal vest, red neckerchief, kelly-green frog romper). Alex (image_3, 130 cm, denim jacket, green dino tee). Emma (image_4, 167 cm). Ruby (image_5, 115 cm, LARGE pink bow viewer-right).\nLOCOMOTIVE LOCK: The 110 cm red-bodied teal-roofed locomotive remains 100% intact with all 4 large teal-rimmed wheels firmly attached in the background (it NEVER loses a wheel here!).\nSHOT 1 (0.0-5.5s · Scene 055) Medium Two-Shot, 35mm: BUTTON GAG: One TINY pocket-sized miniature plastic toy wheel (4 cm tiny black/grey toy wheel, clearly NOT from the giant train) rolls across the wooden platform floor and gently bumps Dad Ben's white sneaker, making Ben and Fin freeze wide-eyed in hilarious panic looking down at it! Background intact train + Alex, Emma, Ruby with lips closed. Sound: tiny plastic wheel clack, comical dad double-take gasp, zero music. Ben speaks (0.3s-3.0s) in a warm friendly playful US dad voice: \"Wait... is that a train wheel?!\"\nHARD CUT 5.5s.\nSHOT 2 (5.5-11.0s · Scene 056) Low Eye-Level Two-Shot, 35mm: Alex cheerfully holds up a tiny palm-sized pocket toy car clearly missing one tiny 4 cm wheel — making Fin and Dad Ben burst out laughing in huge relief that the giant locomotive behind them is 100% solid! Ruby & Emma chuckle warmly silently in background with lips closed. Hold joyful relieved reaction 9.5s-11.0s for anchor. Sound: joyful family relief laughter, zero music. Alex speaks (5.8s-8.5s) in an energetic cheerful US 9yo older-brother voice: \"Haha! Just my mini toy car!\" STOP.",
+  "accountId": "4d85de13b456",
+  "account": "aikr9jfuji6@mailto.plus",
+  "source": "external",
+  "label": "",
+  "model": "muse-video-2.0",
+  "aspectRatio": "16:9",
+  "resolution": "",
+  "duration": 11,
+  "liveLog": "Muse: Checking contact scene"
+}

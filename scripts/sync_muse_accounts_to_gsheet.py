@@ -602,8 +602,13 @@ def sync_once(
     if last_fingerprint is not None and fp == last_fingerprint:
         return fp, last_row_count, False
 
-    sheet_meta = read_preserved_metadata(spreadsheet_id, note_col="P")
     cache_meta = load_meta_cache(DEFAULT_META_CACHE)
+    sheet_meta: dict[str, dict[str, str]] = {}
+    if not cache_meta or last_fingerprint is None:
+        try:
+            sheet_meta = read_preserved_metadata(spreadsheet_id, note_col="P")
+        except Exception as exc:
+            print(f"[sync] Warning: skipped sheet meta read ({exc}); using local cache.", flush=True)
     preserved = merge_metadata(cache_meta, sheet_meta)
 
     pruned_count = 0
